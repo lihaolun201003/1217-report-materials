@@ -1,0 +1,39 @@
+{
+  "command": [
+    "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\fwmpirun.exe",
+    "-np",
+    "4",
+    "-hosts",
+    "localhost",
+    "-hide",
+    "design.ind",
+    "prefix=out",
+    "wait=0"
+  ],
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\experiments\\RSoft_OPTICAL_VALIDATION_PHASE3\\01_fullwave_solver_audit\\fluxbox90_g0.32_t140_control\\48dd073ea421697c\\attempt-1796053378794438200",
+  "parameters": {
+    "solver_sha256": "7de27453636534f92fe536b658528ce7815b6b247024b11dff908a59eb83bb6a",
+    "input_sha256": "1fd6e87818807cdf289fd45e06ae1c4f0786d4c74785eb6f73150da39635674c",
+    "auxiliary_sha256": {},
+    "options": {},
+    "expected": [
+      "out.tmn"
+    ],
+    "mpi": 4,
+    "launcher_sha256": "d901c50be6f912327e52c38aabee12b3db8efb589ac55db36d34e9c287d4814b"
+  },
+  "timeout_s": 3900,
+  "rsoft_install": "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft",
+  "return_code": 37,
+  "time_s": 27.109,
+  "peak_working_set_bytes": 7716864,
+  "sampled_mpi_rank_aggregate_rss_bytes": 53960704,
+  "missing_outputs": [
+    "out.tmn"
+  ],
+  "solver_errors": [
+    "Rank 2: FullWAVE Error:"
+  ],
+  "post_solve_exit_exception": false,
+  "success": false
+}

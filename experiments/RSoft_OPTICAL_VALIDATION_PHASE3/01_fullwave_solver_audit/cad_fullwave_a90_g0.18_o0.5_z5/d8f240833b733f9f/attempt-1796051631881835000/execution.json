@@ -1,0 +1,37 @@
+{
+  "command": [
+    "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\bsimw32.exe",
+    "-hide",
+    "design.ind",
+    "prefix=out",
+    "wait=0",
+    "index_profile=1",
+    "domain_min=5",
+    "domain_max=5",
+    "slice_display_mode=DISPLAY_CONTOURMAPXY"
+  ],
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\experiments\\RSoft_OPTICAL_VALIDATION_PHASE3\\01_fullwave_solver_audit\\cad_fullwave_a90_g0.18_o0.5_z5\\d8f240833b733f9f\\attempt-1796051631881835000",
+  "parameters": {
+    "solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+    "input_sha256": "159d5816b0b3e23df08c89fd2b2e769eb7ce93870a113f10182d9108c3ca5186",
+    "auxiliary_sha256": {},
+    "options": {
+      "index_profile": 1,
+      "domain_min": 5,
+      "domain_max": 5,
+      "slice_display_mode": "DISPLAY_CONTOURMAPXY"
+    },
+    "expected": [
+      "out.ipf"
+    ]
+  },
+  "timeout_s": 70,
+  "rsoft_install": "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft",
+  "return_code": 0,
+  "time_s": 0.546,
+  "peak_working_set_bytes": 29872128,
+  "missing_outputs": [],
+  "solver_errors": [],
+  "post_solve_exit_exception": false,
+  "success": true
+}

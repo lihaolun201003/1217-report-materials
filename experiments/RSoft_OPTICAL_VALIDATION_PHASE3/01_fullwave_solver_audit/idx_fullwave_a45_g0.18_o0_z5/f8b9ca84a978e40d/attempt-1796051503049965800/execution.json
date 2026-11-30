@@ -1,0 +1,40 @@
+{
+  "command": [
+    "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\fullwave.exe",
+    "-hide",
+    "design.ind",
+    "prefix=out",
+    "wait=0",
+    "index_profile=1",
+    "domain_min=5",
+    "domain_max=5",
+    "slice_display_mode=DISPLAY_CONTOURMAPXY"
+  ],
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\experiments\\RSoft_OPTICAL_VALIDATION_PHASE3\\01_fullwave_solver_audit\\idx_fullwave_a45_g0.18_o0_z5\\f8b9ca84a978e40d\\attempt-1796051503049965800",
+  "parameters": {
+    "solver_sha256": "7de27453636534f92fe536b658528ce7815b6b247024b11dff908a59eb83bb6a",
+    "input_sha256": "a9d3cd4631e21fd7788a8eb8be556890113a56cf76aabab9b5fcca7600ed076b",
+    "auxiliary_sha256": {},
+    "options": {
+      "index_profile": 1,
+      "domain_min": 5,
+      "domain_max": 5,
+      "slice_display_mode": "DISPLAY_CONTOURMAPXY"
+    },
+    "expected": [
+      "out.ipf"
+    ]
+  },
+  "timeout_s": 70,
+  "rsoft_install": "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft",
+  "timed_out": true,
+  "return_code": 1,
+  "time_s": 70.125,
+  "peak_working_set_bytes": 138932224,
+  "missing_outputs": [
+    "out.ipf"
+  ],
+  "solver_errors": [],
+  "post_solve_exit_exception": false,
+  "success": false
+}

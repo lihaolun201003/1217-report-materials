@@ -1,0 +1,6 @@
+spawning cmd=mpiexec -np 4 -machinefile machines_4492.txt -localroot -env I_MPI_WAIT_MODE 1 -noprompt -wdir "C:\Users\lihao\Desktop\Graduation Project\experiments\RSoft_OPTICAL_VALIDATION_PHASE3\01_fullwave_solver_audit\fluxbox90_g0.32_t140_control\48dd073ea421697c\attempt-1796053378794438200" C:\Synopsys\PhotonicSolutions\2020.03\RSoft\bin\fullwave.exe -hide design.ind fdtd_usefloat=1 prefix=out wait=0 cliq_file=cliques_4492.txt rsoft_completion_file=done_4492.txt >mpiexeclog.txt!
+Rank 0: MPI_Init Called, NumProcs=4, mypid=5800.
+Rank 2: MPI_Init Called, NumProcs=4, mypid=15068.
+Rank 2: FullWAVE Error:
+Parse error in file design.ind at line 197:
+Unknown command "begin.length" 

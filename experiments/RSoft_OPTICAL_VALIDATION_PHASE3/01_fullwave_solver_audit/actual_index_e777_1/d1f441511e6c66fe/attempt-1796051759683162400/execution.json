@@ -1,0 +1,41 @@
+{
+  "command": [
+    "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\bsimw32.exe",
+    "-hide",
+    "design.ind",
+    "prefix=out",
+    "wait=0",
+    "index_profile=1",
+    "domain_min=34.09963612716808",
+    "domain_max=34.09963612716808",
+    "slice_display_mode=DISPLAY_CONTOURMAPXY"
+  ],
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\experiments\\RSoft_OPTICAL_VALIDATION_PHASE3\\01_fullwave_solver_audit\\actual_index_e777_1\\d1f441511e6c66fe\\attempt-1796051759683162400",
+  "parameters": {
+    "solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+    "input_sha256": "01384c4d25eb9c689f012291f57597f2c476714f35df29207a139bc64533d448",
+    "auxiliary_sha256": {
+      "basis0.dat": "9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a",
+      "basis1.dat": "db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83",
+      "basis2.dat": "7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d"
+    },
+    "options": {
+      "index_profile": 1,
+      "domain_min": 34.09963612716808,
+      "domain_max": 34.09963612716808,
+      "slice_display_mode": "DISPLAY_CONTOURMAPXY"
+    },
+    "expected": [
+      "out.ipf"
+    ]
+  },
+  "timeout_s": 80,
+  "rsoft_install": "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft",
+  "return_code": 0,
+  "time_s": 0.984,
+  "peak_working_set_bytes": 35782656,
+  "missing_outputs": [],
+  "solver_errors": [],
+  "post_solve_exit_exception": false,
+  "success": true
+}

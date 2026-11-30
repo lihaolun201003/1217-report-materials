@@ -1,0 +1,28 @@
+spawning cmd=mpiexec -np 4 -machinefile machines_22904.txt -localroot -env I_MPI_WAIT_MODE 1 -noprompt -wdir "C:\Users\lihao\Desktop\Graduation Project\experiments\RSoft_OPTICAL_VALIDATION_PHASE3\02_fullwave_convergence\a45_g0.15_017cee46c512_control\01a250093e5c7f25\attempt-1796051897967812700" C:\Synopsys\PhotonicSolutions\2020.03\RSoft\bin\fullwave.exe -hide design.ind fdtd_usefloat=1 prefix=out wait=0 cliq_file=cliques_22904.txt rsoft_completion_file=done_22904.txt >mpiexeclog.txt!
+Rank 1: MPI_Init Called, NumProcs=4, mypid=34780.
+Rank 3: MPI_Init Called, NumProcs=4, mypid=33432.
+Rank 3: For MyRank=3, Clique Count=4, Index=3
+Rank 0: For MyRank=0, set affinity mask to 0x00000000FFFFFFFF, success=1
+Rank 2: For MyRank=2, set affinity mask to 0x00000000FFFFFFFF, success=1
+Using MPI Enabled Code
+NumProcs is 4.
+My Rank is 0.
+My Rank is 1.
+My Rank is 3.
+FDTD Auto Time Step = 0.081875, Stability Limit = 0.0866025
+FDTD grid info: NX=293 NY=160 NZ=293, NT=1466
+Rank 0: FDTD estimated simulation memory usage: 253.395 MB
+Rank 0: NX=71
+Rank 1: NX=77
+Rank 2: NX=77
+Rank 3: NX=71
+Rank 1: FDTD estimated simulation memory usage: 253.395 MB
+Rank 2: FDTD estimated simulation memory usage: 253.395 MB
+Rank 3: FDTD estimated simulation memory usage: 253.395 MB
+Rank 3: FDTD estimated monitor memory usage: 0.00392 MB
+Rank 2: FDTD estimated monitor memory usage: 0.00392 MB
+Rank 3: FDTD actual memory usage: 0 + 0 (base) = 0 MB
+Rank 2: FDTD actual memory usage: 0 + 0 (base) = 0 MB
+Rank 0: FDTD estimated monitor memory usage: 376.158 MB
+Rank 0: FDTD actual memory usage: 0 + 0 (base) = 0 MB
+Actual Computation Time = 18.979 min (WALL = 18.979)

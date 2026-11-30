@@ -1,0 +1,39 @@
+{
+  "command": [
+    "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\bsimw32.exe",
+    "-hide",
+    "design.ind",
+    "prefix=out",
+    "wait=0",
+    "monitor_step_size=25",
+    "num_threads=2"
+  ],
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\experiments\\RSoft_OPTICAL_VALIDATION_PHASE3\\07_s_bend_final\\h300_g0.175_z1_p30_o0_BC_STBC_straight\\c43cfa1dff25c2f0\\attempt-1796052724499895100",
+  "parameters": {
+    "solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+    "input_sha256": "45c371d9fc365ad49b372884ea65836ccb9529ce3f4bb873422d8f2f1f974a40",
+    "auxiliary_sha256": {
+      "basis0.dat": "9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a",
+      "basis1.dat": "db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83",
+      "basis2.dat": "7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d"
+    },
+    "options": {
+      "monitor_step_size": 25,
+      "num_threads": 2
+    },
+    "expected": [
+      "out.mon",
+      "out.fld"
+    ]
+  },
+  "timeout_s": 2700,
+  "rsoft_install": "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft",
+  "return_code": 0,
+  "time_s": 81.984,
+  "peak_working_set_bytes": 36958208,
+  "sampled_mpi_rank_aggregate_rss_bytes": null,
+  "missing_outputs": [],
+  "solver_errors": [],
+  "post_solve_exit_exception": false,
+  "success": true
+}

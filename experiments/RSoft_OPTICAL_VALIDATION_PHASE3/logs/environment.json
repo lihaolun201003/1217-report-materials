@@ -1,0 +1,37 @@
+{
+  "installed_rsoft_release": "2020.03",
+  "source": "desktop RSoft CAD shortcut and binary directory",
+  "rsoft_install": "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft",
+  "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "os": "Windows-10-10.0.26200-SP0",
+  "logical_cpu_count": 32,
+  "physical_cpu_count": 24,
+  "ram_total_bytes": 16858472448,
+  "available_bytes_at_probe": 2726072320,
+  "free_disk_bytes_at_probe": 604552085504,
+  "main_simultaneous_mpi_jobs": 2,
+  "additional_small_pilot_seat": 1,
+  "mpi_ranks_per_job": 4,
+  "solvers": {
+    "fullwave": {
+      "binary_path": "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\fullwave.exe",
+      "available": true,
+      "sha256": "7de27453636534f92fe536b658528ce7815b6b247024b11dff908a59eb83bb6a"
+    },
+    "bsimw32": {
+      "binary_path": "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\bsimw32.exe",
+      "available": true,
+      "sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082"
+    },
+    "femsim": {
+      "binary_path": "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\femsim.exe",
+      "available": true,
+      "sha256": "161d6c065e3c3ba0d2185f7a20cded42e2cd0cd278b06c14d88a166dd2ec27b3"
+    },
+    "fwmpirun": {
+      "binary_path": "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\fwmpirun.exe",
+      "available": true,
+      "sha256": "d901c50be6f912327e52c38aabee12b3db8efb589ac55db36d34e9c287d4814b"
+    }
+  }
+}

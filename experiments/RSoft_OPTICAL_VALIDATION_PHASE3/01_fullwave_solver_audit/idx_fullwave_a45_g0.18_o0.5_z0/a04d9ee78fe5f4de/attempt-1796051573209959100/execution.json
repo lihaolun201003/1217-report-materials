@@ -1,0 +1,33 @@
+{
+  "command": [
+    "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\fullwave.exe",
+    "-hide",
+    "design.ind",
+    "prefix=out",
+    "wait=0",
+    "index_profile=1",
+    "domain_min=0",
+    "domain_max=0",
+    "slice_display_mode=DISPLAY_CONTOURMAPXY"
+  ],
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\experiments\\RSoft_OPTICAL_VALIDATION_PHASE3\\01_fullwave_solver_audit\\idx_fullwave_a45_g0.18_o0.5_z0\\a04d9ee78fe5f4de\\attempt-1796051573209959100",
+  "parameters": {
+    "solver_sha256": "7de27453636534f92fe536b658528ce7815b6b247024b11dff908a59eb83bb6a",
+    "input_sha256": "1d561a79399c6b037a75dc89645963fe6a6609be869a7abdce7f42d5f0abd525",
+    "auxiliary_sha256": {},
+    "options": {
+      "index_profile": 1,
+      "domain_min": 0,
+      "domain_max": 0,
+      "slice_display_mode": "DISPLAY_CONTOURMAPXY"
+    },
+    "expected": [
+      "out.ipf"
+    ]
+  },
+  "timeout_s": 70,
+  "rsoft_install": "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft",
+  "success": false,
+  "cancelled": true,
+  "cancellation_reason": "Stopped Phase 3 index-only worker after direct FullWAVE command entered a clipped FDTD calculation. Exported both design geometries using RSoft CAD via BeamPROP."
+}

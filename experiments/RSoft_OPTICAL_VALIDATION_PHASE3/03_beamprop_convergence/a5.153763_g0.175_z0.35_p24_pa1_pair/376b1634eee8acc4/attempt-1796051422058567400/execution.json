@@ -1,0 +1,38 @@
+{
+  "command": [
+    "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\bsimw32.exe",
+    "-hide",
+    "design.ind",
+    "prefix=out",
+    "wait=0",
+    "monitor_step_size=4",
+    "num_threads=2"
+  ],
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\experiments\\RSoft_OPTICAL_VALIDATION_PHASE3\\03_beamprop_convergence\\a5.153763_g0.175_z0.35_p24_pa1_pair\\376b1634eee8acc4\\attempt-1796051422058567400",
+  "parameters": {
+    "solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+    "input_sha256": "5544c26217b8077a11d5e6061014938084240106943b472fc979c90b4ca73dc7",
+    "auxiliary_sha256": {
+      "basis0.dat": "9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a",
+      "basis1.dat": "db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83",
+      "basis2.dat": "7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d"
+    },
+    "options": {
+      "monitor_step_size": 4,
+      "num_threads": 2
+    },
+    "expected": [
+      "out.mon",
+      "out.fld"
+    ]
+  },
+  "timeout_s": 1800,
+  "rsoft_install": "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft",
+  "return_code": 0,
+  "time_s": 39.36,
+  "peak_working_set_bytes": 41816064,
+  "missing_outputs": [],
+  "solver_errors": [],
+  "post_solve_exit_exception": false,
+  "success": true
+}

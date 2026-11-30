@@ -1,0 +1,75 @@
+{
+  "geometry": "Phase 1 frozen G4",
+  "routes": 1024,
+  "crossing_events": 1283,
+  "routes_with_crossing": 647,
+  "transition_events": 1950,
+  "scope": "Nominal propagation and independently fundamental-launched S-bend bookkeeping.",
+  "excluded": "Crossings and modal recoupling remain unquantified. The prior planar R15 resolution envelope is a separate term.",
+  "uncertainty": "Envelope of sampled S-bend numerical settings, not a physical bound or confidence interval.",
+  "statistics": {
+    "nominal_prop_db": {
+      "min": 0.22406934942080436,
+      "max": 1.411609762059922,
+      "mean": 0.764634870711216,
+      "median": 0.7847990453462026,
+      "p95": 1.2265869546827548,
+      "p99": 1.3653171356912315
+    },
+    "sbend_fund_budget_db": {
+      "min": 0.0,
+      "max": 0.4784540565316636,
+      "mean": 0.1515927855423377,
+      "median": 0.11797426579087897,
+      "p95": 0.2771479463760611,
+      "p99": 0.2771479463760611
+    },
+    "sbend_guided_budget_db": {
+      "min": 0.0,
+      "max": 0.34132353392051024,
+      "mean": 0.11471563806088354,
+      "median": 0.10708836875221424,
+      "p95": 0.1788764347961264,
+      "p99": 0.1985958101059368
+    },
+    "planar_r15_resolution_budget_db": {
+      "min": 0.0,
+      "max": 2.6779277078318167e-05,
+      "mean": 1.1700208620843004e-05,
+      "median": 1.4550573117335028e-05,
+      "p95": 2.1138969686943433e-05,
+      "p99": 2.182585967600254e-05
+    },
+    "prop_plus_fund_budget_db": {
+      "min": 0.2703097245096172,
+      "max": 1.5519888081852846,
+      "mean": 0.9162276562535537,
+      "median": 0.9204664537351785,
+      "p95": 1.3496955152343193,
+      "p99": 1.4778185095956113
+    },
+    "prop_plus_guided_budget_db": {
+      "min": 0.2703097245096172,
+      "max": 1.5251622195309908,
+      "mean": 0.8793505087720996,
+      "median": 0.8853287540207736,
+      "p95": 1.3128580296678138,
+      "p99": 1.4412021716749777
+    }
+  },
+  "worst_route_by_available_budget_metric": {
+    "nominal_prop_db": 609,
+    "sbend_fund_budget_db": 100,
+    "sbend_guided_budget_db": 100,
+    "planar_r15_resolution_budget_db": 7,
+    "prop_plus_fund_budget_db": 609,
+    "prop_plus_guided_budget_db": 609
+  },
+  "network_ready": false,
+  "matrix_ready": false,
+  "models": {
+    "A": "partial engineering budget",
+    "B": "missing directional guided-modes transfer",
+    "C": "missing complex scattering"
+  }
+}
