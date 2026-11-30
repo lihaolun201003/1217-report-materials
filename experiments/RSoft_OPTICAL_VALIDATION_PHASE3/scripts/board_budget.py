@@ -42,7 +42,7 @@ def board():
 
                  sbend_count=len(counts),crossing_count=crossings[route_id],
                  sbend_candidate_complete=all(h in estimates for h in counts),
-                 sbend_controls_within_target_count=sum(estimates[h]["status"]=="tested_controls_within_target"
+                 sbend_controls_within_target_count=sum(estimates[h]["status"] in {"tested_controls_within_target","tested_nearby_controls_within_target"}
                                                          for h in counts if h in estimates))
         for scope in ("fund","guided"):
             val,lo,hi=0.,0.,0.
@@ -81,4 +81,5 @@ def board():
 
 if __name__=="__main__":
     board()
+
 

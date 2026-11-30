@@ -86,6 +86,8 @@ def half_native():
                     row["guided_reference_state"] = ("orthogonal_input_projected" if "orthogonal_modal_incident_power" in row else "mixed_reference_diagnostic")
                     row["guided_power"], row["guided_control"] = vectors, refs
                     row["guided_tail_delta"] = max(abs(early - vectors), abs(ref_early - refs))
+                    if port == "through" and row["guided_reference_state"] == "orthogonal_input_projected" and max(vectors,refs) > 10**(.005/10):
+                        row["guided_reference_state"] = "orthogonal_projection_raw_power_budget_fails"
                     if port == "through" and min(vectors, refs, early, ref_early) > 0:
                         row["guided_excess_il_db"] = -db(vectors / refs)
                         row["guided_tail_il_db"] = abs(row["guided_excess_il_db"] + db(early / ref_early))
@@ -363,6 +365,7 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 
 
 

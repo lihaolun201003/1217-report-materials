@@ -58,6 +58,8 @@ def install_path(explicit):
 
 
 def run(install, group, name, solver, design, expected, retries, opts=None, timeout=600, inputs=None, mpi=1):
+    if (ROOT / "PAUSED").is_file():
+        raise SystemExit("Phase 3 is paused. Remove PAUSED only after explicit authorization.")
     home = ROOT / group / name
     home.mkdir(parents=True, exist_ok=True)
     exe = install / "bin" / (solver + ".exe")
@@ -84,6 +86,8 @@ def run(install, group, name, solver, design, expected, retries, opts=None, time
             print(f"CACHED {name} {previous}", flush=True)
             return previous
     for _ in range(retries + 1):
+        if (ROOT / "PAUSED").is_file():
+            raise SystemExit("Phase 3 paused before solver launch.")
         attempt = case / f"attempt-{time.time_ns()}"
         attempt.mkdir()
         (attempt / "design.ind").write_bytes(design)
@@ -328,4 +332,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 

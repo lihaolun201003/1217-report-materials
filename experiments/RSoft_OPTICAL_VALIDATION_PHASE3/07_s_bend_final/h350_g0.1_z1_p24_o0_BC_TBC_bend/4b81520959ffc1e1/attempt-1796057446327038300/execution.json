@@ -1,0 +1,36 @@
+{
+  "command": [
+    "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\bsimw32.exe",
+    "-hide",
+    "design.ind",
+    "prefix=out",
+    "wait=0",
+    "monitor_step_size=25",
+    "num_threads=2"
+  ],
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\experiments\\RSoft_OPTICAL_VALIDATION_PHASE3\\07_s_bend_final\\h350_g0.1_z1_p24_o0_BC_TBC_bend\\4b81520959ffc1e1\\attempt-1796057446327038300",
+  "parameters": {
+    "solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+    "input_sha256": "054fa851a1a3db1361dddeaf83fc981660b352017d654498d687637ee404b7a0",
+    "auxiliary_sha256": {
+      "basis0.dat": "9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a",
+      "basis1.dat": "db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83",
+      "basis2.dat": "7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d"
+    },
+    "options": {
+      "monitor_step_size": 25,
+      "num_threads": 2
+    },
+    "expected": [
+      "out.mon",
+      "out.fld"
+    ]
+  },
+  "timeout_s": 4500,
+  "rsoft_install": "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft",
+  "status": "INTERRUPTED",
+  "success": false,
+  "cancelled": true,
+  "cancellation_reason": "User requested immediate pause due to CPU load",
+  "interrupted_at": "2026-12-01T00:59:48.1965984+08:00"
+}

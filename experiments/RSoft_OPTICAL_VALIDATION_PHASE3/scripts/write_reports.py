@@ -103,8 +103,25 @@ def main():
     statuses=Counter()
     for f in ROOT.glob("*/*/*/attempt-*/execution.json"):
         m=json.loads(f.read_text(encoding="utf-8"))
-        statuses["complete" if m.get("success") else "failed" if "success" in m else "interrupted_or_open"]+=1
+        statuses["complete" if m.get("success") else "interrupted_or_open" if m.get("status")=="INTERRUPTED" or "success" not in m else "failed"]+=1
     write_json(ROOT/"logs"/"native_run_status.json",statuses)
+    other_angles=[]
+    for tag in sorted({r["tag"] for r in fw if number(r,"angle_deg") not in (45,90)}):
+        group=sorted((r for r in fw if r["tag"]==tag and r["port"]=="through"),key=lambda r:number(r,"port_distance_um"))
+        middle=group[len(group)//2]
+        sides=[next((x for x in fw if x["tag"]==tag and x["port"]==p and
+                     x["port_distance_um"]==middle["port_distance_um"]),{}) for p in ("cross_plus","cross_minus")]
+        valid=min(number(middle,"incident_power"),number(middle,"control_incident_power"))>=.01
+        other_angles.append([middle["angle_deg"],middle["grid_um"],middle["port_distance_um"],
+                             fmt(middle["incident_power"],6),fmt(middle["fund_excess_il_db"]) if valid else "—",
+                             " / ".join(fmt(x.get("fund_above_floor_db"),2) for x in sides),
+                             "有限精度" if valid else "入射重叠不足"])
+    overlap=grid(("角度 °","网格 μm","中心端口 μm","入射模态重叠","基模附加 IL dB","P3/P4 高于噪声 dB","状态"),other_angles)
+    fine45=min((r for r in f45 if r["port"]=="through" and number(r,"port_distance_um")==12),
+               key=lambda r:number(r,"grid_um"),default=None)
+    if fine45:
+        diff += f" 本轮最细全波网格为 {fine45['grid_um']} μm，相应基模附加插损为 {fmt(fine45['fund_excess_il_db'])} dB。"
+
     scope="本轮统一采用 1310 nm、7×7 μm 阶跃芯区、折射率 1.5065/1.5000、R15 圆弧和 50 μm 层距。局部仿真采用实折射率。0.05 dB/cm 名义传播衰减作为整板长度项计算。"
     reports=[("实验报告","EXPERIMENT_REPORT.md"),("FullWAVE 收敛","FULLWAVE_CONVERGENCE_REPORT.md"),
              ("求解器对照","BEAMPROP_FULLWAVE_COMPARISON.md"),("交叉数据库","CROSSING_DATABASE_REPORT.md"),
@@ -126,7 +143,7 @@ def main():
 - {diff}
 - 90° 的同网格半域验证通过。0.15 μm 中心端口基模串扰约为 {p90} dB。{range90} 数值分辨和端口限制见全波报告。
 - G4 的 1283 个交叉事件已逐项重建几何。{real_n} 个曲率事件已有等角配对样本。其最大附加插损差为 {fmt(curved_diff)} dB，已分辨前向串扰差最大为 {fmt(curved_xt,2)} dB。
-- 前两阶段核验 {sum(hashes.get('native_counts',{}).values())} 项原生交叉数据和运行记录。本目录记录 {statuses['complete']} 项已完成原生执行、{statuses['failed']} 项有失败状态的尝试和 {statuses['interrupted_or_open']} 项无结束状态的尝试。
+- 前两阶段核验 {sum(hashes.get('native_counts',{}).values())} 项原生交叉数据和运行记录。本目录记录 {statuses['complete']} 项已完成原生执行、{statuses['failed']} 项有失败状态的尝试和 {statuses['interrupted_or_open']} 项中断或无结束状态的尝试。
 - 整板交付基于真实弧长和升降结果的逐路工程预算。交叉和近邻耦合的有效方向性输入仍有缺口，整板传输矩阵和光学方案排名待输入覆盖充分后计算。
 
 当前记录支持按实际角度、局部曲率、端口和数值不确定度评估结构。45° 的通用硬阈值尚无充分光学证据。
@@ -165,6 +182,10 @@ FullWAVE 2020.03 使用原生 TM 基模入射。P2 为直通，P3/P4 为斜支�
 
 {range90} 同网格一致仅检验半域设置。冻结系数前仍需对端口、网格、窗口、PML、时间步及终止时刻达到插损 0.005 dB 和可分辨串扰 1 dB 的容差。相邻网格的已有数据提示 90° 基模串扰具有明显敏感性。60°、75° 继续保留历史端口分辨状态。
 
+## 其他角度的 FullWAVE 中央端口样本
+
+{overlap}
+
 ![全波收敛数据](figures/p0_crossing_convergence.png)
 """)
     ptable=[]
@@ -202,7 +223,7 @@ Padé 0 对应普通 (1,0) BPM。1、2、3 分别为直接 (1,1)、(2,2)、(3,3)
 
 ![局部圆弧与同角直线对照](figures/actual_curvature_vs_straight.png)
 """)
-    slabel={"tested_controls_within_target":"已测控制达标","mesh_within_target_controls_incomplete":"网格达标，控制待补",
+    slabel={"tested_controls_within_target":"最细网格控制达标","tested_nearby_controls_within_target":"细网格序列内控制达标","mesh_within_target_controls_incomplete":"网格达标，控制待补",
             "above_target":"观测偏差超目标","mesh_sequence_incomplete":"网格序列不足"}
     steady=grid(("高 μm","网格 μm","基模 dB","全导模 dB","基模/全导模观测差 dB","状态"),
         [[r["height_um"],r["dx_um"],fmt(r["lfund_db"]),fmt(r["lguided_db"]),
@@ -257,6 +278,9 @@ Padé 0 对应普通 (1,0) BPM。1、2、3 分别为直接 (1,1)、(2,2)、(3,3)
 
 if __name__=="__main__":
     main()
+
+
+
 
 
 

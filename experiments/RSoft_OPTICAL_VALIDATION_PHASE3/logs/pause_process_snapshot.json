@@ -1,0 +1,322 @@
+{
+  "timestamp": "2026-12-01T00:59:48.1965984+08:00",
+  "schedulers": [
+    {
+      "Name": "pwsh.exe",
+      "ProcessId": 26924,
+      "ParentProcessId": 25604,
+      "CreationDate": "2026-11-30T23:03:58.375435+08:00",
+      "CommandLine": "\"C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\dependencies\\native\\powershell\\pwsh.exe\" -Command \"try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}\npython 'C:/Users/lihao/Desktop/Graduation Project/experiments/RSoft_OPTICAL_VALIDATION_PHASE3/scripts/convergence_runs.py' --heights 150 250 700 --grid .125 --step .5 --workers 1 --timeout 3300; python 'C:/Users/lihao/Desktop/Graduation Project/experiments/RSoft_OPTICAL_VALIDATION_PHASE3/scripts/convergence_runs.py' --heights 150 250 700 --grid .125 --pad 30 --workers 1 --timeout 3300; python 'C:/Users/lihao/Desktop/Graduation Project/experiments/RSoft_OPTICAL_VALIDATION_PHASE3/scripts/convergence_runs.py' --heights 150 250 700 --grid .125 --boundary BC_TBC --workers 1 --timeout 3300; python 'C:/Users/lihao/Desktop/Graduation Project/experiments/RSoft_OPTICAL_VALIDATION_PHASE3/scripts/convergence_runs.py' --heights 150 250 700 --grid .125 --offset .5 --workers 1 --timeout 3300\""
+    },
+    {
+      "Name": "pwsh.exe",
+      "ProcessId": 35620,
+      "ParentProcessId": 25604,
+      "CreationDate": "2026-11-30T23:11:24.7703+08:00",
+      "CommandLine": "\"C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\dependencies\\native\\powershell\\pwsh.exe\" -Command \"try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}\npython 'C:/Users/lihao/Desktop/Graduation Project/experiments/RSoft_OPTICAL_VALIDATION_PHASE3/scripts/phase3_runs.py' fw --angles 90 --grid .12 .10 --ports 10 --half --modal; python 'C:/Users/lihao/Desktop/Graduation Project/experiments/RSoft_OPTICAL_VALIDATION_PHASE3/scripts/phase3_runs.py' fw --angles 90 --grid .12 --ports 10 --half --modal --shift .5; python 'C:/Users/lihao/Desktop/Graduation Project/experiments/RSoft_OPTICAL_VALIDATION_PHASE3/scripts/phase3_runs.py' fw --angles 90 --grid .12 --ports 10 --half --modal --stop 150\""
+    },
+    {
+      "Name": "pwsh.exe",
+      "ProcessId": 30996,
+      "ParentProcessId": 25604,
+      "CreationDate": "2026-11-30T23:19:40.993567+08:00",
+      "CommandLine": "\"C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\dependencies\\native\\powershell\\pwsh.exe\" -Command \"try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}\npython 'C:/Users/lihao/Desktop/Graduation Project/experiments/RSoft_OPTICAL_VALIDATION_PHASE3/scripts/phase3_runs.py' fw --angles 45 --grid .18 --pad 20 --stop 120 --ports 12 --half --ortho; python 'C:/Users/lihao/Desktop/Graduation Project/experiments/RSoft_OPTICAL_VALIDATION_PHASE3/scripts/phase3_runs.py' fw --angles 45 --grid .18 --pad 20 --stop 162 --ports 10 12 14 --half --modal; python 'C:/Users/lihao/Desktop/Graduation Project/experiments/RSoft_OPTICAL_VALIDATION_PHASE3/scripts/phase3_runs.py' fw --angles 90 --grid .15 --ports 10 --half --modal --pml 3\""
+    },
+    {
+      "Name": "python.exe",
+      "ProcessId": 30048,
+      "ParentProcessId": 30996,
+      "CreationDate": "2026-11-30T23:19:42.044557+08:00",
+      "CommandLine": "\"C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe\" \"C:/Users/lihao/Desktop/Graduation Project/experiments/RSoft_OPTICAL_VALIDATION_PHASE3/scripts/phase3_runs.py\" fw --angles 45 --grid .18 --pad 20 --stop 120 --ports 12 --half --ortho"
+    },
+    {
+      "Name": "pwsh.exe",
+      "ProcessId": 35148,
+      "ParentProcessId": 25604,
+      "CreationDate": "2026-12-01T00:13:13.251+08:00",
+      "CommandLine": "\"C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\dependencies\\native\\powershell\\pwsh.exe\" -Command \"try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}\npython 'C:/Users/lihao/Desktop/Graduation Project/experiments/RSoft_OPTICAL_VALIDATION_PHASE3/scripts/phase3_runs.py' fw --angles 20 --grid .24 --pad 42 --xpad 18 --ypad 9 --stop 260 --ports 21 26 32 --half --modal --pilot-slot\""
+    },
+    {
+      "Name": "python.exe",
+      "ProcessId": 28128,
+      "ParentProcessId": 35148,
+      "CreationDate": "2026-12-01T00:13:15.126597+08:00",
+      "CommandLine": "\"C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe\" \"C:/Users/lihao/Desktop/Graduation Project/experiments/RSoft_OPTICAL_VALIDATION_PHASE3/scripts/phase3_runs.py\" fw --angles 20 --grid .24 --pad 42 --xpad 18 --ypad 9 --stop 260 --ports 21 26 32 --half --modal --pilot-slot"
+    },
+    {
+      "Name": "pwsh.exe",
+      "ProcessId": 36092,
+      "ParentProcessId": 25604,
+      "CreationDate": "2026-12-01T00:29:52.104964+08:00",
+      "CommandLine": "\"C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\dependencies\\native\\powershell\\pwsh.exe\" -Command \"try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}\npython 'C:/Users/lihao/Desktop/Graduation Project/experiments/RSoft_OPTICAL_VALIDATION_PHASE3/scripts/phase3_runs.py' fw --angles 90 --grid .15 --ports 10 --stop 110 --half --modal --dt .0655; python 'C:/Users/lihao/Desktop/Graduation Project/experiments/RSoft_OPTICAL_VALIDATION_PHASE3/scripts/phase3_runs.py' fw --angles 90 --grid .15 --ports 10 --stop 110 --half --modal --xpad 20\""
+    },
+    {
+      "Name": "python.exe",
+      "ProcessId": 29464,
+      "ParentProcessId": 36092,
+      "CreationDate": "2026-12-01T00:29:53.146296+08:00",
+      "CommandLine": "\"C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe\" \"C:/Users/lihao/Desktop/Graduation Project/experiments/RSoft_OPTICAL_VALIDATION_PHASE3/scripts/phase3_runs.py\" fw --angles 90 --grid .15 --ports 10 --stop 110 --half --modal --dt .0655"
+    },
+    {
+      "Name": "python.exe",
+      "ProcessId": 27516,
+      "ParentProcessId": 26924,
+      "CreationDate": "2026-12-01T00:41:28.532728+08:00",
+      "CommandLine": "\"C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe\" \"C:/Users/lihao/Desktop/Graduation Project/experiments/RSoft_OPTICAL_VALIDATION_PHASE3/scripts/convergence_runs.py\" --heights 150 250 700 --grid .125 --boundary BC_TBC --workers 1 --timeout 3300"
+    },
+    {
+      "Name": "pwsh.exe",
+      "ProcessId": 34504,
+      "ParentProcessId": 25604,
+      "CreationDate": "2026-12-01T00:48:11.413756+08:00",
+      "CommandLine": "\"C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\dependencies\\native\\powershell\\pwsh.exe\" -Command \"try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}\npython 'C:/Users/lihao/Desktop/Graduation Project/experiments/RSoft_OPTICAL_VALIDATION_PHASE3/scripts/convergence_runs.py' --heights 450 --grid .10 --offset .5 --workers 1 --timeout 4500\""
+    },
+    {
+      "Name": "pwsh.exe",
+      "ProcessId": 7876,
+      "ParentProcessId": 25604,
+      "CreationDate": "2026-12-01T00:48:11.443528+08:00",
+      "CommandLine": "\"C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\dependencies\\native\\powershell\\pwsh.exe\" -Command \"try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}\npython 'C:/Users/lihao/Desktop/Graduation Project/experiments/RSoft_OPTICAL_VALIDATION_PHASE3/scripts/convergence_runs.py' --heights 450 --grid .10 --pad 30 --workers 1 --timeout 4500\""
+    },
+    {
+      "Name": "pwsh.exe",
+      "ProcessId": 15912,
+      "ParentProcessId": 25604,
+      "CreationDate": "2026-12-01T00:48:11.46986+08:00",
+      "CommandLine": "\"C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\dependencies\\native\\powershell\\pwsh.exe\" -Command \"try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}\npython 'C:/Users/lihao/Desktop/Graduation Project/experiments/RSoft_OPTICAL_VALIDATION_PHASE3/scripts/convergence_runs.py' --heights 350 450 --grid .10 --boundary BC_TBC --workers 1 --timeout 4500\""
+    },
+    {
+      "Name": "pwsh.exe",
+      "ProcessId": 30828,
+      "ParentProcessId": 25604,
+      "CreationDate": "2026-12-01T00:48:11.500946+08:00",
+      "CommandLine": "\"C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\dependencies\\native\\powershell\\pwsh.exe\" -Command \"try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}\npython 'C:/Users/lihao/Desktop/Graduation Project/experiments/RSoft_OPTICAL_VALIDATION_PHASE3/scripts/convergence_runs.py' --heights 150 250 --grid .125 --offset .5 --workers 1 --timeout 2700\""
+    },
+    {
+      "Name": "python.exe",
+      "ProcessId": 7460,
+      "ParentProcessId": 34504,
+      "CreationDate": "2026-12-01T00:48:12.456007+08:00",
+      "CommandLine": "\"C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe\" \"C:/Users/lihao/Desktop/Graduation Project/experiments/RSoft_OPTICAL_VALIDATION_PHASE3/scripts/convergence_runs.py\" --heights 450 --grid .10 --offset .5 --workers 1 --timeout 4500"
+    },
+    {
+      "Name": "python.exe",
+      "ProcessId": 33356,
+      "ParentProcessId": 7876,
+      "CreationDate": "2026-12-01T00:48:12.480067+08:00",
+      "CommandLine": "\"C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe\" \"C:/Users/lihao/Desktop/Graduation Project/experiments/RSoft_OPTICAL_VALIDATION_PHASE3/scripts/convergence_runs.py\" --heights 450 --grid .10 --pad 30 --workers 1 --timeout 4500"
+    },
+    {
+      "Name": "python.exe",
+      "ProcessId": 31528,
+      "ParentProcessId": 15912,
+      "CreationDate": "2026-12-01T00:48:12.504812+08:00",
+      "CommandLine": "\"C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe\" \"C:/Users/lihao/Desktop/Graduation Project/experiments/RSoft_OPTICAL_VALIDATION_PHASE3/scripts/convergence_runs.py\" --heights 350 450 --grid .10 --boundary BC_TBC --workers 1 --timeout 4500"
+    },
+    {
+      "Name": "python.exe",
+      "ProcessId": 11328,
+      "ParentProcessId": 30828,
+      "CreationDate": "2026-12-01T00:48:12.555624+08:00",
+      "CommandLine": "\"C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe\" \"C:/Users/lihao/Desktop/Graduation Project/experiments/RSoft_OPTICAL_VALIDATION_PHASE3/scripts/convergence_runs.py\" --heights 150 250 --grid .125 --offset .5 --workers 1 --timeout 2700"
+    },
+    {
+      "Name": "pwsh.exe",
+      "ProcessId": 18208,
+      "ParentProcessId": 25604,
+      "CreationDate": "2026-12-01T00:48:36.241162+08:00",
+      "CommandLine": "\"C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\dependencies\\native\\powershell\\pwsh.exe\" -Command \"try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}\npython 'C:/Users/lihao/Desktop/Graduation Project/experiments/RSoft_OPTICAL_VALIDATION_PHASE3/scripts/phase3_runs.py' fw --angles 45 --grid .10 --pad 20 --stop 120 --ports 12 --half --ortho\""
+    },
+    {
+      "Name": "python.exe",
+      "ProcessId": 27808,
+      "ParentProcessId": 18208,
+      "CreationDate": "2026-12-01T00:48:37.480546+08:00",
+      "CommandLine": "\"C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe\" \"C:/Users/lihao/Desktop/Graduation Project/experiments/RSoft_OPTICAL_VALIDATION_PHASE3/scripts/phase3_runs.py\" fw --angles 45 --grid .10 --pad 20 --stop 120 --ports 12 --half --ortho"
+    },
+    {
+      "Name": "pwsh.exe",
+      "ProcessId": 18904,
+      "ParentProcessId": 25604,
+      "CreationDate": "2026-12-01T00:56:12.718428+08:00",
+      "CommandLine": "\"C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\dependencies\\native\\powershell\\pwsh.exe\" -Command \"try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}\n$r=Get-CimInstance Win32_Process -Filter \\\"Name='python.exe'\\\" | Where-Object {$_.CommandLine -like '*RSoft_OPTICAL_VALIDATION_PHASE3*phase3_runs*--angles 30 --grid .30 --pad 36*'}; if($r){$children=@(Get-CimInstance Win32_Process -Filter (\\\"ParentProcessId=\\\"+$r.ProcessId)); $parent=Get-CimInstance Win32_Process -Filter (\\\"ProcessId=\\\"+$r.ParentProcessId); if($children.Count -eq 0 -and $parent.Name -eq 'pwsh.exe' -and $parent.CommandLine -like '*--angles 30 --grid .30 --pad 36*') {Stop-Process -Id $parent.ProcessId; Stop-Process -Id $r.ProcessId -ErrorAction SilentlyContinue; @'\n{\n  \\\"queue\\\": \\\"Full-domain g=0.30 µm probes, 30/20/15 degrees\\\",\n  \\\"record\\\": \\\"30-degree control completed and preserved; 30-degree pair was awaiting a seat\\\",\n  \\\"reason\\\": \\\"Coarse half-domain 20-degree and 15-degree probes showed incident mode overlap below 0.01. Prioritized finer 0.24 µm half-domain probes and remaining P0 tests.\\\"\n}\n'@ | Set-Content 'C:/Users/lihao/Desktop/Graduation Project/experiments/RSoft_OPTICAL_VALIDATION_PHASE3/logs/coarse_full_domain_queue_superseded.json' -Encoding utf8NoBOM}}; python 'C:/Users/lihao/Desktop/Graduation Project/experiments/RSoft_OPTICAL_VALIDATION_PHASE3/scripts/phase3_runs.py' fw --angles 30 --grid .24 --pad 36 --xpad 19 --ypad 9 --stop 230 --ports 16 21 26 --half --modal --pilot-slot\""
+    },
+    {
+      "Name": "python.exe",
+      "ProcessId": 35688,
+      "ParentProcessId": 18904,
+      "CreationDate": "2026-12-01T00:56:14.808755+08:00",
+      "CommandLine": "\"C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe\" \"C:/Users/lihao/Desktop/Graduation Project/experiments/RSoft_OPTICAL_VALIDATION_PHASE3/scripts/phase3_runs.py\" fw --angles 30 --grid .24 --pad 36 --xpad 19 --ypad 9 --stop 230 --ports 16 21 26 --half --modal --pilot-slot"
+    },
+    {
+      "Name": "python.exe",
+      "ProcessId": 33536,
+      "ParentProcessId": 35620,
+      "CreationDate": "2026-12-01T00:57:26.588511+08:00",
+      "CommandLine": "\"C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe\" \"C:/Users/lihao/Desktop/Graduation Project/experiments/RSoft_OPTICAL_VALIDATION_PHASE3/scripts/phase3_runs.py\" fw --angles 90 --grid .12 --ports 10 --half --modal --stop 150"
+    }
+  ],
+  "solvers": [
+    {
+      "Name": "bsimw32.exe",
+      "ProcessId": 6308,
+      "ParentProcessId": 33356,
+      "CreationDate": "2026-12-01T00:51:51.899207+08:00",
+      "CommandLine": "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\bsimw32.exe -hide design.ind prefix=out wait=0 monitor_step_size=25 num_threads=2"
+    },
+    {
+      "Name": "mpiexec.exe",
+      "ProcessId": 9772,
+      "ParentProcessId": 16888,
+      "CreationDate": "2026-12-01T00:46:25.74078+08:00",
+      "CommandLine": "mpiexec -np 4 -machinefile machines_16888.txt -localroot -env I_MPI_WAIT_MODE 1 -noprompt -wdir \"C:\\Users\\lihao\\Desktop\\Graduation Project\\experiments\\RSoft_OPTICAL_VALIDATION_PHASE3\\02_fullwave_convergence\\a90_g0.15_4b1f9897062a_pair\\3bc89688b2ab5007\\attempt-1796057185637474500\" C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\fullwave.exe -hide design.ind fdtd_usefloat=1 prefix=out wait=0 cliq_file=cliques_16888.txt rsoft_completion_file=done_16888.txt  "
+    },
+    {
+      "Name": "fullwave.exe",
+      "ProcessId": 14616,
+      "ParentProcessId": 16684,
+      "CreationDate": "2026-12-01T00:46:32.189574+08:00",
+      "CommandLine": "\"C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\fullwave.exe\" -hide design.ind \"fdtd_usefloat=1\" \"prefix=out\" \"wait=0\" \"cliq_file=cliques_16888.txt\" \"rsoft_completion_file=done_16888.txt\""
+    },
+    {
+      "Name": "fwmpirun.exe",
+      "ProcessId": 16888,
+      "ParentProcessId": 29464,
+      "CreationDate": "2026-12-01T00:46:25.694849+08:00",
+      "CommandLine": "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\fwmpirun.exe -np 4 -hosts localhost -hide design.ind prefix=out wait=0"
+    },
+    {
+      "Name": "bsimw32.exe",
+      "ProcessId": 19588,
+      "ParentProcessId": 31528,
+      "CreationDate": "2026-12-01T00:50:46.337216+08:00",
+      "CommandLine": "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\bsimw32.exe -hide design.ind prefix=out wait=0 monitor_step_size=25 num_threads=2"
+    },
+    {
+      "Name": "mpiexec.exe",
+      "ProcessId": 19656,
+      "ParentProcessId": 35204,
+      "CreationDate": "2026-12-01T00:57:28.476931+08:00",
+      "CommandLine": "mpiexec -np 4 -machinefile machines_35204.txt -localroot -env I_MPI_WAIT_MODE 1 -noprompt -wdir \"C:\\Users\\lihao\\Desktop\\Graduation Project\\experiments\\RSoft_OPTICAL_VALIDATION_PHASE3\\02_fullwave_convergence\\a90_g0.12_42f1b0667bf2_control\\80adb208a740defd\\attempt-1796057848280665100\" C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\fullwave.exe -hide design.ind fdtd_usefloat=1 prefix=out wait=0 cliq_file=cliques_35204.txt rsoft_completion_file=done_35204.txt  "
+    },
+    {
+      "Name": "fullwave.exe",
+      "ProcessId": 20536,
+      "ParentProcessId": 28820,
+      "CreationDate": "2026-12-01T00:57:42.04823+08:00",
+      "CommandLine": "\"C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\fullwave.exe\" -hide design.ind \"fdtd_usefloat=1\" \"prefix=out\" \"wait=0\" \"cliq_file=cliques_35204.txt\" \"rsoft_completion_file=done_35204.txt\""
+    },
+    {
+      "Name": "mpiexec.exe",
+      "ProcessId": 20740,
+      "ParentProcessId": 21536,
+      "CreationDate": "2026-12-01T00:50:29.398593+08:00",
+      "CommandLine": "mpiexec -np 4 -machinefile machines_21536.txt -localroot -env I_MPI_WAIT_MODE 1 -noprompt -wdir \"C:\\Users\\lihao\\Desktop\\Graduation Project\\experiments\\RSoft_OPTICAL_VALIDATION_PHASE3\\02_fullwave_convergence\\a20_g0.24_6eb19a9836ae_control\\8e0d83758c4ba36a\\attempt-1796057429193731400\" C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\fullwave.exe -hide design.ind fdtd_usefloat=1 prefix=out wait=0 cliq_file=cliques_21536.txt rsoft_completion_file=done_21536.txt  "
+    },
+    {
+      "Name": "fwmpirun.exe",
+      "ProcessId": 21536,
+      "ParentProcessId": 28128,
+      "CreationDate": "2026-12-01T00:50:29.269272+08:00",
+      "CommandLine": "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\fwmpirun.exe -np 4 -hosts localhost -hide design.ind prefix=out wait=0"
+    },
+    {
+      "Name": "fullwave.exe",
+      "ProcessId": 22784,
+      "ParentProcessId": 32980,
+      "CreationDate": "2026-12-01T00:50:42.66879+08:00",
+      "CommandLine": "\"C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\fullwave.exe\" -hide design.ind \"fdtd_usefloat=1\" \"prefix=out\" \"wait=0\" \"cliq_file=cliques_21536.txt\" \"rsoft_completion_file=done_21536.txt\""
+    },
+    {
+      "Name": "fullwave.exe",
+      "ProcessId": 25904,
+      "ParentProcessId": 16684,
+      "CreationDate": "2026-12-01T00:46:50.91976+08:00",
+      "CommandLine": "\"C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\fullwave.exe\" -hide design.ind \"fdtd_usefloat=1\" \"prefix=out\" \"wait=0\" \"cliq_file=cliques_16888.txt\" \"rsoft_completion_file=done_16888.txt\""
+    },
+    {
+      "Name": "fullwave.exe",
+      "ProcessId": 26788,
+      "ParentProcessId": 16684,
+      "CreationDate": "2026-12-01T00:46:44.681042+08:00",
+      "CommandLine": "\"C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\fullwave.exe\" -hide design.ind \"fdtd_usefloat=1\" \"prefix=out\" \"wait=0\" \"cliq_file=cliques_16888.txt\" \"rsoft_completion_file=done_16888.txt\""
+    },
+    {
+      "Name": "fullwave.exe",
+      "ProcessId": 30208,
+      "ParentProcessId": 16684,
+      "CreationDate": "2026-12-01T00:46:38.428045+08:00",
+      "CommandLine": "\"C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\fullwave.exe\" -hide design.ind \"fdtd_usefloat=1\" \"prefix=out\" \"wait=0\" \"cliq_file=cliques_16888.txt\" \"rsoft_completion_file=done_16888.txt\""
+    },
+    {
+      "Name": "bsimw32.exe",
+      "ProcessId": 30380,
+      "ParentProcessId": 7460,
+      "CreationDate": "2026-12-01T00:51:15.77539+08:00",
+      "CommandLine": "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\bsimw32.exe -hide design.ind prefix=out wait=0 monitor_step_size=25 num_threads=2"
+    },
+    {
+      "Name": "fullwave.exe",
+      "ProcessId": 30568,
+      "ParentProcessId": 28820,
+      "CreationDate": "2026-12-01T00:57:48.276638+08:00",
+      "CommandLine": "\"C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\fullwave.exe\" -hide design.ind \"fdtd_usefloat=1\" \"prefix=out\" \"wait=0\" \"cliq_file=cliques_35204.txt\" \"rsoft_completion_file=done_35204.txt\""
+    },
+    {
+      "Name": "bsimw32.exe",
+      "ProcessId": 30880,
+      "ParentProcessId": 27516,
+      "CreationDate": "2026-12-01T00:50:06.774979+08:00",
+      "CommandLine": "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\bsimw32.exe -hide design.ind prefix=out wait=0 monitor_step_size=25 num_threads=2"
+    },
+    {
+      "Name": "fullwave.exe",
+      "ProcessId": 31700,
+      "ParentProcessId": 32980,
+      "CreationDate": "2026-12-01T00:50:48.932189+08:00",
+      "CommandLine": "\"C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\fullwave.exe\" -hide design.ind \"fdtd_usefloat=1\" \"prefix=out\" \"wait=0\" \"cliq_file=cliques_21536.txt\" \"rsoft_completion_file=done_21536.txt\""
+    },
+    {
+      "Name": "fullwave.exe",
+      "ProcessId": 33080,
+      "ParentProcessId": 32980,
+      "CreationDate": "2026-12-01T00:50:36.400922+08:00",
+      "CommandLine": "\"C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\fullwave.exe\" -hide design.ind \"fdtd_usefloat=1\" \"prefix=out\" \"wait=0\" \"cliq_file=cliques_21536.txt\" \"rsoft_completion_file=done_21536.txt\""
+    },
+    {
+      "Name": "fullwave.exe",
+      "ProcessId": 33264,
+      "ParentProcessId": 32980,
+      "CreationDate": "2026-12-01T00:50:55.183569+08:00",
+      "CommandLine": "\"C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\fullwave.exe\" -hide design.ind \"fdtd_usefloat=1\" \"prefix=out\" \"wait=0\" \"cliq_file=cliques_21536.txt\" \"rsoft_completion_file=done_21536.txt\""
+    },
+    {
+      "Name": "bsimw32.exe",
+      "ProcessId": 34028,
+      "ParentProcessId": 11328,
+      "CreationDate": "2026-12-01T00:54:28.971869+08:00",
+      "CommandLine": "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\bsimw32.exe -hide design.ind prefix=out wait=0 monitor_step_size=25 num_threads=2"
+    },
+    {
+      "Name": "fwmpirun.exe",
+      "ProcessId": 35204,
+      "ParentProcessId": 33536,
+      "CreationDate": "2026-12-01T00:57:28.349735+08:00",
+      "CommandLine": "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\fwmpirun.exe -np 4 -hosts localhost -hide design.ind prefix=out wait=0"
+    },
+    {
+      "Name": "fullwave.exe",
+      "ProcessId": 35428,
+      "ParentProcessId": 28820,
+      "CreationDate": "2026-12-01T00:57:54.518018+08:00",
+      "CommandLine": "\"C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\fullwave.exe\" -hide design.ind \"fdtd_usefloat=1\" \"prefix=out\" \"wait=0\" \"cliq_file=cliques_35204.txt\" \"rsoft_completion_file=done_35204.txt\""
+    },
+    {
+      "Name": "fullwave.exe",
+      "ProcessId": 36256,
+      "ParentProcessId": 28820,
+      "CreationDate": "2026-12-01T00:57:35.778902+08:00",
+      "CommandLine": "\"C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\fullwave.exe\" -hide design.ind \"fdtd_usefloat=1\" \"prefix=out\" \"wait=0\" \"cliq_file=cliques_35204.txt\" \"rsoft_completion_file=done_35204.txt\""
+    }
+  ]
+}

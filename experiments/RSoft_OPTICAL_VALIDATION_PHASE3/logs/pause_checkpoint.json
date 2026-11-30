@@ -1,0 +1,562 @@
+{
+  "state": "PAUSED",
+  "automatic_resume": false,
+  "timestamp": "2026-12-01T00:59:48.1965984+08:00",
+  "post_stop_cpu_percent_sample_2s": 7.2,
+  "project_processes_remaining_after_stop": 0,
+  "counts": {
+    "SUCCESS": 511,
+    "FAILED": 7,
+    "INTERRUPTED": 8
+  },
+  "interrupted_attempts": [
+    {
+      "record": "02_fullwave_convergence/a20_g0.24_6eb19a9836ae_control/8e0d83758c4ba36a/attempt-1796057429193731400/execution.json",
+      "case": "a20_g0.24_6eb19a9836ae_control",
+      "command": [
+        "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\fwmpirun.exe",
+        "-np",
+        "4",
+        "-hosts",
+        "localhost",
+        "-hide",
+        "design.ind",
+        "prefix=out",
+        "wait=0"
+      ],
+      "parameters": {
+        "solver_sha256": "7de27453636534f92fe536b658528ce7815b6b247024b11dff908a59eb83bb6a",
+        "input_sha256": "2fb0c173ca243e5522483c931cf2e8d563ebc8508abc3a10b773b7d010bfeb84",
+        "auxiliary_sha256": {
+          "mode_ex.m00": "34a3624fdefb76e483d2e170a3cf34da729281d46780d11734b041c7dab401cd",
+          "mode_ex.m01": "7c47c5356d011fb82717f134327b78a753bd7f480aa8f13372942502f326e351",
+          "mode_ex.m02": "4dc09640432e46361359e7fdc1c6d21abcb172c9c1e7f8c579c140d37f607396",
+          "mode_ex.m03": "80b176120eab8bd2772ab297913ce96b9684fc3cb80025fa573a926f532c73f4",
+          "mode_ex.m04": "84a687c9f5a23d6d539cbcfe2d4112a6696efbc16667887d5e944d20d24eff50",
+          "mode_ex.m05": "9f85bb844277eb3f2437b7d80bf4564a6843dc41e6dec3d995261e801cc88d5a",
+          "mode_ey.m00": "d14721f01088cf33446ed6179ec763bb889b51b6a660967e5cb6f8adacc2b479",
+          "mode_ey.m01": "78e077174f5e20c02b384ad7bb3a4d9a32fe02f9118594722694844d29ca532b",
+          "mode_ey.m02": "bc30d26e7f00957e74d72b2b425223eda3abeb248fe959a5d5c4f7a7b66a4309",
+          "mode_ey.m03": "b861ef72195c0d703eb4ea9f5ebbc6475f183440359d236c3c035d7ab226a70b",
+          "mode_ey.m04": "abe7d30f0599129fd59061953e32f3c29de0bfa5dcd5dd981e42b41939595e9c",
+          "mode_ey.m05": "cb5b2d8e12e24fa9f467510bb3ab6eca44368b475c3e74c3b4a32156a8b6bda7",
+          "mode_ez.m00": "83a021a251b19c2f15d62a3a3177e4bcdd3a7367707b1ff5163feaa78792eff9",
+          "mode_ez.m01": "0403d7a54b700197defed664b18d6ad10ba3047bb75557f08e98bba59baeb10f",
+          "mode_ez.m02": "c3ec37b5333f607d334dce06a941fcf9e00d9057a695672b87d317d2e275a3ba",
+          "mode_ez.m03": "308faf0831bb63e505b6bf9851c80d83ec26ffb85f74eb18a731144471a06d87",
+          "mode_ez.m04": "dc1629dffd4922de0f046b85c65bc513b5997dcb4f793203c570b28904e9e52e",
+          "mode_ez.m05": "77d25566f5e8450cae8e2264a988665da54cecde9a2a78c91fa93bc6d318a2f7",
+          "mode_hx.m00": "5fedcf52a0f82f3e2f03064b0978a5f280cfcf429f1d51ab1796a5fd11308afc",
+          "mode_hx.m01": "964e5fdae115921c6e32a8ffaa5ef0770adc19c58731f97f90e7b343ef88874c",
+          "mode_hx.m02": "60ce5b12299365f11a9656a0815ef126dbf5acadf99315e02221ad04387d3593",
+          "mode_hx.m03": "a65d0079afb866117b00108a0a5452dd1aa1c30e9db440b33dd8ca5b026dcb44",
+          "mode_hx.m04": "5d5ca29560212112d38f8e7ec4a8b39ebcd4880b361b11df8c016e3819d084ed",
+          "mode_hx.m05": "fce89dc91a874ab487f074bb033501affbc1147a674d487e1253930e2c7a96bc",
+          "mode_hy.m00": "5fcbb39ed0e20fec3eaa6fde96a99cbef15140f9c541a5989714439bc4330e83",
+          "mode_hy.m01": "18384c32cdb1f10960f79b60f1072f48b1ee07608125293e08660913da3460d5",
+          "mode_hy.m02": "68cfd915ad77c8f22cd0e0906c9f3dada37928038cb055bea97d2398988362b9",
+          "mode_hy.m03": "4ee94bfdf7b0967264745374e987fb907a42acae054e962cf3a1dc786846e009",
+          "mode_hy.m04": "188ea374f51957fda8afbebc8e078f5bb6836614d9bf51f4af17c0bd8e7fc1d4",
+          "mode_hy.m05": "ef350b3e948658614d2caf7ceb252ebf585fd1a67c2114e5270d435834dd8aa5",
+          "mode_hz.m00": "f336d1287a9811634a7964d0e1e0183edcaf5c895a18b375fb70500a993697ab",
+          "mode_hz.m01": "51674708e9940562ab1cb62c84fec6679b6fdbe7c36c871868e83f26373d7118",
+          "mode_hz.m02": "42d145e85b3ff21ad037722cd9108eba7c044783f2ac004ac39b1c86638a98df",
+          "mode_hz.m03": "d4c153683c9ff40ac90e87ec7c43e9bf27944059a91ddb5633d7fef7a4d8c453",
+          "mode_hz.m04": "34b8221078da89324454d2037b9675b31c78fe3404e417a2f61d6a4b79458e3d",
+          "mode_hz.m05": "fe1b507a0f90e02822b2939558281f370b9cc1a1d3ad6b850ac978c46f195ad2"
+        },
+        "options": {},
+        "expected": [
+          "out.tmn"
+        ],
+        "mpi": 4,
+        "launcher_sha256": "d901c50be6f912327e52c38aabee12b3db8efb589ac55db36d34e9c287d4814b"
+      }
+    },
+    {
+      "record": "02_fullwave_convergence/a90_g0.12_42f1b0667bf2_control/80adb208a740defd/attempt-1796057848280665100/execution.json",
+      "case": "a90_g0.12_42f1b0667bf2_control",
+      "command": [
+        "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\fwmpirun.exe",
+        "-np",
+        "4",
+        "-hosts",
+        "localhost",
+        "-hide",
+        "design.ind",
+        "prefix=out",
+        "wait=0"
+      ],
+      "parameters": {
+        "solver_sha256": "7de27453636534f92fe536b658528ce7815b6b247024b11dff908a59eb83bb6a",
+        "input_sha256": "21ee998b3f5d301bd413f04c99fa69595b491f2330af4f1c5ab24918f688b0de",
+        "auxiliary_sha256": {
+          "mode_ex.m00": "34a3624fdefb76e483d2e170a3cf34da729281d46780d11734b041c7dab401cd",
+          "mode_ex.m01": "7c47c5356d011fb82717f134327b78a753bd7f480aa8f13372942502f326e351",
+          "mode_ex.m02": "4dc09640432e46361359e7fdc1c6d21abcb172c9c1e7f8c579c140d37f607396",
+          "mode_ex.m03": "80b176120eab8bd2772ab297913ce96b9684fc3cb80025fa573a926f532c73f4",
+          "mode_ex.m04": "84a687c9f5a23d6d539cbcfe2d4112a6696efbc16667887d5e944d20d24eff50",
+          "mode_ex.m05": "9f85bb844277eb3f2437b7d80bf4564a6843dc41e6dec3d995261e801cc88d5a",
+          "mode_ey.m00": "d14721f01088cf33446ed6179ec763bb889b51b6a660967e5cb6f8adacc2b479",
+          "mode_ey.m01": "78e077174f5e20c02b384ad7bb3a4d9a32fe02f9118594722694844d29ca532b",
+          "mode_ey.m02": "bc30d26e7f00957e74d72b2b425223eda3abeb248fe959a5d5c4f7a7b66a4309",
+          "mode_ey.m03": "b861ef72195c0d703eb4ea9f5ebbc6475f183440359d236c3c035d7ab226a70b",
+          "mode_ey.m04": "abe7d30f0599129fd59061953e32f3c29de0bfa5dcd5dd981e42b41939595e9c",
+          "mode_ey.m05": "cb5b2d8e12e24fa9f467510bb3ab6eca44368b475c3e74c3b4a32156a8b6bda7",
+          "mode_ez.m00": "83a021a251b19c2f15d62a3a3177e4bcdd3a7367707b1ff5163feaa78792eff9",
+          "mode_ez.m01": "0403d7a54b700197defed664b18d6ad10ba3047bb75557f08e98bba59baeb10f",
+          "mode_ez.m02": "c3ec37b5333f607d334dce06a941fcf9e00d9057a695672b87d317d2e275a3ba",
+          "mode_ez.m03": "308faf0831bb63e505b6bf9851c80d83ec26ffb85f74eb18a731144471a06d87",
+          "mode_ez.m04": "dc1629dffd4922de0f046b85c65bc513b5997dcb4f793203c570b28904e9e52e",
+          "mode_ez.m05": "77d25566f5e8450cae8e2264a988665da54cecde9a2a78c91fa93bc6d318a2f7",
+          "mode_hx.m00": "5fedcf52a0f82f3e2f03064b0978a5f280cfcf429f1d51ab1796a5fd11308afc",
+          "mode_hx.m01": "964e5fdae115921c6e32a8ffaa5ef0770adc19c58731f97f90e7b343ef88874c",
+          "mode_hx.m02": "60ce5b12299365f11a9656a0815ef126dbf5acadf99315e02221ad04387d3593",
+          "mode_hx.m03": "a65d0079afb866117b00108a0a5452dd1aa1c30e9db440b33dd8ca5b026dcb44",
+          "mode_hx.m04": "5d5ca29560212112d38f8e7ec4a8b39ebcd4880b361b11df8c016e3819d084ed",
+          "mode_hx.m05": "fce89dc91a874ab487f074bb033501affbc1147a674d487e1253930e2c7a96bc",
+          "mode_hy.m00": "5fcbb39ed0e20fec3eaa6fde96a99cbef15140f9c541a5989714439bc4330e83",
+          "mode_hy.m01": "18384c32cdb1f10960f79b60f1072f48b1ee07608125293e08660913da3460d5",
+          "mode_hy.m02": "68cfd915ad77c8f22cd0e0906c9f3dada37928038cb055bea97d2398988362b9",
+          "mode_hy.m03": "4ee94bfdf7b0967264745374e987fb907a42acae054e962cf3a1dc786846e009",
+          "mode_hy.m04": "188ea374f51957fda8afbebc8e078f5bb6836614d9bf51f4af17c0bd8e7fc1d4",
+          "mode_hy.m05": "ef350b3e948658614d2caf7ceb252ebf585fd1a67c2114e5270d435834dd8aa5",
+          "mode_hz.m00": "f336d1287a9811634a7964d0e1e0183edcaf5c895a18b375fb70500a993697ab",
+          "mode_hz.m01": "51674708e9940562ab1cb62c84fec6679b6fdbe7c36c871868e83f26373d7118",
+          "mode_hz.m02": "42d145e85b3ff21ad037722cd9108eba7c044783f2ac004ac39b1c86638a98df",
+          "mode_hz.m03": "d4c153683c9ff40ac90e87ec7c43e9bf27944059a91ddb5633d7fef7a4d8c453",
+          "mode_hz.m04": "34b8221078da89324454d2037b9675b31c78fe3404e417a2f61d6a4b79458e3d",
+          "mode_hz.m05": "fe1b507a0f90e02822b2939558281f370b9cc1a1d3ad6b850ac978c46f195ad2"
+        },
+        "options": {},
+        "expected": [
+          "out.tmn"
+        ],
+        "mpi": 4,
+        "launcher_sha256": "d901c50be6f912327e52c38aabee12b3db8efb589ac55db36d34e9c287d4814b"
+      }
+    },
+    {
+      "record": "02_fullwave_convergence/a90_g0.15_4b1f9897062a_pair/3bc89688b2ab5007/attempt-1796057185637474500/execution.json",
+      "case": "a90_g0.15_4b1f9897062a_pair",
+      "command": [
+        "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\fwmpirun.exe",
+        "-np",
+        "4",
+        "-hosts",
+        "localhost",
+        "-hide",
+        "design.ind",
+        "prefix=out",
+        "wait=0"
+      ],
+      "parameters": {
+        "solver_sha256": "7de27453636534f92fe536b658528ce7815b6b247024b11dff908a59eb83bb6a",
+        "input_sha256": "53e49cf5289f2325d7cf6cd43cb99a60a92f9fcb8ed4aa5f162f7f34d8b86775",
+        "auxiliary_sha256": {
+          "mode_ex.m00": "34a3624fdefb76e483d2e170a3cf34da729281d46780d11734b041c7dab401cd",
+          "mode_ex.m01": "7c47c5356d011fb82717f134327b78a753bd7f480aa8f13372942502f326e351",
+          "mode_ex.m02": "4dc09640432e46361359e7fdc1c6d21abcb172c9c1e7f8c579c140d37f607396",
+          "mode_ex.m03": "80b176120eab8bd2772ab297913ce96b9684fc3cb80025fa573a926f532c73f4",
+          "mode_ex.m04": "84a687c9f5a23d6d539cbcfe2d4112a6696efbc16667887d5e944d20d24eff50",
+          "mode_ex.m05": "9f85bb844277eb3f2437b7d80bf4564a6843dc41e6dec3d995261e801cc88d5a",
+          "mode_ey.m00": "d14721f01088cf33446ed6179ec763bb889b51b6a660967e5cb6f8adacc2b479",
+          "mode_ey.m01": "78e077174f5e20c02b384ad7bb3a4d9a32fe02f9118594722694844d29ca532b",
+          "mode_ey.m02": "bc30d26e7f00957e74d72b2b425223eda3abeb248fe959a5d5c4f7a7b66a4309",
+          "mode_ey.m03": "b861ef72195c0d703eb4ea9f5ebbc6475f183440359d236c3c035d7ab226a70b",
+          "mode_ey.m04": "abe7d30f0599129fd59061953e32f3c29de0bfa5dcd5dd981e42b41939595e9c",
+          "mode_ey.m05": "cb5b2d8e12e24fa9f467510bb3ab6eca44368b475c3e74c3b4a32156a8b6bda7",
+          "mode_ez.m00": "83a021a251b19c2f15d62a3a3177e4bcdd3a7367707b1ff5163feaa78792eff9",
+          "mode_ez.m01": "0403d7a54b700197defed664b18d6ad10ba3047bb75557f08e98bba59baeb10f",
+          "mode_ez.m02": "c3ec37b5333f607d334dce06a941fcf9e00d9057a695672b87d317d2e275a3ba",
+          "mode_ez.m03": "308faf0831bb63e505b6bf9851c80d83ec26ffb85f74eb18a731144471a06d87",
+          "mode_ez.m04": "dc1629dffd4922de0f046b85c65bc513b5997dcb4f793203c570b28904e9e52e",
+          "mode_ez.m05": "77d25566f5e8450cae8e2264a988665da54cecde9a2a78c91fa93bc6d318a2f7",
+          "mode_hx.m00": "5fedcf52a0f82f3e2f03064b0978a5f280cfcf429f1d51ab1796a5fd11308afc",
+          "mode_hx.m01": "964e5fdae115921c6e32a8ffaa5ef0770adc19c58731f97f90e7b343ef88874c",
+          "mode_hx.m02": "60ce5b12299365f11a9656a0815ef126dbf5acadf99315e02221ad04387d3593",
+          "mode_hx.m03": "a65d0079afb866117b00108a0a5452dd1aa1c30e9db440b33dd8ca5b026dcb44",
+          "mode_hx.m04": "5d5ca29560212112d38f8e7ec4a8b39ebcd4880b361b11df8c016e3819d084ed",
+          "mode_hx.m05": "fce89dc91a874ab487f074bb033501affbc1147a674d487e1253930e2c7a96bc",
+          "mode_hy.m00": "5fcbb39ed0e20fec3eaa6fde96a99cbef15140f9c541a5989714439bc4330e83",
+          "mode_hy.m01": "18384c32cdb1f10960f79b60f1072f48b1ee07608125293e08660913da3460d5",
+          "mode_hy.m02": "68cfd915ad77c8f22cd0e0906c9f3dada37928038cb055bea97d2398988362b9",
+          "mode_hy.m03": "4ee94bfdf7b0967264745374e987fb907a42acae054e962cf3a1dc786846e009",
+          "mode_hy.m04": "188ea374f51957fda8afbebc8e078f5bb6836614d9bf51f4af17c0bd8e7fc1d4",
+          "mode_hy.m05": "ef350b3e948658614d2caf7ceb252ebf585fd1a67c2114e5270d435834dd8aa5",
+          "mode_hz.m00": "f336d1287a9811634a7964d0e1e0183edcaf5c895a18b375fb70500a993697ab",
+          "mode_hz.m01": "51674708e9940562ab1cb62c84fec6679b6fdbe7c36c871868e83f26373d7118",
+          "mode_hz.m02": "42d145e85b3ff21ad037722cd9108eba7c044783f2ac004ac39b1c86638a98df",
+          "mode_hz.m03": "d4c153683c9ff40ac90e87ec7c43e9bf27944059a91ddb5633d7fef7a4d8c453",
+          "mode_hz.m04": "34b8221078da89324454d2037b9675b31c78fe3404e417a2f61d6a4b79458e3d",
+          "mode_hz.m05": "fe1b507a0f90e02822b2939558281f370b9cc1a1d3ad6b850ac978c46f195ad2"
+        },
+        "options": {},
+        "expected": [
+          "out.tmn"
+        ],
+        "mpi": 4,
+        "launcher_sha256": "d901c50be6f912327e52c38aabee12b3db8efb589ac55db36d34e9c287d4814b"
+      }
+    },
+    {
+      "record": "07_s_bend_final/h250_g0.125_z1_p24_o0.5_BC_STBC_bend/150c3d06cac9bd79/attempt-1796057668934251900/execution.json",
+      "case": "h250_g0.125_z1_p24_o0.5_BC_STBC_bend",
+      "command": [
+        "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\bsimw32.exe",
+        "-hide",
+        "design.ind",
+        "prefix=out",
+        "wait=0",
+        "monitor_step_size=25",
+        "num_threads=2"
+      ],
+      "parameters": {
+        "solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+        "input_sha256": "9fbab4fc6008474a023a4b4549f6bae95cc50d719322fee50c83eeb3d3030d95",
+        "auxiliary_sha256": {
+          "basis0.dat": "9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a",
+          "basis1.dat": "db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83",
+          "basis2.dat": "7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d"
+        },
+        "options": {
+          "monitor_step_size": 25,
+          "num_threads": 2
+        },
+        "expected": [
+          "out.mon",
+          "out.fld"
+        ]
+      }
+    },
+    {
+      "record": "07_s_bend_final/h350_g0.1_z1_p24_o0_BC_TBC_bend/4b81520959ffc1e1/attempt-1796057446327038300/execution.json",
+      "case": "h350_g0.1_z1_p24_o0_BC_TBC_bend",
+      "command": [
+        "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\bsimw32.exe",
+        "-hide",
+        "design.ind",
+        "prefix=out",
+        "wait=0",
+        "monitor_step_size=25",
+        "num_threads=2"
+      ],
+      "parameters": {
+        "solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+        "input_sha256": "054fa851a1a3db1361dddeaf83fc981660b352017d654498d687637ee404b7a0",
+        "auxiliary_sha256": {
+          "basis0.dat": "9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a",
+          "basis1.dat": "db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83",
+          "basis2.dat": "7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d"
+        },
+        "options": {
+          "monitor_step_size": 25,
+          "num_threads": 2
+        },
+        "expected": [
+          "out.mon",
+          "out.fld"
+        ]
+      }
+    },
+    {
+      "record": "07_s_bend_final/h450_g0.1_z1_p24_o0.5_BC_STBC_bend/740df0c0b2a3c383/attempt-1796057475764798400/execution.json",
+      "case": "h450_g0.1_z1_p24_o0.5_BC_STBC_bend",
+      "command": [
+        "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\bsimw32.exe",
+        "-hide",
+        "design.ind",
+        "prefix=out",
+        "wait=0",
+        "monitor_step_size=25",
+        "num_threads=2"
+      ],
+      "parameters": {
+        "solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+        "input_sha256": "39f7bc27da11ef23e5aff4d28dd120556e229aac7c91f169c62da4bf93dcfdd0",
+        "auxiliary_sha256": {
+          "basis0.dat": "9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a",
+          "basis1.dat": "db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83",
+          "basis2.dat": "7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d"
+        },
+        "options": {
+          "monitor_step_size": 25,
+          "num_threads": 2
+        },
+        "expected": [
+          "out.mon",
+          "out.fld"
+        ]
+      }
+    },
+    {
+      "record": "07_s_bend_final/h450_g0.1_z1_p30_o0_BC_STBC_bend/0cf0806bb2ea7bd4/attempt-1796057511889115400/execution.json",
+      "case": "h450_g0.1_z1_p30_o0_BC_STBC_bend",
+      "command": [
+        "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\bsimw32.exe",
+        "-hide",
+        "design.ind",
+        "prefix=out",
+        "wait=0",
+        "monitor_step_size=25",
+        "num_threads=2"
+      ],
+      "parameters": {
+        "solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+        "input_sha256": "6df227ef9cd936109a9c90d57b1253555b088eb3e4725e1fad686fea6ce94a64",
+        "auxiliary_sha256": {
+          "basis0.dat": "9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a",
+          "basis1.dat": "db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83",
+          "basis2.dat": "7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d"
+        },
+        "options": {
+          "monitor_step_size": 25,
+          "num_threads": 2
+        },
+        "expected": [
+          "out.mon",
+          "out.fld"
+        ]
+      }
+    },
+    {
+      "record": "07_s_bend_final/h700_g0.125_z1_p24_o0_BC_TBC_bend/4220cfcce7363a8b/attempt-1796057406743354500/execution.json",
+      "case": "h700_g0.125_z1_p24_o0_BC_TBC_bend",
+      "command": [
+        "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\bsimw32.exe",
+        "-hide",
+        "design.ind",
+        "prefix=out",
+        "wait=0",
+        "monitor_step_size=25",
+        "num_threads=2"
+      ],
+      "parameters": {
+        "solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+        "input_sha256": "32055a7d3c1a6fc18e00c480ccc101de74c7cc6dd389200613a6fcce87f6f88f",
+        "auxiliary_sha256": {
+          "basis0.dat": "9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a",
+          "basis1.dat": "db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83",
+          "basis2.dat": "7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d"
+        },
+        "options": {
+          "monitor_step_size": 25,
+          "num_threads": 2
+        },
+        "expected": [
+          "out.mon",
+          "out.fld"
+        ]
+      }
+    }
+  ],
+  "pending_and_interrupted_batch_replay_commands": [
+    {
+      "command": "python scripts/convergence_runs.py --heights 150 250 700 --grid .125 --step .5 --workers 1 --timeout 3300",
+      "pids": [
+        26924
+      ],
+      "was_dispatching": false
+    },
+    {
+      "command": "python scripts/convergence_runs.py --heights 150 250 700 --grid .125 --pad 30 --workers 1 --timeout 3300",
+      "pids": [
+        26924
+      ],
+      "was_dispatching": false
+    },
+    {
+      "command": "python scripts/convergence_runs.py --heights 150 250 700 --grid .125 --boundary BC_TBC --workers 1 --timeout 3300",
+      "pids": [
+        26924,
+        27516
+      ],
+      "was_dispatching": true
+    },
+    {
+      "command": "python scripts/convergence_runs.py --heights 150 250 700 --grid .125 --offset .5 --workers 1 --timeout 3300",
+      "pids": [
+        26924
+      ],
+      "was_dispatching": false
+    },
+    {
+      "command": "python scripts/phase3_runs.py fw --angles 90 --grid .12 .10 --ports 10 --half --modal",
+      "pids": [
+        35620
+      ],
+      "was_dispatching": false
+    },
+    {
+      "command": "python scripts/phase3_runs.py fw --angles 90 --grid .12 --ports 10 --half --modal --shift .5",
+      "pids": [
+        35620
+      ],
+      "was_dispatching": false
+    },
+    {
+      "command": "python scripts/phase3_runs.py fw --angles 90 --grid .12 --ports 10 --half --modal --stop 150",
+      "pids": [
+        35620,
+        33536
+      ],
+      "was_dispatching": true
+    },
+    {
+      "command": "python scripts/phase3_runs.py fw --angles 45 --grid .18 --pad 20 --stop 120 --ports 12 --half --ortho",
+      "pids": [
+        30996,
+        30048
+      ],
+      "was_dispatching": true
+    },
+    {
+      "command": "python scripts/phase3_runs.py fw --angles 45 --grid .18 --pad 20 --stop 162 --ports 10 12 14 --half --modal",
+      "pids": [
+        30996
+      ],
+      "was_dispatching": false
+    },
+    {
+      "command": "python scripts/phase3_runs.py fw --angles 90 --grid .15 --ports 10 --half --modal --pml 3",
+      "pids": [
+        30996
+      ],
+      "was_dispatching": false
+    },
+    {
+      "command": "python scripts/phase3_runs.py fw --angles 20 --grid .24 --pad 42 --xpad 18 --ypad 9 --stop 260 --ports 21 26 32 --half --modal --pilot-slot",
+      "pids": [
+        35148,
+        28128
+      ],
+      "was_dispatching": true
+    },
+    {
+      "command": "python scripts/phase3_runs.py fw --angles 90 --grid .15 --ports 10 --stop 110 --half --modal --dt .0655",
+      "pids": [
+        36092,
+        29464
+      ],
+      "was_dispatching": true
+    },
+    {
+      "command": "python scripts/phase3_runs.py fw --angles 90 --grid .15 --ports 10 --stop 110 --half --modal --xpad 20",
+      "pids": [
+        36092
+      ],
+      "was_dispatching": false
+    },
+    {
+      "command": "python scripts/convergence_runs.py --heights 450 --grid .10 --offset .5 --workers 1 --timeout 4500",
+      "pids": [
+        34504,
+        7460
+      ],
+      "was_dispatching": true
+    },
+    {
+      "command": "python scripts/convergence_runs.py --heights 450 --grid .10 --pad 30 --workers 1 --timeout 4500",
+      "pids": [
+        7876,
+        33356
+      ],
+      "was_dispatching": true
+    },
+    {
+      "command": "python scripts/convergence_runs.py --heights 350 450 --grid .10 --boundary BC_TBC --workers 1 --timeout 4500",
+      "pids": [
+        15912,
+        31528
+      ],
+      "was_dispatching": true
+    },
+    {
+      "command": "python scripts/convergence_runs.py --heights 150 250 --grid .125 --offset .5 --workers 1 --timeout 2700",
+      "pids": [
+        30828,
+        11328
+      ],
+      "was_dispatching": true
+    },
+    {
+      "command": "python scripts/phase3_runs.py fw --angles 45 --grid .10 --pad 20 --stop 120 --ports 12 --half --ortho",
+      "pids": [
+        18208,
+        27808
+      ],
+      "was_dispatching": true
+    },
+    {
+      "command": "python scripts/phase3_runs.py fw --angles 30 --grid .24 --pad 36 --xpad 19 --ypad 9 --stop 230 --ports 16 21 26 --half --modal --pilot-slot",
+      "pids": [
+        18904,
+        35688
+      ],
+      "was_dispatching": true
+    }
+  ],
+  "replay_policy": "Commands are inert text. Some batches contain successful members. Ordinary solver runs reuse intact matching caches. A new solver version changes the binary cache key.",
+  "pending_batches": [
+    {
+      "command": "python scripts/convergence_runs.py --heights 150 250 700 --grid .125 --boundary BC_TBC --workers 1 --timeout 3300",
+      "state": "ACTIVE_OR_WAITING_AT_PAUSE"
+    },
+    {
+      "command": "python scripts/convergence_runs.py --heights 150 250 700 --grid .125 --offset .5 --workers 1 --timeout 3300",
+      "state": "QUEUED_NOT_STARTED"
+    },
+    {
+      "command": "python scripts/phase3_runs.py fw --angles 90 --grid .12 --ports 10 --half --modal --stop 150",
+      "state": "ACTIVE_OR_WAITING_AT_PAUSE"
+    },
+    {
+      "command": "python scripts/phase3_runs.py fw --angles 45 --grid .18 --pad 20 --stop 120 --ports 12 --half --ortho",
+      "state": "ACTIVE_OR_WAITING_AT_PAUSE"
+    },
+    {
+      "command": "python scripts/phase3_runs.py fw --angles 45 --grid .18 --pad 20 --stop 162 --ports 10 12 14 --half --modal",
+      "state": "QUEUED_NOT_STARTED"
+    },
+    {
+      "command": "python scripts/phase3_runs.py fw --angles 90 --grid .15 --ports 10 --half --modal --pml 3",
+      "state": "QUEUED_NOT_STARTED"
+    },
+    {
+      "command": "python scripts/phase3_runs.py fw --angles 20 --grid .24 --pad 42 --xpad 18 --ypad 9 --stop 260 --ports 21 26 32 --half --modal --pilot-slot",
+      "state": "ACTIVE_OR_WAITING_AT_PAUSE"
+    },
+    {
+      "command": "python scripts/phase3_runs.py fw --angles 90 --grid .15 --ports 10 --stop 110 --half --modal --dt .0655",
+      "state": "ACTIVE_OR_WAITING_AT_PAUSE"
+    },
+    {
+      "command": "python scripts/phase3_runs.py fw --angles 90 --grid .15 --ports 10 --stop 110 --half --modal --xpad 20",
+      "state": "QUEUED_NOT_STARTED"
+    },
+    {
+      "command": "python scripts/convergence_runs.py --heights 450 --grid .10 --offset .5 --workers 1 --timeout 4500",
+      "state": "ACTIVE_OR_WAITING_AT_PAUSE"
+    },
+    {
+      "command": "python scripts/convergence_runs.py --heights 450 --grid .10 --pad 30 --workers 1 --timeout 4500",
+      "state": "ACTIVE_OR_WAITING_AT_PAUSE"
+    },
+    {
+      "command": "python scripts/convergence_runs.py --heights 350 450 --grid .10 --boundary BC_TBC --workers 1 --timeout 4500",
+      "state": "ACTIVE_OR_WAITING_AT_PAUSE"
+    },
+    {
+      "command": "python scripts/convergence_runs.py --heights 150 250 --grid .125 --offset .5 --workers 1 --timeout 2700",
+      "state": "ACTIVE_OR_WAITING_AT_PAUSE"
+    },
+    {
+      "command": "python scripts/phase3_runs.py fw --angles 45 --grid .10 --pad 20 --stop 120 --ports 12 --half --ortho",
+      "state": "ACTIVE_OR_WAITING_AT_PAUSE"
+    },
+    {
+      "command": "python scripts/phase3_runs.py fw --angles 30 --grid .24 --pad 36 --xpad 19 --ypad 9 --stop 230 --ports 16 21 26 --half --modal --pilot-slot",
+      "state": "ACTIVE_OR_WAITING_AT_PAUSE"
+    }
+  ]
+}

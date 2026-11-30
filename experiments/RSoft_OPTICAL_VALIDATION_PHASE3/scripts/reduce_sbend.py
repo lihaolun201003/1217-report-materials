@@ -89,11 +89,17 @@ def sbend():
         matched_by_grid={r["dx_um"]:r for r in tail}
         nearby=[(r,matched_by_grid[r["dx_um"]]) for r in family
                 if r["dx_um"] in matched_by_grid and r is not matched_by_grid[r["dx_um"]]]
+
+        settings=("dz_um","pad_um","grid_offset","boundary")
+        controls_nearby={key for trial,base in nearby for key in settings
+                         if trial[key]!=base[key] and all(trial[x]==base[x] for x in settings if x!=key)}
+
         uncertainty=[max([abs(main[k]-r[k]) for r in tail]+
                          [abs(x[k]-reference[k]) for x,reference in nearby]+[abs(main[k]-main[p])])
                      for k,p in zip(keys,("lfund_final_field_db","lguided_final_field_db"))]
         passed=len(tail)>=3 and all(u<=c for u,c in zip(uncertainty,criteria))
         status=("tested_controls_within_target" if passed and all(configuration_study.values()) else
+                "tested_nearby_controls_within_target" if passed and len(controls_nearby)==len(settings) else
                 "mesh_within_target_controls_incomplete" if passed else
                 "above_target" if len(tail)>=3 else "mesh_sequence_incomplete")
         result.append(dict(**main,observed_fund_uncertainty_db=uncertainty[0],
@@ -101,6 +107,7 @@ def sbend():
                            tested_grid_levels=len(matched),
                            last_two_fund_max_step_db=recent_deltas[0],last_two_guided_max_step_db=recent_deltas[1],
                            controls=" ".join(k for k,v in configuration_study.items() if v),
+                           controls_in_finest_mesh_sequence=" ".join(sorted(controls_nearby)),
                            single_factor_control_pairs_nearby=len(nearby),status=status))
     csv_table(ROOT/"s_bend_final.csv",result)
 
@@ -128,4 +135,5 @@ if __name__=="__main__":
     if (BASE/"MANIFEST.json").is_file():
         baseline()
     sbend()
+
 

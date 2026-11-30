@@ -16,7 +16,7 @@ def published(path):
     rel=path.relative_to(ROOT)
     if rel.parts[:2] in (("00_baseline_audit","reference_fields"),("00_baseline_audit","reference_geometry")):
         return True
-    if rel.name==".gitattributes":
+    if rel.name in {".gitattributes","PAUSED"}:
         return True
     if rel.suffix in {".md",".csv",".py",".ind",".pdf",".png",".mon",".tmn",".ptm",".json",".dataindex"}:
         return True
@@ -66,14 +66,17 @@ def inventory(exclude):
             raise ValueError(f"File changed during inventory: {path}")
         rel=path.relative_to(ROOT).as_posix()
         public=published(path)
+        if (path.parent/"INTERRUPTED.json").is_file() and path.name not in {"INTERRUPTED.json","execution.json","design.ind","log.txt","stdout.log","stderr.log","mpiexeclog.txt"}:
+            public=False
         if public and a.st_size >= 95*2**20:
             public=False
         records[rel]=dict(bytes=a.st_size,sha256=digest,in_repository=public)
     return records
 
 
-def archive(path, entries):
-    fields=[rel for rel, m in entries.items() if not m["in_repository"]]
+def archive(path, entries, inherited=None):
+    inherited = inherited or {}
+    fields=[rel for rel, m in entries.items() if not m["in_repository"] and m!=inherited.get(rel)]
     temp=path.with_suffix(".partial.zip")
     with ZipFile(temp,"w",compression=ZIP_DEFLATED,compresslevel=1,allowZip64=True) as z:
         for rel in fields:
@@ -105,11 +108,15 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--checkout",type=Path)
     p.add_argument("--archive",type=Path)
+    p.add_argument("--archive-base-manifest",type=Path)
     args=p.parse_args()
     (ROOT/".gitattributes").write_bytes(b"* -text\n")
     runs,unfinished=executions()
     entries=inventory(unfinished)
-    bundle=archive(args.archive,entries) if args.archive else None
+    base=json.loads(args.archive_base_manifest.read_text(encoding="utf-8")) if args.archive_base_manifest else {}
+    bundle=archive(args.archive,entries,base.get("files")) if args.archive else None
+    if base and bundle:
+        bundle={"base":base["archived_native_outputs"],"overlay":bundle,"order":"Extract base first and overlay second."}
     rs.write_json(ROOT/"MANIFEST.json",dict(scope="Phase 3 native RSoft 2020.03 and derived data",
                   date_local=datetime.now(timezone(timedelta(hours=8))).isoformat(),attempts=len(runs),
                   archived_native_outputs=bundle,
@@ -121,5 +128,6 @@ def main():
 
 if __name__=="__main__":
     main()
+
 
 

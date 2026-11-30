@@ -19,6 +19,8 @@ def seat(kind,count):
     directory=ROOT/"logs"/"slots"
     directory.mkdir(exist_ok=True)
     while True:
+        if (ROOT/"PAUSED").is_file():
+            raise SystemExit("Phase 3 dispatch is paused.")
         for i in range(count):
             f=(directory/f"{kind}_{i}.lock").open("a+b")
             if not f.tell():
@@ -159,6 +161,7 @@ def main():
 
 if __name__=="__main__":
     main()
+
 
 
 
