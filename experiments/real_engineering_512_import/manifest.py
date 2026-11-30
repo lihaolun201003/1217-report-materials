@@ -24,7 +24,9 @@ def build_manifest():
         if (path.is_file() and rel.name != "MANIFEST.json"
                 and not any(part.startswith("__pycache__") or part.startswith(".venv") for part in rel.parts)):
             entries.append(dict(path=rel.as_posix(), bytes=path.stat().st_size, sha256=sha(path)))
-    return dict(schema="real_engineering_512_import_manifest_v1", data_scope="local_only",
+    return dict(schema="real_engineering_512_import_manifest_v1",
+                publication_repository="lihaolun201003/1217-report-materials",
+                publication_branch="experiment/real-engineering-512-import",
                 repository_base_commit="8c753955674958172792ae50ba9fdd66ea056739",
                 g7_algorithm_commit="4cf5b3e",
                 reference_environment=dict(python=platform.python_version(), ezdxf=ezdxf.__version__,

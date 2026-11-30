@@ -1,6 +1,7 @@
 {
   "schema": "real_engineering_512_import_manifest_v1",
-  "data_scope": "local_only",
+  "publication_repository": "lihaolun201003/1217-report-materials",
+  "publication_branch": "experiment/real-engineering-512-import",
   "repository_base_commit": "8c753955674958172792ae50ba9fdd66ea056739",
   "g7_algorithm_commit": "4cf5b3e",
   "reference_environment": {
@@ -19,8 +20,8 @@
   "entries": [
     {
       "path": ".gitattributes",
-      "bytes": 45,
-      "sha256": "4a98e517644ba4078ab316cd932f6acfef0008be16ad9b45ced31a9c7aa7c082"
+      "bytes": 70,
+      "sha256": "a832a9e150bf59077125902a8dbc05bd04d88b6e76df636feb91fb58fe35cf89"
     },
     {
       "path": "baseline.py",
@@ -79,8 +80,8 @@
     },
     {
       "path": "experiment_io.py",
-      "bytes": 1273,
-      "sha256": "eb79ee92231d3d47e1a9589e39d273380ba233a30230eba36c0c58ebb9edf10c"
+      "bytes": 1205,
+      "sha256": "4298238daaa043d9f9397a171014b35607fa6a93b241dd91bb0e4e3820673362"
     },
     {
       "path": "extraction_evidence.json",
@@ -89,8 +90,8 @@
     },
     {
       "path": "manifest.py",
-      "bytes": 2343,
-      "sha256": "bb8d124ed3cb06b5cf2c600e48a0ee6dc537dc8bb151308549cb3219741fc790"
+      "bytes": 2474,
+      "sha256": "31de83f4715b41a548449e9f5517b6e05b3ddc765269241d72a6f3ffd36e130a"
     },
     {
       "path": "original/256图一11.30.dxf",
@@ -139,8 +140,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 2960,
-      "sha256": "116a13ba5cdd72c727f01b2a7b1139a9c86bb142e373d3a43d2a9ba14ea3da1f"
+      "bytes": 3086,
+      "sha256": "d1751cb8142230f84b4f3f92c93c0428404365a4826c72b480a58d44a4fb4be1"
     },
     {
       "path": "real_256_layer1.csv",
@@ -179,8 +180,8 @@
     },
     {
       "path": "repository_audit.md",
-      "bytes": 9968,
-      "sha256": "c36d79c4dd5529e2055ca691461775079088cc43637c229e804412e3100428d2"
+      "bytes": 10745,
+      "sha256": "ec8b61ea450c9fd928556fa9ac141b3b4cfcea71efad7d4c7b297b0a0057f84d"
     },
     {
       "path": "requirements.txt",
@@ -191,6 +192,231 @@
       "path": "router_adapter.py",
       "bytes": 3605,
       "sha256": "2476d0b9b04d0b0753334753bae0c47657f0ca983a2362fb5fc019e1eb9f0d81"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/__init__.py",
+      "bytes": 82,
+      "sha256": "f510cb0c348b4015296b0afb34a625c94306d4f848d180907bc77d3ed9d43703"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/conflicts.py",
+      "bytes": 22158,
+      "sha256": "914943e1b6985b99a791fdd3bff5c67c76f622b86c6b207331c092cb70d75d08"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/d56/candidates.py",
+      "bytes": 17434,
+      "sha256": "4412259f1af50f0f96be917a8b54f8e4e0840f216aaf6abed17d38ce7e61eeec"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/d56/frames.py",
+      "bytes": 2961,
+      "sha256": "0d125a71a575d22c11438e7adfc8788b33ab3f91fe9b39c97b4f8c9a70497279"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/d56/index.py",
+      "bytes": 46798,
+      "sha256": "c65e1c28bf4b8ca064267537ca10bcdd0014f1987ddc886ab1c5968876a8b304"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/fanout1024/__init__.py",
+      "bytes": 844,
+      "sha256": "693e0558bc98cb9c4f10062632578742920c81bfc3ce32b9561c44a8ae6a5d88"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/fanout1024/assemble.py",
+      "bytes": 13258,
+      "sha256": "9f65f06c56a8f696b5f107f6e0f10d4f178440282b4027a3cdf662fd37c41f49"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/fanout1024/coldstart20/__init__.py",
+      "bytes": 1455,
+      "sha256": "d1f10b1ba6c522aad16f8192ae5e8ed013215795ebf2d7e7faa917dfc7b98454"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/fanout1024/coldstart20/profile_env.py",
+      "bytes": 2706,
+      "sha256": "a3f3b4a31269693861f39ecae0f13735a42439f741553df2fe3259d742438b75"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/fanout1024/common.py",
+      "bytes": 13699,
+      "sha256": "18a08917fdf4ded9d05fdfeae62168b3ebbe3d332685523d762fab00ef2db70d"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/fanout1024/fanout.py",
+      "bytes": 96249,
+      "sha256": "e3156fe22be60beb63fa91abc3a0b38b97daa672e43b4011161b1065a6462465"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/fanout1024/layer2d.py",
+      "bytes": 99560,
+      "sha256": "3ab842b575ea1dce04e57241da5bb8a644e0cca2b262e3140ce7182a4cc952b4"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/fanout1024/native3d/__init__.py",
+      "bytes": 808,
+      "sha256": "bf30587844f7c13820ddd8f54e5466ce4c1f17769302f65f7d2b16771a312f43"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/fanout1024/native3d/common.py",
+      "bytes": 11206,
+      "sha256": "07c862369a010a156246f58f91c68a93923ad9206a8bda7fa2dfe1e9243cb714"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/fanout1024/native3d/crossing_cache.py",
+      "bytes": 10881,
+      "sha256": "03f0e9dca61571cfaa7533568459331827c01a5a937c5b3712a4a953d75a6382"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/fanout1024/native3d/excursion2.py",
+      "bytes": 16061,
+      "sha256": "d465dac5435c561cfaf04105c3043ddd2d35a9abd6fb3c98735aecf881824fbc"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/fanout1024/native3d/route_model.py",
+      "bytes": 15340,
+      "sha256": "7e569e4b804e814ae74d3c7aa8d10cd4295a1e00e17325c971319abb51423cc5"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/fanout1024/native3d/transition.py",
+      "bytes": 6824,
+      "sha256": "e0f9f798ebaed318ac52c451c2305ea60f1d5c1aac641eac7d306ebce1b2a36a"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/fanout1024/reheight21/__init__.py",
+      "bytes": 1201,
+      "sha256": "546932bbcb399a2d55f920b81551781e5b794165cdd597e85674363aa416ef85"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/fanout1024/reheight21/model.py",
+      "bytes": 37190,
+      "sha256": "8a5c43f7454d7994702ba6cb9f307a4f4ba9f1674b2894d67cea28f74bbab7fa"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/fanout1024/xyzrouter/__init__.py",
+      "bytes": 1263,
+      "sha256": "56b5b107000604f71155a0d0ad730c5bdaf94f7840484aeff82deb6a66738a47"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/fanout1024/xyzrouter/local_reroute.py",
+      "bytes": 19256,
+      "sha256": "f386e537e533ac1db6dce2663424e60bab702d23998b7d85a14fb0f449144496"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/fanout1024/xyzrouter/optimizer.py",
+      "bytes": 16697,
+      "sha256": "9a0f5d6f85012991b96bfccb00d2e440bf628b95c4aa36e31933e4f880822010"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/fanout1024/xyzrouter/paths.py",
+      "bytes": 4671,
+      "sha256": "d71109b2cee52ddf1fc6f668e0aa14b541564f730319a745364d130559bc0570"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/fanout1024/xyzrouter/route_builder.py",
+      "bytes": 13386,
+      "sha256": "9a4e7a580f2c42e4b7ded2b79647bbd5a81716c05312a277028fee1ca5c48c9a"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/fanout1024/xyzrouter/route_state.py",
+      "bytes": 3283,
+      "sha256": "c143eea0af4782abd7c5d18e802ab305eb3fe36cb1145bd7354ab02925c22d53"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/fanout1024/xyzrouter/world_adapter.py",
+      "bytes": 25426,
+      "sha256": "d73c265dfc1e6cd0fb146201e6d11e4d9754f5b58e98a7c0589781d869262334"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/fsd25d/__init__.py",
+      "bytes": 75,
+      "sha256": "48f91359b295078cd669533fb41b2c71566d3536c8951029bc1518bc9c382597"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/fsd25d/config25d.py",
+      "bytes": 3992,
+      "sha256": "0c299ffc48b8a2ccda7789f46ec9f126c6e93d850dcbe0ce78ad9cbf5ec8efe0"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/fsd25d/path3d.py",
+      "bytes": 19578,
+      "sha256": "6dc021dcc8e4f7cf15ad58601d2e7fe9afb46ed15de697541ef195a00f191b13"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/fsd25d/world25d.py",
+      "bytes": 25344,
+      "sha256": "78b9454ecf685c51f76630228f1b452aa75e0ee7217634e14bfe782e3242c51c"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/fslw/__init__.py",
+      "bytes": 73,
+      "sha256": "1db6af052125a2edb4ec4cc339805b737a763530726d10ec817205ed518d3309"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/fslw/config.py",
+      "bytes": 5460,
+      "sha256": "1a054f6c018d2291a794b1b904eaebe4b85d16d5ecb2c9e81fe5c6ab3d4f12f0"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/fslw/geom.py",
+      "bytes": 10844,
+      "sha256": "66ee3cf8ecfc2a6b7d005a25efecea60f6af6f71dacaf0820e330f5678651827"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/fslw/ports.py",
+      "bytes": 12136,
+      "sha256": "d339901f427b8d87c31114ccbdf727fff45b18eeae147f4c7aa3316e44fd44b2"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/fslw/validate_fslw.py",
+      "bytes": 139773,
+      "sha256": "176979026730a895849d45fb50efe90e213a63161987fbfd3e73d9b67043680d"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/geometry.py",
+      "bytes": 19101,
+      "sha256": "b9b7dcca9e450348ee849b1678f62400d5d628ba8f85e4639df1606ce15dc345"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/inputs.py",
+      "bytes": 9133,
+      "sha256": "452b3dd8c4078a409ac78599f1d11f7284c1e6ee1cd3adaaf9aa75c6bac01a8d"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/l3d/__init__.py",
+      "bytes": 289,
+      "sha256": "3fcf7f3a7159ca0bbf2fb8dd18a099a492ef35996a2dc12ed58cb9d70856dc19"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/l3d/layers.py",
+      "bytes": 15773,
+      "sha256": "2c31076d301dde0d8ab5925b57090aabf26b21f36e18f2fd55056be247f3dc01"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/l3d/world.py",
+      "bytes": 11002,
+      "sha256": "ec373419883f2ef522a5941dabb5c15aa69116a61899e26174e4d658c75691f8"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/legacy_geometry.py",
+      "bytes": 9025,
+      "sha256": "a652328b5d8f64c6b53ae4929ab9cc30e1e312119942b1750fb614bd5de842fa"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/v2opt/__init__.py",
+      "bytes": 834,
+      "sha256": "75742313e69abab15b72716517f37ac3b3f4481db138e7e20e091ba2ca8b7fa7"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/v2opt/candext.py",
+      "bytes": 22894,
+      "sha256": "4ad09f0c283dab5b7a25d824a9f0c67bb7e2959540c2f9beb59813f3901ba329"
+    },
+    {
+      "path": "router_snapshot/four_side_1024/v2opt/config.py",
+      "bytes": 2151,
+      "sha256": "8c490fd370232872d3cc897a0a180f803f9d1ab4937d6d4e28f4b1111f1571f2"
     },
     {
       "path": "unresolved_questions.md",

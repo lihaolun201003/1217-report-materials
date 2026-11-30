@@ -6,9 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 SOURCES = {1: "256图一11.30.dxf", 2: "256图二11.30.dxf"}
-SNAPSHOT = ROOT.parent / (
-    "G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot"
-)
+SNAPSHOT = ROOT / "router_snapshot"
 ROLES = ("source", "target")
 PORT_FIELDS = ("side", "connector", "row", "column", "channel")
 CSV_FIELDS = (

@@ -1,10 +1,10 @@
 # 真实 512 通道工程数据导入
 
-两份 CAD 原件各提供 256 条完整路径。此实验保存原始连接、单实体路径、按来源分组的二维几何和端口坐标，供后续对照。所有素材和派生数据在本地实验分支保存。导师数据的发布需要另行授权。
+两份 CAD 原件各提供 256 条完整路径。此实验保存原始连接、单实体路径、按来源分组的二维几何和端口坐标，供后续对照。本版本发布在 `1217-report-materials` 的独立实验分支。
 
 ## 复现
 
-以 `1130-report-materials` 的 `8c753955` 为底座，旁边的 G7 代码快照提供原路由系统的 CSV 读表和有限几何解析函数。冻结几何内核冲突谓词直接复用，工程几何和所有工艺参数继续由本实验管理。以下命令在本目录运行，参考环境为 Windows、Python 3.10.11。
+本目录附带来自 `1130-report-materials` 提交 `8c753955` 的 G7 模块子集，位于 `router_snapshot/`。文件逐字节复制，可直接复用原路由系统的 CSV 读表、有限几何解析和求交函数。以下命令在本目录运行，参考环境为 Windows、Python 3.10.11。[上游 G7 代码快照](https://github.com/lihaolun201003/1130-report-materials/tree/8c753955674958172792ae50ba9fdd66ea056739/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot)
 
 ```powershell
 python -m pip install -r requirements.txt
@@ -16,7 +16,7 @@ python manifest.py
 python manifest.py --check
 ```
 
-验证失败时脚本写入 `validation.json` 并以非零状态退出。清单核对包含两个原件的 SHA-256，并跟踪导入实际使用的 G7 快照文件。
+验证失败时脚本写入 `validation.json` 并以非零状态退出。清单记录两个原件、派生文件和随附 G7 模块的 SHA-256。
 
 ## 文件
 
