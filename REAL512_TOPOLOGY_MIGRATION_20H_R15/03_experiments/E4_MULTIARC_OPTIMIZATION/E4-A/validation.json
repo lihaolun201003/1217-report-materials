@@ -1,0 +1,3779 @@
+{
+  "stage": "E4",
+  "passed": true,
+  "full_solution_pass": true,
+  "fingerprint": "63afd9598e5333f2e1b9862df460c5c765b6f59e1afc9b5b73c930c60d0a091c",
+  "routes_export_sha256": "64b8201ecbc26dfdfd4cfeb63f93ab4d17f15ceb7c45645d7fa64906e036d8f9",
+  "check_pass": {
+    "coverage": true,
+    "structure": true,
+    "metadata": true,
+    "radius": true,
+    "glass": true,
+    "model": true,
+    "frozen_structure": true,
+    "export_checkpoint_consistency": true,
+    "strict_D56": true,
+    "clearance": true,
+    "independent_events": true,
+    "exact_xy_bounds": true
+  },
+  "checks": {
+    "coverage": {
+      "violations": []
+    },
+    "structure": {
+      "name": "structure",
+      "violations": [],
+      "details": {
+        "check": "structure",
+        "routes_checked": 512,
+        "parts_total": 4080,
+        "flats_total": 2296,
+        "transitions_total": 1784,
+        "junctions_checked": 3568,
+        "max_position_gap_mm": 3.1776437161565096e-14,
+        "max_z_gap_mm": 0.0,
+        "max_tangent_gap": 1.3077340865192563e-12,
+        "world_structure_flagged": 0,
+        "tagged_parts": 4080,
+        "missing_tags": 0,
+        "direct_routes": 68,
+        "non_direct_routes": 444,
+        "native_routes": 327,
+        "violations": 0,
+        "violation_kinds": {},
+        "offending_route_ids": [],
+        "offending_route_count": 0
+      }
+    },
+    "metadata": {
+      "name": "native_metadata",
+      "violations": [],
+      "details": {
+        "check": "native_metadata",
+        "routes_checked": 512,
+        "native_routes": 327,
+        "baseline_routes": 185,
+        "flat_parts": 2296,
+        "body_flats": 1408,
+        "native_body_flats": 1223,
+        "mid_transitions": 896,
+        "excursions": 448,
+        "assignment_primary_mismatch": 0,
+        "assignment_primary_mismatch_ids": [],
+        "native_route_ids": [
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          17,
+          21,
+          22,
+          23,
+          24,
+          25,
+          30,
+          31,
+          32,
+          39,
+          41,
+          42,
+          43,
+          44,
+          46,
+          50,
+          51,
+          52,
+          54,
+          57,
+          58,
+          59,
+          65,
+          66,
+          67,
+          68,
+          70,
+          71,
+          72,
+          73,
+          77,
+          78,
+          79,
+          82,
+          83,
+          84,
+          85,
+          86,
+          88,
+          89,
+          90,
+          91,
+          92,
+          95,
+          96,
+          97,
+          98,
+          100,
+          101,
+          103,
+          104,
+          105,
+          106,
+          107,
+          111,
+          112,
+          113,
+          115,
+          117,
+          118,
+          119,
+          121,
+          122,
+          123,
+          129,
+          130,
+          131,
+          133,
+          134,
+          135,
+          136,
+          140,
+          141,
+          142,
+          143,
+          147,
+          148,
+          149,
+          152,
+          153,
+          154,
+          155,
+          159,
+          160,
+          161,
+          164,
+          165,
+          166,
+          170,
+          171,
+          172,
+          173,
+          174,
+          177,
+          179,
+          180,
+          186,
+          187,
+          188,
+          189,
+          191,
+          193,
+          194,
+          195,
+          196,
+          197,
+          199,
+          201,
+          202,
+          203,
+          204,
+          205,
+          206,
+          209,
+          210,
+          211,
+          212,
+          215,
+          216,
+          217,
+          218,
+          220,
+          221,
+          224,
+          225,
+          226,
+          227,
+          228,
+          229,
+          230,
+          232,
+          233,
+          238,
+          241,
+          242,
+          243,
+          244,
+          245,
+          246,
+          247,
+          248,
+          249,
+          250,
+          251,
+          252,
+          255,
+          256,
+          257,
+          258,
+          259,
+          261,
+          262,
+          263,
+          264,
+          266,
+          269,
+          270,
+          271,
+          272,
+          273,
+          274,
+          275,
+          276,
+          277,
+          278,
+          279,
+          280,
+          283,
+          285,
+          286,
+          287,
+          288,
+          289,
+          290,
+          291,
+          296,
+          298,
+          300,
+          301,
+          302,
+          303,
+          305,
+          306,
+          307,
+          308,
+          309,
+          310,
+          311,
+          312,
+          313,
+          314,
+          315,
+          316,
+          317,
+          318,
+          320,
+          324,
+          325,
+          327,
+          328,
+          329,
+          330,
+          331,
+          332,
+          333,
+          341,
+          342,
+          343,
+          344,
+          345,
+          346,
+          356,
+          358,
+          360,
+          361,
+          372,
+          375,
+          376,
+          377,
+          378,
+          379,
+          380,
+          382,
+          386,
+          387,
+          388,
+          389,
+          390,
+          394,
+          395,
+          397,
+          398,
+          399,
+          400,
+          401,
+          402,
+          403,
+          404,
+          405,
+          406,
+          407,
+          408,
+          409,
+          410,
+          411,
+          412,
+          413,
+          414,
+          415,
+          416,
+          417,
+          418,
+          419,
+          420,
+          421,
+          422,
+          423,
+          424,
+          425,
+          426,
+          427,
+          428,
+          429,
+          430,
+          431,
+          432,
+          433,
+          434,
+          435,
+          436,
+          437,
+          438,
+          439,
+          440,
+          441,
+          442,
+          443,
+          444,
+          446,
+          448,
+          450,
+          451,
+          456,
+          457,
+          458,
+          461,
+          462,
+          465,
+          467,
+          468,
+          469,
+          476,
+          477,
+          481,
+          482,
+          483,
+          485,
+          486,
+          487,
+          490,
+          492,
+          493,
+          494,
+          496,
+          497,
+          498,
+          499,
+          500,
+          501,
+          503,
+          505,
+          506,
+          507,
+          508,
+          511,
+          512
+        ],
+        "mid_transition_counts": [
+          {
+            "route_id": 4,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 5,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 6,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 8,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 9,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 10,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 11,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 12,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 13,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 14,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 15,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 17,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 21,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 22,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 23,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 24,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 25,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 30,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 31,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 32,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 39,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 41,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 42,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 43,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 44,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 46,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 50,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 51,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 52,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 54,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 57,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 58,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 59,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 65,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 66,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 67,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 68,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 70,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 71,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 72,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 73,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 77,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 78,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 79,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 82,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 83,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 84,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 85,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 86,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 88,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 89,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 90,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 91,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 92,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 95,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 96,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 97,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 98,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 100,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 101,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 103,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 104,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 105,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 106,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 107,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 111,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 112,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 113,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 115,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 117,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 118,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 119,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 121,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 122,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 123,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 129,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 130,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 131,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 133,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 134,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 135,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 136,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 140,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 141,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 142,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 143,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 147,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 148,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 149,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 152,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 153,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 154,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 155,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 159,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 160,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 161,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 164,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 165,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 166,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 170,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 171,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 172,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 173,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 174,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 177,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 179,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 180,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 186,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 187,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 188,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 189,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 191,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 193,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 194,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 195,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 196,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 197,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 199,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 201,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 202,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 203,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 204,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 205,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 206,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 209,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 210,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 211,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 212,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 215,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 216,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 217,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 218,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 220,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 221,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 224,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 225,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 226,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 227,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 228,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 229,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 230,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 232,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 233,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 238,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 241,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 242,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 243,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 244,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 245,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 246,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 247,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 248,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 249,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 250,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 251,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 252,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 255,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 256,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 257,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 258,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 259,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 261,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 262,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 263,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 264,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 266,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 269,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 270,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 271,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 272,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 273,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 274,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 275,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 276,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 277,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 278,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 279,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 280,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 283,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 285,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 286,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 287,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 288,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 289,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 290,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 291,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 296,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 298,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 300,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 301,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 302,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 303,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 305,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 306,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 307,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 308,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 309,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 310,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 311,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 312,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 313,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 314,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 315,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 316,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 317,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 318,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 320,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 324,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 325,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 327,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 328,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 329,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 330,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 331,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 332,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 333,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 341,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 342,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 343,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 344,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 345,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 346,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 356,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 358,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 360,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 361,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 372,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 375,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 376,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 377,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 378,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 379,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 380,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 382,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 386,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 387,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 388,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 389,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 390,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 394,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 395,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 397,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 398,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 399,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 400,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 401,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 402,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 403,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 404,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 405,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 406,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 407,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 408,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 409,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 410,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 411,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 412,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 413,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 414,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 415,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 416,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 417,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 418,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 419,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 420,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 421,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 422,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 423,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 424,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 425,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 426,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 427,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 428,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 429,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 430,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 431,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 432,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 433,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 434,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 435,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 436,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 437,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 438,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 439,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 440,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 441,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 442,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 443,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 444,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 446,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 448,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 450,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 451,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 456,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 457,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 458,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 461,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 462,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 465,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 467,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 468,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 469,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 476,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 477,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 481,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 482,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 483,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 485,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 486,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 487,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 490,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 492,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 493,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 494,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 496,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 497,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 498,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 499,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 500,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 501,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 503,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 505,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 506,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 507,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 508,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 511,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 512,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          }
+        ],
+        "min_route_pitch_mm": 0.04999999999999993,
+        "distinct_heights": 1315,
+        "total_length_mm": 82612.718174,
+        "max_route_length_mm": 202.088838,
+        "max_body_flats_per_route": 7,
+        "violations": 0,
+        "violation_kinds": {},
+        "offending_route_ids": [],
+        "offending_route_count": 0
+      }
+    },
+    "radius": {
+      "name": "radius",
+      "violations": [],
+      "details": {
+        "check": "radius",
+        "routes_checked": 512,
+        "flat_arc_count": 1024,
+        "flat_arc_radii": [
+          15.0,
+          15.000322988,
+          15.001163227,
+          15.010657832,
+          15.016423134,
+          15.024345369,
+          15.027841691,
+          15.030494461,
+          15.031454383,
+          15.032598348,
+          15.032869002,
+          15.033122057,
+          15.034219343,
+          15.03449424,
+          15.044526607,
+          15.045039356,
+          15.047649175,
+          15.048291896,
+          15.048565765,
+          15.049260108,
+          15.050110446,
+          15.053558672,
+          15.061819009,
+          15.066431127,
+          15.066544454,
+          15.068345934,
+          15.068486934,
+          15.069848476,
+          15.071845644,
+          15.072173158,
+          15.076436066,
+          15.079896032,
+          15.082113988,
+          15.082444437,
+          15.087561111,
+          15.088055247,
+          15.139672533,
+          15.186646184,
+          15.187845212,
+          15.404417141,
+          15.40863331,
+          15.517279621,
+          15.705745449,
+          15.709370813,
+          15.774252243,
+          15.966403534,
+          16.028308854,
+          16.066215717,
+          16.142401853,
+          16.258914554,
+          16.369183774,
+          16.406800827,
+          16.527805128,
+          16.60564334,
+          16.693588285,
+          16.703283575,
+          16.714703597,
+          16.795700245,
+          16.860050854,
+          16.872479193,
+          16.933290546,
+          17.104670658,
+          17.116696744,
+          17.174364111,
+          17.286108997,
+          17.298615742,
+          17.45196613,
+          17.538719789,
+          17.589584501,
+          17.653661246,
+          17.662644673,
+          17.703188999,
+          17.722199737,
+          17.740914705,
+          17.868226475,
+          17.953197232,
+          18.057993496,
+          18.29563774,
+          18.303875655,
+          18.525989541,
+          18.582704603,
+          18.646512204,
+          18.67706996,
+          18.76586491,
+          19.057407423,
+          19.170859956,
+          19.240481463,
+          19.345975639,
+          19.637743849,
+          19.762668672,
+          19.93189901,
+          19.954374201,
+          20.048856103,
+          20.121756771,
+          20.558930349,
+          20.834039879,
+          20.886062665,
+          20.944466637,
+          21.084088789,
+          21.146522828,
+          21.171442535,
+          21.194754472,
+          21.2038152,
+          21.210326083,
+          21.238511374,
+          21.596042968,
+          21.921467174,
+          21.950337582,
+          22.110897579,
+          22.175105236,
+          22.200786164,
+          22.253641411,
+          22.276164672,
+          22.310669501,
+          22.398184334,
+          22.458712187,
+          22.524694628,
+          22.739070136,
+          22.880543669,
+          22.904421179,
+          22.924871776,
+          22.941379086,
+          22.956805233,
+          23.004795473,
+          23.044300496,
+          23.192439691,
+          23.203590253,
+          23.235307294,
+          23.307904105,
+          23.336413424,
+          23.459001237,
+          23.509285454,
+          23.579112951,
+          23.605940543,
+          23.609535042,
+          23.711740601,
+          23.802511829,
+          23.861635405,
+          23.933777071,
+          23.954601318,
+          24.096468376,
+          24.103028619,
+          24.12869831,
+          24.134490282,
+          24.386325341,
+          24.46503567,
+          24.485536768,
+          24.491176761,
+          24.656541802,
+          24.812628808,
+          24.935707832,
+          25.030842219,
+          25.050154882,
+          25.148953233,
+          25.183134221,
+          25.245482294,
+          25.384621104,
+          25.398717264,
+          25.53666293,
+          25.588085722,
+          25.768302535,
+          25.803985615,
+          25.840496844,
+          25.85308807,
+          25.886564301,
+          25.88874201,
+          25.902007931,
+          26.036439731,
+          26.067748128,
+          26.107756781,
+          26.163754253,
+          26.176276488,
+          26.258112609,
+          26.607050007,
+          26.612864737,
+          26.65000331,
+          26.675805342,
+          26.698331296,
+          26.698720427,
+          26.71860331,
+          26.780663003,
+          26.912001604,
+          26.959788688,
+          27.211555526,
+          27.245628881,
+          27.251521536,
+          27.252803242,
+          27.277763497,
+          27.319329299,
+          27.384095234,
+          27.397518952,
+          27.411584181,
+          27.456995936,
+          27.461198216,
+          27.487607208,
+          27.517286548,
+          27.554683279,
+          27.606563462,
+          27.890411371,
+          27.997299453,
+          28.127622177,
+          28.23717941,
+          28.310685853,
+          28.451052079,
+          28.451594698,
+          28.553070181,
+          28.616771977,
+          28.739578356,
+          28.774107996,
+          28.821959597,
+          28.822740576,
+          29.157011661,
+          29.281769139,
+          29.409216367,
+          29.601194782,
+          29.609434963,
+          29.628846232,
+          30.000042391,
+          30.027483546,
+          30.040609055,
+          30.231654703,
+          30.254020874,
+          30.411437574,
+          30.435343076,
+          30.458174302,
+          30.465776191,
+          30.599083783,
+          30.619808002,
+          30.660824394,
+          30.678932965,
+          30.751590487,
+          30.815011127,
+          30.826493992,
+          31.056866537,
+          31.400265539,
+          31.420296918,
+          31.542283237,
+          31.567182547,
+          31.575985211,
+          31.681590626,
+          31.72335013,
+          31.85161312,
+          31.852585613,
+          31.884059785,
+          31.886868735,
+          32.040457925,
+          32.290538694,
+          32.415608566,
+          32.421700636,
+          32.46664393,
+          32.486601203,
+          32.535788747,
+          32.611480425,
+          32.749953437,
+          32.889651739,
+          32.89777519,
+          32.929113274,
+          33.142344961,
+          33.539660099,
+          33.602811466,
+          33.646841234,
+          33.673401786,
+          33.754258996,
+          33.916956468,
+          33.932675403,
+          34.015046078,
+          34.032987491,
+          34.03842108,
+          34.130975908,
+          34.393609261,
+          34.412481552,
+          34.477685981,
+          34.508334999,
+          34.60516084,
+          34.645472243,
+          34.728346584,
+          34.824844421,
+          35.104919437,
+          35.114222688,
+          35.126637971,
+          35.196680081,
+          35.326538294,
+          35.365912195,
+          35.436596954,
+          35.52198608,
+          35.561465266,
+          35.605442102,
+          35.610973092,
+          35.657105541,
+          35.676320095,
+          35.857042944,
+          35.860736504,
+          36.078097962,
+          36.085434853,
+          36.2742536,
+          36.469498067,
+          36.475588069,
+          36.511333881,
+          36.555428193,
+          36.574555541,
+          36.655807415,
+          36.719891387,
+          36.759857156,
+          36.77469388,
+          36.870329589,
+          37.160142052,
+          37.169985191,
+          37.19042708,
+          37.344915061,
+          37.467192925,
+          37.474039855,
+          37.653934793,
+          37.669455746,
+          37.684798192,
+          37.723071949,
+          37.804647533,
+          37.875849992,
+          38.014984142,
+          38.029093066,
+          38.132960867,
+          38.135695776,
+          38.295782253,
+          38.371503658,
+          38.566271984,
+          38.655808944,
+          38.750847737,
+          38.78188874,
+          38.932768536,
+          38.96484983,
+          39.021994588,
+          39.051220494,
+          39.077957803,
+          39.083937712,
+          39.270181947,
+          39.282419598,
+          39.353553401,
+          39.626108568,
+          39.745845616,
+          39.818349718,
+          39.856956262,
+          39.871025621,
+          39.967855444,
+          40.085461606,
+          40.392915449,
+          40.475965178,
+          40.512670123,
+          40.522395054,
+          40.690388082,
+          40.710317382,
+          40.745789237,
+          40.830545568,
+          41.076811593,
+          41.108650674,
+          41.198627013,
+          41.357871223,
+          41.367174631,
+          41.409008545,
+          41.521410096,
+          41.691417198,
+          41.707036027,
+          41.898267577,
+          42.18484205,
+          42.208242031,
+          42.323302049,
+          42.519070188,
+          42.573831695,
+          42.841629408,
+          42.930736007,
+          42.995862492,
+          43.067990679,
+          43.188772415,
+          43.261900868,
+          43.330172738,
+          43.370260316,
+          43.421405536,
+          43.447980982,
+          43.532753751,
+          43.657484967,
+          43.732130348,
+          43.804536351,
+          43.870396311,
+          43.910367223,
+          43.919776159,
+          43.954391899,
+          44.008834585,
+          44.027089217,
+          44.032618215,
+          44.154537652,
+          44.169517322,
+          44.312161,
+          44.457910761,
+          44.669711403,
+          44.813796514,
+          44.836792789,
+          45.000556726,
+          45.04173721,
+          45.221323802,
+          45.27539653,
+          45.356403359,
+          45.408506836,
+          45.597481456,
+          45.601914526,
+          45.675918353,
+          46.104323685,
+          46.229707461,
+          46.964516484,
+          47.026340905,
+          47.064717384,
+          47.394203615,
+          47.446528951,
+          47.471816967,
+          47.641530178,
+          47.674990631,
+          47.686010043,
+          47.711140503,
+          47.814616703,
+          47.909623655,
+          47.918166916,
+          48.067252345,
+          48.139355716,
+          48.269770689,
+          48.422309355,
+          48.544859901,
+          48.574172928,
+          48.65651808,
+          48.696059848,
+          48.748100855,
+          48.760859657,
+          48.926183968,
+          49.03282773,
+          49.153666548,
+          49.173194864,
+          49.455935931,
+          49.471414374,
+          49.642996844,
+          49.644117262,
+          49.747509415,
+          49.758666071,
+          50.172155317,
+          50.20442631,
+          50.23801175,
+          50.260775923,
+          50.278668562,
+          50.408725889,
+          50.857618551,
+          50.910744848,
+          50.982863869,
+          50.991651265,
+          51.011630903,
+          51.01999666,
+          51.09588486,
+          51.180036336,
+          51.180270085,
+          51.203691645,
+          51.206943183,
+          51.406308428,
+          51.465726601,
+          51.521517767,
+          51.60315964,
+          51.634227119,
+          51.691280934,
+          51.824585781,
+          52.021579823,
+          52.108480106,
+          52.274907293,
+          52.31543107,
+          52.321209936,
+          52.529882393,
+          52.641293324,
+          52.685554146,
+          52.710082861,
+          52.737818349,
+          52.947859976,
+          52.980321475,
+          53.121099939,
+          53.12736149,
+          53.233711982,
+          53.285425302,
+          53.360884083,
+          53.460593967,
+          53.479199249,
+          53.510415253,
+          53.567641141,
+          53.576111532,
+          53.626878695,
+          53.825528387,
+          53.848049227,
+          53.977994383,
+          54.00250967,
+          54.160343955,
+          54.285298577,
+          54.394165293,
+          54.410215554,
+          54.457734408,
+          54.644120118,
+          54.861716173,
+          55.010883009,
+          55.133165905,
+          55.190649962,
+          55.190787224,
+          55.256387617,
+          55.380284428,
+          55.413256764,
+          55.463236102,
+          55.49013811,
+          55.565368092,
+          55.674594171,
+          55.890780311,
+          55.989687358,
+          56.084111698,
+          56.195344175,
+          56.255671565,
+          56.339599005,
+          56.389817827,
+          56.403008045,
+          56.433831957,
+          56.470973798,
+          56.528029846,
+          56.637488251,
+          56.652511253,
+          56.741967414,
+          56.745255841,
+          56.781875855,
+          56.796201221,
+          56.836345414,
+          57.119444433,
+          57.122209749,
+          57.345818141,
+          57.415939499,
+          57.553516931,
+          57.606676101,
+          57.696434461,
+          57.727599988,
+          57.759497295,
+          57.762064066,
+          57.76379043,
+          57.853780438
+        ],
+        "transition_count": 1784,
+        "transition_declared_radii": [
+          15.0
+        ],
+        "transition_samples_total": 433284,
+        "transition_min_sampled_radius": 14.999999986,
+        "r15_required_mm": 15.0,
+        "transition_min_required_mm": 14.999999,
+        "multi_transition_route_support": true,
+        "min_flat_arc_radius_mm": 15.0,
+        "violations": 536,
+        "violation_kinds": {
+          "flat_arc_radius_not_r15": 536
+        },
+        "offending_route_ids": [
+          2,
+          7,
+          8,
+          9,
+          10,
+          14,
+          16,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          32,
+          33,
+          34,
+          39,
+          40,
+          41,
+          44,
+          45,
+          46,
+          47,
+          49,
+          50,
+          51,
+          52,
+          53,
+          56,
+          57,
+          58,
+          59,
+          60,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          72,
+          73,
+          74,
+          76,
+          77,
+          78,
+          79,
+          80,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          93,
+          96,
+          97,
+          98,
+          99,
+          101,
+          102,
+          103,
+          106,
+          108,
+          109,
+          110,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          120,
+          121,
+          122,
+          124,
+          125,
+          127,
+          128,
+          129,
+          130,
+          131,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          141,
+          142,
+          143,
+          145,
+          147,
+          149,
+          151,
+          152,
+          153,
+          154,
+          157,
+          158,
+          159,
+          160,
+          161,
+          162,
+          163,
+          165,
+          166,
+          167,
+          169,
+          170,
+          171,
+          172,
+          173,
+          174,
+          176,
+          178,
+          180,
+          182,
+          183,
+          184,
+          185,
+          186,
+          187,
+          188,
+          191,
+          192,
+          194,
+          195,
+          196,
+          199,
+          201,
+          202,
+          203,
+          204,
+          205,
+          206,
+          209,
+          210,
+          211,
+          213,
+          214,
+          215,
+          216,
+          217,
+          219,
+          221,
+          222,
+          223,
+          226,
+          227,
+          228,
+          229,
+          231,
+          232,
+          233,
+          234,
+          235,
+          236,
+          237,
+          239,
+          240,
+          242,
+          243,
+          246,
+          247,
+          248,
+          249,
+          250,
+          251,
+          252,
+          253,
+          254,
+          255,
+          257,
+          258,
+          259,
+          260,
+          262,
+          263,
+          264,
+          265,
+          266,
+          267,
+          268,
+          269,
+          270,
+          271,
+          272,
+          273,
+          274,
+          275,
+          276,
+          277,
+          278,
+          279,
+          280,
+          284,
+          285,
+          286,
+          294,
+          296,
+          299,
+          304,
+          305,
+          306,
+          307,
+          312,
+          317,
+          319,
+          320,
+          321,
+          322,
+          323,
+          325,
+          326,
+          328,
+          330,
+          331,
+          332,
+          333,
+          334,
+          336,
+          337,
+          338,
+          340,
+          341,
+          342,
+          344,
+          345,
+          349,
+          353,
+          354,
+          355,
+          356,
+          357,
+          358,
+          359,
+          361,
+          363,
+          375,
+          376,
+          377,
+          378,
+          380,
+          388,
+          389,
+          391,
+          396,
+          397,
+          398,
+          399,
+          400,
+          401,
+          402,
+          403,
+          404,
+          405,
+          406,
+          407,
+          408,
+          409,
+          410,
+          411,
+          413,
+          414,
+          415,
+          419,
+          420,
+          423,
+          425,
+          426,
+          428,
+          430,
+          431,
+          432,
+          434,
+          435,
+          436,
+          438,
+          439,
+          440,
+          441,
+          442,
+          443,
+          444,
+          445,
+          446,
+          447,
+          448,
+          449,
+          450,
+          451,
+          452,
+          454,
+          456,
+          458,
+          460,
+          463,
+          465,
+          466,
+          472,
+          474,
+          475,
+          481,
+          484,
+          488,
+          492,
+          493,
+          495,
+          499,
+          500,
+          502,
+          503,
+          504,
+          507,
+          510,
+          512
+        ],
+        "offending_route_count": 323
+      }
+    },
+    "glass": {
+      "name": "glass",
+      "violations": [],
+      "details": {
+        "check": "glass",
+        "routes_checked": 512,
+        "samples": 406288,
+        "min_centerline_margin_mm": 0.0,
+        "min_edge_margin_mm": -0.025,
+        "min_z_mm": -0.325,
+        "max_z_mm": 0.625,
+        "edge_margin_negative_route_count": 512,
+        "waveguide_half_width_mm": 0.025,
+        "bounds": {
+          "x": [
+            0.0,
+            150.0
+          ],
+          "y": [
+            0.0,
+            150.0
+          ],
+          "z": [
+            -0.35,
+            0.65
+          ]
+        },
+        "violations": 0,
+        "violation_kinds": {},
+        "offending_route_ids": [],
+        "offending_route_count": 0
+      }
+    },
+    "model": {
+      "name": "model",
+      "violations": [],
+      "details": {
+        "check": "model",
+        "source": "1130 frozen 20-height profile",
+        "baseline_mode": false,
+        "plane_count": 20,
+        "expected_plane_count": 20,
+        "body_plane_count": 18,
+        "interface_plane_count": 2,
+        "plane_pitch": [
+          {
+            "low": 2,
+            "high": 3,
+            "low_z_mm": -0.325,
+            "high_z_mm": -0.275,
+            "gap_mm": 0.04999999999999999
+          },
+          {
+            "low": 3,
+            "high": 4,
+            "low_z_mm": -0.275,
+            "high_z_mm": -0.225,
+            "gap_mm": 0.05000000000000002
+          },
+          {
+            "low": 4,
+            "high": 5,
+            "low_z_mm": -0.225,
+            "high_z_mm": -0.175,
+            "gap_mm": 0.05000000000000002
+          },
+          {
+            "low": 5,
+            "high": 6,
+            "low_z_mm": -0.175,
+            "high_z_mm": -0.125,
+            "gap_mm": 0.04999999999999999
+          },
+          {
+            "low": 6,
+            "high": 7,
+            "low_z_mm": -0.125,
+            "high_z_mm": -0.075,
+            "gap_mm": 0.05
+          },
+          {
+            "low": 7,
+            "high": 20,
+            "low_z_mm": -0.075,
+            "high_z_mm": -0.025,
+            "gap_mm": 0.049999999999999996
+          },
+          {
+            "low": 20,
+            "high": 1001,
+            "low_z_mm": -0.025,
+            "high_z_mm": 0.025,
+            "gap_mm": 0.05
+          },
+          {
+            "low": 1001,
+            "high": 8,
+            "low_z_mm": 0.025,
+            "high_z_mm": 0.075,
+            "gap_mm": 0.049999999999999996
+          },
+          {
+            "low": 8,
+            "high": 9,
+            "low_z_mm": 0.075,
+            "high_z_mm": 0.125,
+            "gap_mm": 0.05
+          },
+          {
+            "low": 9,
+            "high": 10,
+            "low_z_mm": 0.125,
+            "high_z_mm": 0.175,
+            "gap_mm": 0.04999999999999999
+          },
+          {
+            "low": 10,
+            "high": 11,
+            "low_z_mm": 0.175,
+            "high_z_mm": 0.225,
+            "gap_mm": 0.05000000000000002
+          },
+          {
+            "low": 11,
+            "high": 12,
+            "low_z_mm": 0.225,
+            "high_z_mm": 0.275,
+            "gap_mm": 0.05000000000000002
+          },
+          {
+            "low": 12,
+            "high": 13,
+            "low_z_mm": 0.275,
+            "high_z_mm": 0.325,
+            "gap_mm": 0.04999999999999999
+          },
+          {
+            "low": 13,
+            "high": 14,
+            "low_z_mm": 0.325,
+            "high_z_mm": 0.375,
+            "gap_mm": 0.04999999999999999
+          },
+          {
+            "low": 14,
+            "high": 15,
+            "low_z_mm": 0.375,
+            "high_z_mm": 0.425,
+            "gap_mm": 0.04999999999999999
+          },
+          {
+            "low": 15,
+            "high": 16,
+            "low_z_mm": 0.425,
+            "high_z_mm": 0.475,
+            "gap_mm": 0.04999999999999999
+          },
+          {
+            "low": 16,
+            "high": 1002,
+            "low_z_mm": 0.475,
+            "high_z_mm": 0.525,
+            "gap_mm": 0.050000000000000044
+          },
+          {
+            "low": 1002,
+            "high": 17,
+            "low_z_mm": 0.525,
+            "high_z_mm": 0.575,
+            "gap_mm": 0.04999999999999993
+          },
+          {
+            "low": 17,
+            "high": 18,
+            "low_z_mm": 0.575,
+            "high_z_mm": 0.625,
+            "gap_mm": 0.050000000000000044
+          }
+        ],
+        "min_pitch_mm": 0.04999999999999993,
+        "distinct_heights": 20,
+        "sorted_planes": [
+          {
+            "plane_id": 2,
+            "label": "L2",
+            "z_mm": -0.325,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 3,
+            "label": "L3",
+            "z_mm": -0.275,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 4,
+            "label": "L4",
+            "z_mm": -0.225,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 5,
+            "label": "L5",
+            "z_mm": -0.175,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 6,
+            "label": "L6",
+            "z_mm": -0.125,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 7,
+            "label": "L7",
+            "z_mm": -0.075,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 20,
+            "label": "L20",
+            "z_mm": -0.025,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 1001,
+            "label": "Z1_INTERFACE",
+            "z_mm": 0.025,
+            "kind": "interface_body",
+            "interface": "z1"
+          },
+          {
+            "plane_id": 8,
+            "label": "L8",
+            "z_mm": 0.075,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 9,
+            "label": "L9",
+            "z_mm": 0.125,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 10,
+            "label": "L10",
+            "z_mm": 0.175,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 11,
+            "label": "L11",
+            "z_mm": 0.225,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 12,
+            "label": "L12",
+            "z_mm": 0.275,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 13,
+            "label": "L13",
+            "z_mm": 0.325,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 14,
+            "label": "L14",
+            "z_mm": 0.375,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 15,
+            "label": "L15",
+            "z_mm": 0.425,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 16,
+            "label": "L16",
+            "z_mm": 0.475,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 1002,
+            "label": "Z2_INTERFACE",
+            "z_mm": 0.525,
+            "kind": "interface_body",
+            "interface": "z2"
+          },
+          {
+            "plane_id": 17,
+            "label": "L17",
+            "z_mm": 0.575,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 18,
+            "label": "L18",
+            "z_mm": 0.625,
+            "kind": "body",
+            "interface": null
+          }
+        ],
+        "violations": 0,
+        "violation_kinds": {},
+        "offending_route_ids": [],
+        "offending_route_count": 0
+      }
+    },
+    "frozen_structure": {
+      "violations": []
+    },
+    "export_checkpoint_consistency": {
+      "violations": [],
+      "details": {
+        "search_crossing_count": 317,
+        "export_crossing_count": 317
+      }
+    },
+    "strict_D56": {
+      "violations": []
+    },
+    "clearance": {
+      "name": "clearance",
+      "violations": [],
+      "details": {
+        "check": "clearance",
+        "method": "fresh four_side_1024.l3d.world.World(model stack from the run layer_planes body heights, clearance=0.05); check_route(route, check_self=True) in route-id order, then add_route",
+        "clearance_mm": 0.05,
+        "body_plane_count": 18,
+        "routes_checked": 512,
+        "routes_added": 512,
+        "world": {
+          "clearance_mm": 0.05,
+          "body_plane_count": 18
+        },
+        "violation_kinds": {},
+        "min_clearance_scan": {
+          "flat_segments": 453558,
+          "transition_segments": 217228,
+          "query_radius_mm": 0.2,
+          "transition_vs_flat": {
+            "violations": 0,
+            "min_mm": 0.061632234,
+            "pairs": [],
+            "min_pair": {
+              "route_id": 413,
+              "other_route": 405,
+              "distance_mm": 0.061632234,
+              "point": [
+                26.838844869,
+                111.889247624,
+                0.525
+              ]
+            }
+          },
+          "transition_vs_transition": {
+            "violations": 0,
+            "min_mm": 0.059443393,
+            "pairs": [],
+            "min_pair": {
+              "route_id": 43,
+              "other_route": 205,
+              "distance_mm": 0.059443393,
+              "point": [
+                30.962621389,
+                9.748986769,
+                -0.000104138
+              ]
+            }
+          },
+          "min_3d_clearance_mm": 0.059443393,
+          "violation_count": 0,
+          "min_plane_gap_mm": 0.05,
+          "min_3d_clearance_lower_bound_mm": 0.05,
+          "runtime_seconds": 1.19
+        },
+        "min_3d_clearance_mm": 0.059443393,
+        "min_3d_clearance_lower_bound_mm": 0.05,
+        "runtime_seconds": 38.55,
+        "violations": 0,
+        "offending_route_ids": [],
+        "offending_route_count": 0
+      }
+    },
+    "independent_events": {
+      "details": {
+        "strict_events": 317,
+        "analytic_events": 317,
+        "projection_cross_height_events": 57350,
+        "skipped": {
+          "unknown_primitive_kind": 0,
+          "missing_z": 0
+        }
+      },
+      "violations": []
+    },
+    "exact_xy_bounds": {
+      "violations": []
+    }
+  },
+  "summary": {
+    "stage": "E4",
+    "routed": 512,
+    "routes": 512,
+    "complete": true,
+    "geometry_pass": true,
+    "final_legal_full": true,
+    "used_heights": 20,
+    "length_mm": 82612.71817355009,
+    "length": {
+      "count": 512,
+      "min": 150.000294775,
+      "mean": 161.35296518271483,
+      "median": 156.3236652865,
+      "p95": 188.71709998595,
+      "max": 202.088837829
+    },
+    "min_radius_mm": 15.0,
+    "min_3d_mm": 0.05,
+    "min_3d_transition_scan_mm": 0.059443393,
+    "min_non_crossing_mm": 0.08187785549111753,
+    "arc_count": 4592,
+    "absolute_bend_deg": 37862.71211859189,
+    "events": 317,
+    "pairs": 317,
+    "projected_cross_height_events": 57350,
+    "per_route": {
+      "count": 512,
+      "min": 0,
+      "mean": 1.23828125,
+      "median": 1.0,
+      "p95": 4.0,
+      "max": 17
+    },
+    "angles_deg": {
+      "count": 317,
+      "min": 5.02107705638471,
+      "mean": 23.91545487803418,
+      "median": 15.185507336802708,
+      "p95": 73.23341865427346,
+      "max": 88.74331528131569
+    },
+    "angles_below": {
+      "10": 101,
+      "20": 189,
+      "30": 234,
+      "45": 263
+    },
+    "angles_histogram": {
+      "edges": [
+        0,
+        5,
+        10,
+        20,
+        30,
+        45,
+        60,
+        75,
+        90
+      ],
+      "count": [
+        0,
+        101,
+        88,
+        45,
+        29,
+        20,
+        21,
+        13
+      ]
+    },
+    "logical": 1784,
+    "rises": 892,
+    "falls": 892,
+    "vertical_arcs": 3568,
+    "routes_with_transition": 444,
+    "transitions_per_route": {
+      "count": 512,
+      "min": 0,
+      "mean": 3.484375,
+      "median": 4.0,
+      "p95": 8.0,
+      "max": 8
+    },
+    "routes_by_transition_count": {
+      "0": 68,
+      "2": 117,
+      "4": 233,
+      "6": 67,
+      "8": 27
+    },
+    "routes_by_heights": {
+      "1": 68,
+      "2": 137,
+      "3": 256,
+      "4": 50,
+      "5": 1
+    },
+    "height_switches_per_m": 21.594737946428918
+  },
+  "runtime_seconds": 40.796487600004184
+}

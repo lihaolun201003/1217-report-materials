@@ -1,0 +1,79 @@
+{
+  "stage": "E0",
+  "passed": true,
+  "frozen_CAD_extraction_validation": true,
+  "validated_under_migration_rules": false,
+  "input_sha256": {
+    "baseline_metrics.json": "5ae143d8ff8ffac6337efb71de92d69e0f9a3f522fc2064a20e915f891157bc7",
+    "real_512_original_geometry.json": "95a4a7128d66d43abd4459479276fa8d7ad2a45c61932e6242f49d8d69eed866",
+    "validation.json": "bdbe43f9fed4b44ca27bb76f44a776b90bbb239c38da4e98b7cbf5b47b46b915",
+    "baseline_contacts.csv": "38e45f7617580f4073f1f7d01627f1985d9f275261d3b4916674d166d7734b7e",
+    "baseline_per_route.csv": "5d0d2da012b6ede5bbb91bb9beebb7939e9bbe902ab235ccdc11b46aaf47c35a"
+  },
+  "summary": {
+    "stage": "E0",
+    "routed": 512,
+    "routes": 512,
+    "complete": true,
+    "input_fingerprint": null,
+    "geometry_pass": null,
+    "final_legal_full": null,
+    "used_heights": null,
+    "length_mm": 170537.27235607573,
+    "inside_mm": 119327.66344064112,
+    "length": {
+      "count": 512,
+      "min": 220.0000012784091,
+      "mean": 333.08061007046047,
+      "median": 311.66729715025656,
+      "p95": 479.56442653589767,
+      "max": 523.5009265358933
+    },
+    "min_radius_mm": 7.999999999997951,
+    "min_3d_mm": null,
+    "min_non_crossing_mm": null,
+    "original_near_disjoint_mm": 0.2475810226726749,
+    "arc_count": 1197,
+    "absolute_bend_deg": 107611.80215530169,
+    "events": 30542,
+    "pairs": 29605,
+    "projected_cross_height_events": null,
+    "projected_cross_source_layer_events": 40119,
+    "per_route": {
+      "count": 512,
+      "min": 7,
+      "mean": 119.3046875,
+      "median": 120.5,
+      "p95": 192.45,
+      "max": 237
+    },
+    "angles_deg": {
+      "count": 30542,
+      "min": 2.4017013327323538,
+      "mean": 77.37802738028752,
+      "median": 90.0,
+      "p95": 90.0,
+      "max": 90.0
+    },
+    "angles_below": {
+      "10": 37,
+      "20": 1019,
+      "30": 1963,
+      "45": 3731
+    },
+    "angles_histogram": {
+      "0-15": 532,
+      "15-30": 1431,
+      "30-45": 1768,
+      "45-60": 2107,
+      "60-75": 2584,
+      "75-90": 22120
+    },
+    "logical": null,
+    "rises": null,
+    "falls": null,
+    "vertical_arcs": null,
+    "source_layers": 2,
+    "reason": "CAD来源层没有物理Z；无升降验收数据"
+  }
+}

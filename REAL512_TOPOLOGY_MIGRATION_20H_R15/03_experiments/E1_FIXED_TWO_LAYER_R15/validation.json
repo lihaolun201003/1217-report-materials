@@ -1,0 +1,758 @@
+{
+  "stage": "E1",
+  "passed": true,
+  "full_solution_pass": true,
+  "fingerprint": "63afd9598e5333f2e1b9862df460c5c765b6f59e1afc9b5b73c930c60d0a091c",
+  "routes_export_sha256": "f0889bcd27e00e3fb858ff22c81126e10922621f8a8028bdd83886ad46a1cd4c",
+  "check_pass": {
+    "coverage": true,
+    "structure": true,
+    "metadata": true,
+    "radius": true,
+    "glass": true,
+    "model": true,
+    "export_checkpoint_consistency": true,
+    "strict_D56": true,
+    "clearance": true,
+    "independent_events": true,
+    "exact_xy_bounds": true
+  },
+  "checks": {
+    "coverage": {
+      "violations": []
+    },
+    "structure": {
+      "name": "structure",
+      "violations": [],
+      "details": {
+        "check": "structure",
+        "routes_checked": 512,
+        "parts_total": 512,
+        "flats_total": 512,
+        "transitions_total": 0,
+        "junctions_checked": 0,
+        "max_position_gap_mm": 0.0,
+        "max_z_gap_mm": 0.0,
+        "max_tangent_gap": 0.0,
+        "world_structure_flagged": 0,
+        "tagged_parts": 512,
+        "missing_tags": 0,
+        "direct_routes": 512,
+        "non_direct_routes": 0,
+        "native_routes": 0,
+        "violations": 0,
+        "violation_kinds": {},
+        "offending_route_ids": [],
+        "offending_route_count": 0
+      }
+    },
+    "metadata": {
+      "name": "native_metadata",
+      "violations": [],
+      "details": {
+        "check": "native_metadata",
+        "routes_checked": 512,
+        "native_routes": 0,
+        "baseline_routes": 512,
+        "flat_parts": 512,
+        "body_flats": 512,
+        "native_body_flats": 0,
+        "mid_transitions": 0,
+        "excursions": 0,
+        "assignment_primary_mismatch": 0,
+        "assignment_primary_mismatch_ids": [],
+        "native_route_ids": [],
+        "mid_transition_counts": [],
+        "min_route_pitch_mm": null,
+        "distinct_heights": 512,
+        "total_length_mm": 83201.614977,
+        "max_route_length_mm": 281.066873,
+        "max_body_flats_per_route": 0,
+        "violations": 0,
+        "violation_kinds": {},
+        "offending_route_ids": [],
+        "offending_route_count": 0
+      }
+    },
+    "radius": {
+      "name": "radius",
+      "violations": [],
+      "details": {
+        "check": "radius",
+        "routes_checked": 512,
+        "flat_arc_count": 1075,
+        "flat_arc_radii": [
+          15.0,
+          15.093791673,
+          15.754219959,
+          16.161106956,
+          16.199040732,
+          16.454030284,
+          16.668517925,
+          17.0,
+          17.110306125,
+          17.615149321,
+          17.659452161,
+          17.725114641,
+          17.999341007,
+          18.0,
+          18.297605154,
+          19.090742611,
+          19.234750041,
+          19.391075918,
+          19.49623813,
+          19.620578998,
+          19.626939951,
+          20.55585202,
+          20.683137129,
+          20.755142399,
+          20.789743971,
+          20.801047563,
+          20.900373746,
+          21.0,
+          22.0
+        ],
+        "transition_count": 0,
+        "transition_declared_radii": [],
+        "transition_samples_total": 0,
+        "transition_min_sampled_radius": null,
+        "r15_required_mm": 15.0,
+        "transition_min_required_mm": 14.999999,
+        "multi_transition_route_support": true,
+        "min_flat_arc_radius_mm": 15.0,
+        "violations": 276,
+        "violation_kinds": {
+          "flat_arc_radius_not_r15": 276
+        },
+        "offending_route_ids": [
+          12,
+          20,
+          25,
+          27,
+          29,
+          32,
+          34,
+          39,
+          44,
+          45,
+          51,
+          52,
+          56,
+          59,
+          61,
+          64,
+          66,
+          79,
+          90,
+          91,
+          95,
+          106,
+          107,
+          109,
+          110,
+          112,
+          114,
+          115,
+          116,
+          117,
+          119,
+          124,
+          129,
+          133,
+          134,
+          135,
+          136,
+          140,
+          153,
+          161,
+          163,
+          165,
+          168,
+          173,
+          174,
+          178,
+          183,
+          186,
+          187,
+          194,
+          195,
+          196,
+          197,
+          202,
+          204,
+          206,
+          207,
+          209,
+          210,
+          213,
+          215,
+          216,
+          217,
+          218,
+          223,
+          227,
+          234,
+          240,
+          244,
+          246,
+          248,
+          252,
+          253,
+          255,
+          261,
+          265,
+          268,
+          269,
+          272,
+          273,
+          274,
+          277,
+          279,
+          288,
+          298,
+          304,
+          306,
+          307,
+          308,
+          323,
+          324,
+          325,
+          327,
+          328,
+          329,
+          331,
+          332,
+          334,
+          341,
+          345,
+          346,
+          349,
+          357,
+          358,
+          359,
+          362,
+          371,
+          375,
+          378,
+          379,
+          384,
+          401,
+          402,
+          407,
+          413,
+          424,
+          431,
+          432,
+          433,
+          437,
+          439,
+          440,
+          442,
+          456,
+          457,
+          458,
+          460,
+          462,
+          468,
+          479,
+          484,
+          486,
+          488,
+          493,
+          495,
+          498,
+          499,
+          511
+        ],
+        "offending_route_count": 138
+      }
+    },
+    "glass": {
+      "name": "glass",
+      "violations": [],
+      "details": {
+        "check": "glass",
+        "routes_checked": 512,
+        "samples": 143523,
+        "min_centerline_margin_mm": -0.0,
+        "min_edge_margin_mm": -0.025,
+        "min_z_mm": 0.025,
+        "max_z_mm": 0.525,
+        "edge_margin_negative_route_count": 512,
+        "waveguide_half_width_mm": 0.025,
+        "bounds": {
+          "x": [
+            0.0,
+            150.0
+          ],
+          "y": [
+            0.0,
+            150.0
+          ],
+          "z": [
+            -0.35,
+            0.65
+          ]
+        },
+        "violations": 0,
+        "violation_kinds": {},
+        "offending_route_ids": [],
+        "offending_route_count": 0
+      }
+    },
+    "model": {
+      "name": "model",
+      "violations": [],
+      "details": {
+        "check": "model",
+        "source": "1130 frozen 20-height profile",
+        "baseline_mode": false,
+        "plane_count": 20,
+        "expected_plane_count": 20,
+        "body_plane_count": 18,
+        "interface_plane_count": 2,
+        "plane_pitch": [
+          {
+            "low": 2,
+            "high": 3,
+            "low_z_mm": -0.325,
+            "high_z_mm": -0.275,
+            "gap_mm": 0.04999999999999999
+          },
+          {
+            "low": 3,
+            "high": 4,
+            "low_z_mm": -0.275,
+            "high_z_mm": -0.225,
+            "gap_mm": 0.05000000000000002
+          },
+          {
+            "low": 4,
+            "high": 5,
+            "low_z_mm": -0.225,
+            "high_z_mm": -0.175,
+            "gap_mm": 0.05000000000000002
+          },
+          {
+            "low": 5,
+            "high": 6,
+            "low_z_mm": -0.175,
+            "high_z_mm": -0.125,
+            "gap_mm": 0.04999999999999999
+          },
+          {
+            "low": 6,
+            "high": 7,
+            "low_z_mm": -0.125,
+            "high_z_mm": -0.075,
+            "gap_mm": 0.05
+          },
+          {
+            "low": 7,
+            "high": 20,
+            "low_z_mm": -0.075,
+            "high_z_mm": -0.025,
+            "gap_mm": 0.049999999999999996
+          },
+          {
+            "low": 20,
+            "high": 1001,
+            "low_z_mm": -0.025,
+            "high_z_mm": 0.025,
+            "gap_mm": 0.05
+          },
+          {
+            "low": 1001,
+            "high": 8,
+            "low_z_mm": 0.025,
+            "high_z_mm": 0.075,
+            "gap_mm": 0.049999999999999996
+          },
+          {
+            "low": 8,
+            "high": 9,
+            "low_z_mm": 0.075,
+            "high_z_mm": 0.125,
+            "gap_mm": 0.05
+          },
+          {
+            "low": 9,
+            "high": 10,
+            "low_z_mm": 0.125,
+            "high_z_mm": 0.175,
+            "gap_mm": 0.04999999999999999
+          },
+          {
+            "low": 10,
+            "high": 11,
+            "low_z_mm": 0.175,
+            "high_z_mm": 0.225,
+            "gap_mm": 0.05000000000000002
+          },
+          {
+            "low": 11,
+            "high": 12,
+            "low_z_mm": 0.225,
+            "high_z_mm": 0.275,
+            "gap_mm": 0.05000000000000002
+          },
+          {
+            "low": 12,
+            "high": 13,
+            "low_z_mm": 0.275,
+            "high_z_mm": 0.325,
+            "gap_mm": 0.04999999999999999
+          },
+          {
+            "low": 13,
+            "high": 14,
+            "low_z_mm": 0.325,
+            "high_z_mm": 0.375,
+            "gap_mm": 0.04999999999999999
+          },
+          {
+            "low": 14,
+            "high": 15,
+            "low_z_mm": 0.375,
+            "high_z_mm": 0.425,
+            "gap_mm": 0.04999999999999999
+          },
+          {
+            "low": 15,
+            "high": 16,
+            "low_z_mm": 0.425,
+            "high_z_mm": 0.475,
+            "gap_mm": 0.04999999999999999
+          },
+          {
+            "low": 16,
+            "high": 1002,
+            "low_z_mm": 0.475,
+            "high_z_mm": 0.525,
+            "gap_mm": 0.050000000000000044
+          },
+          {
+            "low": 1002,
+            "high": 17,
+            "low_z_mm": 0.525,
+            "high_z_mm": 0.575,
+            "gap_mm": 0.04999999999999993
+          },
+          {
+            "low": 17,
+            "high": 18,
+            "low_z_mm": 0.575,
+            "high_z_mm": 0.625,
+            "gap_mm": 0.050000000000000044
+          }
+        ],
+        "min_pitch_mm": 0.04999999999999993,
+        "distinct_heights": 20,
+        "sorted_planes": [
+          {
+            "plane_id": 2,
+            "label": "L2",
+            "z_mm": -0.325,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 3,
+            "label": "L3",
+            "z_mm": -0.275,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 4,
+            "label": "L4",
+            "z_mm": -0.225,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 5,
+            "label": "L5",
+            "z_mm": -0.175,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 6,
+            "label": "L6",
+            "z_mm": -0.125,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 7,
+            "label": "L7",
+            "z_mm": -0.075,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 20,
+            "label": "L20",
+            "z_mm": -0.025,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 1001,
+            "label": "Z1_INTERFACE",
+            "z_mm": 0.025,
+            "kind": "interface_body",
+            "interface": "z1"
+          },
+          {
+            "plane_id": 8,
+            "label": "L8",
+            "z_mm": 0.075,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 9,
+            "label": "L9",
+            "z_mm": 0.125,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 10,
+            "label": "L10",
+            "z_mm": 0.175,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 11,
+            "label": "L11",
+            "z_mm": 0.225,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 12,
+            "label": "L12",
+            "z_mm": 0.275,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 13,
+            "label": "L13",
+            "z_mm": 0.325,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 14,
+            "label": "L14",
+            "z_mm": 0.375,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 15,
+            "label": "L15",
+            "z_mm": 0.425,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 16,
+            "label": "L16",
+            "z_mm": 0.475,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 1002,
+            "label": "Z2_INTERFACE",
+            "z_mm": 0.525,
+            "kind": "interface_body",
+            "interface": "z2"
+          },
+          {
+            "plane_id": 17,
+            "label": "L17",
+            "z_mm": 0.575,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 18,
+            "label": "L18",
+            "z_mm": 0.625,
+            "kind": "body",
+            "interface": null
+          }
+        ],
+        "violations": 0,
+        "violation_kinds": {},
+        "offending_route_ids": [],
+        "offending_route_count": 0
+      }
+    },
+    "export_checkpoint_consistency": {
+      "violations": [],
+      "details": {
+        "search_crossing_count": null,
+        "export_crossing_count": 30266
+      }
+    },
+    "strict_D56": {
+      "violations": []
+    },
+    "clearance": {
+      "name": "clearance",
+      "violations": [],
+      "details": {
+        "check": "clearance",
+        "method": "fresh four_side_1024.l3d.world.World(model stack from the run layer_planes body heights, clearance=0.05); check_route(route, check_self=True) in route-id order, then add_route",
+        "clearance_mm": 0.05,
+        "body_plane_count": 18,
+        "routes_checked": 512,
+        "routes_added": 512,
+        "world": {
+          "clearance_mm": 0.05,
+          "body_plane_count": 18
+        },
+        "violation_kinds": {},
+        "min_clearance_scan": {
+          "flat_segments": 351193,
+          "transition_segments": 0,
+          "query_radius_mm": 0.2,
+          "transition_vs_flat": {
+            "violations": 0,
+            "min_mm": null,
+            "pairs": []
+          },
+          "transition_vs_transition": {
+            "violations": 0,
+            "min_mm": null,
+            "pairs": []
+          },
+          "min_3d_clearance_mm": null,
+          "runtime_seconds": 0.13
+        },
+        "min_3d_clearance_mm": null,
+        "min_3d_clearance_lower_bound_mm": null,
+        "runtime_seconds": 10.95,
+        "violations": 0,
+        "offending_route_ids": [],
+        "offending_route_count": 0
+      }
+    },
+    "independent_events": {
+      "details": {
+        "strict_events": 30266,
+        "analytic_events": 30266,
+        "projection_cross_height_events": 30535,
+        "skipped": {
+          "unknown_primitive_kind": 0,
+          "missing_z": 0
+        }
+      },
+      "violations": []
+    },
+    "exact_xy_bounds": {
+      "violations": []
+    }
+  },
+  "summary": {
+    "stage": "E1",
+    "routed": 512,
+    "routes": 512,
+    "complete": true,
+    "geometry_pass": true,
+    "final_legal_full": true,
+    "used_heights": 2,
+    "length_mm": 83201.61497659796,
+    "length": {
+      "count": 512,
+      "min": 150.000256126,
+      "mean": 162.50315425116796,
+      "median": 156.9616448335,
+      "p95": 193.128797857,
+      "max": 281.066872546
+    },
+    "min_radius_mm": 15.0,
+    "min_3d_mm": 0.5,
+    "min_3d_transition_scan_mm": null,
+    "min_non_crossing_mm": 0.08199951786562085,
+    "arc_count": 1075,
+    "absolute_bend_deg": 24512.037110986064,
+    "events": 30266,
+    "pairs": 29357,
+    "projected_cross_height_events": 30535,
+    "per_route": {
+      "count": 512,
+      "min": 7,
+      "mean": 118.2265625,
+      "median": 115.5,
+      "p95": 199.0,
+      "max": 383
+    },
+    "angles_deg": {
+      "count": 30266,
+      "min": 5.010414887786354,
+      "mean": 42.07806667969627,
+      "median": 40.96492852538854,
+      "p95": 78.3235048623142,
+      "max": 90.0
+    },
+    "angles_below": {
+      "10": 1275,
+      "20": 5024,
+      "30": 9847,
+      "45": 17023
+    },
+    "angles_histogram": {
+      "edges": [
+        0,
+        5,
+        10,
+        20,
+        30,
+        45,
+        60,
+        75,
+        90
+      ],
+      "count": [
+        0,
+        1275,
+        3749,
+        4823,
+        7176,
+        6693,
+        4444,
+        2106
+      ]
+    },
+    "logical": 0,
+    "rises": 0,
+    "falls": 0,
+    "vertical_arcs": 0,
+    "routes_with_transition": 0,
+    "transitions_per_route": {
+      "count": 512,
+      "min": 0,
+      "mean": 0.0,
+      "median": 0.0,
+      "p95": 0.0,
+      "max": 0
+    },
+    "routes_by_transition_count": {
+      "0": 512
+    },
+    "routes_by_heights": {
+      "1": 512
+    },
+    "height_switches_per_m": 0.0
+  },
+  "runtime_seconds": 17.246257200007676
+}

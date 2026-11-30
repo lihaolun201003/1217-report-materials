@@ -1,0 +1,669 @@
+{
+  "results": {
+    "E0": {
+      "stage": "E0",
+      "routed": 512,
+      "routes": 512,
+      "complete": true,
+      "input_fingerprint": null,
+      "geometry_pass": null,
+      "final_legal_full": null,
+      "used_heights": null,
+      "length_mm": 170537.27235607573,
+      "inside_mm": 119327.66344064112,
+      "length": {
+        "count": 512,
+        "min": 220.0000012784091,
+        "mean": 333.08061007046047,
+        "median": 311.66729715025656,
+        "p95": 479.56442653589767,
+        "max": 523.5009265358933
+      },
+      "min_radius_mm": 7.999999999997951,
+      "min_3d_mm": null,
+      "min_non_crossing_mm": null,
+      "original_near_disjoint_mm": 0.2475810226726749,
+      "arc_count": 1197,
+      "absolute_bend_deg": 107611.80215530169,
+      "events": 30542,
+      "pairs": 29605,
+      "projected_cross_height_events": null,
+      "projected_cross_source_layer_events": 40119,
+      "per_route": {
+        "count": 512,
+        "min": 7,
+        "mean": 119.3046875,
+        "median": 120.5,
+        "p95": 192.45,
+        "max": 237
+      },
+      "angles_deg": {
+        "count": 30542,
+        "min": 2.4017013327323538,
+        "mean": 77.37802738028752,
+        "median": 90.0,
+        "p95": 90.0,
+        "max": 90.0
+      },
+      "angles_below": {
+        "10": 37,
+        "20": 1019,
+        "30": 1963,
+        "45": 3731
+      },
+      "angles_histogram": {
+        "0-15": 532,
+        "15-30": 1431,
+        "30-45": 1768,
+        "45-60": 2107,
+        "60-75": 2584,
+        "75-90": 22120
+      },
+      "logical": null,
+      "rises": null,
+      "falls": null,
+      "vertical_arcs": null,
+      "source_layers": 2,
+      "reason": "CAD来源层没有物理Z；无升降验收数据"
+    },
+    "E1": {
+      "stage": "E1",
+      "routed": 512,
+      "routes": 512,
+      "complete": true,
+      "geometry_pass": true,
+      "final_legal_full": true,
+      "used_heights": 2,
+      "length_mm": 83201.61497659796,
+      "length": {
+        "count": 512,
+        "min": 150.000256126,
+        "mean": 162.50315425116796,
+        "median": 156.9616448335,
+        "p95": 193.128797857,
+        "max": 281.066872546
+      },
+      "min_radius_mm": 15.0,
+      "min_3d_mm": 0.5,
+      "min_3d_transition_scan_mm": null,
+      "min_non_crossing_mm": 0.08199951786562085,
+      "arc_count": 1075,
+      "absolute_bend_deg": 24512.037110986064,
+      "events": 30266,
+      "pairs": 29357,
+      "projected_cross_height_events": 30535,
+      "per_route": {
+        "count": 512,
+        "min": 7,
+        "mean": 118.2265625,
+        "median": 115.5,
+        "p95": 199.0,
+        "max": 383
+      },
+      "angles_deg": {
+        "count": 30266,
+        "min": 5.010414887786354,
+        "mean": 42.07806667969627,
+        "median": 40.96492852538854,
+        "p95": 78.3235048623142,
+        "max": 90.0
+      },
+      "angles_below": {
+        "10": 1275,
+        "20": 5024,
+        "30": 9847,
+        "45": 17023
+      },
+      "angles_histogram": {
+        "edges": [
+          0,
+          5,
+          10,
+          20,
+          30,
+          45,
+          60,
+          75,
+          90
+        ],
+        "count": [
+          0,
+          1275,
+          3749,
+          4823,
+          7176,
+          6693,
+          4444,
+          2106
+        ]
+      },
+      "logical": 0,
+      "rises": 0,
+      "falls": 0,
+      "vertical_arcs": 0,
+      "routes_with_transition": 0,
+      "transitions_per_route": {
+        "count": 512,
+        "min": 0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "max": 0
+      },
+      "routes_by_transition_count": {
+        "0": 512
+      },
+      "routes_by_heights": {
+        "1": 512
+      },
+      "height_switches_per_m": 0.0
+    },
+    "E2": {
+      "stage": "E2",
+      "routed": 512,
+      "routes": 512,
+      "complete": true,
+      "geometry_pass": true,
+      "final_legal_full": true,
+      "used_heights": 20,
+      "length_mm": 82683.59691655495,
+      "length": {
+        "count": 512,
+        "min": 150.000294778,
+        "mean": 161.4914002276465,
+        "median": 156.3420078975,
+        "p95": 189.0744166321,
+        "max": 202.502537328
+      },
+      "min_radius_mm": 15.0,
+      "min_3d_mm": 0.05,
+      "min_3d_transition_scan_mm": 0.1,
+      "min_non_crossing_mm": 0.21872216370706046,
+      "arc_count": 2800,
+      "absolute_bend_deg": 31443.486294588936,
+      "events": 977,
+      "pairs": 977,
+      "projected_cross_height_events": 56355,
+      "per_route": {
+        "count": 512,
+        "min": 0,
+        "mean": 3.81640625,
+        "median": 3.0,
+        "p95": 11.0,
+        "max": 18
+      },
+      "angles_deg": {
+        "count": 977,
+        "min": 5.021077056384711,
+        "mean": 24.750352846353536,
+        "median": 18.603660274149778,
+        "p95": 71.86584785981918,
+        "max": 89.19054539252501
+      },
+      "angles_below": {
+        "10": 230,
+        "20": 533,
+        "30": 723,
+        "45": 836
+      },
+      "angles_histogram": {
+        "edges": [
+          0,
+          5,
+          10,
+          20,
+          30,
+          45,
+          60,
+          75,
+          90
+        ],
+        "count": [
+          0,
+          230,
+          303,
+          190,
+          113,
+          50,
+          57,
+          34
+        ]
+      },
+      "logical": 888,
+      "rises": 444,
+      "falls": 444,
+      "vertical_arcs": 1776,
+      "routes_with_transition": 444,
+      "transitions_per_route": {
+        "count": 512,
+        "min": 0,
+        "mean": 1.734375,
+        "median": 2.0,
+        "p95": 2.0,
+        "max": 2
+      },
+      "routes_by_transition_count": {
+        "0": 68,
+        "2": 444
+      },
+      "routes_by_heights": {
+        "1": 68,
+        "2": 444
+      },
+      "height_switches_per_m": 10.739735970801776
+    },
+    "E3": {
+      "stage": "E3",
+      "routed": 512,
+      "routes": 512,
+      "complete": true,
+      "geometry_pass": true,
+      "final_legal_full": true,
+      "used_heights": 20,
+      "length_mm": 82684.84650563801,
+      "length": {
+        "count": 512,
+        "min": 150.000294778,
+        "mean": 161.4938408313242,
+        "median": 156.3429703885,
+        "p95": 189.07913283854998,
+        "max": 202.508312275
+      },
+      "min_radius_mm": 15.0,
+      "min_3d_mm": 0.05,
+      "min_3d_transition_scan_mm": 0.059443393,
+      "min_non_crossing_mm": 0.08187785549111877,
+      "arc_count": 4592,
+      "absolute_bend_deg": 37862.712118591895,
+      "events": 317,
+      "pairs": 317,
+      "projected_cross_height_events": 57019,
+      "per_route": {
+        "count": 512,
+        "min": 0,
+        "mean": 1.23828125,
+        "median": 1.0,
+        "p95": 4.0,
+        "max": 17
+      },
+      "angles_deg": {
+        "count": 317,
+        "min": 5.0210770563847085,
+        "mean": 24.284753565600067,
+        "median": 15.519768958516016,
+        "p95": 73.23341865427346,
+        "max": 88.7433152813151
+      },
+      "angles_below": {
+        "10": 95,
+        "20": 184,
+        "30": 233,
+        "45": 263
+      },
+      "angles_histogram": {
+        "edges": [
+          0,
+          5,
+          10,
+          20,
+          30,
+          45,
+          60,
+          75,
+          90
+        ],
+        "count": [
+          0,
+          95,
+          89,
+          49,
+          30,
+          20,
+          21,
+          13
+        ]
+      },
+      "logical": 1784,
+      "rises": 892,
+      "falls": 892,
+      "vertical_arcs": 3568,
+      "routes_with_transition": 444,
+      "transitions_per_route": {
+        "count": 512,
+        "min": 0,
+        "mean": 3.484375,
+        "median": 4.0,
+        "p95": 8.0,
+        "max": 8
+      },
+      "routes_by_transition_count": {
+        "0": 68,
+        "2": 117,
+        "4": 233,
+        "6": 67,
+        "8": 27
+      },
+      "routes_by_heights": {
+        "1": 68,
+        "2": 137,
+        "3": 256,
+        "4": 50,
+        "5": 1
+      },
+      "height_switches_per_m": 21.57590024525661
+    },
+    "E4": {
+      "stage": "E4",
+      "routed": 512,
+      "routes": 512,
+      "complete": true,
+      "geometry_pass": true,
+      "final_legal_full": true,
+      "used_heights": 20,
+      "length_mm": 82679.477845377,
+      "length": {
+        "count": 512,
+        "min": 150.000294778,
+        "mean": 161.48335516675195,
+        "median": 156.36474509549998,
+        "p95": 188.7215965691,
+        "max": 202.388176063
+      },
+      "min_radius_mm": 15.0,
+      "min_3d_mm": 0.05,
+      "min_3d_transition_scan_mm": 0.059443393,
+      "min_non_crossing_mm": 0.08187785549111753,
+      "arc_count": 4866,
+      "absolute_bend_deg": 40693.13803677569,
+      "events": 316,
+      "pairs": 316,
+      "projected_cross_height_events": 57471,
+      "per_route": {
+        "count": 512,
+        "min": 0,
+        "mean": 1.234375,
+        "median": 1.0,
+        "p95": 4.0,
+        "max": 17
+      },
+      "angles_deg": {
+        "count": 316,
+        "min": 5.021077056384714,
+        "mean": 24.7642764214345,
+        "median": 17.235434275674045,
+        "p95": 74.03897714304385,
+        "max": 88.7433152813154
+      },
+      "angles_below": {
+        "10": 86,
+        "20": 173,
+        "30": 229,
+        "45": 265
+      },
+      "angles_histogram": {
+        "edges": [
+          0,
+          5,
+          10,
+          20,
+          30,
+          45,
+          60,
+          75,
+          90
+        ],
+        "count": [
+          0,
+          86,
+          87,
+          56,
+          36,
+          19,
+          18,
+          14
+        ]
+      },
+      "logical": 1784,
+      "rises": 892,
+      "falls": 892,
+      "vertical_arcs": 3568,
+      "routes_with_transition": 444,
+      "transitions_per_route": {
+        "count": 512,
+        "min": 0,
+        "mean": 3.484375,
+        "median": 4.0,
+        "p95": 8.0,
+        "max": 8
+      },
+      "routes_by_transition_count": {
+        "0": 68,
+        "2": 117,
+        "4": 233,
+        "6": 67,
+        "8": 27
+      },
+      "routes_by_heights": {
+        "1": 68,
+        "2": 137,
+        "3": 256,
+        "4": 50,
+        "5": 1
+      },
+      "height_switches_per_m": 21.577301241988334
+    },
+    "E4-A": {
+      "stage": "E4",
+      "routed": 512,
+      "routes": 512,
+      "complete": true,
+      "geometry_pass": true,
+      "final_legal_full": true,
+      "used_heights": 20,
+      "length_mm": 82612.71817355009,
+      "length": {
+        "count": 512,
+        "min": 150.000294775,
+        "mean": 161.35296518271483,
+        "median": 156.3236652865,
+        "p95": 188.71709998595,
+        "max": 202.088837829
+      },
+      "min_radius_mm": 15.0,
+      "min_3d_mm": 0.05,
+      "min_3d_transition_scan_mm": 0.059443393,
+      "min_non_crossing_mm": 0.08187785549111753,
+      "arc_count": 4592,
+      "absolute_bend_deg": 37862.71211859189,
+      "events": 317,
+      "pairs": 317,
+      "projected_cross_height_events": 57350,
+      "per_route": {
+        "count": 512,
+        "min": 0,
+        "mean": 1.23828125,
+        "median": 1.0,
+        "p95": 4.0,
+        "max": 17
+      },
+      "angles_deg": {
+        "count": 317,
+        "min": 5.02107705638471,
+        "mean": 23.91545487803418,
+        "median": 15.185507336802708,
+        "p95": 73.23341865427346,
+        "max": 88.74331528131569
+      },
+      "angles_below": {
+        "10": 101,
+        "20": 189,
+        "30": 234,
+        "45": 263
+      },
+      "angles_histogram": {
+        "edges": [
+          0,
+          5,
+          10,
+          20,
+          30,
+          45,
+          60,
+          75,
+          90
+        ],
+        "count": [
+          0,
+          101,
+          88,
+          45,
+          29,
+          20,
+          21,
+          13
+        ]
+      },
+      "logical": 1784,
+      "rises": 892,
+      "falls": 892,
+      "vertical_arcs": 3568,
+      "routes_with_transition": 444,
+      "transitions_per_route": {
+        "count": 512,
+        "min": 0,
+        "mean": 3.484375,
+        "median": 4.0,
+        "p95": 8.0,
+        "max": 8
+      },
+      "routes_by_transition_count": {
+        "0": 68,
+        "2": 117,
+        "4": 233,
+        "6": 67,
+        "8": 27
+      },
+      "routes_by_heights": {
+        "1": 68,
+        "2": 137,
+        "3": 256,
+        "4": 50,
+        "5": 1
+      },
+      "height_switches_per_m": 21.594737946428918
+    },
+    "E4-B": {
+      "stage": "E4",
+      "routed": 512,
+      "routes": 512,
+      "complete": true,
+      "geometry_pass": true,
+      "final_legal_full": true,
+      "used_heights": 20,
+      "length_mm": 82679.477845377,
+      "length": {
+        "count": 512,
+        "min": 150.000294778,
+        "mean": 161.48335516675195,
+        "median": 156.36474509549998,
+        "p95": 188.7215965691,
+        "max": 202.388176063
+      },
+      "min_radius_mm": 15.0,
+      "min_3d_mm": 0.05,
+      "min_3d_transition_scan_mm": 0.059443393,
+      "min_non_crossing_mm": 0.08187785549111753,
+      "arc_count": 4866,
+      "absolute_bend_deg": 40693.13803677569,
+      "events": 316,
+      "pairs": 316,
+      "projected_cross_height_events": 57471,
+      "per_route": {
+        "count": 512,
+        "min": 0,
+        "mean": 1.234375,
+        "median": 1.0,
+        "p95": 4.0,
+        "max": 17
+      },
+      "angles_deg": {
+        "count": 316,
+        "min": 5.021077056384714,
+        "mean": 24.7642764214345,
+        "median": 17.235434275674045,
+        "p95": 74.03897714304385,
+        "max": 88.7433152813154
+      },
+      "angles_below": {
+        "10": 86,
+        "20": 173,
+        "30": 229,
+        "45": 265
+      },
+      "angles_histogram": {
+        "edges": [
+          0,
+          5,
+          10,
+          20,
+          30,
+          45,
+          60,
+          75,
+          90
+        ],
+        "count": [
+          0,
+          86,
+          87,
+          56,
+          36,
+          19,
+          18,
+          14
+        ]
+      },
+      "logical": 1784,
+      "rises": 892,
+      "falls": 892,
+      "vertical_arcs": 3568,
+      "routes_with_transition": 444,
+      "transitions_per_route": {
+        "count": 512,
+        "min": 0,
+        "mean": 3.484375,
+        "median": 4.0,
+        "p95": 8.0,
+        "max": 8
+      },
+      "routes_by_transition_count": {
+        "0": 68,
+        "2": 117,
+        "4": 233,
+        "6": 67,
+        "8": 27
+      },
+      "routes_by_heights": {
+        "1": 68,
+        "2": 137,
+        "3": 256,
+        "4": 50,
+        "5": 1
+      },
+      "height_switches_per_m": 21.577301241988334
+    }
+  },
+  "optimization_wall_seconds": {
+    "E0": null,
+    "E1": 131.6662895999907,
+    "E2": 52.950664500007406,
+    "E3": 407.09716240000853,
+    "E4": 358.88993669999763
+  },
+  "best": "E4",
+  "branch": "experiment/real512-topology-migration-20h-r15",
+  "positive_improvement_E2_vs_E1": 0.9677195532941254,
+  "positive_improvement_E4_vs_E1": 0.9895592413929822,
+  "positive_improvement_E3_vs_E2": 0.6755373592630501,
+  "positive_improvement_E4_vs_E3": 0.0031545741324921135
+}

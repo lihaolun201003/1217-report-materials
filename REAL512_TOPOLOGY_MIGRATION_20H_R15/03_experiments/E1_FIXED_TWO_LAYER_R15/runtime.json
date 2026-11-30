@@ -1,0 +1,471 @@
+{
+  "seconds": 131.6662895999907,
+  "selected": [
+    {
+      "seed": 51101,
+      "interface": 1,
+      "generated": 5679,
+      "geometry_illegal": 2,
+      "pair_evaluations": 755428,
+      "cached_pair_evaluations": 1767023,
+      "accepted": 253,
+      "elapsed_seconds": 85.38648950000061,
+      "reject_reasons": {
+        "spacing": 13229,
+        "tangent_touch": 15005,
+        "double_cross": 1854,
+        "overlap": 14,
+        "multi_arc_build": 2
+      }
+    },
+    {
+      "seed": 51104,
+      "interface": 2,
+      "generated": 5874,
+      "geometry_illegal": 1,
+      "pair_evaluations": 664198,
+      "cached_pair_evaluations": 312177,
+      "accepted": 256,
+      "elapsed_seconds": 80.91459590000159,
+      "reject_reasons": {
+        "spacing": 7011,
+        "tangent_touch": 8491,
+        "double_cross": 1247,
+        "overlap": 12,
+        "crossing_window_overlap": 3,
+        "crossing_window_excessive": 5,
+        "multi_arc_build": 1
+      }
+    }
+  ],
+  "stop": "initial bank budgets and two additional coverage-first hotspot searches",
+  "polish_epochs": [
+    {
+      "seed": 51111,
+      "interface": 1,
+      "epoch": 1,
+      "initial_routed": 234,
+      "routed": 252,
+      "seconds": 16.973776099999668,
+      "tally": {
+        "generated": 4343,
+        "valid_geometry_candidate": 3155,
+        "pair_evaluations": 173113,
+        "swap_accepts": 9
+      },
+      "rejections": {
+        "fillet_fit": 1188,
+        "spacing": 2390,
+        "tangent_touch": 3159,
+        "double_cross": 108,
+        "crossing_window_overlap": 2,
+        "crossing_window_excessive": 1
+      },
+      "history": [
+        {
+          "round": 0,
+          "accepted_in_round": 7,
+          "routed": 241,
+          "generated": 1192,
+          "valid_geometry_candidate": 872,
+          "pair_evaluations": 47716,
+          "swap_accepts": 3
+        },
+        {
+          "round": 1,
+          "accepted_in_round": 6,
+          "routed": 247,
+          "generated": 2295,
+          "valid_geometry_candidate": 1660,
+          "pair_evaluations": 91562,
+          "swap_accepts": 4
+        },
+        {
+          "round": 2,
+          "accepted_in_round": 2,
+          "routed": 249,
+          "generated": 3342,
+          "valid_geometry_candidate": 2438,
+          "pair_evaluations": 130195,
+          "swap_accepts": 6
+        },
+        {
+          "round": 3,
+          "accepted_in_round": 3,
+          "routed": 252,
+          "generated": 4343,
+          "valid_geometry_candidate": 3155,
+          "pair_evaluations": 173113,
+          "swap_accepts": 9
+        }
+      ]
+    },
+    {
+      "seed": 51112,
+      "interface": 2,
+      "epoch": 1,
+      "initial_routed": 237,
+      "routed": 254,
+      "seconds": 15.54833669999789,
+      "tally": {
+        "generated": 3354,
+        "valid_geometry_candidate": 2424,
+        "pair_evaluations": 128332,
+        "swap_accepts": 9
+      },
+      "rejections": {
+        "tangent_touch": 2499,
+        "spacing": 2041,
+        "fillet_fit": 930,
+        "double_cross": 141
+      },
+      "history": [
+        {
+          "round": 0,
+          "accepted_in_round": 7,
+          "routed": 244,
+          "generated": 866,
+          "valid_geometry_candidate": 620,
+          "pair_evaluations": 31428,
+          "swap_accepts": 2
+        },
+        {
+          "round": 1,
+          "accepted_in_round": 2,
+          "routed": 246,
+          "generated": 1695,
+          "valid_geometry_candidate": 1221,
+          "pair_evaluations": 61078,
+          "swap_accepts": 2
+        },
+        {
+          "round": 2,
+          "accepted_in_round": 3,
+          "routed": 249,
+          "generated": 2577,
+          "valid_geometry_candidate": 1852,
+          "pair_evaluations": 94309,
+          "swap_accepts": 4
+        },
+        {
+          "round": 3,
+          "accepted_in_round": 5,
+          "routed": 254,
+          "generated": 3354,
+          "valid_geometry_candidate": 2424,
+          "pair_evaluations": 128332,
+          "swap_accepts": 9
+        }
+      ]
+    },
+    {
+      "seed": 51131,
+      "interface": 1,
+      "epoch": 2,
+      "initial_routed": 252,
+      "routed": 255,
+      "seconds": 2.865033100009896,
+      "tally": {
+        "generated": 1114,
+        "valid_geometry_candidate": 823,
+        "pair_evaluations": 48587,
+        "swap_accepts": 2
+      },
+      "rejections": {
+        "tangent_touch": 917,
+        "spacing": 713,
+        "double_cross": 21,
+        "fillet_fit": 291
+      },
+      "history": [
+        {
+          "round": 0,
+          "accepted_in_round": 2,
+          "routed": 254,
+          "generated": 428,
+          "valid_geometry_candidate": 320,
+          "pair_evaluations": 19949,
+          "swap_accepts": 1
+        },
+        {
+          "round": 1,
+          "accepted_in_round": 1,
+          "routed": 255,
+          "generated": 644,
+          "valid_geometry_candidate": 479,
+          "pair_evaluations": 27584,
+          "swap_accepts": 2
+        },
+        {
+          "round": 2,
+          "accepted_in_round": 0,
+          "routed": 255,
+          "generated": 764,
+          "valid_geometry_candidate": 573,
+          "pair_evaluations": 32818,
+          "swap_accepts": 2
+        },
+        {
+          "round": 3,
+          "accepted_in_round": 0,
+          "routed": 255,
+          "generated": 900,
+          "valid_geometry_candidate": 680,
+          "pair_evaluations": 38705,
+          "swap_accepts": 2
+        },
+        {
+          "round": 4,
+          "accepted_in_round": 0,
+          "routed": 255,
+          "generated": 1114,
+          "valid_geometry_candidate": 823,
+          "pair_evaluations": 48587,
+          "swap_accepts": 2
+        }
+      ]
+    },
+    {
+      "seed": 51132,
+      "interface": 2,
+      "epoch": 2,
+      "initial_routed": 254,
+      "routed": 255,
+      "seconds": 3.0030140000017127,
+      "tally": {
+        "generated": 872,
+        "valid_geometry_candidate": 634,
+        "pair_evaluations": 27235,
+        "swap_accepts": 1
+      },
+      "rejections": {
+        "spacing": 568,
+        "tangent_touch": 702,
+        "fillet_fit": 238,
+        "double_cross": 24
+      },
+      "history": [
+        {
+          "round": 0,
+          "accepted_in_round": 0,
+          "routed": 254,
+          "generated": 252,
+          "valid_geometry_candidate": 178,
+          "pair_evaluations": 6695
+        },
+        {
+          "round": 1,
+          "accepted_in_round": 1,
+          "routed": 255,
+          "generated": 464,
+          "valid_geometry_candidate": 334,
+          "pair_evaluations": 12672,
+          "swap_accepts": 1
+        },
+        {
+          "round": 2,
+          "accepted_in_round": 0,
+          "routed": 255,
+          "generated": 584,
+          "valid_geometry_candidate": 420,
+          "pair_evaluations": 16657,
+          "swap_accepts": 1
+        },
+        {
+          "round": 3,
+          "accepted_in_round": 0,
+          "routed": 255,
+          "generated": 720,
+          "valid_geometry_candidate": 523,
+          "pair_evaluations": 21739,
+          "swap_accepts": 1
+        },
+        {
+          "round": 4,
+          "accepted_in_round": 0,
+          "routed": 255,
+          "generated": 872,
+          "valid_geometry_candidate": 634,
+          "pair_evaluations": 27235,
+          "swap_accepts": 1
+        }
+      ]
+    },
+    {
+      "seed": 51151,
+      "interface": 1,
+      "epoch": 3,
+      "initial_routed": 255,
+      "routed": 256,
+      "seconds": 0.7831107999954838,
+      "tally": {
+        "generated": 253,
+        "valid_geometry_candidate": 225,
+        "pair_evaluations": 19456,
+        "swap_accepts": 1
+      },
+      "rejections": {
+        "tangent_touch": 155,
+        "spacing": 198,
+        "double_cross": 8,
+        "fillet_fit": 28,
+        "overlap": 1
+      },
+      "history": [
+        {
+          "round": 0,
+          "accepted_in_round": 1,
+          "routed": 256,
+          "generated": 253,
+          "valid_geometry_candidate": 225,
+          "pair_evaluations": 19456,
+          "swap_accepts": 1
+        }
+      ]
+    },
+    {
+      "seed": 51152,
+      "interface": 2,
+      "epoch": 3,
+      "initial_routed": 255,
+      "routed": 256,
+      "seconds": 3.8360965000028955,
+      "tally": {
+        "generated": 639,
+        "valid_geometry_candidate": 533,
+        "pair_evaluations": 49288,
+        "swap_accepts": 1
+      },
+      "rejections": {
+        "spacing": 592,
+        "tangent_touch": 494,
+        "fillet_fit": 106,
+        "double_cross": 12
+      },
+      "history": [
+        {
+          "round": 0,
+          "accepted_in_round": 0,
+          "routed": 255,
+          "generated": 132,
+          "valid_geometry_candidate": 109,
+          "pair_evaluations": 10060
+        },
+        {
+          "round": 1,
+          "accepted_in_round": 0,
+          "routed": 255,
+          "generated": 280,
+          "valid_geometry_candidate": 229,
+          "pair_evaluations": 20456
+        },
+        {
+          "round": 2,
+          "accepted_in_round": 0,
+          "routed": 255,
+          "generated": 444,
+          "valid_geometry_candidate": 366,
+          "pair_evaluations": 33341
+        },
+        {
+          "round": 3,
+          "accepted_in_round": 1,
+          "routed": 256,
+          "generated": 639,
+          "valid_geometry_candidate": 533,
+          "pair_evaluations": 49288,
+          "swap_accepts": 1
+        }
+      ]
+    }
+  ],
+  "polish": [
+    {
+      "seed": 51151,
+      "interface": 1,
+      "epoch": 3,
+      "initial_routed": 255,
+      "routed": 256,
+      "seconds": 0.7831107999954838,
+      "tally": {
+        "generated": 253,
+        "valid_geometry_candidate": 225,
+        "pair_evaluations": 19456,
+        "swap_accepts": 1
+      },
+      "rejections": {
+        "tangent_touch": 155,
+        "spacing": 198,
+        "double_cross": 8,
+        "fillet_fit": 28,
+        "overlap": 1
+      },
+      "history": [
+        {
+          "round": 0,
+          "accepted_in_round": 1,
+          "routed": 256,
+          "generated": 253,
+          "valid_geometry_candidate": 225,
+          "pair_evaluations": 19456,
+          "swap_accepts": 1
+        }
+      ]
+    },
+    {
+      "seed": 51152,
+      "interface": 2,
+      "epoch": 3,
+      "initial_routed": 255,
+      "routed": 256,
+      "seconds": 3.8360965000028955,
+      "tally": {
+        "generated": 639,
+        "valid_geometry_candidate": 533,
+        "pair_evaluations": 49288,
+        "swap_accepts": 1
+      },
+      "rejections": {
+        "spacing": 592,
+        "tangent_touch": 494,
+        "fillet_fit": 106,
+        "double_cross": 12
+      },
+      "history": [
+        {
+          "round": 0,
+          "accepted_in_round": 0,
+          "routed": 255,
+          "generated": 132,
+          "valid_geometry_candidate": 109,
+          "pair_evaluations": 10060
+        },
+        {
+          "round": 1,
+          "accepted_in_round": 0,
+          "routed": 255,
+          "generated": 280,
+          "valid_geometry_candidate": 229,
+          "pair_evaluations": 20456
+        },
+        {
+          "round": 2,
+          "accepted_in_round": 0,
+          "routed": 255,
+          "generated": 444,
+          "valid_geometry_candidate": 366,
+          "pair_evaluations": 33341
+        },
+        {
+          "round": 3,
+          "accepted_in_round": 1,
+          "routed": 256,
+          "generated": 639,
+          "valid_geometry_candidate": 533,
+          "pair_evaluations": 49288,
+          "swap_accepts": 1
+        }
+      ]
+    }
+  ]
+}

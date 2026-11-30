@@ -1,0 +1,63 @@
+{
+  "arm": "E4-B",
+  "seed": 51401,
+  "epoch": 0,
+  "requested_evaluations": 2400,
+  "actual_evaluations": 2400,
+  "generation_calls": 3919,
+  "generated_valid": 2400,
+  "flat_legal_scored": 1919,
+  "accepted": 1210,
+  "seconds": 266.01058990000456,
+  "tally": {
+    "route_evaluations": 2400,
+    "pair_evaluations": 169698,
+    "world_evaluations": 1296,
+    "accepted": 1210,
+    "unchanged_height_cache_hits": 3579
+  },
+  "rejections": {
+    "flat_vs_transition": 105,
+    "fillet_fit": 2448,
+    "no_eligible_window": 1922,
+    "spacing": 362,
+    "objective": 623,
+    "double_cross": 96,
+    "tangent_touch": 98,
+    "canonical_body_gate": 21
+  },
+  "input_fingerprint": "63afd9598e5333f2e1b9862df460c5c765b6f59e1afc9b5b73c930c60d0a091c",
+  "identical_start_routes_sha256": "837c1bc623f43ebb0cd6b63f7975d017b98b81010e6185e37d8bd122f9037253",
+  "best_score": [
+    316,
+    316,
+    17,
+    82679.477845377,
+    1298,
+    423.7116488216386
+  ],
+  "last_phase_tally": {
+    "route_evaluations": 1080,
+    "unchanged_height_cache_hits": 1597,
+    "pair_evaluations": 77443,
+    "world_evaluations": 381,
+    "accepted": 362
+  },
+  "last_phase_rejections": {
+    "objective": 479,
+    "fillet_fit": 1043,
+    "no_eligible_window": 830,
+    "tangent_touch": 42,
+    "spacing": 166,
+    "double_cross": 46,
+    "flat_vs_transition": 22,
+    "canonical_body_gate": 7
+  },
+  "g6_candidate_cache": {
+    "hits": 100,
+    "misses": 242,
+    "maxsize": 1024,
+    "currsize": 242
+  },
+  "stop": "evaluation budget"
+}

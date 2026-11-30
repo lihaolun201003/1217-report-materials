@@ -1,0 +1,124 @@
+{
+  "selected_stage": "E4",
+  "selected_from": "03_experiments/E4_MULTIARC_OPTIMIZATION",
+  "independent_validation_passed": true,
+  "input_fingerprint": "63afd9598e5333f2e1b9862df460c5c765b6f59e1afc9b5b73c930c60d0a091c",
+  "routes_sha256": "79528cf8f0fddb53439b7c27ce225f647ce1c96393b8cbc52fce7632db800f33",
+  "metrics": {
+    "stage": "E4",
+    "routed": 512,
+    "routes": 512,
+    "complete": true,
+    "geometry_pass": true,
+    "final_legal_full": true,
+    "used_heights": 20,
+    "length_mm": 82679.477845377,
+    "length": {
+      "count": 512,
+      "min": 150.000294778,
+      "mean": 161.48335516675195,
+      "median": 156.36474509549998,
+      "p95": 188.7215965691,
+      "max": 202.388176063
+    },
+    "min_radius_mm": 15.0,
+    "min_3d_mm": 0.05,
+    "min_3d_transition_scan_mm": 0.059443393,
+    "min_non_crossing_mm": 0.08187785549111753,
+    "arc_count": 4866,
+    "absolute_bend_deg": 40693.13803677569,
+    "events": 316,
+    "pairs": 316,
+    "projected_cross_height_events": 57471,
+    "per_route": {
+      "count": 512,
+      "min": 0,
+      "mean": 1.234375,
+      "median": 1.0,
+      "p95": 4.0,
+      "max": 17
+    },
+    "angles_deg": {
+      "count": 316,
+      "min": 5.021077056384714,
+      "mean": 24.7642764214345,
+      "median": 17.235434275674045,
+      "p95": 74.03897714304385,
+      "max": 88.7433152813154
+    },
+    "angles_below": {
+      "10": 86,
+      "20": 173,
+      "30": 229,
+      "45": 265
+    },
+    "angles_histogram": {
+      "edges": [
+        0,
+        5,
+        10,
+        20,
+        30,
+        45,
+        60,
+        75,
+        90
+      ],
+      "count": [
+        0,
+        86,
+        87,
+        56,
+        36,
+        19,
+        18,
+        14
+      ]
+    },
+    "logical": 1784,
+    "rises": 892,
+    "falls": 892,
+    "vertical_arcs": 3568,
+    "routes_with_transition": 444,
+    "transitions_per_route": {
+      "count": 512,
+      "min": 0,
+      "mean": 3.484375,
+      "median": 4.0,
+      "p95": 8.0,
+      "max": 8
+    },
+    "routes_by_transition_count": {
+      "0": 68,
+      "2": 117,
+      "4": 233,
+      "6": 67,
+      "8": 27
+    },
+    "routes_by_heights": {
+      "1": 68,
+      "2": 137,
+      "3": 256,
+      "4": 50,
+      "5": 1
+    },
+    "height_switches_per_m": 21.577301241988334
+  },
+  "files": {
+    "routes_l3d.json": "79528cf8f0fddb53439b7c27ce225f647ce1c96393b8cbc52fce7632db800f33",
+    "layer_assignment.csv": "903312d31fd1ca7ab7581b65832aa5c2a66cb509948c6d7ce85168dc03167fda",
+    "crossing_events.csv": "bec402642c274f0e1938061d7e24dde67d4aa5338079027f3ed492d391b688e6",
+    "crossing_stats.json": "07122acb39ec338c7671d77eab5285821247b0424578ae49f7b7e4bfa933b26a",
+    "per_route_metrics.csv": "8e492e2997391b723a9a892d30ac82ab47b95d507c31f0c09c8acdfc3131fc2f",
+    "per_layer_metrics.csv": "86073694c31ddf69d0669f89a4ebc33cf3a7a33d4f63dc901b344160e8ea2688",
+    "transition_stats.json": "66360aae3f67f488f43c16bbbdeb75c2c00f35ab359385bb1501f8f6556dca4b",
+    "validation.json": "9123089d325ace881e636656ac1b9c88a178cf44d7bbbfc6a366209ba587d1a7",
+    "failed_routes.csv": "a7a671be75d8d802bde8ae8e606b1ddefba9fa3bd73e03ff174a1ef78ed39bc6"
+  },
+  "branch": "experiment/real512-topology-migration-20h-r15",
+  "data_commit": "5d898a92078276109dedf2968a0340246f892108",
+  "base_commit": "7d146574c213435b68bccb15a53fcf41578f54dc",
+  "upstream_1130_commit": "8c753955674958172792ae50ba9fdd66ea056739",
+  "public_remote": "https://github.com/lihaolun201003/1217-report-materials",
+  "pushed": false
+}
