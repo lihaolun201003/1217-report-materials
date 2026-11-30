@@ -1,0 +1,3556 @@
+{
+  "stage": "E4",
+  "passed": true,
+  "full_solution_pass": true,
+  "fingerprint": "63afd9598e5333f2e1b9862df460c5c765b6f59e1afc9b5b73c930c60d0a091c",
+  "routes_export_sha256": "79528cf8f0fddb53439b7c27ce225f647ce1c96393b8cbc52fce7632db800f33",
+  "check_pass": {
+    "coverage": true,
+    "structure": true,
+    "metadata": true,
+    "radius": true,
+    "glass": true,
+    "model": true,
+    "frozen_structure": true,
+    "export_checkpoint_consistency": true,
+    "strict_D56": true,
+    "clearance": true,
+    "independent_events": true,
+    "exact_xy_bounds": true
+  },
+  "checks": {
+    "coverage": {
+      "violations": []
+    },
+    "structure": {
+      "name": "structure",
+      "violations": [],
+      "details": {
+        "check": "structure",
+        "routes_checked": 512,
+        "parts_total": 4080,
+        "flats_total": 2296,
+        "transitions_total": 1784,
+        "junctions_checked": 3568,
+        "max_position_gap_mm": 3.1776437161565096e-14,
+        "max_z_gap_mm": 0.0,
+        "max_tangent_gap": 1.0226690171839407e-12,
+        "world_structure_flagged": 0,
+        "tagged_parts": 4080,
+        "missing_tags": 0,
+        "direct_routes": 68,
+        "non_direct_routes": 444,
+        "native_routes": 327,
+        "violations": 0,
+        "violation_kinds": {},
+        "offending_route_ids": [],
+        "offending_route_count": 0
+      }
+    },
+    "metadata": {
+      "name": "native_metadata",
+      "violations": [],
+      "details": {
+        "check": "native_metadata",
+        "routes_checked": 512,
+        "native_routes": 327,
+        "baseline_routes": 185,
+        "flat_parts": 2296,
+        "body_flats": 1408,
+        "native_body_flats": 1223,
+        "mid_transitions": 896,
+        "excursions": 448,
+        "assignment_primary_mismatch": 0,
+        "assignment_primary_mismatch_ids": [],
+        "native_route_ids": [
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          17,
+          21,
+          22,
+          23,
+          24,
+          25,
+          30,
+          31,
+          32,
+          39,
+          41,
+          42,
+          43,
+          44,
+          46,
+          50,
+          51,
+          52,
+          54,
+          57,
+          58,
+          59,
+          65,
+          66,
+          67,
+          68,
+          70,
+          71,
+          72,
+          73,
+          77,
+          78,
+          79,
+          82,
+          83,
+          84,
+          85,
+          86,
+          88,
+          89,
+          90,
+          91,
+          92,
+          95,
+          96,
+          97,
+          98,
+          100,
+          101,
+          103,
+          104,
+          105,
+          106,
+          107,
+          111,
+          112,
+          113,
+          115,
+          117,
+          118,
+          119,
+          121,
+          122,
+          123,
+          129,
+          130,
+          131,
+          133,
+          134,
+          135,
+          136,
+          140,
+          141,
+          142,
+          143,
+          147,
+          148,
+          149,
+          152,
+          153,
+          154,
+          155,
+          159,
+          160,
+          161,
+          164,
+          165,
+          166,
+          170,
+          171,
+          172,
+          173,
+          174,
+          177,
+          179,
+          180,
+          186,
+          187,
+          188,
+          189,
+          191,
+          193,
+          194,
+          195,
+          196,
+          197,
+          199,
+          201,
+          202,
+          203,
+          204,
+          205,
+          206,
+          209,
+          210,
+          211,
+          212,
+          215,
+          216,
+          217,
+          218,
+          220,
+          221,
+          224,
+          225,
+          226,
+          227,
+          228,
+          229,
+          230,
+          232,
+          233,
+          238,
+          241,
+          242,
+          243,
+          244,
+          245,
+          246,
+          247,
+          248,
+          249,
+          250,
+          251,
+          252,
+          255,
+          256,
+          257,
+          258,
+          259,
+          261,
+          262,
+          263,
+          264,
+          266,
+          269,
+          270,
+          271,
+          272,
+          273,
+          274,
+          275,
+          276,
+          277,
+          278,
+          279,
+          280,
+          283,
+          285,
+          286,
+          287,
+          288,
+          289,
+          290,
+          291,
+          296,
+          298,
+          300,
+          301,
+          302,
+          303,
+          305,
+          306,
+          307,
+          308,
+          309,
+          310,
+          311,
+          312,
+          313,
+          314,
+          315,
+          316,
+          317,
+          318,
+          320,
+          324,
+          325,
+          327,
+          328,
+          329,
+          330,
+          331,
+          332,
+          333,
+          341,
+          342,
+          343,
+          344,
+          345,
+          346,
+          356,
+          358,
+          360,
+          361,
+          372,
+          375,
+          376,
+          377,
+          378,
+          379,
+          380,
+          382,
+          386,
+          387,
+          388,
+          389,
+          390,
+          394,
+          395,
+          397,
+          398,
+          399,
+          400,
+          401,
+          402,
+          403,
+          404,
+          405,
+          406,
+          407,
+          408,
+          409,
+          410,
+          411,
+          412,
+          413,
+          414,
+          415,
+          416,
+          417,
+          418,
+          419,
+          420,
+          421,
+          422,
+          423,
+          424,
+          425,
+          426,
+          427,
+          428,
+          429,
+          430,
+          431,
+          432,
+          433,
+          434,
+          435,
+          436,
+          437,
+          438,
+          439,
+          440,
+          441,
+          442,
+          443,
+          444,
+          446,
+          448,
+          450,
+          451,
+          456,
+          457,
+          458,
+          461,
+          462,
+          465,
+          467,
+          468,
+          469,
+          476,
+          477,
+          481,
+          482,
+          483,
+          485,
+          486,
+          487,
+          490,
+          492,
+          493,
+          494,
+          496,
+          497,
+          498,
+          499,
+          500,
+          501,
+          503,
+          505,
+          506,
+          507,
+          508,
+          511,
+          512
+        ],
+        "mid_transition_counts": [
+          {
+            "route_id": 4,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 5,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 6,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 8,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 9,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 10,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 11,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 12,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 13,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 14,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 15,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 17,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 21,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 22,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 23,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 24,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 25,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 30,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 31,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 32,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 39,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 41,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 42,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 43,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 44,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 46,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 50,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 51,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 52,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 54,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 57,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 58,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 59,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 65,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 66,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 67,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 68,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 70,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 71,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 72,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 73,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 77,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 78,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 79,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 82,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 83,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 84,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 85,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 86,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 88,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 89,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 90,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 91,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 92,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 95,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 96,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 97,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 98,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 100,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 101,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 103,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 104,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 105,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 106,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 107,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 111,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 112,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 113,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 115,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 117,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 118,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 119,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 121,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 122,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 123,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 129,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 130,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 131,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 133,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 134,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 135,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 136,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 140,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 141,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 142,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 143,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 147,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 148,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 149,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 152,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 153,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 154,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 155,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 159,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 160,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 161,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 164,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 165,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 166,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 170,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 171,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 172,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 173,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 174,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 177,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 179,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 180,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 186,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 187,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 188,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 189,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 191,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 193,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 194,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 195,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 196,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 197,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 199,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 201,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 202,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 203,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 204,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 205,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 206,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 209,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 210,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 211,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 212,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 215,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 216,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 217,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 218,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 220,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 221,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 224,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 225,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 226,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 227,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 228,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 229,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 230,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 232,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 233,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 238,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 241,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 242,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 243,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 244,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 245,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 246,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 247,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 248,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 249,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 250,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 251,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 252,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 255,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 256,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 257,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 258,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 259,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 261,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 262,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 263,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 264,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 266,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 269,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 270,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 271,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 272,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 273,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 274,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 275,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 276,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 277,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 278,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 279,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 280,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 283,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 285,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 286,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 287,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 288,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 289,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 290,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 291,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 296,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 298,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 300,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 301,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 302,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 303,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 305,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 306,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 307,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 308,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 309,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 310,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 311,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 312,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 313,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 314,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 315,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 316,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 317,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 318,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 320,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 324,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 325,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 327,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 328,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 329,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 330,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 331,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 332,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 333,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 341,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 342,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 343,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 344,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 345,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 346,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 356,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 358,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 360,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 361,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 372,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 375,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 376,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 377,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 378,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 379,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 380,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 382,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 386,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 387,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 388,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 389,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 390,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 394,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 395,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 397,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 398,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 399,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 400,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 401,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 402,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 403,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 404,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 405,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 406,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 407,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 408,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 409,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 410,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 411,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 412,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 413,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 414,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 415,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 416,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 417,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 418,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 419,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 420,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 421,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 422,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 423,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 424,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 425,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 426,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 427,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 428,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 429,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 430,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 431,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 432,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 433,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 434,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 435,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 436,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 437,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 438,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 439,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 440,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 441,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 442,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 443,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 444,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 446,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 448,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 450,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 451,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 456,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 457,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 458,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 461,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 462,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 465,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 467,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 468,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 469,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 476,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 477,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 481,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 482,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 483,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 485,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 486,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 487,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 490,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 492,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 493,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 494,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 496,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 497,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 498,
+            "mid_transitions": 6,
+            "excursions": 3,
+            "body_flats": 7
+          },
+          {
+            "route_id": 499,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 500,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 501,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 503,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          },
+          {
+            "route_id": 505,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 506,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 507,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 508,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 511,
+            "mid_transitions": 2,
+            "excursions": 1,
+            "body_flats": 3
+          },
+          {
+            "route_id": 512,
+            "mid_transitions": 4,
+            "excursions": 2,
+            "body_flats": 5
+          }
+        ],
+        "min_route_pitch_mm": 0.04999999999999993,
+        "distinct_heights": 1315,
+        "total_length_mm": 82679.477845,
+        "max_route_length_mm": 202.388176,
+        "max_body_flats_per_route": 7,
+        "violations": 0,
+        "violation_kinds": {},
+        "offending_route_ids": [],
+        "offending_route_count": 0
+      }
+    },
+    "radius": {
+      "name": "radius",
+      "violations": [],
+      "details": {
+        "check": "radius",
+        "routes_checked": 512,
+        "flat_arc_count": 1298,
+        "flat_arc_radii": [
+          15.0,
+          15.000228829,
+          15.010801214,
+          15.019137075,
+          15.024932011,
+          15.025888462,
+          15.026903833,
+          15.028898956,
+          15.035641796,
+          15.043087292,
+          15.044637934,
+          15.047937,
+          15.049608789,
+          15.049799762,
+          15.0572689,
+          15.059348372,
+          15.069223409,
+          15.081693868,
+          15.09131431,
+          15.091744075,
+          15.112576564,
+          15.153995187,
+          15.15683375,
+          15.235575935,
+          15.261344345,
+          15.275119339,
+          15.47278532,
+          15.517315995,
+          15.548829191,
+          15.650464183,
+          15.676130345,
+          15.71910315,
+          15.78156258,
+          15.854735091,
+          15.869045765,
+          15.905285803,
+          15.958348362,
+          16.060638883,
+          16.103751394,
+          16.163060392,
+          16.187211632,
+          16.196567193,
+          16.398694395,
+          16.505106201,
+          16.539530842,
+          16.571192769,
+          16.576936886,
+          16.591026379,
+          16.679286032,
+          16.703895264,
+          16.750254189,
+          16.814860769,
+          16.816477806,
+          16.83174567,
+          17.126181194,
+          17.249453411,
+          17.28660153,
+          17.310316196,
+          17.495095954,
+          17.560598272,
+          17.623328233,
+          17.703793268,
+          17.849793862,
+          17.890406955,
+          17.947395789,
+          18.024538619,
+          18.04116943,
+          18.076380568,
+          18.135740838,
+          18.229567929,
+          18.393136971,
+          18.532686137,
+          18.607022734,
+          18.64512901,
+          18.773691146,
+          18.834548784,
+          18.84949984,
+          18.925963146,
+          18.977144923,
+          19.066225108,
+          19.073124902,
+          19.155790464,
+          19.251710765,
+          19.296160344,
+          19.37551161,
+          19.388535626,
+          19.448303545,
+          19.463535173,
+          19.481298473,
+          19.535700631,
+          19.557148461,
+          19.637815739,
+          19.655696758,
+          19.82434171,
+          19.884746506,
+          19.936452537,
+          20.00617195,
+          20.089804098,
+          20.25883572,
+          20.351550764,
+          20.456188071,
+          20.686123635,
+          20.717505697,
+          20.763413729,
+          20.844385805,
+          20.9162558,
+          21.336342843,
+          21.475344154,
+          21.491514647,
+          21.551933813,
+          21.61252568,
+          21.620349308,
+          21.66501358,
+          21.853242349,
+          22.06564581,
+          22.127313268,
+          22.132202786,
+          22.225068558,
+          22.350274693,
+          22.37550335,
+          22.446985136,
+          22.531667054,
+          22.534363395,
+          22.633199395,
+          22.657897253,
+          22.778559055,
+          22.805454173,
+          22.913264618,
+          23.099590015,
+          23.250391802,
+          23.27796559,
+          23.315173615,
+          23.371926868,
+          23.382612011,
+          23.444082109,
+          23.714733937,
+          23.865829967,
+          23.936410629,
+          24.052514189,
+          24.153880192,
+          24.175060341,
+          24.219233385,
+          24.260301558,
+          24.367899883,
+          24.485027386,
+          24.503301524,
+          24.511735512,
+          24.639349836,
+          24.642707355,
+          24.707779831,
+          24.84631864,
+          24.86156731,
+          24.871632704,
+          25.052976343,
+          25.107003749,
+          25.172575894,
+          25.232866922,
+          25.298106785,
+          25.298868153,
+          25.323814944,
+          25.45868309,
+          25.606703072,
+          25.628144526,
+          25.791261245,
+          25.815804333,
+          25.834849707,
+          25.842127115,
+          26.007690851,
+          26.208816045,
+          26.328324895,
+          26.544436063,
+          26.666579949,
+          26.711627604,
+          26.869403124,
+          26.894416206,
+          27.066357715,
+          27.23035912,
+          27.251513073,
+          27.378869725,
+          27.449600678,
+          27.574252032,
+          27.690647883,
+          27.706253484,
+          27.788384361,
+          27.857056445,
+          28.062444004,
+          28.129675385,
+          28.267429544,
+          28.333612604,
+          28.371983531,
+          28.755113338,
+          28.981692801,
+          29.177489839,
+          29.191048202,
+          29.280373389,
+          29.337224466,
+          29.354430269,
+          29.428050416,
+          29.463387048,
+          29.535074138,
+          29.686455554,
+          29.686874411,
+          29.92308143,
+          29.952584214,
+          30.203931342,
+          30.25126636,
+          30.40538668,
+          30.608612044,
+          30.883316516,
+          30.98864207,
+          31.090619968,
+          31.412732471,
+          31.604995812,
+          31.614764964,
+          31.801994923,
+          31.879620593,
+          32.067335961,
+          32.678235703,
+          32.797196163,
+          32.879870854,
+          32.952324648,
+          32.987455041,
+          33.145867564,
+          33.290937348,
+          33.349752352,
+          33.414455926,
+          33.462231801,
+          33.666408245,
+          33.67956426,
+          33.688637377,
+          33.874989416,
+          33.943669297,
+          34.076579786,
+          34.080695542,
+          34.244132185,
+          34.265432021,
+          34.293423106,
+          34.365873961,
+          34.647000838,
+          34.720635126,
+          34.96795671,
+          35.02198605,
+          35.039725523,
+          35.049340922,
+          35.270225582,
+          35.299518187,
+          35.418728638,
+          35.695421543,
+          36.01357032,
+          36.074176379,
+          36.10701685,
+          36.247739774,
+          36.257656262,
+          36.357404683,
+          36.384193241,
+          36.497762288,
+          36.772688995,
+          36.962196449,
+          36.966942713,
+          37.037788076,
+          37.098969112,
+          37.328774017,
+          37.345587805,
+          37.523836012,
+          37.5405627,
+          37.989650063,
+          38.048571669,
+          38.158334014,
+          38.198010253,
+          38.322254897,
+          38.323000645,
+          38.389235349,
+          38.409857001,
+          38.414531159,
+          38.607336525,
+          38.674312625,
+          38.801879772,
+          38.850614632,
+          38.899411028,
+          38.991682585,
+          39.254920029,
+          39.314957763,
+          39.449961024,
+          39.712358423,
+          40.141885802,
+          40.474140264,
+          40.549216625,
+          40.573401838,
+          40.720816473,
+          40.726037082,
+          40.878780547,
+          41.345279078,
+          41.554910479,
+          41.719425562,
+          41.824878482,
+          42.227592779,
+          42.289646125,
+          42.299878889,
+          42.567298884,
+          42.568373008,
+          42.584131033,
+          42.789560964,
+          42.79958352,
+          42.915492899,
+          42.98429081,
+          43.326555265,
+          43.360717771,
+          43.385183909,
+          43.605782456,
+          43.821470316,
+          43.892549096,
+          44.40837763,
+          44.468220602,
+          44.914097002,
+          45.254067909,
+          45.283481137,
+          45.843842052,
+          45.936821931,
+          46.193248009,
+          46.363692217,
+          47.21781381,
+          47.50349526,
+          47.569361555,
+          47.613540963,
+          47.829024759,
+          47.931623029,
+          48.229709404,
+          48.418051559,
+          48.508638913,
+          48.802335,
+          48.834173695,
+          48.912481213,
+          48.989401315,
+          49.126110149,
+          49.174010955,
+          49.307072334,
+          49.324631385,
+          49.494772184,
+          49.49941897,
+          49.71290564,
+          50.004253164,
+          50.118045142,
+          50.130675654,
+          50.137472919,
+          50.142165721,
+          50.336062644,
+          50.796956758,
+          50.873858253,
+          50.918003038,
+          50.948875024,
+          50.951164196,
+          51.089268834,
+          51.318916681,
+          51.337888525,
+          51.41428471,
+          51.505609312,
+          51.597609785,
+          51.749700334,
+          52.444554763,
+          52.507435543,
+          52.508464133,
+          52.561664327,
+          52.617645839,
+          53.029108601,
+          53.553875543,
+          53.670930754,
+          53.76433053,
+          53.856628759,
+          53.89230863,
+          54.001972217,
+          54.080373223,
+          54.317271878,
+          54.631422887,
+          54.70902127,
+          54.769646033,
+          54.779981104,
+          55.120893747,
+          55.263587846,
+          55.333202801,
+          55.36943681,
+          55.414901243,
+          55.601762523,
+          55.793391543,
+          55.80970835,
+          55.855940764,
+          55.898218852,
+          56.052294386,
+          56.144952868,
+          56.174141622,
+          56.216330454,
+          56.217941968,
+          56.273899756,
+          56.279295254,
+          56.460810712,
+          56.530280925,
+          56.635930136,
+          56.775513348,
+          57.093295374,
+          57.43657525,
+          57.439641471,
+          57.447417517,
+          57.539784562,
+          57.631770721,
+          57.683619436,
+          57.737697288,
+          57.779361664,
+          57.780561945
+        ],
+        "transition_count": 1784,
+        "transition_declared_radii": [
+          15.0
+        ],
+        "transition_samples_total": 433284,
+        "transition_min_sampled_radius": 14.999999986,
+        "r15_required_mm": 15.0,
+        "transition_min_required_mm": 14.999999,
+        "multi_transition_route_support": true,
+        "min_flat_arc_radius_mm": 15.0,
+        "violations": 406,
+        "violation_kinds": {
+          "flat_arc_radius_not_r15": 406
+        },
+        "offending_route_ids": [
+          3,
+          8,
+          18,
+          21,
+          22,
+          23,
+          24,
+          25,
+          32,
+          40,
+          41,
+          45,
+          47,
+          50,
+          51,
+          54,
+          57,
+          58,
+          59,
+          60,
+          63,
+          64,
+          66,
+          67,
+          72,
+          73,
+          74,
+          76,
+          77,
+          78,
+          80,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          93,
+          97,
+          98,
+          101,
+          102,
+          103,
+          104,
+          106,
+          109,
+          110,
+          112,
+          113,
+          114,
+          116,
+          117,
+          118,
+          121,
+          122,
+          124,
+          125,
+          127,
+          128,
+          129,
+          130,
+          133,
+          134,
+          135,
+          136,
+          138,
+          141,
+          142,
+          143,
+          145,
+          147,
+          149,
+          151,
+          152,
+          153,
+          154,
+          157,
+          158,
+          159,
+          160,
+          161,
+          163,
+          165,
+          166,
+          167,
+          169,
+          170,
+          173,
+          174,
+          178,
+          180,
+          182,
+          185,
+          186,
+          187,
+          188,
+          194,
+          195,
+          199,
+          201,
+          202,
+          203,
+          204,
+          209,
+          210,
+          211,
+          215,
+          216,
+          217,
+          221,
+          222,
+          223,
+          226,
+          227,
+          228,
+          229,
+          231,
+          232,
+          233,
+          234,
+          235,
+          236,
+          237,
+          239,
+          240,
+          242,
+          243,
+          246,
+          247,
+          248,
+          249,
+          250,
+          251,
+          252,
+          253,
+          255,
+          257,
+          258,
+          259,
+          260,
+          262,
+          263,
+          264,
+          265,
+          266,
+          267,
+          268,
+          269,
+          270,
+          271,
+          273,
+          274,
+          275,
+          276,
+          277,
+          278,
+          279,
+          280,
+          284,
+          296,
+          299,
+          306,
+          307,
+          312,
+          319,
+          320,
+          321,
+          322,
+          323,
+          325,
+          326,
+          328,
+          332,
+          334,
+          341,
+          342,
+          345,
+          354,
+          355,
+          357,
+          358,
+          359,
+          361,
+          362,
+          366,
+          376,
+          378,
+          380,
+          384,
+          398,
+          400,
+          401,
+          402,
+          405,
+          406,
+          407,
+          408,
+          409,
+          411,
+          414,
+          423,
+          425,
+          432,
+          436,
+          438,
+          439,
+          440,
+          441,
+          442,
+          443,
+          444,
+          445,
+          446,
+          447,
+          448,
+          450,
+          452,
+          466,
+          484,
+          488,
+          492,
+          493,
+          502,
+          503,
+          504,
+          512
+        ],
+        "offending_route_count": 230
+      }
+    },
+    "glass": {
+      "name": "glass",
+      "violations": [],
+      "details": {
+        "check": "glass",
+        "routes_checked": 512,
+        "samples": 394977,
+        "min_centerline_margin_mm": 0.0,
+        "min_edge_margin_mm": -0.025,
+        "min_z_mm": -0.325,
+        "max_z_mm": 0.625,
+        "edge_margin_negative_route_count": 512,
+        "waveguide_half_width_mm": 0.025,
+        "bounds": {
+          "x": [
+            0.0,
+            150.0
+          ],
+          "y": [
+            0.0,
+            150.0
+          ],
+          "z": [
+            -0.35,
+            0.65
+          ]
+        },
+        "violations": 0,
+        "violation_kinds": {},
+        "offending_route_ids": [],
+        "offending_route_count": 0
+      }
+    },
+    "model": {
+      "name": "model",
+      "violations": [],
+      "details": {
+        "check": "model",
+        "source": "1130 frozen 20-height profile",
+        "baseline_mode": false,
+        "plane_count": 20,
+        "expected_plane_count": 20,
+        "body_plane_count": 18,
+        "interface_plane_count": 2,
+        "plane_pitch": [
+          {
+            "low": 2,
+            "high": 3,
+            "low_z_mm": -0.325,
+            "high_z_mm": -0.275,
+            "gap_mm": 0.04999999999999999
+          },
+          {
+            "low": 3,
+            "high": 4,
+            "low_z_mm": -0.275,
+            "high_z_mm": -0.225,
+            "gap_mm": 0.05000000000000002
+          },
+          {
+            "low": 4,
+            "high": 5,
+            "low_z_mm": -0.225,
+            "high_z_mm": -0.175,
+            "gap_mm": 0.05000000000000002
+          },
+          {
+            "low": 5,
+            "high": 6,
+            "low_z_mm": -0.175,
+            "high_z_mm": -0.125,
+            "gap_mm": 0.04999999999999999
+          },
+          {
+            "low": 6,
+            "high": 7,
+            "low_z_mm": -0.125,
+            "high_z_mm": -0.075,
+            "gap_mm": 0.05
+          },
+          {
+            "low": 7,
+            "high": 20,
+            "low_z_mm": -0.075,
+            "high_z_mm": -0.025,
+            "gap_mm": 0.049999999999999996
+          },
+          {
+            "low": 20,
+            "high": 1001,
+            "low_z_mm": -0.025,
+            "high_z_mm": 0.025,
+            "gap_mm": 0.05
+          },
+          {
+            "low": 1001,
+            "high": 8,
+            "low_z_mm": 0.025,
+            "high_z_mm": 0.075,
+            "gap_mm": 0.049999999999999996
+          },
+          {
+            "low": 8,
+            "high": 9,
+            "low_z_mm": 0.075,
+            "high_z_mm": 0.125,
+            "gap_mm": 0.05
+          },
+          {
+            "low": 9,
+            "high": 10,
+            "low_z_mm": 0.125,
+            "high_z_mm": 0.175,
+            "gap_mm": 0.04999999999999999
+          },
+          {
+            "low": 10,
+            "high": 11,
+            "low_z_mm": 0.175,
+            "high_z_mm": 0.225,
+            "gap_mm": 0.05000000000000002
+          },
+          {
+            "low": 11,
+            "high": 12,
+            "low_z_mm": 0.225,
+            "high_z_mm": 0.275,
+            "gap_mm": 0.05000000000000002
+          },
+          {
+            "low": 12,
+            "high": 13,
+            "low_z_mm": 0.275,
+            "high_z_mm": 0.325,
+            "gap_mm": 0.04999999999999999
+          },
+          {
+            "low": 13,
+            "high": 14,
+            "low_z_mm": 0.325,
+            "high_z_mm": 0.375,
+            "gap_mm": 0.04999999999999999
+          },
+          {
+            "low": 14,
+            "high": 15,
+            "low_z_mm": 0.375,
+            "high_z_mm": 0.425,
+            "gap_mm": 0.04999999999999999
+          },
+          {
+            "low": 15,
+            "high": 16,
+            "low_z_mm": 0.425,
+            "high_z_mm": 0.475,
+            "gap_mm": 0.04999999999999999
+          },
+          {
+            "low": 16,
+            "high": 1002,
+            "low_z_mm": 0.475,
+            "high_z_mm": 0.525,
+            "gap_mm": 0.050000000000000044
+          },
+          {
+            "low": 1002,
+            "high": 17,
+            "low_z_mm": 0.525,
+            "high_z_mm": 0.575,
+            "gap_mm": 0.04999999999999993
+          },
+          {
+            "low": 17,
+            "high": 18,
+            "low_z_mm": 0.575,
+            "high_z_mm": 0.625,
+            "gap_mm": 0.050000000000000044
+          }
+        ],
+        "min_pitch_mm": 0.04999999999999993,
+        "distinct_heights": 20,
+        "sorted_planes": [
+          {
+            "plane_id": 2,
+            "label": "L2",
+            "z_mm": -0.325,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 3,
+            "label": "L3",
+            "z_mm": -0.275,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 4,
+            "label": "L4",
+            "z_mm": -0.225,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 5,
+            "label": "L5",
+            "z_mm": -0.175,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 6,
+            "label": "L6",
+            "z_mm": -0.125,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 7,
+            "label": "L7",
+            "z_mm": -0.075,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 20,
+            "label": "L20",
+            "z_mm": -0.025,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 1001,
+            "label": "Z1_INTERFACE",
+            "z_mm": 0.025,
+            "kind": "interface_body",
+            "interface": "z1"
+          },
+          {
+            "plane_id": 8,
+            "label": "L8",
+            "z_mm": 0.075,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 9,
+            "label": "L9",
+            "z_mm": 0.125,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 10,
+            "label": "L10",
+            "z_mm": 0.175,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 11,
+            "label": "L11",
+            "z_mm": 0.225,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 12,
+            "label": "L12",
+            "z_mm": 0.275,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 13,
+            "label": "L13",
+            "z_mm": 0.325,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 14,
+            "label": "L14",
+            "z_mm": 0.375,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 15,
+            "label": "L15",
+            "z_mm": 0.425,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 16,
+            "label": "L16",
+            "z_mm": 0.475,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 1002,
+            "label": "Z2_INTERFACE",
+            "z_mm": 0.525,
+            "kind": "interface_body",
+            "interface": "z2"
+          },
+          {
+            "plane_id": 17,
+            "label": "L17",
+            "z_mm": 0.575,
+            "kind": "body",
+            "interface": null
+          },
+          {
+            "plane_id": 18,
+            "label": "L18",
+            "z_mm": 0.625,
+            "kind": "body",
+            "interface": null
+          }
+        ],
+        "violations": 0,
+        "violation_kinds": {},
+        "offending_route_ids": [],
+        "offending_route_count": 0
+      }
+    },
+    "frozen_structure": {
+      "violations": []
+    },
+    "export_checkpoint_consistency": {
+      "violations": [],
+      "details": {
+        "search_crossing_count": 316,
+        "export_crossing_count": 316
+      }
+    },
+    "strict_D56": {
+      "violations": []
+    },
+    "clearance": {
+      "name": "clearance",
+      "violations": [],
+      "details": {
+        "check": "clearance",
+        "method": "fresh four_side_1024.l3d.world.World(model stack from the run layer_planes body heights, clearance=0.05); check_route(route, check_self=True) in route-id order, then add_route",
+        "clearance_mm": 0.05,
+        "body_plane_count": 18,
+        "routes_checked": 512,
+        "routes_added": 512,
+        "world": {
+          "clearance_mm": 0.05,
+          "body_plane_count": 18
+        },
+        "violation_kinds": {},
+        "min_clearance_scan": {
+          "flat_segments": 423829,
+          "transition_segments": 217228,
+          "query_radius_mm": 0.2,
+          "transition_vs_flat": {
+            "violations": 0,
+            "min_mm": 0.06318822,
+            "pairs": [],
+            "min_pair": {
+              "route_id": 172,
+              "other_route": 10,
+              "distance_mm": 0.06318822,
+              "point": [
+                30.536039735,
+                76.387024991,
+                -0.211936266
+              ]
+            }
+          },
+          "transition_vs_transition": {
+            "violations": 0,
+            "min_mm": 0.059443393,
+            "pairs": [],
+            "min_pair": {
+              "route_id": 43,
+              "other_route": 205,
+              "distance_mm": 0.059443393,
+              "point": [
+                30.962621389,
+                9.748986769,
+                -0.000104138
+              ]
+            }
+          },
+          "min_3d_clearance_mm": 0.059443393,
+          "violation_count": 0,
+          "min_plane_gap_mm": 0.05,
+          "min_3d_clearance_lower_bound_mm": 0.05,
+          "runtime_seconds": 1.23
+        },
+        "min_3d_clearance_mm": 0.059443393,
+        "min_3d_clearance_lower_bound_mm": 0.05,
+        "runtime_seconds": 35.51,
+        "violations": 0,
+        "offending_route_ids": [],
+        "offending_route_count": 0
+      }
+    },
+    "independent_events": {
+      "details": {
+        "strict_events": 316,
+        "analytic_events": 316,
+        "projection_cross_height_events": 57471,
+        "skipped": {
+          "unknown_primitive_kind": 0,
+          "missing_z": 0
+        }
+      },
+      "violations": []
+    },
+    "exact_xy_bounds": {
+      "violations": []
+    }
+  },
+  "summary": {
+    "stage": "E4",
+    "routed": 512,
+    "routes": 512,
+    "complete": true,
+    "geometry_pass": true,
+    "final_legal_full": true,
+    "used_heights": 20,
+    "length_mm": 82679.477845377,
+    "length": {
+      "count": 512,
+      "min": 150.000294778,
+      "mean": 161.48335516675195,
+      "median": 156.36474509549998,
+      "p95": 188.7215965691,
+      "max": 202.388176063
+    },
+    "min_radius_mm": 15.0,
+    "min_3d_mm": 0.05,
+    "min_3d_transition_scan_mm": 0.059443393,
+    "min_non_crossing_mm": 0.08187785549111753,
+    "arc_count": 4866,
+    "absolute_bend_deg": 40693.13803677569,
+    "events": 316,
+    "pairs": 316,
+    "projected_cross_height_events": 57471,
+    "per_route": {
+      "count": 512,
+      "min": 0,
+      "mean": 1.234375,
+      "median": 1.0,
+      "p95": 4.0,
+      "max": 17
+    },
+    "angles_deg": {
+      "count": 316,
+      "min": 5.021077056384714,
+      "mean": 24.7642764214345,
+      "median": 17.235434275674045,
+      "p95": 74.03897714304385,
+      "max": 88.7433152813154
+    },
+    "angles_below": {
+      "10": 86,
+      "20": 173,
+      "30": 229,
+      "45": 265
+    },
+    "angles_histogram": {
+      "edges": [
+        0,
+        5,
+        10,
+        20,
+        30,
+        45,
+        60,
+        75,
+        90
+      ],
+      "count": [
+        0,
+        86,
+        87,
+        56,
+        36,
+        19,
+        18,
+        14
+      ]
+    },
+    "logical": 1784,
+    "rises": 892,
+    "falls": 892,
+    "vertical_arcs": 3568,
+    "routes_with_transition": 444,
+    "transitions_per_route": {
+      "count": 512,
+      "min": 0,
+      "mean": 3.484375,
+      "median": 4.0,
+      "p95": 8.0,
+      "max": 8
+    },
+    "routes_by_transition_count": {
+      "0": 68,
+      "2": 117,
+      "4": 233,
+      "6": 67,
+      "8": 27
+    },
+    "routes_by_heights": {
+      "1": 68,
+      "2": 137,
+      "3": 256,
+      "4": 50,
+      "5": 1
+    },
+    "height_switches_per_m": 21.577301241988334
+  },
+  "runtime_seconds": 38.04278350000095
+}

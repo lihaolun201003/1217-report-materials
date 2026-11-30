@@ -1,0 +1,175 @@
+{
+  "board_mm": [
+    150,
+    150
+  ],
+  "routes": 512,
+  "enabled_sides": [
+    "W",
+    "E"
+  ],
+  "reserved_sides": [
+    "N",
+    "S"
+  ],
+  "connectors_per_side": 16,
+  "mpo_rows": 2,
+  "mpo_cols": 16,
+  "fiber_pitch_mm": 0.25,
+  "connector_pitch_mm": 9.0,
+  "width_mm": 0.05,
+  "clearance_3d_mm": 0.05,
+  "clearance_same_plane_mm": 0.08,
+  "radius_mm": 15.0,
+  "min_layer_pitch_mm": 0.05,
+  "min_crossing_angle_deg": null,
+  "planes": {
+    "2": {
+      "plane_id": 2,
+      "label": "L2",
+      "z_mm": -0.325,
+      "kind": "body",
+      "interface": null
+    },
+    "3": {
+      "plane_id": 3,
+      "label": "L3",
+      "z_mm": -0.275,
+      "kind": "body",
+      "interface": null
+    },
+    "4": {
+      "plane_id": 4,
+      "label": "L4",
+      "z_mm": -0.225,
+      "kind": "body",
+      "interface": null
+    },
+    "5": {
+      "plane_id": 5,
+      "label": "L5",
+      "z_mm": -0.175,
+      "kind": "body",
+      "interface": null
+    },
+    "6": {
+      "plane_id": 6,
+      "label": "L6",
+      "z_mm": -0.125,
+      "kind": "body",
+      "interface": null
+    },
+    "7": {
+      "plane_id": 7,
+      "label": "L7",
+      "z_mm": -0.075,
+      "kind": "body",
+      "interface": null
+    },
+    "20": {
+      "plane_id": 20,
+      "label": "L20",
+      "z_mm": -0.025,
+      "kind": "body",
+      "interface": null
+    },
+    "1001": {
+      "plane_id": 1001,
+      "label": "Z1_INTERFACE",
+      "z_mm": 0.025,
+      "kind": "interface_body",
+      "interface": "z1"
+    },
+    "8": {
+      "plane_id": 8,
+      "label": "L8",
+      "z_mm": 0.075,
+      "kind": "body",
+      "interface": null
+    },
+    "9": {
+      "plane_id": 9,
+      "label": "L9",
+      "z_mm": 0.125,
+      "kind": "body",
+      "interface": null
+    },
+    "10": {
+      "plane_id": 10,
+      "label": "L10",
+      "z_mm": 0.175,
+      "kind": "body",
+      "interface": null
+    },
+    "11": {
+      "plane_id": 11,
+      "label": "L11",
+      "z_mm": 0.225,
+      "kind": "body",
+      "interface": null
+    },
+    "12": {
+      "plane_id": 12,
+      "label": "L12",
+      "z_mm": 0.275,
+      "kind": "body",
+      "interface": null
+    },
+    "13": {
+      "plane_id": 13,
+      "label": "L13",
+      "z_mm": 0.325,
+      "kind": "body",
+      "interface": null
+    },
+    "14": {
+      "plane_id": 14,
+      "label": "L14",
+      "z_mm": 0.375,
+      "kind": "body",
+      "interface": null
+    },
+    "15": {
+      "plane_id": 15,
+      "label": "L15",
+      "z_mm": 0.425,
+      "kind": "body",
+      "interface": null
+    },
+    "16": {
+      "plane_id": 16,
+      "label": "L16",
+      "z_mm": 0.475,
+      "kind": "body",
+      "interface": null
+    },
+    "1002": {
+      "plane_id": 1002,
+      "label": "Z2_INTERFACE",
+      "z_mm": 0.525,
+      "kind": "interface_body",
+      "interface": "z2"
+    },
+    "17": {
+      "plane_id": 17,
+      "label": "L17",
+      "z_mm": 0.575,
+      "kind": "body",
+      "interface": null
+    },
+    "18": {
+      "plane_id": 18,
+      "label": "L18",
+      "z_mm": 0.625,
+      "kind": "body",
+      "interface": null
+    }
+  },
+  "glass": {
+    "z_min_mm": -0.35,
+    "z_max_mm": 0.65,
+    "thickness_mm": 1.0
+  },
+  "profile_input_sha256": "fb37b8b136b9ef98221948ab31bf05da15ecf72677a6094330f72af7ce6def2e",
+  "geometry_validation": "1130 Native3D / strict D56"
+}

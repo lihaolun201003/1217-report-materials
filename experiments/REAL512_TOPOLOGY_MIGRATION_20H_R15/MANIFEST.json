@@ -1,0 +1,1193 @@
+{
+  "schema": "real512_migration_manifest_v1",
+  "local_branch": "experiment/real512-topology-migration-20h-r15",
+  "data_commit": null,
+  "import_base_commit": "7d146574c213435b68bccb15a53fcf41578f54dc",
+  "input_fingerprint": "63afd9598e5333f2e1b9862df460c5c765b6f59e1afc9b5b73c930c60d0a091c",
+  "stages": {
+    "E1": "e5a2fc882a77e37fd542d6c086c12c5e218285d3773e9f9515bb33dceb564e55",
+    "E2": "ceeac480c89f02a83f89e7808ab8e9e4f7fdd44c0fe339a9d30d57c94572ab3e",
+    "E3": "837c1bc623f43ebb0cd6b63f7975d017b98b81010e6185e37d8bd122f9037253",
+    "E4": "79528cf8f0fddb53439b7c27ce225f647ce1c96393b8cbc52fce7632db800f33"
+  },
+  "best_stage": "E4",
+  "best_sha256": "79528cf8f0fddb53439b7c27ce225f647ce1c96393b8cbc52fce7632db800f33",
+  "upstream_1130_commit": "8c753955674958172792ae50ba9fdd66ea056739",
+  "source_files": [
+    {
+      "path": "experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/fslw/ports.py",
+      "sha256_normalized_lf": "89a9d16312b6668e606c4896443d53b653617856bce177dc3f7fa4e32962f36a"
+    },
+    {
+      "path": "experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/fslw/validate_fslw.py",
+      "sha256_normalized_lf": "8ab317a556ce3451e84b4deee14528320ae2a9ac75ad4a791543b2373894c48b"
+    },
+    {
+      "path": "experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/geometry.py",
+      "sha256_normalized_lf": "b9b7dcca9e450348ee849b1678f62400d5d628ba8f85e4639df1606ce15dc345"
+    },
+    {
+      "path": "experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/l3d/world.py",
+      "sha256_normalized_lf": "ec373419883f2ef522a5941dabb5c15aa69116a61899e26174e4d658c75691f8"
+    },
+    {
+      "path": "experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/fsd25d/path3d.py",
+      "sha256_normalized_lf": "6dc021dcc8e4f7cf15ad58601d2e7fe9afb46ed15de697541ef195a00f191b13"
+    },
+    {
+      "path": "experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/layer2d.py",
+      "sha256_normalized_lf": "3ab842b575ea1dce04e57241da5bb8a644e0cca2b262e3140ce7182a4cc952b4"
+    },
+    {
+      "path": "experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/nonc4/assign_opt.py",
+      "sha256_normalized_lf": "dee0b80981a4bd7750628a4e6d046908c8bfbcb5544a55aaaefd4e632c661332"
+    },
+    {
+      "path": "experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/coldstart20/bootstrap.py",
+      "sha256_normalized_lf": "9b4dfed77580e210b4354ed5ebee8dce792131f5514ae995e2bc57965da152cb"
+    },
+    {
+      "path": "experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/coldstart20/model20.py",
+      "sha256_normalized_lf": "f5f780b1f34399fab91b31e44a80ed346abac63ec343d0611045961e55ce29a0"
+    },
+    {
+      "path": "experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/native3d/excursion2.py",
+      "sha256_normalized_lf": "d465dac5435c561cfaf04105c3043ddd2d35a9abd6fb3c98735aecf881824fbc"
+    },
+    {
+      "path": "experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/native3d/transition.py",
+      "sha256_normalized_lf": "e0f9f798ebaed318ac52c451c2305ea60f1d5c1aac641eac7d306ebce1b2a36a"
+    },
+    {
+      "path": "experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/native3d/validate_native3d.py",
+      "sha256_normalized_lf": "9cf153c56d7adf4eb1460f5c4081740a2ed20cfde438a0e081e7641d597462d7"
+    },
+    {
+      "path": "experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/reheight21/validate21.py",
+      "sha256_normalized_lf": "98786a993ccebfa9b3d88576cac85004e63a8c1b27692ea9abafcee9bbbdb7cd"
+    },
+    {
+      "path": "experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/xyzrouter/optimizer.py",
+      "sha256_normalized_lf": "9a0f5d6f85012991b96bfccb00d2e440bf628b95c4aa36e31933e4f880822010"
+    },
+    {
+      "path": "experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/xyzrouter/local_reroute.py",
+      "sha256_normalized_lf": "4db3957ddf25bafd40e183ceadb74f4bc9cdaa5031726b2b9da3339e18374b0a"
+    },
+    {
+      "path": "experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/xyzrouter/g4/joint_world.py",
+      "sha256_normalized_lf": "4a7e65430bef334341bd5e42e88624d7d77383805a462f29246b976f806b3491"
+    },
+    {
+      "path": "experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/xyzrouter/g5/validate_g5_angle.py",
+      "sha256_normalized_lf": "cf61e34fc090c34c18c2d299d43b35f7ba655df54345f33226115fdb0587bf96"
+    },
+    {
+      "path": "experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/xyzrouter/g6/geometry.py",
+      "sha256_normalized_lf": "5e3eb4b30748c141cb339893b7b6f9d2519609be73820f91d1533cf43357a550"
+    },
+    {
+      "path": "experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/xyzrouter/g7/sa.py",
+      "sha256_normalized_lf": "8398e3513adb48240baf7d08d13bb5eca1492080d55b59a8aa762c90e4280926"
+    },
+    {
+      "path": "experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/xyzrouter/g7/engine.py",
+      "sha256_normalized_lf": "95e4d53b8dbabfb15c5f53e25e62741273e0ca3450e778916703cfabc2452846"
+    },
+    {
+      "path": "experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/xyzrouter/g7/frozen.py",
+      "sha256_normalized_lf": "879df2be2d1eb61c10152515b2392de973362919c8c6d415fa2c9fb287ab7c1c"
+    }
+  ],
+  "python": "3.10.11",
+  "system": "Windows-10-10.0.26200-SP0",
+  "remote_visibility": "public",
+  "push_performed": false,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha256": "4a29539f43035c0a154ec0d5556119ab919c6ea7224a37bfc418a3db63f97f0b",
+      "bytes": 228
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "bebabef50db9c515fead86f93eb24cb562aa7fd8f92d796b4205fb6f781686f1",
+      "bytes": 40
+    },
+    {
+      "path": "00_inputs/authority_20h_profile.json",
+      "sha256": "fb37b8b136b9ef98221948ab31bf05da15ecf72677a6094330f72af7ce6def2e",
+      "bytes": 3932
+    },
+    {
+      "path": "00_inputs/connectivity_real512_mapped.csv",
+      "sha256": "b162f215081a095f12ca94b04dc4c7740144c705516f8de0b7075c1460a12339",
+      "bytes": 28848
+    },
+    {
+      "path": "00_inputs/engineering_config.json",
+      "sha256": "e20a86e628c8ea5748b39d5fa67288a7be1226eb33097926713442c05a98a123",
+      "bytes": 3314
+    },
+    {
+      "path": "00_inputs/mapped_ports.csv",
+      "sha256": "af805994632148a6eeaf3bacaeb99f732fa6cb0cc618c6e66de6153d3f4a7d84",
+      "bytes": 58390
+    },
+    {
+      "path": "00_inputs/port_mapping.csv",
+      "sha256": "eec2ec8c3dece91c1cd7b6da051deb14464a9ea2aef6fc3c34438e60a3d668a0",
+      "bytes": 236698
+    },
+    {
+      "path": "00_inputs/route_mapping.csv",
+      "sha256": "7218f84648b267a06fb04aacfae2eef6aaec0d67984b668d89a8e4a26aa1bd8c",
+      "bytes": 157465
+    },
+    {
+      "path": "00_inputs/topology_migration_report.md",
+      "sha256": "0d47324ccfec6f1cae25498c5e1ceaabd9e06d500aceed6f6fbda0da76f0c577",
+      "bytes": 1011
+    },
+    {
+      "path": "00_inputs/topology_validation.json",
+      "sha256": "803b71460f2a5f087ba56a71d7440fc555139809feff6b0c5d422ec5c435f18d",
+      "bytes": 7826
+    },
+    {
+      "path": "01_topology_analysis/chord_conflict_edges.csv",
+      "sha256": "65212d22c6b4b7df2a226352c2b7932476eb422285cafe245b855cb4c15353c1",
+      "bytes": 981796
+    },
+    {
+      "path": "01_topology_analysis/degrees.csv",
+      "sha256": "8061cc7368718b229d55c72a0cb93783c3d2085f9898c430a4b4b7b704a96672",
+      "bytes": 7384
+    },
+    {
+      "path": "01_topology_analysis/geometry_conflict_edges.csv",
+      "sha256": "040e531aff120d4f5e957d9ab9f515961461c215486ceb74038489387dd94674",
+      "bytes": 25679
+    },
+    {
+      "path": "01_topology_analysis/geometry_conflict_summary.json",
+      "sha256": "b2e313656bc5763a82a1bf4714622b52f67af910a6475e391c1bed38a06ba4a8",
+      "bytes": 1292
+    },
+    {
+      "path": "01_topology_analysis/nominal_geometry_violations_by_pair.csv",
+      "sha256": "3cae55e42a83451541cd6b8e9ed73c99e55548c895f935f3751c655686fa1731",
+      "bytes": 13168
+    },
+    {
+      "path": "01_topology_analysis/partition_curve.csv",
+      "sha256": "e42510f6469f5c31949599b0a293b57affe83b14e8d426947742acad8c7cc69a",
+      "bytes": 640
+    },
+    {
+      "path": "01_topology_analysis/permutations.csv",
+      "sha256": "450a91a72db6396d205f744cf97ddcc3b2e1e6e9f65ea19f7bcd82ae722357ef",
+      "bytes": 7179
+    },
+    {
+      "path": "01_topology_analysis/topology.json",
+      "sha256": "ee708c216ab592e8052f7c3a3a71f5424ff76f2cc2766d5325bee44c9cc3a6cb",
+      "bytes": 1469
+    },
+    {
+      "path": "02_algorithm/baseline.py",
+      "sha256": "c28f9705d8dc31da158f90944fa54b1cbbd5f335047aa0aadb9f5db3701aa1c3",
+      "bytes": 4945
+    },
+    {
+      "path": "02_algorithm/common.py",
+      "sha256": "592208273caf78033e07b23b416c7e9906625e32887eb0755a256420b02752ee",
+      "bytes": 3596
+    },
+    {
+      "path": "02_algorithm/diagnostics.py",
+      "sha256": "31062d4eaedc3709b984884552a42391860a90e215c6cb81d29af67e4ac9603a",
+      "bytes": 2629
+    },
+    {
+      "path": "02_algorithm/extend3d.py",
+      "sha256": "077f3783f1011fcd306c7fa81a5b27d50883380663ed328d70c70ea068e3911c",
+      "bytes": 6090
+    },
+    {
+      "path": "02_algorithm/figures.py",
+      "sha256": "cdb6a264da4b0b921aa9eb4060374b26279001aa87448602b9bdb0c135dd47fd",
+      "bytes": 15385
+    },
+    {
+      "path": "02_algorithm/local3d.py",
+      "sha256": "224a697dd32d1b1da9dacef7c4aca495a0954ef633cf468951b664e2354acb86",
+      "bytes": 12267
+    },
+    {
+      "path": "02_algorithm/manifest.py",
+      "sha256": "ad4401014528ef08b6c7dc745923f5a63c4f9a1b49fb4c053518e14726d4ba00",
+      "bytes": 3362
+    },
+    {
+      "path": "02_algorithm/migrate.py",
+      "sha256": "98a9ce2db8e57b0c38c16bdeea7ba3e8289c8928a247c6333546fcc41bd86436",
+      "bytes": 11991
+    },
+    {
+      "path": "02_algorithm/multiarc.py",
+      "sha256": "b65d73405d6d7593847ca623760204cb0e36f48f8f31eaa855c665681cc63cfd",
+      "bytes": 12485
+    },
+    {
+      "path": "02_algorithm/repair.py",
+      "sha256": "b603df3cad4e7d39174e71080a93a9ec7e353983e2e171c9439572a6cb8b0121",
+      "bytes": 6059
+    },
+    {
+      "path": "02_algorithm/report.py",
+      "sha256": "f971db0eb1d24dade3e36e6a13f229393393b00eedb998c2a6bf65ee83814a27",
+      "bytes": 21222
+    },
+    {
+      "path": "02_algorithm/requirements.txt",
+      "sha256": "1e4a8f1f596b3edeba03f7e884309bf7bc87d6e6ec528cb365a53bd2170c3efb",
+      "bytes": 61
+    },
+    {
+      "path": "02_algorithm/router.py",
+      "sha256": "a5da78a34d9d73199fc7e9b1adcea7db4d9a88f07657989ab264a848b0ae3312",
+      "bytes": 8767
+    },
+    {
+      "path": "02_algorithm/test_acceptance.py",
+      "sha256": "fd45036c03903d968020d5d85523b8cf35cfcbec9fe5919f76d0d05749b6de02",
+      "bytes": 4009
+    },
+    {
+      "path": "02_algorithm/two_layer.py",
+      "sha256": "fd0411a89c8679b5e8b133741337bc320f669856f494f2c1fc35982fa3e529ff",
+      "bytes": 7709
+    },
+    {
+      "path": "02_algorithm/validate.py",
+      "sha256": "56b997e26062beb403b359abc0246a8f6dffcc28288f82812b01fd60db525d3b",
+      "bytes": 18594
+    },
+    {
+      "path": "03_experiments/E0_ORIGINAL_ENGINEERING_BASELINE/crossing_events.csv",
+      "sha256": "47cce260ddd3e988d78e7f75714495d09798653e098f360040d9b9d4558c573b",
+      "bytes": 3424758
+    },
+    {
+      "path": "03_experiments/E0_ORIGINAL_ENGINEERING_BASELINE/crossing_stats.json",
+      "sha256": "d2b096fb2c4a227135bc1623cd2a47fc660107718adbc68203bd66696227a515",
+      "bytes": 648
+    },
+    {
+      "path": "03_experiments/E0_ORIGINAL_ENGINEERING_BASELINE/layer_assignment.csv",
+      "sha256": "e85c84248542b8f56705d1373f7d2a7bdee76dd503b4197fd080d5ed5ef687f8",
+      "bytes": 3503
+    },
+    {
+      "path": "03_experiments/E0_ORIGINAL_ENGINEERING_BASELINE/optimization_history.csv",
+      "sha256": "aafbaf2c7d7ad5826e583b399c5e25018ea2b52d8870452e3859f7eba9059243",
+      "bytes": 68
+    },
+    {
+      "path": "03_experiments/E0_ORIGINAL_ENGINEERING_BASELINE/per_layer_metrics.csv",
+      "sha256": "1bd83b92e96f2c7bdbf0824a08e4c01e76e1988f678b12d10e08cea8774b11d5",
+      "bytes": 90
+    },
+    {
+      "path": "03_experiments/E0_ORIGINAL_ENGINEERING_BASELINE/per_route_metrics.csv",
+      "sha256": "85ec6bcdc67e3666feac540301ce6c05c714832027a53a234170fd08e7d1b600",
+      "bytes": 75716
+    },
+    {
+      "path": "03_experiments/E0_ORIGINAL_ENGINEERING_BASELINE/report.md",
+      "sha256": "8d7e19b1d5b60b0604fab3ce2d7985afded2d0cc03ec0dc96987d367ce1aac6d",
+      "bytes": 554
+    },
+    {
+      "path": "03_experiments/E0_ORIGINAL_ENGINEERING_BASELINE/routes_l3d.json",
+      "sha256": "ac5ce12831a68343957627d7d40b3e82add509fe8bd408361627c8c128a4214d",
+      "bytes": 305
+    },
+    {
+      "path": "03_experiments/E0_ORIGINAL_ENGINEERING_BASELINE/runtime.json",
+      "sha256": "2c3b5cae0fd0902b9f7218127e9bedbf1f21114418040bec5df0408cb58b0182",
+      "bytes": 61
+    },
+    {
+      "path": "03_experiments/E0_ORIGINAL_ENGINEERING_BASELINE/transition_stats.json",
+      "sha256": "349e3b50ae18d503b1db5b5b763daefe0a56fc6a65ab79243c5a3c6ef6341f47",
+      "bytes": 168
+    },
+    {
+      "path": "03_experiments/E0_ORIGINAL_ENGINEERING_BASELINE/validation.json",
+      "sha256": "2c83a2650bb5119c9220539371629835bbcdfcbd25da7bc507dd14b9758dbc8b",
+      "bytes": 2242
+    },
+    {
+      "path": "03_experiments/E1_FIXED_TWO_LAYER_R15/checkpoint_initial.json",
+      "sha256": "629456688eda6c571b3f71b062b8dff8c7f5561f339f650c85d169aa158f690a",
+      "bytes": 819368
+    },
+    {
+      "path": "03_experiments/E1_FIXED_TWO_LAYER_R15/crossing_events.csv",
+      "sha256": "ef67c1511fa0a828cf36fe10b6c94376bd22383e13be3acbbb91a0c4da364506",
+      "bytes": 1716249
+    },
+    {
+      "path": "03_experiments/E1_FIXED_TWO_LAYER_R15/crossing_stats.json",
+      "sha256": "b648e2e36964af3b00b4ae5fe7f7a710d5ad65466fc1828636e75ae0d95c0ea8",
+      "bytes": 746
+    },
+    {
+      "path": "03_experiments/E1_FIXED_TWO_LAYER_R15/failed_routes.csv",
+      "sha256": "488cd517327763564df0d1ef9250929ce61c327f9b306ef126543811bf831bbf",
+      "bytes": 2345
+    },
+    {
+      "path": "03_experiments/E1_FIXED_TWO_LAYER_R15/initial_audit.json",
+      "sha256": "c03241e93c27f5e97b9a45947027db3c882442685719913376d3c1b6f375b391",
+      "bytes": 266760
+    },
+    {
+      "path": "03_experiments/E1_FIXED_TWO_LAYER_R15/layer_assignment.csv",
+      "sha256": "51525adefe30d1a350ba8bc69465f2ed90260a774044bcad906bec832c15978a",
+      "bytes": 41409
+    },
+    {
+      "path": "03_experiments/E1_FIXED_TWO_LAYER_R15/optimization_history.csv",
+      "sha256": "f373b473bc183a9830a345f57102d89e215ee8822d08a250db3a80ba97e91d37",
+      "bytes": 513
+    },
+    {
+      "path": "03_experiments/E1_FIXED_TWO_LAYER_R15/per_layer_metrics.csv",
+      "sha256": "ca50c1f4ea9c9dac3c9485bab23e16a17f9d20565d8e02a4b8917a7c8f69fe46",
+      "bytes": 506
+    },
+    {
+      "path": "03_experiments/E1_FIXED_TWO_LAYER_R15/per_route_metrics.csv",
+      "sha256": "5ab670cd3bf6aaf24d061fcf45eba214a7e898142c82b8e9fbbe2ddcfb94ae0c",
+      "bytes": 27606
+    },
+    {
+      "path": "03_experiments/E1_FIXED_TWO_LAYER_R15/report.md",
+      "sha256": "f234c5720a91ddaefbffddb537c7d174d5c63bb9b01c1aefa16ae9a85772cfd4",
+      "bytes": 440
+    },
+    {
+      "path": "03_experiments/E1_FIXED_TWO_LAYER_R15/routes_l3d.json",
+      "sha256": "e5a2fc882a77e37fd542d6c086c12c5e218285d3773e9f9515bb33dceb564e55",
+      "bytes": 758430
+    },
+    {
+      "path": "03_experiments/E1_FIXED_TWO_LAYER_R15/runtime.json",
+      "sha256": "6cba246e70a58b25f202a5be7b9d9310c2de015bdb70f78abb2f62ba863d8453",
+      "bytes": 1037
+    },
+    {
+      "path": "03_experiments/E1_FIXED_TWO_LAYER_R15/search/1/51101/optimization_history.csv",
+      "sha256": "c48a2260f152021d0a2bef3c094d422c7d0ead91fb5c1a8161e072bd8a373dfe",
+      "bytes": 103
+    },
+    {
+      "path": "03_experiments/E1_FIXED_TWO_LAYER_R15/search/1/51101/routes_l3d.json",
+      "sha256": "68fc62bc47dba9e7c0609e649f67ee0a20e293a235675524b6329b119618342f",
+      "bytes": 377227
+    },
+    {
+      "path": "03_experiments/E1_FIXED_TWO_LAYER_R15/search/1/51101/runtime.json",
+      "sha256": "e9bc6044a2d36b181ad614c2f60c4fd8fae99ce2af128b2a23ae6544bccafa30",
+      "bytes": 358
+    },
+    {
+      "path": "03_experiments/E1_FIXED_TWO_LAYER_R15/search/1/51103/optimization_history.csv",
+      "sha256": "a05226a0f8b45db35198f6f38baa2ba407375cbf413fd760aec8e82731ffaf7b",
+      "bytes": 103
+    },
+    {
+      "path": "03_experiments/E1_FIXED_TWO_LAYER_R15/search/1/51103/routes_l3d.json",
+      "sha256": "4bf89614f5bf4251b38db484bb89a890a1fb1a8537e4165258212832b0d30b9c",
+      "bytes": 376363
+    },
+    {
+      "path": "03_experiments/E1_FIXED_TWO_LAYER_R15/search/1/51103/runtime.json",
+      "sha256": "7d9d7c6a1d94633ab1b3fb901ec065e1eedeebd5e46e14d6aa76407506e0a243",
+      "bytes": 426
+    },
+    {
+      "path": "03_experiments/E1_FIXED_TWO_LAYER_R15/search/2/51102/optimization_history.csv",
+      "sha256": "ba6c5aeecf25400c259ed7f3f298138390d1fd2b7baa86ac395b746c985457d9",
+      "bytes": 103
+    },
+    {
+      "path": "03_experiments/E1_FIXED_TWO_LAYER_R15/search/2/51102/routes_l3d.json",
+      "sha256": "e967c7f2ed999222d6ac42d7a6317f830a04a5854aa8e204bf0174350ab60d48",
+      "bytes": 381532
+    },
+    {
+      "path": "03_experiments/E1_FIXED_TWO_LAYER_R15/search/2/51102/runtime.json",
+      "sha256": "721a7fca1b4b5f00b76161a295b0d5bafdbeccdbfec298e4ed5df45f43a3e0ba",
+      "bytes": 367
+    },
+    {
+      "path": "03_experiments/E1_FIXED_TWO_LAYER_R15/search/2/51104/optimization_history.csv",
+      "sha256": "615839f60017f7f9deab463c5f88b42ee00c96595e1ede817086f9fc33b8aa9a",
+      "bytes": 103
+    },
+    {
+      "path": "03_experiments/E1_FIXED_TWO_LAYER_R15/search/2/51104/routes_l3d.json",
+      "sha256": "dbe21d10faf6a4e99a0ac293f2330e26c9e89f61e61b78d8f509062eb61119ea",
+      "bytes": 383201
+    },
+    {
+      "path": "03_experiments/E1_FIXED_TWO_LAYER_R15/search/2/51104/runtime.json",
+      "sha256": "b727f61b5c29737cbd3d795d8fa1296665175492543f1ad61a57c09198ab58c2",
+      "bytes": 426
+    },
+    {
+      "path": "03_experiments/E1_FIXED_TWO_LAYER_R15/transition_stats.json",
+      "sha256": "388cbd84e003eb6a983c9c0a0cecc3ed6fa12764827a9ba79d664e033ac90164",
+      "bytes": 358
+    },
+    {
+      "path": "03_experiments/E1_FIXED_TWO_LAYER_R15/validation.json",
+      "sha256": "4e61732b88ea9d1d9484677dc9061443fb6b03f031b4e392b014e828bb7c59c7",
+      "bytes": 16470
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/crossing_events.csv",
+      "sha256": "914cc4b22645b21ad39dbcc889d17080cf5c49bac5a1be3f63fcce83b632027f",
+      "bytes": 66903
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/crossing_stats.json",
+      "sha256": "27ac9d2beb1cc7f5629ebeacbfbc651d58b2f4af478427b6af46f94213cbecc8",
+      "bytes": 727
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/failed_routes.csv",
+      "sha256": "a7a671be75d8d802bde8ae8e606b1ddefba9fa3bd73e03ff174a1ef78ed39bc6",
+      "bytes": 16
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/layer_assignment.csv",
+      "sha256": "3d0224c8fa9c127ed930275104f8f62bb66b65c776051acefbc6914bf7ba8494",
+      "bytes": 51363
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/optimization_history.csv",
+      "sha256": "450166a0051c53e096a2f3fb8af8aed6eb7f0c6d825d0f017361a4c6907e4c8a",
+      "bytes": 900
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/per_layer_metrics.csv",
+      "sha256": "0b4df8aa7e70335cfdf4543519fdb03911b2484efed2fba42795d42ab01d397f",
+      "bytes": 893
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/per_route_metrics.csv",
+      "sha256": "7821fa458a41a2115fc55b718c03ca295d201d595ed4126f42e9e1336000f6f5",
+      "bytes": 29289
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/report.md",
+      "sha256": "1e19a0eca8ff1b73166dc8d67e61ab0335bd7b2f0fd2c434d4b589f7d5634be0",
+      "bytes": 425
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/routes_l3d.json",
+      "sha256": "ceeac480c89f02a83f89e7808ab8e9e4f7fdd44c0fe339a9d30d57c94572ab3e",
+      "bytes": 1278205
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/runtime.json",
+      "sha256": "426ed26fdffee217dd0b1a3c6398e3ea7c5f12f90ab2d11dfe05e620b290efde",
+      "bytes": 337
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/seed_comparison.csv",
+      "sha256": "80d8f8a2e1071692e5a0d82a5f06fd607c923f9fa6213a2a630effa44dd15db4",
+      "bytes": 220
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/seeds/51201/assignment.json",
+      "sha256": "0ac04519834d550523061eb7ef5dc96e9f5114a941a5c1a2a9964fa52d879031",
+      "bytes": 8705
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/seeds/51201/flat_violations.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/seeds/51201/repair_trace.csv",
+      "sha256": "21cf796528237fa1bcb9483c04fca7278bf1a293575b4619b82912a3d4dd5e3c",
+      "bytes": 8402
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/seeds/51201/repaired_assignment.json",
+      "sha256": "28c022dca82b358cf47be718bb3ba00313e53831632bd68e6537527582a21b55",
+      "bytes": 16407
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/seeds/51201/repaired_routes.json",
+      "sha256": "ceeac480c89f02a83f89e7808ab8e9e4f7fdd44c0fe339a9d30d57c94572ab3e",
+      "bytes": 1278205
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/seeds/51201/routes_l3d.json",
+      "sha256": "80da0018303b67bceafae2c2e6286a863b8ec97a0f156b036373fe3ac27b1a59",
+      "bytes": 1274960
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/seeds/51201/world_scan.json",
+      "sha256": "813eee644713a2713017409b0121908e25b94cb9ac2c2dddacf128a8b0881db8",
+      "bytes": 174
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/seeds/51202/assignment.json",
+      "sha256": "0efd433e4054ccf3c7d9212f50841287d31234b62126829275ecd8a0299eab29",
+      "bytes": 8699
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/seeds/51202/flat_violations.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/seeds/51202/repair_trace.csv",
+      "sha256": "c87e499f4efbbd104b7a1bf8ef1dfbfe9a484c8c5b6e3c07f26572fe5b12e1a3",
+      "bytes": 8359
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/seeds/51202/repaired_assignment.json",
+      "sha256": "0ce39c2ed357791821179866b58e5ae70469eace9e01453f56e16e6f310e1617",
+      "bytes": 16415
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/seeds/51202/repaired_routes.json",
+      "sha256": "b4779468cf26afbc5846ad9818cf64933b51ac32438b23f52025c6a1aefc98f0",
+      "bytes": 1273435
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/seeds/51202/routes_l3d.json",
+      "sha256": "f54e7faa5d4ff8f4d4da76d2529292183f38b5dfd7ce195af41561f2e903826c",
+      "bytes": 1278957
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/seeds/51202/world_scan.json",
+      "sha256": "ef13170a4dc50e6a35207728da0b59cd10fce1572c9c895f3b31151385a18a6e",
+      "bytes": 1447
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/seeds/51203/assignment.json",
+      "sha256": "1c2b41070aadc09715ab07bbba074cef4491cd99ee85689756483d34933e9618",
+      "bytes": 8701
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/seeds/51203/flat_violations.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/seeds/51203/repair_trace.csv",
+      "sha256": "a0f2fdc00a06e89e7cdb1c44e7d229928e2a11b2f5e51974d3e411de0495eb63",
+      "bytes": 7991
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/seeds/51203/repaired_assignment.json",
+      "sha256": "186f70fb2d0522c9b66a4053651ba917f142bb22dcfd942de9d69973944d2f5d",
+      "bytes": 16352
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/seeds/51203/repaired_routes.json",
+      "sha256": "a7189366c6bf8a5ec4fdff8062e955999e60eebdc3a76714990061f848d447a6",
+      "bytes": 1291706
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/seeds/51203/routes_l3d.json",
+      "sha256": "aeece251a4c9e3e2f52838f863f5d0bef5111ea14abb90078e45c79f0baece30",
+      "bytes": 1275652
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/seeds/51203/world_scan.json",
+      "sha256": "813eee644713a2713017409b0121908e25b94cb9ac2c2dddacf128a8b0881db8",
+      "bytes": 174
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/seeds/51204/assignment.json",
+      "sha256": "1dedcf42e27dd500c30e54385ba8321d593fd2a44bf6b7f194cfb5e75c3a6c9f",
+      "bytes": 8727
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/seeds/51204/flat_violations.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/seeds/51204/repair_trace.csv",
+      "sha256": "417a98c80de6c80320917ba4ce1a6609093b64a51c8a7d7d1c0b42d7d01c330e",
+      "bytes": 8371
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/seeds/51204/repaired_assignment.json",
+      "sha256": "47dbd19e7eb6697ec5c60d6c1c878d87dbbb59a8f49df4714c41351a10acd110",
+      "bytes": 16430
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/seeds/51204/repaired_routes.json",
+      "sha256": "d91ba1cdbf040ba8ec2eb8e96d47ff5195aa174c280376c4baecf34401660f2a",
+      "bytes": 1283145
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/seeds/51204/routes_l3d.json",
+      "sha256": "789d1b7f245530f3a7fffc1230a9ca0dd734d6a8e02d7e8470af3b58787271f3",
+      "bytes": 1275538
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/seeds/51204/world_scan.json",
+      "sha256": "3e921bd253ab12e58bcb386cb0eac59cd386b415c86ec535fe18f31515248533",
+      "bytes": 645
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/seeds/51205/assignment.json",
+      "sha256": "1a1f241d0a0ea60d4f2ca8628cb94e3ef4720e3f5e3c99f841ec9f1f4800f073",
+      "bytes": 8716
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/seeds/51205/flat_violations.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/seeds/51205/repair_trace.csv",
+      "sha256": "21ed48012054e0e0f99736bba060f3cc521f54d8777764a08becb714a9e44143",
+      "bytes": 8927
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/seeds/51205/repaired_assignment.json",
+      "sha256": "91c4a404bf0f26aab8b6a6408be6002dd34792f683248991314ba0d858d7ab9b",
+      "bytes": 16401
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/seeds/51205/repaired_routes.json",
+      "sha256": "da9a6be52789bb7922ed96840b2dd3a205ad2a851c1a6403aa8cfcdf8430b098",
+      "bytes": 1280921
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/seeds/51205/routes_l3d.json",
+      "sha256": "8c4a450cc5d671fd561bceea459bc6189c541a0e7850e6de9bb6fe1a0eafd0c3",
+      "bytes": 1270576
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/seeds/51205/world_scan.json",
+      "sha256": "0f94981b417fcc7943478ba0ff7258cdeed60075d029f90cc56243cd1d46a851",
+      "bytes": 1054
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/selected_seed.json",
+      "sha256": "c9c86f915656daed2b8bed4fec90809aa52fc15d69003cc2b627639ede4c51ff",
+      "bytes": 16432
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/transition_stats.json",
+      "sha256": "8b80a96eca6d8cbb3782de693060d136d060deab44d6cf477b59378c3c2078de",
+      "bytes": 415
+    },
+    {
+      "path": "03_experiments/E2_NATIVE_3D_20_HEIGHT/validation.json",
+      "sha256": "3d0a4d70f8e3b698ac0f529e7ce09c7675476267781fa672ecbab0096ccd3341",
+      "bytes": 15136
+    },
+    {
+      "path": "03_experiments/E3_LOCAL_3D_JOINT_OPTIMIZATION/crossing_events.csv",
+      "sha256": "ceb90ae72e91a6a9588b6b52f3180404989e9e8c846e33328c7ca3ce20cd9853",
+      "bytes": 21730
+    },
+    {
+      "path": "03_experiments/E3_LOCAL_3D_JOINT_OPTIMIZATION/crossing_stats.json",
+      "sha256": "4afdf37689dc426364b819e930829ec51127aaa8a9649e8c523e9b7772d5c221",
+      "bytes": 721
+    },
+    {
+      "path": "03_experiments/E3_LOCAL_3D_JOINT_OPTIMIZATION/failed_routes.csv",
+      "sha256": "a7a671be75d8d802bde8ae8e606b1ddefba9fa3bd73e03ff174a1ef78ed39bc6",
+      "bytes": 16
+    },
+    {
+      "path": "03_experiments/E3_LOCAL_3D_JOINT_OPTIMIZATION/layer_assignment.csv",
+      "sha256": "903312d31fd1ca7ab7581b65832aa5c2a66cb509948c6d7ce85168dc03167fda",
+      "bytes": 58015
+    },
+    {
+      "path": "03_experiments/E3_LOCAL_3D_JOINT_OPTIMIZATION/optimization_history.csv",
+      "sha256": "5965e429ad3f1e41bcef98758c073314ffc7831f7685a914fb830d8f226953d8",
+      "bytes": 207031
+    },
+    {
+      "path": "03_experiments/E3_LOCAL_3D_JOINT_OPTIMIZATION/per_layer_metrics.csv",
+      "sha256": "cacb911f0452efb67c817cf37ae2ffcd2d0a172a54929c9ed93bb50a9213759d",
+      "bytes": 897
+    },
+    {
+      "path": "03_experiments/E3_LOCAL_3D_JOINT_OPTIMIZATION/per_route_metrics.csv",
+      "sha256": "9a85eb99ae6ee28556bd5f273a329553ff1548a71dba528d29870791b82226a5",
+      "bytes": 29712
+    },
+    {
+      "path": "03_experiments/E3_LOCAL_3D_JOINT_OPTIMIZATION/report.md",
+      "sha256": "8249822cac56e55cf1df829f5aa62b5bbacb0f610a0b90d8b15d86d9b06e7b18",
+      "bytes": 427
+    },
+    {
+      "path": "03_experiments/E3_LOCAL_3D_JOINT_OPTIMIZATION/routes_l3d.json",
+      "sha256": "837c1bc623f43ebb0cd6b63f7975d017b98b81010e6185e37d8bd122f9037253",
+      "bytes": 2048387
+    },
+    {
+      "path": "03_experiments/E3_LOCAL_3D_JOINT_OPTIMIZATION/runtime.json",
+      "sha256": "49ad0286736354fd9e6944a4e96bbfaa231d73784eb9979ea2b2a8d0a7c4cc3a",
+      "bytes": 599
+    },
+    {
+      "path": "03_experiments/E3_LOCAL_3D_JOINT_OPTIMIZATION/transition_stats.json",
+      "sha256": "f1bc848c69be6b502b572d9b860aac1a4716aa166e28aa3f4f0a1083083434dc",
+      "bytes": 494
+    },
+    {
+      "path": "03_experiments/E3_LOCAL_3D_JOINT_OPTIMIZATION/validation.json",
+      "sha256": "ccb951106610a18bb841fb26917cb1d22c7a595838145a4a5ec9537af2102fa7",
+      "bytes": 67802
+    },
+    {
+      "path": "03_experiments/E4_MULTIARC_OPTIMIZATION/crossing_events.csv",
+      "sha256": "bec402642c274f0e1938061d7e24dde67d4aa5338079027f3ed492d391b688e6",
+      "bytes": 21654
+    },
+    {
+      "path": "03_experiments/E4_MULTIARC_OPTIMIZATION/crossing_stats.json",
+      "sha256": "07122acb39ec338c7671d77eab5285821247b0424578ae49f7b7e4bfa933b26a",
+      "bytes": 716
+    },
+    {
+      "path": "03_experiments/E4_MULTIARC_OPTIMIZATION/E4-A/crossing_events.csv",
+      "sha256": "543f69759bbe55b4856f3e62f6f936f0629a863392fce3606dbd9bee6d7bfcdc",
+      "bytes": 21744
+    },
+    {
+      "path": "03_experiments/E4_MULTIARC_OPTIMIZATION/E4-A/crossing_stats.json",
+      "sha256": "135932ed791fe387702bfd5bfcc4798d4c99deb1348e5b24261e9d66febc2bcc",
+      "bytes": 721
+    },
+    {
+      "path": "03_experiments/E4_MULTIARC_OPTIMIZATION/E4-A/failed_routes.csv",
+      "sha256": "a7a671be75d8d802bde8ae8e606b1ddefba9fa3bd73e03ff174a1ef78ed39bc6",
+      "bytes": 16
+    },
+    {
+      "path": "03_experiments/E4_MULTIARC_OPTIMIZATION/E4-A/layer_assignment.csv",
+      "sha256": "903312d31fd1ca7ab7581b65832aa5c2a66cb509948c6d7ce85168dc03167fda",
+      "bytes": 58015
+    },
+    {
+      "path": "03_experiments/E4_MULTIARC_OPTIMIZATION/E4-A/optimization_history.csv",
+      "sha256": "0ba98a702439a7d1941b5dadf3c282bef1390a48f11eefc55fa8c8e34d5892df",
+      "bytes": 79984
+    },
+    {
+      "path": "03_experiments/E4_MULTIARC_OPTIMIZATION/E4-A/per_layer_metrics.csv",
+      "sha256": "dcb6862584b4374da08a59a56255948535d1cb40a99336a5ab22e403609dedf4",
+      "bytes": 899
+    },
+    {
+      "path": "03_experiments/E4_MULTIARC_OPTIMIZATION/E4-A/per_route_metrics.csv",
+      "sha256": "3978e8f3202c01085ec6b54187bf7a934b0e991a1bc4819627fc9aefb33ce31f",
+      "bytes": 30210
+    },
+    {
+      "path": "03_experiments/E4_MULTIARC_OPTIMIZATION/E4-A/report.md",
+      "sha256": "295b6d7bc95780832d9344dfd739aeeb79eb2ca84f7305f32383857206e8136e",
+      "bytes": 429
+    },
+    {
+      "path": "03_experiments/E4_MULTIARC_OPTIMIZATION/E4-A/routes_l3d.json",
+      "sha256": "64b8201ecbc26dfdfd4cfeb63f93ab4d17f15ceb7c45645d7fa64906e036d8f9",
+      "bytes": 2061571
+    },
+    {
+      "path": "03_experiments/E4_MULTIARC_OPTIMIZATION/E4-A/runtime.json",
+      "sha256": "63cc7eb7d5457deef959ee2eecfce34a31e067db787e540364b4b82aaefc6d41",
+      "bytes": 1033
+    },
+    {
+      "path": "03_experiments/E4_MULTIARC_OPTIMIZATION/E4-A/transition_stats.json",
+      "sha256": "f22b9a440a14a15510a9cdd6b567b79047e878e74a77d0433508dc662f78d52c",
+      "bytes": 495
+    },
+    {
+      "path": "03_experiments/E4_MULTIARC_OPTIMIZATION/E4-A/validation.json",
+      "sha256": "70540d6a7cbd3cecdf5286972c7a754b4c05e732e6371ddaccf7fa6841e96da7",
+      "bytes": 85538
+    },
+    {
+      "path": "03_experiments/E4_MULTIARC_OPTIMIZATION/E4-B/crossing_events.csv",
+      "sha256": "bec402642c274f0e1938061d7e24dde67d4aa5338079027f3ed492d391b688e6",
+      "bytes": 21654
+    },
+    {
+      "path": "03_experiments/E4_MULTIARC_OPTIMIZATION/E4-B/crossing_stats.json",
+      "sha256": "07122acb39ec338c7671d77eab5285821247b0424578ae49f7b7e4bfa933b26a",
+      "bytes": 716
+    },
+    {
+      "path": "03_experiments/E4_MULTIARC_OPTIMIZATION/E4-B/failed_routes.csv",
+      "sha256": "a7a671be75d8d802bde8ae8e606b1ddefba9fa3bd73e03ff174a1ef78ed39bc6",
+      "bytes": 16
+    },
+    {
+      "path": "03_experiments/E4_MULTIARC_OPTIMIZATION/E4-B/layer_assignment.csv",
+      "sha256": "903312d31fd1ca7ab7581b65832aa5c2a66cb509948c6d7ce85168dc03167fda",
+      "bytes": 58015
+    },
+    {
+      "path": "03_experiments/E4_MULTIARC_OPTIMIZATION/E4-B/optimization_history.csv",
+      "sha256": "44de3ba5ba8ef9e4a96908cc5b68714ddb18d39d6f980edbfede9ffbf92b204a",
+      "bytes": 64376
+    },
+    {
+      "path": "03_experiments/E4_MULTIARC_OPTIMIZATION/E4-B/per_layer_metrics.csv",
+      "sha256": "86073694c31ddf69d0669f89a4ebc33cf3a7a33d4f63dc901b344160e8ea2688",
+      "bytes": 899
+    },
+    {
+      "path": "03_experiments/E4_MULTIARC_OPTIMIZATION/E4-B/per_route_metrics.csv",
+      "sha256": "8e492e2997391b723a9a892d30ac82ab47b95d507c31f0c09c8acdfc3131fc2f",
+      "bytes": 29962
+    },
+    {
+      "path": "03_experiments/E4_MULTIARC_OPTIMIZATION/E4-B/report.md",
+      "sha256": "2e2e51cd9adcfddab1c27815cbf21bab31a5692864f39f70af03f3889f9033c8",
+      "bytes": 429
+    },
+    {
+      "path": "03_experiments/E4_MULTIARC_OPTIMIZATION/E4-B/routes_l3d.json",
+      "sha256": "79528cf8f0fddb53439b7c27ce225f647ce1c96393b8cbc52fce7632db800f33",
+      "bytes": 2159867
+    },
+    {
+      "path": "03_experiments/E4_MULTIARC_OPTIMIZATION/E4-B/runtime.json",
+      "sha256": "7c5c44421deb056a8e03b93b646434412891d3621bfe91b2af6695248460f737",
+      "bytes": 1092
+    },
+    {
+      "path": "03_experiments/E4_MULTIARC_OPTIMIZATION/E4-B/transition_stats.json",
+      "sha256": "66360aae3f67f488f43c16bbbdeb75c2c00f35ab359385bb1501f8f6556dca4b",
+      "bytes": 495
+    },
+    {
+      "path": "03_experiments/E4_MULTIARC_OPTIMIZATION/E4-B/validation.json",
+      "sha256": "9e3715c77172f85473146a16463854f1d326e57af6f1cbe74e27fe854c7ff22f",
+      "bytes": 81033
+    },
+    {
+      "path": "03_experiments/E4_MULTIARC_OPTIMIZATION/failed_routes.csv",
+      "sha256": "a7a671be75d8d802bde8ae8e606b1ddefba9fa3bd73e03ff174a1ef78ed39bc6",
+      "bytes": 16
+    },
+    {
+      "path": "03_experiments/E4_MULTIARC_OPTIMIZATION/layer_assignment.csv",
+      "sha256": "903312d31fd1ca7ab7581b65832aa5c2a66cb509948c6d7ce85168dc03167fda",
+      "bytes": 58015
+    },
+    {
+      "path": "03_experiments/E4_MULTIARC_OPTIMIZATION/optimization_history.csv",
+      "sha256": "44de3ba5ba8ef9e4a96908cc5b68714ddb18d39d6f980edbfede9ffbf92b204a",
+      "bytes": 64376
+    },
+    {
+      "path": "03_experiments/E4_MULTIARC_OPTIMIZATION/per_layer_metrics.csv",
+      "sha256": "86073694c31ddf69d0669f89a4ebc33cf3a7a33d4f63dc901b344160e8ea2688",
+      "bytes": 899
+    },
+    {
+      "path": "03_experiments/E4_MULTIARC_OPTIMIZATION/per_route_metrics.csv",
+      "sha256": "8e492e2997391b723a9a892d30ac82ab47b95d507c31f0c09c8acdfc3131fc2f",
+      "bytes": 29962
+    },
+    {
+      "path": "03_experiments/E4_MULTIARC_OPTIMIZATION/report.md",
+      "sha256": "388e925e5bc87ee68f64617eef7bdfeba86f8bef778cdba6da301f823f275afb",
+      "bytes": 427
+    },
+    {
+      "path": "03_experiments/E4_MULTIARC_OPTIMIZATION/routes_l3d.json",
+      "sha256": "79528cf8f0fddb53439b7c27ce225f647ce1c96393b8cbc52fce7632db800f33",
+      "bytes": 2159867
+    },
+    {
+      "path": "03_experiments/E4_MULTIARC_OPTIMIZATION/runtime.json",
+      "sha256": "61cc47333d19107c5a973f37cb92fb16a94b2c78e9b293cfb13134dff340e0f7",
+      "bytes": 2593
+    },
+    {
+      "path": "03_experiments/E4_MULTIARC_OPTIMIZATION/transition_stats.json",
+      "sha256": "66360aae3f67f488f43c16bbbdeb75c2c00f35ab359385bb1501f8f6556dca4b",
+      "bytes": 495
+    },
+    {
+      "path": "03_experiments/E4_MULTIARC_OPTIMIZATION/validation.json",
+      "sha256": "9123089d325ace881e636656ac1b9c88a178cf44d7bbbfc6a366209ba587d1a7",
+      "bytes": 81033
+    },
+    {
+      "path": "04_best_valid/best_solution_manifest.json",
+      "sha256": "b394079f005146415da50e3ef70e5eb009541e511efda2221006c371d818e2a7",
+      "bytes": 3469
+    },
+    {
+      "path": "04_best_valid/crossing_events.csv",
+      "sha256": "bec402642c274f0e1938061d7e24dde67d4aa5338079027f3ed492d391b688e6",
+      "bytes": 21654
+    },
+    {
+      "path": "04_best_valid/crossing_stats.json",
+      "sha256": "07122acb39ec338c7671d77eab5285821247b0424578ae49f7b7e4bfa933b26a",
+      "bytes": 716
+    },
+    {
+      "path": "04_best_valid/failed_routes.csv",
+      "sha256": "a7a671be75d8d802bde8ae8e606b1ddefba9fa3bd73e03ff174a1ef78ed39bc6",
+      "bytes": 16
+    },
+    {
+      "path": "04_best_valid/layer_assignment.csv",
+      "sha256": "903312d31fd1ca7ab7581b65832aa5c2a66cb509948c6d7ce85168dc03167fda",
+      "bytes": 58015
+    },
+    {
+      "path": "04_best_valid/per_layer_metrics.csv",
+      "sha256": "86073694c31ddf69d0669f89a4ebc33cf3a7a33d4f63dc901b344160e8ea2688",
+      "bytes": 899
+    },
+    {
+      "path": "04_best_valid/per_route_metrics.csv",
+      "sha256": "8e492e2997391b723a9a892d30ac82ab47b95d507c31f0c09c8acdfc3131fc2f",
+      "bytes": 29962
+    },
+    {
+      "path": "04_best_valid/routes_l3d.json",
+      "sha256": "79528cf8f0fddb53439b7c27ce225f647ce1c96393b8cbc52fce7632db800f33",
+      "bytes": 2159867
+    },
+    {
+      "path": "04_best_valid/transition_stats.json",
+      "sha256": "66360aae3f67f488f43c16bbbdeb75c2c00f35ab359385bb1501f8f6556dca4b",
+      "bytes": 495
+    },
+    {
+      "path": "04_best_valid/validation.json",
+      "sha256": "9123089d325ace881e636656ac1b9c88a178cf44d7bbbfc6a366209ba587d1a7",
+      "bytes": 81033
+    },
+    {
+      "path": "05_validation/E0.json",
+      "sha256": "8a3a30c9ad6f7c20a680417e0b2fc21a7e0edc153a3aabaf2a3a2de97508b8f5",
+      "bytes": 220
+    },
+    {
+      "path": "05_validation/E1.json",
+      "sha256": "b5b27e2d5a0d4897827b71b58da898339addf8eaaee18f44bc6335922e95a492",
+      "bytes": 611
+    },
+    {
+      "path": "05_validation/E2.json",
+      "sha256": "46b8ec9c1343fb2d3df47e31a04ed0a9217f6d2c45f8498a1abc5fc9798dd5f0",
+      "bytes": 610
+    },
+    {
+      "path": "05_validation/E3.json",
+      "sha256": "890f6c9f81e52f491d9dfb80c1198361d7f1ab88ceb011623b740f06c1e76327",
+      "bytes": 618
+    },
+    {
+      "path": "05_validation/E4-A.json",
+      "sha256": "967f0b3a9e9e9782e0049b8b7bc1befd776592c4c0998a83dcda235bc6133592",
+      "bytes": 649
+    },
+    {
+      "path": "05_validation/E4-B.json",
+      "sha256": "d09d70645edb4c288f82bf54fbceb81618f74bd483a5535374bf2a94bf89eb39",
+      "bytes": 649
+    },
+    {
+      "path": "05_validation/E4.json",
+      "sha256": "311fe17b7f7bcea1821e22e4c875b01eb1e15f3dfc543aee22c6e0502f233b77",
+      "bytes": 642
+    },
+    {
+      "path": "06_figures/chord_partition_bounds.png",
+      "sha256": "b7a0e64307db2001ccf28f7bb141dd5a1ec3406d6144203dc6d3b8cfb43578a9",
+      "bytes": 79799
+    },
+    {
+      "path": "06_figures/E0/original_cad.png",
+      "sha256": "2160ff618325caff9ac706f6ebda81cc7c00494a7414814f886c31b36e66d791",
+      "bytes": 407765
+    },
+    {
+      "path": "06_figures/E1/engineering_distributions.png",
+      "sha256": "aaae804bf5808cfb8eb991ccf533e866505b1d4c3410ca795ff4455e207189bd",
+      "bytes": 130341
+    },
+    {
+      "path": "06_figures/E1/per_height_routes.png",
+      "sha256": "07b3d78fda958b191fc2e227e7ca1cc6bd077cf402f0431973ddddd29dbb6237",
+      "bytes": 757237
+    },
+    {
+      "path": "06_figures/E1/projection_and_3d.png",
+      "sha256": "97f944d2f7a1dc201da2f43373a16840a2dcba38e65a1f33dcff2db9df687869",
+      "bytes": 1597015
+    },
+    {
+      "path": "06_figures/E1_E4_crossings_and_length.png",
+      "sha256": "d9b1ade7faa7b902429c7974e2ad1351e52dfa1ad11214b0584f224890425fae",
+      "bytes": 51610
+    },
+    {
+      "path": "06_figures/E2/engineering_distributions.png",
+      "sha256": "f64d083135e6531d2982fcdbc9574d37c5003e62d2ec2efeb1d47200ed8e61a4",
+      "bytes": 124734
+    },
+    {
+      "path": "06_figures/E2/per_height_routes.png",
+      "sha256": "cc8def74860e81ffa4b09dd3984651aad5cf523e07c4a7358dffc4f833540e65",
+      "bytes": 1351896
+    },
+    {
+      "path": "06_figures/E2/projection_and_3d.png",
+      "sha256": "042c84335d9d3b6e521c850f50c1a0a7f92e94cd26915fa0b02b5dbce633af6e",
+      "bytes": 1424378
+    },
+    {
+      "path": "06_figures/E3/engineering_distributions.png",
+      "sha256": "930c64c20bc4af96380c38570cc165ce908f052eecf6e1cd304978a6338a0c34",
+      "bytes": 126344
+    },
+    {
+      "path": "06_figures/E3/per_height_routes.png",
+      "sha256": "bf075223e0ef607442e200ec993aae003927e4b782ab62f7b5a4d1f5d69a740d",
+      "bytes": 1343759
+    },
+    {
+      "path": "06_figures/E3/projection_and_3d.png",
+      "sha256": "e1bc8a4ffb2c1013c17e043c392c347de7ea363527cb72c07219880afae6514d",
+      "bytes": 1438696
+    },
+    {
+      "path": "06_figures/E3_E4_convergence.png",
+      "sha256": "fa5951c6bb40c377d3d6988753405f7c0b99eb188ce94489bf1f0ca34d023ddf",
+      "bytes": 75470
+    },
+    {
+      "path": "06_figures/E4/engineering_distributions.png",
+      "sha256": "b39e949e2d64f9bc0c06bdb1bd59a820db23383300567d5d7415ae158eccecab",
+      "bytes": 127303
+    },
+    {
+      "path": "06_figures/E4/per_height_routes.png",
+      "sha256": "145ce8865415daac61156d7825a94b9e98d55574fefb13b14ae963558b31e2f7",
+      "bytes": 1355791
+    },
+    {
+      "path": "06_figures/E4/projection_and_3d.png",
+      "sha256": "9f5f785fe1bed114444819810bf4c357e59b06791d47917b3fbd5b2600a54656",
+      "bytes": 1479189
+    },
+    {
+      "path": "06_figures/E4_single_arc_vs_combination.png",
+      "sha256": "6d50e986fd1e98a82b4a08395e5497eda2db6d25647ae831f959bcc485fcbb84",
+      "bytes": 42165
+    },
+    {
+      "path": "06_figures/example_local_3d_before_after.png",
+      "sha256": "7b149561fdfe23507f6e32f77970c8edf2f220c15ba5e602d7918b3b72b69ce8",
+      "bytes": 221568
+    },
+    {
+      "path": "06_figures/global_chord_conflict_graph.png",
+      "sha256": "b6d7563da52ec71bbb9edcbc38eda275ba87995a214fff3ec3daf5daa2570d7d",
+      "bytes": 52997
+    },
+    {
+      "path": "06_figures/mapped_ports_topology_and_connection_matrix.png",
+      "sha256": "046bcae741c988217a760cd80b1088b79d4f0fb7997ab1a297e2badfa2fc21af",
+      "bytes": 1011950
+    },
+    {
+      "path": "07_reports/algorithm_adaptation_report.md",
+      "sha256": "89e8c3892e7b8850eddc47c1a07c37068e85f1918b905494bd28b1e86f824e3f",
+      "bytes": 4342
+    },
+    {
+      "path": "07_reports/best_solution_manifest.json",
+      "sha256": "b394079f005146415da50e3ef70e5eb009541e511efda2221006c371d818e2a7",
+      "bytes": 3469
+    },
+    {
+      "path": "07_reports/engineering_feasibility_report.md",
+      "sha256": "ac90b6061bc5c568f10a8326b0777fa49e2d15dde6db7a08143c3e6cb75ca434",
+      "bytes": 1244
+    },
+    {
+      "path": "07_reports/failure_analysis.md",
+      "sha256": "b2976469aa0215b58a7365833ce0bf402af561776f7274e2ee6af28b73c31219",
+      "bytes": 1477
+    },
+    {
+      "path": "07_reports/FINAL_REPORT.md",
+      "sha256": "ae5c02cfcb94b032bdaf1fc11392ace15bbc99e604e5263444c8ec4c4cf0241a",
+      "bytes": 4851
+    },
+    {
+      "path": "07_reports/single_vs_multi_arc_report.md",
+      "sha256": "af31b175486873a38d88019983c5d362d3fa546df0ebbf5e2384ae09488f676c",
+      "bytes": 1420
+    },
+    {
+      "path": "07_reports/topology_analysis_report.md",
+      "sha256": "d87126f57658ab053aa54f2199ddd7309ab668f3864b8c9d8f7a1b9fa95a1f9b",
+      "bytes": 1223
+    },
+    {
+      "path": "comparison.csv",
+      "sha256": "652653059775d2d10fd22d78374d2cba17bb6f3dfe4beec6dfb7439bb9abd32c",
+      "bytes": 1326
+    },
+    {
+      "path": "comparison.json",
+      "sha256": "c6d40ed7321f101ee4ba385a5fe175055db5c6053d03426c579dccf246ec1441",
+      "bytes": 14910
+    },
+    {
+      "path": "README.md",
+      "sha256": "de5c93d4f5e4362741123774c2d68bcaabddaee848a4336b739f976ef39ec00a",
+      "bytes": 606
+    },
+    {
+      "path": "REPRODUCTION.md",
+      "sha256": "782eef43c68e1ccbed5d27e05a4e774a8a1f9bb7ccdd6feed0fa203524d8ae31",
+      "bytes": 2812
+    },
+    {
+      "path": "SPEC.md",
+      "sha256": "61adac32c1e951a7acae38d28ad8ae1828267c0f72c59613dd4d28e5ccf15afd",
+      "bytes": 24075
+    }
+  ]
+}

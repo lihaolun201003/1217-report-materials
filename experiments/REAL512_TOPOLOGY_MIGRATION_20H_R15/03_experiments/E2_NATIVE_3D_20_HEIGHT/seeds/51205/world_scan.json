@@ -1,0 +1,62 @@
+{
+  "violations": [
+    {
+      "kind": "transition_vs_flat",
+      "route_id": 407,
+      "other_route": 178,
+      "distance_mm": 0.05,
+      "point": [
+        10.0,
+        115.375,
+        0.175
+      ]
+    },
+    {
+      "kind": "transition_vs_transition",
+      "route_id": 407,
+      "other_route": 178,
+      "distance_mm": 0.05,
+      "point": [
+        10.0,
+        115.375,
+        0.175
+      ]
+    },
+    {
+      "kind": "transition_vs_flat",
+      "route_id": 412,
+      "other_route": 147,
+      "distance_mm": 0.05,
+      "point": [
+        10.0,
+        114.125,
+        0.175
+      ]
+    },
+    {
+      "kind": "transition_vs_transition",
+      "route_id": 412,
+      "other_route": 147,
+      "distance_mm": 0.05,
+      "point": [
+        10.0,
+        114.125,
+        0.175
+      ]
+    }
+  ],
+  "by_kind": {
+    "transition_vs_flat": 2,
+    "transition_vs_transition": 2
+  },
+  "offending_route_ids": [
+    407,
+    412
+  ],
+  "checked": 512,
+  "added": 512,
+  "world": {
+    "clearance_mm": 0.05,
+    "body_plane_count": 18
+  }
+}
