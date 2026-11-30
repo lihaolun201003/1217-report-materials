@@ -1,0 +1,61 @@
+{
+  "command": [
+    "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\fullwave.exe",
+    "-hide",
+    "design.ind",
+    "prefix=out",
+    "wait=0"
+  ],
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\experiments\\RSoft_OPTICAL_VALIDATION_PHASE2\\03_crossing_crosstalk\\a90_g0.15_p18_y10_pml2_t110_ports8-10-12_modes_control\\8d44c0f11b834e64\\attempt-1796048558674955900",
+  "parameters": {
+    "solver_sha256": "7de27453636534f92fe536b658528ce7815b6b247024b11dff908a59eb83bb6a",
+    "input_sha256": "3df877ab83cbdedeb665aab7539dcd94a2361eb995cc0f0937813d34dd0674d4",
+    "auxiliary_sha256": {
+      "mode_ex.m00": "34a3624fdefb76e483d2e170a3cf34da729281d46780d11734b041c7dab401cd",
+      "mode_ex.m01": "7c47c5356d011fb82717f134327b78a753bd7f480aa8f13372942502f326e351",
+      "mode_ex.m02": "4dc09640432e46361359e7fdc1c6d21abcb172c9c1e7f8c579c140d37f607396",
+      "mode_ex.m03": "80b176120eab8bd2772ab297913ce96b9684fc3cb80025fa573a926f532c73f4",
+      "mode_ex.m04": "84a687c9f5a23d6d539cbcfe2d4112a6696efbc16667887d5e944d20d24eff50",
+      "mode_ex.m05": "9f85bb844277eb3f2437b7d80bf4564a6843dc41e6dec3d995261e801cc88d5a",
+      "mode_ey.m00": "d14721f01088cf33446ed6179ec763bb889b51b6a660967e5cb6f8adacc2b479",
+      "mode_ey.m01": "78e077174f5e20c02b384ad7bb3a4d9a32fe02f9118594722694844d29ca532b",
+      "mode_ey.m02": "bc30d26e7f00957e74d72b2b425223eda3abeb248fe959a5d5c4f7a7b66a4309",
+      "mode_ey.m03": "b861ef72195c0d703eb4ea9f5ebbc6475f183440359d236c3c035d7ab226a70b",
+      "mode_ey.m04": "abe7d30f0599129fd59061953e32f3c29de0bfa5dcd5dd981e42b41939595e9c",
+      "mode_ey.m05": "cb5b2d8e12e24fa9f467510bb3ab6eca44368b475c3e74c3b4a32156a8b6bda7",
+      "mode_ez.m00": "83a021a251b19c2f15d62a3a3177e4bcdd3a7367707b1ff5163feaa78792eff9",
+      "mode_ez.m01": "0403d7a54b700197defed664b18d6ad10ba3047bb75557f08e98bba59baeb10f",
+      "mode_ez.m02": "c3ec37b5333f607d334dce06a941fcf9e00d9057a695672b87d317d2e275a3ba",
+      "mode_ez.m03": "308faf0831bb63e505b6bf9851c80d83ec26ffb85f74eb18a731144471a06d87",
+      "mode_ez.m04": "dc1629dffd4922de0f046b85c65bc513b5997dcb4f793203c570b28904e9e52e",
+      "mode_ez.m05": "77d25566f5e8450cae8e2264a988665da54cecde9a2a78c91fa93bc6d318a2f7",
+      "mode_hx.m00": "5fedcf52a0f82f3e2f03064b0978a5f280cfcf429f1d51ab1796a5fd11308afc",
+      "mode_hx.m01": "964e5fdae115921c6e32a8ffaa5ef0770adc19c58731f97f90e7b343ef88874c",
+      "mode_hx.m02": "60ce5b12299365f11a9656a0815ef126dbf5acadf99315e02221ad04387d3593",
+      "mode_hx.m03": "a65d0079afb866117b00108a0a5452dd1aa1c30e9db440b33dd8ca5b026dcb44",
+      "mode_hx.m04": "5d5ca29560212112d38f8e7ec4a8b39ebcd4880b361b11df8c016e3819d084ed",
+      "mode_hx.m05": "fce89dc91a874ab487f074bb033501affbc1147a674d487e1253930e2c7a96bc",
+      "mode_hy.m00": "5fcbb39ed0e20fec3eaa6fde96a99cbef15140f9c541a5989714439bc4330e83",
+      "mode_hy.m01": "18384c32cdb1f10960f79b60f1072f48b1ee07608125293e08660913da3460d5",
+      "mode_hy.m02": "68cfd915ad77c8f22cd0e0906c9f3dada37928038cb055bea97d2398988362b9",
+      "mode_hy.m03": "4ee94bfdf7b0967264745374e987fb907a42acae054e962cf3a1dc786846e009",
+      "mode_hy.m04": "188ea374f51957fda8afbebc8e078f5bb6836614d9bf51f4af17c0bd8e7fc1d4",
+      "mode_hy.m05": "ef350b3e948658614d2caf7ceb252ebf585fd1a67c2114e5270d435834dd8aa5",
+      "mode_hz.m00": "f336d1287a9811634a7964d0e1e0183edcaf5c895a18b375fb70500a993697ab",
+      "mode_hz.m01": "51674708e9940562ab1cb62c84fec6679b6fdbe7c36c871868e83f26373d7118",
+      "mode_hz.m02": "42d145e85b3ff21ad037722cd9108eba7c044783f2ac004ac39b1c86638a98df",
+      "mode_hz.m03": "d4c153683c9ff40ac90e87ec7c43e9bf27944059a91ddb5633d7fef7a4d8c453",
+      "mode_hz.m04": "34b8221078da89324454d2037b9675b31c78fe3404e417a2f61d6a4b79458e3d",
+      "mode_hz.m05": "fe1b507a0f90e02822b2939558281f370b9cc1a1d3ad6b850ac978c46f195ad2"
+    },
+    "options": {},
+    "expected": [
+      "out.tmn"
+    ]
+  },
+  "timeout_s": 2400,
+  "rsoft_install": "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft",
+  "success": false,
+  "cancelled": true,
+  "cancellation_reason": "The 0.18 µm combined monitor diagnostic is complete. The 0.15 µm control with separate monitors remains in progress."
+}

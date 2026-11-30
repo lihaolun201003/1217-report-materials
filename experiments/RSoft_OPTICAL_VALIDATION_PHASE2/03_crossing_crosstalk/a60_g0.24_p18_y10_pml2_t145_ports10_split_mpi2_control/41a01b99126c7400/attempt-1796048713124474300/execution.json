@@ -1,0 +1,34 @@
+{
+  "command": [
+    "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\fwmpirun.exe",
+    "-np",
+    "2",
+    "-hosts",
+    "localhost",
+    "-hide",
+    "design.ind",
+    "prefix=out",
+    "wait=0"
+  ],
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\experiments\\RSoft_OPTICAL_VALIDATION_PHASE2\\03_crossing_crosstalk\\a60_g0.24_p18_y10_pml2_t145_ports10_split_mpi2_control\\41a01b99126c7400\\attempt-1796048713124474300",
+  "parameters": {
+    "solver_sha256": "7de27453636534f92fe536b658528ce7815b6b247024b11dff908a59eb83bb6a",
+    "input_sha256": "b05b6e122bf2fcf9cb903d8e3d16a71e9468815223641cea92880236674f2f8c",
+    "auxiliary_sha256": {},
+    "options": {},
+    "expected": [
+      "out.tmn"
+    ],
+    "mpi": 2,
+    "launcher_sha256": "d901c50be6f912327e52c38aabee12b3db8efb589ac55db36d34e9c287d4814b"
+  },
+  "timeout_s": 1400.0,
+  "rsoft_install": "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft",
+  "return_code": 0,
+  "time_s": 204.172,
+  "peak_working_set_bytes": 7708672,
+  "missing_outputs": [],
+  "solver_errors": [],
+  "post_solve_exit_exception": false,
+  "success": true
+}

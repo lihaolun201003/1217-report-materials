@@ -1,0 +1,75 @@
+{
+  "source_commit": "8c753955674958172792ae50ba9fdd66ea056739",
+  "source_path": "experiments/COLD_START_20_HEIGHT_1024/10_best_valid",
+  "hashes": {
+    "assignment_1024.csv": "5abb13315f3f31c1a5552cae95583cebd66009609c53443c3ea319392790335e",
+    "BEST_VALID.json": "becea7753110c54bda4bb464d715a7587552f60c327dd03ff7e87c5edafd716b",
+    "crossing_stats.json": "02ee0533bb338d8c020b1abaad7334be3809994cd2e95eb880a408086c05203d",
+    "layer_planes.json": "40e3940260aad26afacd4858f09d39068e14b2117a6217cea4dd66a5e85a099f",
+    "physical_layer_stack.json": "432cf953939b9d5c1dab804c1d0f792d9384c7373850ea16696b2b8681f4335a",
+    "process_rules.json": "da223ccd107286d1122db08abc1a46ec569a2be1955ce779f943f17b2c3de592",
+    "routes_l3d.json": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753",
+    "validation\\validation.json": "237a2e15e0d7c278714a29d74feab27d5b9979bf2271517718816ea4562c0db2",
+    "validation\\validator_consistency_tests.json": "1f40eef921365a704179fba2c06cc363eb73dbe3e6dcaa1622e82e4ebfd44e50",
+    "validation.json": "b6526b6dc537d2f8c64e96f054eb130cd13194cea12570912d431cbe99162367"
+  },
+  "metadata_differences": [
+    {
+      "file": "BEST_VALID.json",
+      "actual_bytes": 1751,
+      "actual_sha256": "becea7753110c54bda4bb464d715a7587552f60c327dd03ff7e87c5edafd716b",
+      "frozen": {
+        "bytes": 1441,
+        "sha256": "1e2674dff71c8ef67a6d6a96b0c08634e0e832b2abf13724c9b171827bf31340"
+      }
+    }
+  ],
+  "routes": 1024,
+  "crossings": 1283,
+  "unique_pairs": 1221,
+  "physical_heights_mm": [
+    -0.325,
+    -0.275,
+    -0.225,
+    -0.175,
+    -0.125,
+    -0.075,
+    -0.025,
+    0.025,
+    0.075,
+    0.125,
+    0.175,
+    0.225,
+    0.275,
+    0.325,
+    0.375,
+    0.425,
+    0.475,
+    0.525,
+    0.575,
+    0.625
+  ],
+  "min_height_pitch_mm": 0.04999999999999993,
+  "min_angle_deg": 5.153763,
+  "max_angle_deg": 90.0,
+  "total_length_mm": 156597.22152165722,
+  "max_route_length_discrepancy_mm": 4.973514933226397e-10,
+  "max_crossing_point_discrepancy_um": 0.00065269331873821,
+  "max_crossing_angle_discrepancy_deg": 3.6812105079775392e-06,
+  "transitions": 1950,
+  "transitions_by_abs_height_um": {
+    "50.0": 446,
+    "100.0": 312,
+    "150.0": 210,
+    "200.0": 310,
+    "250.0": 240,
+    "300.0": 186,
+    "350.0": 142,
+    "400.0": 98,
+    "450.0": 6
+  },
+  "transition_radii_mm": [
+    15.0
+  ],
+  "note": "Crossings use the frozen D56 event list. Arc-length positions and tangents are reconstructed in mm."
+}
