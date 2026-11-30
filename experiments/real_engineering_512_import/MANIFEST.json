@@ -1,0 +1,211 @@
+{
+  "schema": "real_engineering_512_import_manifest_v1",
+  "data_scope": "local_only",
+  "repository_base_commit": "8c753955674958172792ae50ba9fdd66ea056739",
+  "g7_algorithm_commit": "4cf5b3e",
+  "reference_environment": {
+    "python": "3.10.11",
+    "ezdxf": "1.4.5",
+    "numpy": "2.2.6",
+    "shapely": "2.1.2",
+    "matplotlib": "3.10.9"
+  },
+  "router_snapshot": {
+    "four_side_1024/geometry.py": "b9b7dcca9e450348ee849b1678f62400d5d628ba8f85e4639df1606ce15dc345",
+    "four_side_1024/fslw/validate_fslw.py": "176979026730a895849d45fb50efe90e213a63161987fbfd3e73d9b67043680d",
+    "four_side_1024/fanout1024/xyzrouter/paths.py": "d71109b2cee52ddf1fc6f668e0aa14b541564f730319a745364d130559bc0570",
+    "four_side_1024/fanout1024/xyzrouter/route_state.py": "c143eea0af4782abd7c5d18e802ab305eb3fe36cb1145bd7354ab02925c22d53"
+  },
+  "entries": [
+    {
+      "path": ".gitattributes",
+      "bytes": 45,
+      "sha256": "4a98e517644ba4078ab316cd932f6acfef0008be16ad9b45ced31a9c7aa7c082"
+    },
+    {
+      "path": "baseline.py",
+      "bytes": 16580,
+      "sha256": "2cae587ebba1c0dbe861d8698503e42709fc7382fff2029ff83382669bca42e5"
+    },
+    {
+      "path": "baseline_contacts.csv",
+      "bytes": 8706278,
+      "sha256": "38e45f7617580f4073f1f7d01627f1985d9f275261d3b4916674d166d7734b7e"
+    },
+    {
+      "path": "baseline_metrics.json",
+      "bytes": 12485,
+      "sha256": "5ae143d8ff8ffac6337efb71de92d69e0f9a3f522fc2064a20e915f891157bc7"
+    },
+    {
+      "path": "baseline_per_route.csv",
+      "bytes": 75719,
+      "sha256": "5d0d2da012b6ede5bbb91bb9beebb7939e9bbe902ab235ccdc11b46aaf47c35a"
+    },
+    {
+      "path": "baseline_spacing.csv",
+      "bytes": 385,
+      "sha256": "a73f371da4cb2cbe3adfce921e270efbee7a7b30ff6c0618209bce77284792e4"
+    },
+    {
+      "path": "baseline_tangent_jumps.csv",
+      "bytes": 18428,
+      "sha256": "0304b8a155c74805db939a2bc7504760b9a0a3ef77c0bb95956dbfdbaf1fbd6f"
+    },
+    {
+      "path": "convert_dxf.py",
+      "bytes": 13029,
+      "sha256": "b879488944857befeef8edec4e9cf87e9d73c5b64b9d26bfd9a4f4f732d2262f"
+    },
+    {
+      "path": "coordinate_transform.json",
+      "bytes": 1865,
+      "sha256": "e2af931b5b283c1a404d3a4ae29c95f337633d14a62e4f45704a7f83ee459d49"
+    },
+    {
+      "path": "draw_baseline.py",
+      "bytes": 4614,
+      "sha256": "157479e82d4a341e41e2340fe21e3db9a2ed1990e2ae6531538faf0f3b3bd08b"
+    },
+    {
+      "path": "dxf_entity_mapping.csv",
+      "bytes": 52998,
+      "sha256": "1f0adbce19edef7f635b25f1cafd1e329f895dece1c7db8cfbb8d22e4739222f"
+    },
+    {
+      "path": "dxf_parsing_report.md",
+      "bytes": 3973,
+      "sha256": "a5789f7e3b3a33beef22104d3b4c9ab039ebfe3a60a31fb1a4873aaea42984e9"
+    },
+    {
+      "path": "experiment_io.py",
+      "bytes": 1273,
+      "sha256": "eb79ee92231d3d47e1a9589e39d273380ba233a30230eba36c0c58ebb9edf10c"
+    },
+    {
+      "path": "extraction_evidence.json",
+      "bytes": 9261,
+      "sha256": "b195f1f99db2351b6010eaf97979c62faeb0507a8cbd35166b9d8a95f4111765"
+    },
+    {
+      "path": "manifest.py",
+      "bytes": 2343,
+      "sha256": "bb8d124ed3cb06b5cf2c600e48a0ee6dc537dc8bb151308549cb3219741fc790"
+    },
+    {
+      "path": "original/256图一11.30.dxf",
+      "bytes": 266940,
+      "sha256": "c2ce1caa1d7b9b13334ef1eba7e42068f3ca3b5cbc46abfdf2de1239fc930f97"
+    },
+    {
+      "path": "original/256图二11.30.dxf",
+      "bytes": 291933,
+      "sha256": "1fb351dcfc524452f204032927766d337acd9d28f40d735707e5adbe9c1a73fc"
+    },
+    {
+      "path": "plots/connection_graph.png",
+      "bytes": 2161362,
+      "sha256": "e1840c0fefc5204d8e0e7b21e99a1ebb56c2935b509f69b542874f31bdc9a9a0"
+    },
+    {
+      "path": "plots/layers_overlay_xy.png",
+      "bytes": 635939,
+      "sha256": "bb3030a1fd81625bc7db2eec3a16ff59f17e9722f563b9613dbebb3a5863d2b3"
+    },
+    {
+      "path": "plots/original_layer1.png",
+      "bytes": 385476,
+      "sha256": "7bd3809351c383d8f2b169a99b2baa265d6da3408c4383a14c0019d0ed9018f6"
+    },
+    {
+      "path": "plots/original_layer2.png",
+      "bytes": 363379,
+      "sha256": "f0f19755b0302a91f0385c130379cac8d8e65ea1c83f59be94905e611272678a"
+    },
+    {
+      "path": "plots/port_distribution.png",
+      "bytes": 101787,
+      "sha256": "7e7f0e16bfa9e724c1a12b88e9621b6d7549ead66b8d28b1b44d51fd293aa03c"
+    },
+    {
+      "path": "plots/redrawn_layer1_cad.dxf",
+      "bytes": 153426,
+      "sha256": "79683bf4234768f113966de8138dae8bb266a035e168ab0992e9d96fcb01b98f"
+    },
+    {
+      "path": "plots/redrawn_layer2_cad.dxf",
+      "bytes": 168915,
+      "sha256": "92aaf7faafceea3be1bed1206602b9b33f8f96fa4100af1d6eeabda755d13b67"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2960,
+      "sha256": "116a13ba5cdd72c727f01b2a7b1139a9c86bb142e373d3a43d2a9ba14ea3da1f"
+    },
+    {
+      "path": "real_256_layer1.csv",
+      "bytes": 13699,
+      "sha256": "014d824d093b3e72c7b9f1d085da4742249d31f9f578a2df0f1513178907ee4f"
+    },
+    {
+      "path": "real_256_layer2.csv",
+      "bytes": 13807,
+      "sha256": "af37f6fe1204907c7a8898943a9dcc7874c2494d8f286d22dfab9ac0d993dc7b"
+    },
+    {
+      "path": "real_512_combined.csv",
+      "bytes": 27347,
+      "sha256": "cf6ebcfd478b39fb98d3c464ab5da45cfe58e2e7c1eeddd6324278b71628ae72"
+    },
+    {
+      "path": "real_512_connections.csv",
+      "bytes": 56714,
+      "sha256": "9708ed6ccd83350ce1e70e81a3382b42fcf64aa18fe191892ffafccf1b23e5b2"
+    },
+    {
+      "path": "real_512_original_geometry.json",
+      "bytes": 2264724,
+      "sha256": "95a4a7128d66d43abd4459479276fa8d7ad2a45c61932e6242f49d8d69eed866"
+    },
+    {
+      "path": "real_512_ports.csv",
+      "bytes": 175789,
+      "sha256": "3bdf3ae28c8dcfb2e0ba72e08260b96d046b2c64d111694df0c101a102d85265"
+    },
+    {
+      "path": "report.md",
+      "bytes": 4614,
+      "sha256": "fb221907d4dc5a7748778c5f3020da69d77081e8bbe9075e99ce4ad8937aafc9"
+    },
+    {
+      "path": "repository_audit.md",
+      "bytes": 9968,
+      "sha256": "c36d79c4dd5529e2055ca691461775079088cc43637c229e804412e3100428d2"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 59,
+      "sha256": "005392026fbb9f5526af2392aa4055862b78e1ca96ce40efeed36ab6cc5f9f03"
+    },
+    {
+      "path": "router_adapter.py",
+      "bytes": 3605,
+      "sha256": "2476d0b9b04d0b0753334753bae0c47657f0ca983a2362fb5fc019e1eb9f0d81"
+    },
+    {
+      "path": "unresolved_questions.md",
+      "bytes": 1907,
+      "sha256": "56566e970764b72c50e2b618d7a65441b2b5fed2f9fb06d23a6735817e89e0ea"
+    },
+    {
+      "path": "validate_import.py",
+      "bytes": 18307,
+      "sha256": "cf801b9fa0a15a5b984f95752cec7507c497a6c00927dfc0a6cb4ca420eff9c3"
+    },
+    {
+      "path": "validation.json",
+      "bytes": 2154,
+      "sha256": "bdbe43f9fed4b44ca27bb76f44a776b90bbb239c38da4e98b7cbf5b47b46b915"
+    }
+  ]
+}

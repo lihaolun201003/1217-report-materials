@@ -1,0 +1,508 @@
+{
+  "units": "mm",
+  "g1_tolerance_deg": 0.0001,
+  "contact_dedup_mm": 1e-05,
+  "near_disjoint_threshold_mm": 0.3,
+  "process_verdict": null,
+  "optical_loss": null,
+  "contours": {
+    "L1": [
+      0,
+      0,
+      120.0,
+      362.0
+    ],
+    "L2": [
+      0,
+      0,
+      120.0,
+      362.0000000000018
+    ]
+  },
+  "port_banks": {
+    "L1_E": {
+      "count": 256,
+      "x_mm": {
+        "count": 256,
+        "min": 169.9977711412721,
+        "mean": 169.99990422872654,
+        "median": 170.0,
+        "p95": 170.0,
+        "max": 170.0
+      },
+      "y_mm": {
+        "count": 256,
+        "min": 24.90000000000282,
+        "mean": 180.99982155767154,
+        "median": 181.0000000000025,
+        "p95": 328.5719545842386,
+        "max": 337.1000000000022
+      },
+      "adjacent_delta_y_mm": {
+        "count": 255,
+        "min": 0.2969545842338448,
+        "mean": 1.2243137254901937,
+        "median": 0.30000000000063665,
+        "p95": 5.0,
+        "max": 35.0
+      },
+      "adjacent_delta_y_histogram_mm": {
+        "0.3": 210,
+        "5.0": 28,
+        "35.0": 3,
+        "0.296955": 7,
+        "0.303045": 7
+      }
+    },
+    "L1_W": {
+      "count": 256,
+      "x_mm": {
+        "count": 256,
+        "min": -50.29999999999882,
+        "mean": -50.03763059719088,
+        "median": -50.0,
+        "p95": -50.0,
+        "max": -50.0
+      },
+      "y_mm": {
+        "count": 256,
+        "min": 38.414999999999964,
+        "mean": 192.41482155767082,
+        "median": 192.41499999999996,
+        "p95": 342.5900000000006,
+        "max": 346.4150000000009
+      },
+      "adjacent_delta_y_mm": {
+        "count": 255,
+        "min": 0.29695458423520904,
+        "mean": 1.2078431372549054,
+        "median": 0.3000000000001819,
+        "p95": 0.303045415762881,
+        "max": 71.20000000000209
+      },
+      "adjacent_delta_y_histogram_mm": {
+        "0.3": 226,
+        "5.0": 4,
+        "0.296955": 11,
+        "0.303045": 11,
+        "71.2": 3
+      }
+    },
+    "L2_W": {
+      "count": 256,
+      "x_mm": {
+        "count": 256,
+        "min": -49.99999999999909,
+        "mean": -49.99999999999909,
+        "median": -49.99999999999909,
+        "p95": -49.99999999999909,
+        "max": -49.99999999999909
+      },
+      "y_mm": {
+        "count": 256,
+        "min": 9.81605160648769,
+        "mean": 163.81605160648797,
+        "median": 163.81605160648814,
+        "p95": 313.9910516064879,
+        "max": 317.8160516064877
+      },
+      "adjacent_delta_y_mm": {
+        "count": 255,
+        "min": 0.2999999999960892,
+        "mean": 1.2078431372549019,
+        "median": 0.3000000000001819,
+        "p95": 0.3000000000038199,
+        "max": 71.20000000000118
+      },
+      "adjacent_delta_y_histogram_mm": {
+        "0.3": 248,
+        "5.0": 4,
+        "71.2": 3
+      }
+    },
+    "L2_E": {
+      "count": 256,
+      "x_mm": {
+        "count": 256,
+        "min": 170.0,
+        "mean": 170.0,
+        "median": 170.0,
+        "p95": 170.0,
+        "max": 170.0
+      },
+      "y_mm": {
+        "count": 256,
+        "min": 24.90105160649273,
+        "mean": 181.0010516064897,
+        "median": 181.00105160650014,
+        "p95": 328.57605160648893,
+        "max": 337.1010516064889
+      },
+      "adjacent_delta_y_mm": {
+        "count": 255,
+        "min": 0.29999999996789484,
+        "mean": 1.224313725490181,
+        "median": 0.30000000000063665,
+        "p95": 5.0,
+        "max": 35.00000000001501
+      },
+      "adjacent_delta_y_histogram_mm": {
+        "0.3": 224,
+        "5.0": 28,
+        "35.0": 3
+      }
+    }
+  },
+  "overall_same_layer": {
+    "routes": 512,
+    "total_mm": 170537.27235607573,
+    "inside_mm": 119327.66344064112,
+    "entry_mm": 25600.006686575955,
+    "exit_mm": 25609.602228858672,
+    "other_exterior_mm": 0.0,
+    "max_abs_split_residual_mm": 1.7053025658242404e-13,
+    "lengths_mm": {
+      "count": 512,
+      "min": 220.0000012784091,
+      "mean": 333.08061007046047,
+      "median": 311.66729715025656,
+      "p95": 479.56442653589767,
+      "max": 523.5009265358933
+    },
+    "inter_route_contacts": {
+      "crossing": 30542
+    },
+    "inter_route_unique_pairs": {
+      "crossing": 29605,
+      "tangency": 0,
+      "endpoint_touch": 0,
+      "corner_touch": 0,
+      "overlap": 0
+    },
+    "crossings_per_route": {
+      "count": 512,
+      "min": 7,
+      "mean": 119.3046875,
+      "median": 120.5,
+      "p95": 192.45,
+      "max": 237
+    },
+    "crossing_angles_deg": {
+      "count": 30542,
+      "min": 2.4017013327323538,
+      "mean": 77.37802738028752,
+      "median": 90.0,
+      "p95": 90.0,
+      "max": 90.0
+    },
+    "crossings_at_kink_without_angle": 0,
+    "crossing_angle_bins_deg": {
+      "0-15": 532,
+      "15-30": 1431,
+      "30-45": 1768,
+      "45-60": 2107,
+      "60-75": 2584,
+      "75-90": 22120
+    },
+    "self_contacts": {},
+    "near_disjoint_pairs": 7,
+    "near_disjoint_centerline_mm": {
+      "count": 7,
+      "min": 0.2475810226726749,
+      "mean": 0.290714486373563,
+      "median": 0.2977711412727331,
+      "p95": 0.2988982052135619,
+      "max": 0.2993812326165794
+    },
+    "zero_distance_without_classified_contact": 0,
+    "radius_mm": {
+      "count": 1197,
+      "min": 7.999999999997951,
+      "mean": 10.140350877192978,
+      "median": 10.0,
+      "p95": 12.000000000000409,
+      "max": 20.000000000004036
+    },
+    "radius_histogram_mm": {
+      "10.0": 1034,
+      "20.0": 15,
+      "11.0": 1,
+      "14.0": 9,
+      "13.0": 6,
+      "15.0": 25,
+      "9.0": 4,
+      "18.0": 4,
+      "12.0": 2,
+      "8.0": 97
+    },
+    "absolute_arc_turn_deg": {
+      "count": 1197,
+      "min": 14.31820105497763,
+      "mean": 89.90125493341839,
+      "median": 90.00000000000001,
+      "p95": 90.00000000000172,
+      "max": 90.00000000002284
+    },
+    "signed_turn_histogram_deg": {
+      "90.0": 597,
+      "-90.0": 597,
+      "-61.582877": 1,
+      "-14.318201": 1,
+      "75.901078": 1
+    },
+    "g1_junctions": 3254,
+    "g1_jumps": 265,
+    "zero_length_cad_lines": 1,
+    "routes_with_g1_jumps": 4,
+    "max_g0_gap_mm": 0.0,
+    "max_tangent_jump_deg": 10.66634617169825,
+    "structure_count": {
+      "line_arc": 508,
+      "line_only_polyline": 4
+    },
+    "count_by_arcs_per_route": {
+      "0": 4,
+      "2": 417,
+      "3": 1,
+      "4": 90
+    },
+    "structure_fraction": {
+      "line_arc": 0.9921875,
+      "line_only_polyline": 0.0078125
+    }
+  },
+  "by_layer": {
+    "L1": {
+      "routes": 256,
+      "total_mm": 85093.63274123253,
+      "inside_mm": 59484.023825797674,
+      "entry_mm": 12800.006686576176,
+      "exit_mm": 12809.602228858683,
+      "other_exterior_mm": 0.0,
+      "max_abs_split_residual_mm": 5.684341886080802e-14,
+      "lengths_mm": {
+        "count": 256,
+        "min": 220.0000012784091,
+        "mean": 332.39700289543964,
+        "median": 310.7388898038473,
+        "p95": 479.2203714378214,
+        "max": 514.1309265358983
+      },
+      "inter_route_contacts": {
+        "crossing": 15412
+      },
+      "inter_route_unique_pairs": {
+        "crossing": 14872,
+        "tangency": 0,
+        "endpoint_touch": 0,
+        "corner_touch": 0,
+        "overlap": 0
+      },
+      "crossings_per_route": {
+        "count": 256,
+        "min": 11,
+        "mean": 120.40625,
+        "median": 121.0,
+        "p95": 194.25,
+        "max": 237
+      },
+      "crossing_angles_deg": {
+        "count": 15412,
+        "min": 2.4310364045990016,
+        "mean": 76.7917961416945,
+        "median": 90.0,
+        "p95": 90.0,
+        "max": 90.0
+      },
+      "crossings_at_kink_without_angle": 0,
+      "crossing_angle_bins_deg": {
+        "0-15": 269,
+        "15-30": 715,
+        "30-45": 978,
+        "45-60": 1194,
+        "60-75": 1307,
+        "75-90": 10949
+      },
+      "self_contacts": {},
+      "near_disjoint_pairs": 6,
+      "near_disjoint_centerline_mm": {
+        "count": 6,
+        "min": 0.2475810226726749,
+        "mean": 0.28927002866639356,
+        "median": 0.29777114127227833,
+        "p95": 0.29777114127307414,
+        "max": 0.2977711412731878
+      },
+      "zero_distance_without_classified_contact": 0,
+      "radius_mm": {
+        "count": 593,
+        "min": 8.999999999998861,
+        "mean": 10.613827993254647,
+        "median": 10.0,
+        "p95": 15.000000000000044,
+        "max": 20.000000000004036
+      },
+      "radius_histogram_mm": {
+        "10.0": 529,
+        "20.0": 15,
+        "11.0": 1,
+        "14.0": 9,
+        "13.0": 6,
+        "15.0": 25,
+        "9.0": 2,
+        "18.0": 4,
+        "12.0": 2
+      },
+      "absolute_arc_turn_deg": {
+        "count": 593,
+        "min": 14.31820105497763,
+        "mean": 89.80067817082909,
+        "median": 90.00000000000001,
+        "p95": 90.00000000000001,
+        "max": 90.00000000000001
+      },
+      "signed_turn_histogram_deg": {
+        "90.0": 295,
+        "-90.0": 295,
+        "-61.582877": 1,
+        "-14.318201": 1,
+        "75.901078": 1
+      },
+      "g1_junctions": 1466,
+      "g1_jumps": 14,
+      "zero_length_cad_lines": 0,
+      "routes_with_g1_jumps": 2,
+      "max_g0_gap_mm": 0.0,
+      "max_tangent_jump_deg": 10.66634617169825,
+      "structure_count": {
+        "line_arc": 254,
+        "line_only_polyline": 2
+      },
+      "count_by_arcs_per_route": {
+        "0": 2,
+        "2": 211,
+        "3": 1,
+        "4": 42
+      },
+      "structure_fraction": {
+        "line_arc": 0.9921875,
+        "line_only_polyline": 0.0078125
+      }
+    },
+    "L2": {
+      "routes": 256,
+      "total_mm": 85443.63961484321,
+      "inside_mm": 59843.63961484344,
+      "entry_mm": 12799.999999999778,
+      "exit_mm": 12799.999999999989,
+      "other_exterior_mm": 0.0,
+      "max_abs_split_residual_mm": 1.7053025658242404e-13,
+      "lengths_mm": {
+        "count": 256,
+        "min": 221.45674823729573,
+        "mean": 333.7642172454813,
+        "median": 312.515926535898,
+        "p95": 479.4487136796812,
+        "max": 523.5009265358933
+      },
+      "inter_route_contacts": {
+        "crossing": 15130
+      },
+      "inter_route_unique_pairs": {
+        "crossing": 14733,
+        "tangency": 0,
+        "endpoint_touch": 0,
+        "corner_touch": 0,
+        "overlap": 0
+      },
+      "crossings_per_route": {
+        "count": 256,
+        "min": 7,
+        "mean": 118.203125,
+        "median": 119.5,
+        "p95": 190.5,
+        "max": 220
+      },
+      "crossing_angles_deg": {
+        "count": 15130,
+        "min": 2.4017013327323538,
+        "mean": 77.9751850702542,
+        "median": 89.99999999999896,
+        "p95": 90.0,
+        "max": 90.0
+      },
+      "crossings_at_kink_without_angle": 0,
+      "crossing_angle_bins_deg": {
+        "0-15": 263,
+        "15-30": 716,
+        "30-45": 790,
+        "45-60": 913,
+        "60-75": 1277,
+        "75-90": 11171
+      },
+      "self_contacts": {},
+      "near_disjoint_pairs": 1,
+      "near_disjoint_centerline_mm": {
+        "count": 1,
+        "min": 0.2993812326165794,
+        "mean": 0.2993812326165794,
+        "median": 0.2993812326165794,
+        "p95": 0.2993812326165794,
+        "max": 0.2993812326165794
+      },
+      "zero_distance_without_classified_contact": 0,
+      "radius_mm": {
+        "count": 604,
+        "min": 7.999999999997951,
+        "mean": 9.675496688741704,
+        "median": 10.0,
+        "p95": 10.000000000000975,
+        "max": 10.000000000002501
+      },
+      "radius_histogram_mm": {
+        "10.0": 505,
+        "9.0": 2,
+        "8.0": 97
+      },
+      "absolute_arc_turn_deg": {
+        "count": 604,
+        "min": 89.99999999999675,
+        "mean": 90.00000000000024,
+        "median": 90.00000000000001,
+        "p95": 90.00000000000172,
+        "max": 90.00000000002284
+      },
+      "signed_turn_histogram_deg": {
+        "90.0": 302,
+        "-90.0": 302
+      },
+      "g1_junctions": 1788,
+      "g1_jumps": 251,
+      "zero_length_cad_lines": 1,
+      "routes_with_g1_jumps": 2,
+      "max_g0_gap_mm": 0.0,
+      "max_tangent_jump_deg": 0.8456199139597167,
+      "structure_count": {
+        "line_arc": 254,
+        "line_only_polyline": 2
+      },
+      "count_by_arcs_per_route": {
+        "0": 2,
+        "2": 206,
+        "4": 48
+      },
+      "structure_fraction": {
+        "line_arc": 0.9921875,
+        "line_only_polyline": 0.0078125
+      }
+    }
+  },
+  "inter_layer_projection_only": {
+    "contacts": {
+      "overlap": 3,
+      "crossing": 40119,
+      "tangency": 4
+    },
+    "unique_crossing_pairs": 36373
+  }
+}

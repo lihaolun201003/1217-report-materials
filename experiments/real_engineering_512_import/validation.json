@@ -1,0 +1,78 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "original_sha256_ezdxf_audit_and_open_entities",
+      "passed": true,
+      "counts": {
+        "1": 256,
+        "2": 256
+      },
+      "sha256": {
+        "1": "c2ce1caa1d7b9b13334ef1eba7e42068f3ca3b5cbc46abfdf2de1239fc930f97",
+        "2": "1fb351dcfc524452f204032927766d337acd9d28f40d735707e5adbe9c1a73fc"
+      }
+    },
+    {
+      "name": "connectivity_csv_coverage_and_outline",
+      "passed": true,
+      "routes": 512,
+      "explicit_ports": 1024,
+      "audited_dxf_entities": 539,
+      "original_physical_z_known": false
+    },
+    {
+      "name": "ordered_port_and_geometry_roundtrip_against_native_dxf",
+      "passed": true,
+      "max_xy_roundtrip_mm": 0.0,
+      "max_arc_center_error_mm": 3.2155493553843715e-13,
+      "max_length_error_mm": 1.1368683772161603e-12,
+      "preserved_degenerate_segments": [
+        [
+          475,
+          "C24",
+          1
+        ]
+      ]
+    },
+    {
+      "name": "pinned_g7_csv_reader_and_existing_geometry_contract",
+      "passed": true,
+      "routes": 512,
+      "ports": 1024,
+      "prepared_routes": 512,
+      "accepted_cardinal_headings": 1024,
+      "legacy_fixed_lattice_entry_used": false
+    },
+    {
+      "name": "read_back_dxf_redraw_matches_native_order_bulges_and_contours",
+      "passed": true,
+      "drawings": 2,
+      "routes": 512
+    },
+    {
+      "name": "same_layer1_intersection_crosscheck_ezdxf_geos",
+      "native_dxf_sampling_sagitta_mm": 0.0001,
+      "analytic_events": 15412,
+      "sampled_events": 15412,
+      "different_route_pairs": {},
+      "passed": true
+    },
+    {
+      "name": "same_layer2_intersection_crosscheck_ezdxf_geos",
+      "native_dxf_sampling_sagitta_mm": 0.0001,
+      "analytic_events": 15130,
+      "sampled_events": 15130,
+      "different_route_pairs": {},
+      "passed": true
+    },
+    {
+      "name": "board_inside_length_crosscheck_ezdxf_geos",
+      "passed": true,
+      "native_dxf_sampling_sagitta_mm": 0.0001,
+      "max_inside_length_delta_mm": 0.00020853675664511684
+    }
+  ],
+  "production_3d_reroute_validated": false,
+  "manufacturing_legality": null
+}
