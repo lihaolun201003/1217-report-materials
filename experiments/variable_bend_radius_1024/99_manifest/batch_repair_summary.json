@@ -1,0 +1,696 @@
+{
+ "schema": "vbr_batch_repair_v1",
+ "rows": [
+  {
+   "payload_in": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\E0_frozen_baseline\\routes_l3d.json",
+   "payload_out": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\E0_frozen_baseline\\routes_l3d_repaired.json",
+   "violations_before": 0,
+   "repaired_bodies": 0,
+   "failed_bodies": 0,
+   "remaining_body_parts": 1110,
+   "crossings": 1283,
+   "crossing_pairs": 1221,
+   "min_crossing_angle_deg": 5.153763467,
+   "audit_valid": true,
+   "total_body_length_mm": 150472.270395148,
+   "policy": {
+    "policy": "v2_multi_radius_scored",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "all radii evaluated jointly with the composite score; larger radius is not assumed better"
+   },
+   "arm": "E0_frozen_baseline",
+   "source_payload": "03_experiments\\E2_variable_radius\\E0_frozen_baseline\\routes_l3d.json"
+  },
+  {
+   "payload_in": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\F20_fixed_R20_s0\\routes_l3d.json",
+   "payload_out": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\F20_fixed_R20_s0\\routes_l3d_repaired.json",
+   "violations_before": 7,
+   "repaired_bodies": 4,
+   "failed_bodies": 3,
+   "remaining_body_parts": 1107,
+   "crossings": 1303,
+   "crossing_pairs": 1243,
+   "min_crossing_angle_deg": 5.153763467,
+   "audit_valid": true,
+   "total_body_length_mm": 149894.067403118,
+   "policy": {
+    "policy": "fixed_radius",
+    "radius_mm": 20.0,
+    "description": "all arcs at one fixed radius"
+   },
+   "arm": "F20_fixed_R20_s0",
+   "source_payload": "03_experiments\\E2_variable_radius\\F20_fixed_R20_s0\\routes_l3d.json"
+  },
+  {
+   "payload_in": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\F20_fixed_R20_s1\\routes_l3d.json",
+   "payload_out": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\F20_fixed_R20_s1\\routes_l3d_repaired.json",
+   "violations_before": 7,
+   "repaired_bodies": 4,
+   "failed_bodies": 3,
+   "remaining_body_parts": 1107,
+   "crossings": 1301,
+   "crossing_pairs": 1242,
+   "min_crossing_angle_deg": 5.153763467,
+   "audit_valid": true,
+   "total_body_length_mm": 149849.967052715,
+   "policy": {
+    "policy": "fixed_radius",
+    "radius_mm": 20.0,
+    "description": "all arcs at one fixed radius"
+   },
+   "arm": "F20_fixed_R20_s1",
+   "source_payload": "03_experiments\\E2_variable_radius\\F20_fixed_R20_s1\\routes_l3d.json"
+  },
+  {
+   "payload_in": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\V0_fixed_R15_s0\\routes_l3d.json",
+   "payload_out": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\V0_fixed_R15_s0\\routes_l3d_repaired.json",
+   "violations_before": 3,
+   "repaired_bodies": 3,
+   "failed_bodies": 0,
+   "remaining_body_parts": 1110,
+   "crossings": 1280,
+   "crossing_pairs": 1221,
+   "min_crossing_angle_deg": 5.153763467,
+   "audit_valid": true,
+   "total_body_length_mm": 150523.4262207,
+   "policy": {
+    "policy": "fixed_radius",
+    "radius_mm": 15.0,
+    "description": "all arcs at one fixed radius"
+   },
+   "arm": "V0_fixed_R15_s0",
+   "source_payload": "03_experiments\\E2_variable_radius\\V0_fixed_R15_s0\\routes_l3d.json"
+  },
+  {
+   "payload_in": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\V0_fixed_R15_s1\\routes_l3d.json",
+   "payload_out": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\V0_fixed_R15_s1\\routes_l3d_repaired.json",
+   "violations_before": 3,
+   "repaired_bodies": 3,
+   "failed_bodies": 0,
+   "remaining_body_parts": 1110,
+   "crossings": 1278,
+   "crossing_pairs": 1220,
+   "min_crossing_angle_deg": 5.153763467,
+   "audit_valid": true,
+   "total_body_length_mm": 150482.779618311,
+   "policy": {
+    "policy": "fixed_radius",
+    "radius_mm": 15.0,
+    "description": "all arcs at one fixed radius"
+   },
+   "arm": "V0_fixed_R15_s1",
+   "source_payload": "03_experiments\\E2_variable_radius\\V0_fixed_R15_s1\\routes_l3d.json"
+  },
+  {
+   "payload_in": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\V0_fixed_R15_s2\\routes_l3d.json",
+   "payload_out": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\V0_fixed_R15_s2\\routes_l3d_repaired.json",
+   "violations_before": 3,
+   "repaired_bodies": 3,
+   "failed_bodies": 0,
+   "remaining_body_parts": 1110,
+   "crossings": 1278,
+   "crossing_pairs": 1220,
+   "min_crossing_angle_deg": 5.153763467,
+   "audit_valid": true,
+   "total_body_length_mm": 150502.800578952,
+   "policy": {
+    "policy": "fixed_radius",
+    "radius_mm": 15.0,
+    "description": "all arcs at one fixed radius"
+   },
+   "arm": "V0_fixed_R15_s2",
+   "source_payload": "03_experiments\\E2_variable_radius\\V0_fixed_R15_s2\\routes_l3d.json"
+  },
+  {
+   "payload_in": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\V1_big_first_s0\\routes_l3d.json",
+   "payload_out": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\V1_big_first_s0\\routes_l3d_repaired.json",
+   "violations_before": 16,
+   "repaired_bodies": 16,
+   "failed_bodies": 0,
+   "remaining_body_parts": 1110,
+   "crossings": 1273,
+   "crossing_pairs": 1219,
+   "min_crossing_angle_deg": 5.70214846,
+   "audit_valid": true,
+   "total_body_length_mm": 148783.668538416,
+   "policy": {
+    "policy": "v2_multi_radius_scored",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "all radii evaluated jointly with the composite score; larger radius is not assumed better"
+   },
+   "arm": "V1_big_first_s0",
+   "source_payload": "03_experiments\\E2_variable_radius\\V1_big_first_s0\\routes_l3d.json"
+  },
+  {
+   "payload_in": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\V1_big_first_s1\\routes_l3d.json",
+   "payload_out": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\V1_big_first_s1\\routes_l3d_repaired.json",
+   "violations_before": 16,
+   "repaired_bodies": 16,
+   "failed_bodies": 0,
+   "remaining_body_parts": 1110,
+   "crossings": 1266,
+   "crossing_pairs": 1214,
+   "min_crossing_angle_deg": 5.70214846,
+   "audit_valid": true,
+   "total_body_length_mm": 148926.057443335,
+   "policy": {
+    "policy": "v2_multi_radius_scored",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "all radii evaluated jointly with the composite score; larger radius is not assumed better"
+   },
+   "arm": "V1_big_first_s1",
+   "source_payload": "03_experiments\\E2_variable_radius\\V1_big_first_s1\\routes_l3d.json"
+  },
+  {
+   "payload_in": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\V2_multi_radius_s0\\routes_l3d.json",
+   "payload_out": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\V2_multi_radius_s0\\routes_l3d_repaired.json",
+   "violations_before": 16,
+   "repaired_bodies": 16,
+   "failed_bodies": 0,
+   "remaining_body_parts": 1110,
+   "crossings": 1273,
+   "crossing_pairs": 1219,
+   "min_crossing_angle_deg": 5.70214846,
+   "audit_valid": true,
+   "total_body_length_mm": 148789.490265327,
+   "policy": {
+    "policy": "v2_multi_radius_scored",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "all radii evaluated jointly with the composite score; larger radius is not assumed better"
+   },
+   "arm": "V2_multi_radius_s0",
+   "source_payload": "03_experiments\\E2_variable_radius\\V2_multi_radius_s0\\routes_l3d.json"
+  },
+  {
+   "payload_in": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\V2_multi_radius_s1\\routes_l3d.json",
+   "payload_out": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\V2_multi_radius_s1\\routes_l3d_repaired.json",
+   "violations_before": 16,
+   "repaired_bodies": 16,
+   "failed_bodies": 0,
+   "remaining_body_parts": 1110,
+   "crossings": 1266,
+   "crossing_pairs": 1214,
+   "min_crossing_angle_deg": 5.70214846,
+   "audit_valid": true,
+   "total_body_length_mm": 148929.276470884,
+   "policy": {
+    "policy": "v2_multi_radius_scored",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "all radii evaluated jointly with the composite score; larger radius is not assumed better"
+   },
+   "arm": "V2_multi_radius_s1",
+   "source_payload": "03_experiments\\E2_variable_radius\\V2_multi_radius_s1\\routes_l3d.json"
+  },
+  {
+   "payload_in": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\V2_multi_radius_s2\\routes_l3d.json",
+   "payload_out": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\V2_multi_radius_s2\\routes_l3d_repaired.json",
+   "violations_before": 14,
+   "repaired_bodies": 14,
+   "failed_bodies": 0,
+   "remaining_body_parts": 1110,
+   "crossings": 1266,
+   "crossing_pairs": 1214,
+   "min_crossing_angle_deg": 5.70214846,
+   "audit_valid": true,
+   "total_body_length_mm": 149020.780952141,
+   "policy": {
+    "policy": "v2_multi_radius_scored",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "all radii evaluated jointly with the composite score; larger radius is not assumed better"
+   },
+   "arm": "V2_multi_radius_s2",
+   "source_payload": "03_experiments\\E2_variable_radius\\V2_multi_radius_s2\\routes_l3d.json"
+  },
+  {
+   "payload_in": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\V3_per_route_s0\\routes_l3d.json",
+   "payload_out": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\V3_per_route_s0\\routes_l3d_repaired.json",
+   "violations_before": 13,
+   "repaired_bodies": 13,
+   "failed_bodies": 0,
+   "remaining_body_parts": 1110,
+   "crossings": 1273,
+   "crossing_pairs": 1217,
+   "min_crossing_angle_deg": 5.70214846,
+   "audit_valid": true,
+   "total_body_length_mm": 149425.033626664,
+   "policy": {
+    "policy": "v2_multi_radius_scored",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "all radii evaluated jointly with the composite score; larger radius is not assumed better"
+   },
+   "arm": "V3_per_route_s0",
+   "source_payload": "03_experiments\\E2_variable_radius\\V3_per_route_s0\\routes_l3d.json"
+  },
+  {
+   "payload_in": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\V3_per_route_s1\\routes_l3d.json",
+   "payload_out": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\V3_per_route_s1\\routes_l3d_repaired.json",
+   "violations_before": 12,
+   "repaired_bodies": 12,
+   "failed_bodies": 0,
+   "remaining_body_parts": 1110,
+   "crossings": 1267,
+   "crossing_pairs": 1214,
+   "min_crossing_angle_deg": 5.70214846,
+   "audit_valid": true,
+   "total_body_length_mm": 149434.454511028,
+   "policy": {
+    "policy": "v2_multi_radius_scored",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "all radii evaluated jointly with the composite score; larger radius is not assumed better"
+   },
+   "arm": "V3_per_route_s1",
+   "source_payload": "03_experiments\\E2_variable_radius\\V3_per_route_s1\\routes_l3d.json"
+  },
+  {
+   "payload_in": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\V4_per_segment_s0\\routes_l3d.json",
+   "payload_out": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\V4_per_segment_s0\\routes_l3d_repaired.json",
+   "violations_before": 8,
+   "repaired_bodies": 8,
+   "failed_bodies": 0,
+   "remaining_body_parts": 1110,
+   "crossings": 1278,
+   "crossing_pairs": 1220,
+   "min_crossing_angle_deg": 5.000228908,
+   "audit_valid": true,
+   "total_body_length_mm": 149366.791128233,
+   "policy": {
+    "policy": "v4_per_segment_adaptive",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "per-arc radius inside one body; adjacent arcs stay tangent by construction"
+   },
+   "arm": "V4_per_segment_s0",
+   "source_payload": "03_experiments\\E2_variable_radius\\V4_per_segment_s0\\routes_l3d.json"
+  },
+  {
+   "payload_in": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\V4_per_segment_s1\\routes_l3d.json",
+   "payload_out": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\V4_per_segment_s1\\routes_l3d_repaired.json",
+   "violations_before": 8,
+   "repaired_bodies": 8,
+   "failed_bodies": 0,
+   "remaining_body_parts": 1110,
+   "crossings": 1278,
+   "crossing_pairs": 1220,
+   "min_crossing_angle_deg": 5.000228908,
+   "audit_valid": true,
+   "total_body_length_mm": 149330.652929313,
+   "policy": {
+    "policy": "v4_per_segment_adaptive",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "per-arc radius inside one body; adjacent arcs stay tangent by construction"
+   },
+   "arm": "V4_per_segment_s1",
+   "source_payload": "03_experiments\\E2_variable_radius\\V4_per_segment_s1\\routes_l3d.json"
+  },
+  {
+   "payload_in": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\V4_per_segment_s2\\routes_l3d.json",
+   "payload_out": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\V4_per_segment_s2\\routes_l3d_repaired.json",
+   "violations_before": 8,
+   "repaired_bodies": 8,
+   "failed_bodies": 0,
+   "remaining_body_parts": 1110,
+   "crossings": 1278,
+   "crossing_pairs": 1221,
+   "min_crossing_angle_deg": 5.000228908,
+   "audit_valid": true,
+   "total_body_length_mm": 149358.019319333,
+   "policy": {
+    "policy": "v4_per_segment_adaptive",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "per-arc radius inside one body; adjacent arcs stay tangent by construction"
+   },
+   "arm": "V4_per_segment_s2",
+   "source_payload": "03_experiments\\E2_variable_radius\\V4_per_segment_s2\\routes_l3d.json"
+  },
+  {
+   "payload_in": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\V5_continuous_s0\\routes_l3d.json",
+   "payload_out": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\V5_continuous_s0\\routes_l3d_repaired.json",
+   "violations_before": 16,
+   "repaired_bodies": 16,
+   "failed_bodies": 0,
+   "remaining_body_parts": 1110,
+   "crossings": 1273,
+   "crossing_pairs": 1219,
+   "min_crossing_angle_deg": 5.70214846,
+   "audit_valid": true,
+   "total_body_length_mm": 148789.490265327,
+   "policy": {
+    "policy": "v2_multi_radius_scored",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "all radii evaluated jointly with the composite score; larger radius is not assumed better"
+   },
+   "arm": "V5_continuous_s0",
+   "source_payload": "03_experiments\\E2_variable_radius\\V5_continuous_s0\\routes_l3d.json"
+  },
+  {
+   "payload_in": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\V5_continuous_s1\\routes_l3d.json",
+   "payload_out": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\V5_continuous_s1\\routes_l3d_repaired.json",
+   "violations_before": 16,
+   "repaired_bodies": 16,
+   "failed_bodies": 0,
+   "remaining_body_parts": 1110,
+   "crossings": 1266,
+   "crossing_pairs": 1214,
+   "min_crossing_angle_deg": 5.70214846,
+   "audit_valid": true,
+   "total_body_length_mm": 148929.276470884,
+   "policy": {
+    "policy": "v2_multi_radius_scored",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "all radii evaluated jointly with the composite score; larger radius is not assumed better"
+   },
+   "arm": "V5_continuous_s1",
+   "source_payload": "03_experiments\\E2_variable_radius\\V5_continuous_s1\\routes_l3d.json"
+  },
+  {
+   "payload_in": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E4_joint_layer_radius\\J0_original_fixedR15\\routes_l3d.json",
+   "payload_out": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E4_joint_layer_radius\\J0_original_fixedR15\\routes_l3d_repaired.json",
+   "violations_before": 0,
+   "repaired_bodies": 0,
+   "failed_bodies": 0,
+   "remaining_body_parts": 1110,
+   "crossings": 1283,
+   "crossing_pairs": 1221,
+   "min_crossing_angle_deg": 5.153763467,
+   "audit_valid": true,
+   "total_body_length_mm": 150472.270395148,
+   "policy": {
+    "policy": "v2_multi_radius_scored",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "all radii evaluated jointly with the composite score; larger radius is not assumed better"
+   },
+   "arm": "J0_original_fixedR15",
+   "source_payload": "03_experiments\\E4_joint_layer_radius\\J0_original_fixedR15\\routes_l3d.json"
+  },
+  {
+   "payload_in": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E4_joint_layer_radius\\J1_original_adaptive_s0\\routes_l3d.json",
+   "payload_out": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E4_joint_layer_radius\\J1_original_adaptive_s0\\routes_l3d_repaired.json",
+   "violations_before": 16,
+   "repaired_bodies": 16,
+   "failed_bodies": 0,
+   "remaining_body_parts": 1110,
+   "crossings": 1277,
+   "crossing_pairs": 1221,
+   "min_crossing_angle_deg": 5.70214846,
+   "audit_valid": true,
+   "total_body_length_mm": 148820.786004507,
+   "policy": {
+    "policy": "v2_multi_radius_scored",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "all radii evaluated jointly with the composite score; larger radius is not assumed better"
+   },
+   "arm": "J1_original_adaptive_s0",
+   "source_payload": "03_experiments\\E4_joint_layer_radius\\J1_original_adaptive_s0\\routes_l3d.json"
+  },
+  {
+   "payload_in": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E4_joint_layer_radius\\J1_original_adaptive_s1\\routes_l3d.json",
+   "payload_out": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E4_joint_layer_radius\\J1_original_adaptive_s1\\routes_l3d_repaired.json",
+   "violations_before": 16,
+   "repaired_bodies": 16,
+   "failed_bodies": 0,
+   "remaining_body_parts": 1110,
+   "crossings": 1272,
+   "crossing_pairs": 1217,
+   "min_crossing_angle_deg": 5.70214846,
+   "audit_valid": true,
+   "total_body_length_mm": 148954.167688293,
+   "policy": {
+    "policy": "v2_multi_radius_scored",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "all radii evaluated jointly with the composite score; larger radius is not assumed better"
+   },
+   "arm": "J1_original_adaptive_s1",
+   "source_payload": "03_experiments\\E4_joint_layer_radius\\J1_original_adaptive_s1\\routes_l3d.json"
+  },
+  {
+   "payload_in": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E4_joint_layer_radius\\J1_original_adaptive_s2\\routes_l3d.json",
+   "payload_out": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E4_joint_layer_radius\\J1_original_adaptive_s2\\routes_l3d_repaired.json",
+   "violations_before": 14,
+   "repaired_bodies": 14,
+   "failed_bodies": 0,
+   "remaining_body_parts": 1110,
+   "crossings": 1272,
+   "crossing_pairs": 1217,
+   "min_crossing_angle_deg": 5.70214846,
+   "audit_valid": true,
+   "total_body_length_mm": 149045.672169549,
+   "policy": {
+    "policy": "v2_multi_radius_scored",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "all radii evaluated jointly with the composite score; larger radius is not assumed better"
+   },
+   "arm": "J1_original_adaptive_s2",
+   "source_payload": "03_experiments\\E4_joint_layer_radius\\J1_original_adaptive_s2\\routes_l3d.json"
+  },
+  {
+   "payload_in": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E5_angle_constraint\\A_fixed_R15_theta05_s0\\routes_l3d.json",
+   "payload_out": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E5_angle_constraint\\A_fixed_R15_theta05_s0\\routes_l3d_repaired.json",
+   "violations_before": 1,
+   "repaired_bodies": 1,
+   "failed_bodies": 0,
+   "remaining_body_parts": 1110,
+   "crossings": 1280,
+   "crossing_pairs": 1221,
+   "min_crossing_angle_deg": 5.153763467,
+   "audit_valid": true,
+   "total_body_length_mm": 150517.152326462,
+   "policy": {
+    "policy": "fixed_radius",
+    "radius_mm": 15.0,
+    "description": "all arcs at one fixed radius"
+   },
+   "arm": "A_fixed_R15_theta05_s0",
+   "source_payload": "03_experiments\\E5_angle_constraint\\A_fixed_R15_theta05_s0\\routes_l3d.json"
+  },
+  {
+   "payload_in": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E5_angle_constraint\\A_fixed_R15_theta05_s1\\routes_l3d.json",
+   "payload_out": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E5_angle_constraint\\A_fixed_R15_theta05_s1\\routes_l3d_repaired.json",
+   "violations_before": 1,
+   "repaired_bodies": 1,
+   "failed_bodies": 0,
+   "remaining_body_parts": 1110,
+   "crossings": 1278,
+   "crossing_pairs": 1220,
+   "min_crossing_angle_deg": 5.153763467,
+   "audit_valid": true,
+   "total_body_length_mm": 150473.814158273,
+   "policy": {
+    "policy": "fixed_radius",
+    "radius_mm": 15.0,
+    "description": "all arcs at one fixed radius"
+   },
+   "arm": "A_fixed_R15_theta05_s1",
+   "source_payload": "03_experiments\\E5_angle_constraint\\A_fixed_R15_theta05_s1\\routes_l3d.json"
+  },
+  {
+   "payload_in": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E5_angle_constraint\\B_variable_theta05_s0\\routes_l3d.json",
+   "payload_out": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E5_angle_constraint\\B_variable_theta05_s0\\routes_l3d_repaired.json",
+   "violations_before": 17,
+   "repaired_bodies": 17,
+   "failed_bodies": 0,
+   "remaining_body_parts": 1110,
+   "crossings": 1279,
+   "crossing_pairs": 1222,
+   "min_crossing_angle_deg": 5.70214846,
+   "audit_valid": true,
+   "total_body_length_mm": 148834.624279102,
+   "policy": {
+    "policy": "v2_multi_radius_scored",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "all radii evaluated jointly with the composite score; larger radius is not assumed better"
+   },
+   "arm": "B_variable_theta05_s0",
+   "source_payload": "03_experiments\\E5_angle_constraint\\B_variable_theta05_s0\\routes_l3d.json"
+  },
+  {
+   "payload_in": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E5_angle_constraint\\B_variable_theta05_s1\\routes_l3d.json",
+   "payload_out": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E5_angle_constraint\\B_variable_theta05_s1\\routes_l3d_repaired.json",
+   "violations_before": 17,
+   "repaired_bodies": 17,
+   "failed_bodies": 0,
+   "remaining_body_parts": 1110,
+   "crossings": 1274,
+   "crossing_pairs": 1218,
+   "min_crossing_angle_deg": 5.70214846,
+   "audit_valid": true,
+   "total_body_length_mm": 148963.713926155,
+   "policy": {
+    "policy": "v2_multi_radius_scored",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "all radii evaluated jointly with the composite score; larger radius is not assumed better"
+   },
+   "arm": "B_variable_theta05_s1",
+   "source_payload": "03_experiments\\E5_angle_constraint\\B_variable_theta05_s1\\routes_l3d.json"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+﻿* text=auto
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.jsonl text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.txt text eol=lf
+*.log text eol=lf
+*.png binary
+*.svg text eol=lf
+*.npz binary
+*.gz binary
+00_baseline_frozen/** -text

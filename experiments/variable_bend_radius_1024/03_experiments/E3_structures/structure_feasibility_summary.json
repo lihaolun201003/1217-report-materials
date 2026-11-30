@@ -1,0 +1,100 @@
+{
+ "schema": "vbr_e3_part_a_v1",
+ "radii": [
+  15.0,
+  20.0,
+  25.0,
+  30.0,
+  40.0,
+  50.0
+ ],
+ "structures": {
+  "G0": "two fixed/any-radius quarter arcs (classic S-bend)",
+  "G1": "frozen combination arc: two-arc short-S pair",
+  "G2": "exactly one circular arc between two straights",
+  "G3": "exactly two arcs",
+  "G4": "three or more arcs",
+  "G5": "mixed / adaptive (union of all structures)"
+ },
+ "summary": {
+  "15.0": {
+   "G0": 448,
+   "G1": 655,
+   "G2": 400,
+   "G3": 556,
+   "G4": 607,
+   "G5": 1110,
+   "total_bodies": 1110,
+   "combo_arc_bodies": 213,
+   "combo_replaceable_by_single_arc": 44,
+   "combo_replaceable_by_double_90": 25,
+   "combo_replaceable_by_simpler": 69
+  },
+  "20.0": {
+   "G0": 343,
+   "G1": 615,
+   "G2": 400,
+   "G3": 450,
+   "G4": 565,
+   "G5": 1031,
+   "total_bodies": 1110,
+   "combo_arc_bodies": 213,
+   "combo_replaceable_by_single_arc": 44,
+   "combo_replaceable_by_double_90": 9,
+   "combo_replaceable_by_simpler": 53
+  },
+  "25.0": {
+   "G0": 272,
+   "G1": 561,
+   "G2": 363,
+   "G3": 367,
+   "G4": 497,
+   "G5": 932,
+   "total_bodies": 1110,
+   "combo_arc_bodies": 213,
+   "combo_replaceable_by_single_arc": 35,
+   "combo_replaceable_by_double_90": 4,
+   "combo_replaceable_by_simpler": 39
+  },
+  "30.0": {
+   "G0": 232,
+   "G1": 506,
+   "G2": 355,
+   "G3": 323,
+   "G4": 443,
+   "G5": 878,
+   "total_bodies": 1110,
+   "combo_arc_bodies": 213,
+   "combo_replaceable_by_single_arc": 32,
+   "combo_replaceable_by_double_90": 0,
+   "combo_replaceable_by_simpler": 32
+  },
+  "40.0": {
+   "G0": 96,
+   "G1": 388,
+   "G2": 316,
+   "G3": 184,
+   "G4": 300,
+   "G5": 665,
+   "total_bodies": 1110,
+   "combo_arc_bodies": 213,
+   "combo_replaceable_by_single_arc": 27,
+   "combo_replaceable_by_double_90": 0,
+   "combo_replaceable_by_simpler": 27
+  },
+  "50.0": {
+   "G0": 84,
+   "G1": 345,
+   "G2": 289,
+   "G3": 169,
+   "G4": 260,
+   "G5": 616,
+   "total_bodies": 1110,
+   "combo_arc_bodies": 213,
+   "combo_replaceable_by_single_arc": 25,
+   "combo_replaceable_by_double_90": 0,
+   "combo_replaceable_by_simpler": 25
+  }
+ },
+ "seconds": 316.6
+}

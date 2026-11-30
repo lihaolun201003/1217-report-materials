@@ -1,0 +1,27 @@
+{
+ "payload_in": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E5_angle_constraint\\B_variable_theta05_s1\\routes_l3d.json",
+ "payload_out": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E5_angle_constraint\\B_variable_theta05_s1\\routes_l3d_repaired.json",
+ "violations_before": 17,
+ "repaired_bodies": 17,
+ "failed_bodies": 0,
+ "remaining_body_parts": 1110,
+ "crossings": 1274,
+ "crossing_pairs": 1218,
+ "min_crossing_angle_deg": 5.70214846,
+ "audit_valid": true,
+ "total_body_length_mm": 148963.713926155,
+ "policy": {
+  "policy": "v2_multi_radius_scored",
+  "radius_candidates_mm": [
+   15.0,
+   17.5,
+   20.0,
+   22.5,
+   25.0,
+   30.0,
+   40.0,
+   50.0
+  ],
+  "description": "all radii evaluated jointly with the composite score; larger radius is not assumed better"
+ }
+}

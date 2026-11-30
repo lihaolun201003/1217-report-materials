@@ -1,0 +1,890 @@
+{
+ "schema": "vbr_e1_fixed_radius_v1",
+ "radius_mm": 15.0,
+ "summary": {
+  "experiment": "R15",
+  "mode": "rescale",
+  "policy": "fixed_radius",
+  "radius_mm": 15.0,
+  "radii_mm": "",
+  "seed": 0,
+  "routed_bodies": 1110,
+  "expected_bodies": 1110,
+  "failed_bodies": 0,
+  "routed_all": true,
+  "crossings": 1283,
+  "crossing_pairs": 1221,
+  "routes_with_crossings": 647,
+  "max_crossings_per_route": 17,
+  "p95_crossings_per_route": 8,
+  "mean_crossings_per_route": 2.505859,
+  "min_crossing_angle_deg": 5.153763467,
+  "n_lt_15": 78,
+  "n_lt_30": 161,
+  "n_lt_45": 304,
+  "n_lt_60": 575,
+  "total_body_length_mm": 150472.270395148,
+  "mean_body_length_mm": 50.595921451,
+  "p95_body_length_mm": 208.31194490192345,
+  "max_body_length_mm": 282.3119449019234,
+  "cumulative_abs_sweep_rad": 2586.802876557,
+  "j_kappa": 172.453525103809,
+  "arc_segments": 1848,
+  "bodies_with_mixed_radii": 0,
+  "min_radius_mm": 15.0,
+  "mean_radius_mm": 15.0,
+  "d56_evaluations": 0,
+  "candidates_generated": 0,
+  "legal_candidates": 0,
+  "accepted_moves": 0,
+  "plane_violations": 0,
+  "seconds": 1.686,
+  "matched_routes": 1024,
+  "matched_crossings": 1283,
+  "matched_crossings_baseline": 1283,
+  "matched_delta": 0,
+  "matched_n_lt_45": 304
+ },
+ "matched_subset": {
+  "routes_in_subset": 1024,
+  "crossings_this_layout": 1283,
+  "crossings_same_subset_baseline": 1283,
+  "delta_vs_baseline": 0,
+  "min_angle_deg": 5.153763467,
+  "n_lt_45": 304
+ },
+ "plane_results": [
+  {
+   "z_mm": -0.325,
+   "tasks": 36,
+   "routed": 36,
+   "failed": 0,
+   "crossings": 2,
+   "counters": {
+    "rescale_ok": 36,
+    "rescale_repaired": 0,
+    "rescale_failed": 0,
+    "rescale_reasons": {}
+   },
+   "seconds": 0.038182973861694336,
+   "rescale": {
+    "radius_mm": 15.0,
+    "rescaled_bodies": 36,
+    "repaired_bodies": 0,
+    "failed_bodies": 0,
+    "repair_required": 0,
+    "reasons": {}
+   },
+   "failed_keys": [],
+   "failed_records": []
+  },
+  {
+   "z_mm": -0.275,
+   "tasks": 66,
+   "routed": 66,
+   "failed": 0,
+   "crossings": 25,
+   "counters": {
+    "rescale_ok": 66,
+    "rescale_repaired": 0,
+    "rescale_failed": 0,
+    "rescale_reasons": {}
+   },
+   "seconds": 0.11951613426208496,
+   "rescale": {
+    "radius_mm": 15.0,
+    "rescaled_bodies": 66,
+    "repaired_bodies": 0,
+    "failed_bodies": 0,
+    "repair_required": 0,
+    "reasons": {}
+   },
+   "failed_keys": [],
+   "failed_records": []
+  },
+  {
+   "z_mm": -0.225,
+   "tasks": 68,
+   "routed": 68,
+   "failed": 0,
+   "crossings": 0,
+   "counters": {
+    "rescale_ok": 68,
+    "rescale_repaired": 0,
+    "rescale_failed": 0,
+    "rescale_reasons": {}
+   },
+   "seconds": 0.10250639915466309,
+   "rescale": {
+    "radius_mm": 15.0,
+    "rescaled_bodies": 68,
+    "repaired_bodies": 0,
+    "failed_bodies": 0,
+    "repair_required": 0,
+    "reasons": {}
+   },
+   "failed_keys": [],
+   "failed_records": []
+  },
+  {
+   "z_mm": -0.175,
+   "tasks": 91,
+   "routed": 91,
+   "failed": 0,
+   "crossings": 4,
+   "counters": {
+    "rescale_ok": 91,
+    "rescale_repaired": 0,
+    "rescale_failed": 0,
+    "rescale_reasons": {}
+   },
+   "seconds": 0.15101909637451172,
+   "rescale": {
+    "radius_mm": 15.0,
+    "rescaled_bodies": 91,
+    "repaired_bodies": 0,
+    "failed_bodies": 0,
+    "repair_required": 0,
+    "reasons": {}
+   },
+   "failed_keys": [],
+   "failed_records": []
+  },
+  {
+   "z_mm": -0.125,
+   "tasks": 69,
+   "routed": 69,
+   "failed": 0,
+   "crossings": 102,
+   "counters": {
+    "rescale_ok": 69,
+    "rescale_repaired": 0,
+    "rescale_failed": 0,
+    "rescale_reasons": {}
+   },
+   "seconds": 0.07911300659179688,
+   "rescale": {
+    "radius_mm": 15.0,
+    "rescaled_bodies": 69,
+    "repaired_bodies": 0,
+    "failed_bodies": 0,
+    "repair_required": 0,
+    "reasons": {}
+   },
+   "failed_keys": [],
+   "failed_records": []
+  },
+  {
+   "z_mm": -0.075,
+   "tasks": 67,
+   "routed": 67,
+   "failed": 0,
+   "crossings": 79,
+   "counters": {
+    "rescale_ok": 67,
+    "rescale_repaired": 0,
+    "rescale_failed": 0,
+    "rescale_reasons": {}
+   },
+   "seconds": 0.09736108779907227,
+   "rescale": {
+    "radius_mm": 15.0,
+    "rescaled_bodies": 67,
+    "repaired_bodies": 0,
+    "failed_bodies": 0,
+    "repair_required": 0,
+    "reasons": {}
+   },
+   "failed_keys": [],
+   "failed_records": []
+  },
+  {
+   "z_mm": -0.025,
+   "tasks": 52,
+   "routed": 52,
+   "failed": 0,
+   "crossings": 73,
+   "counters": {
+    "rescale_ok": 52,
+    "rescale_repaired": 0,
+    "rescale_failed": 0,
+    "rescale_reasons": {}
+   },
+   "seconds": 0.0670006275177002,
+   "rescale": {
+    "radius_mm": 15.0,
+    "rescaled_bodies": 52,
+    "repaired_bodies": 0,
+    "failed_bodies": 0,
+    "repair_required": 0,
+    "reasons": {}
+   },
+   "failed_keys": [],
+   "failed_records": []
+  },
+  {
+   "z_mm": 0.025,
+   "tasks": 58,
+   "routed": 58,
+   "failed": 0,
+   "crossings": 76,
+   "counters": {
+    "rescale_ok": 58,
+    "rescale_repaired": 0,
+    "rescale_failed": 0,
+    "rescale_reasons": {}
+   },
+   "seconds": 0.09363436698913574,
+   "rescale": {
+    "radius_mm": 15.0,
+    "rescaled_bodies": 58,
+    "repaired_bodies": 0,
+    "failed_bodies": 0,
+    "repair_required": 0,
+    "reasons": {}
+   },
+   "failed_keys": [],
+   "failed_records": []
+  },
+  {
+   "z_mm": 0.075,
+   "tasks": 65,
+   "routed": 65,
+   "failed": 0,
+   "crossings": 70,
+   "counters": {
+    "rescale_ok": 65,
+    "rescale_repaired": 0,
+    "rescale_failed": 0,
+    "rescale_reasons": {}
+   },
+   "seconds": 0.06735968589782715,
+   "rescale": {
+    "radius_mm": 15.0,
+    "rescaled_bodies": 65,
+    "repaired_bodies": 0,
+    "failed_bodies": 0,
+    "repair_required": 0,
+    "reasons": {}
+   },
+   "failed_keys": [],
+   "failed_records": []
+  },
+  {
+   "z_mm": 0.125,
+   "tasks": 58,
+   "routed": 58,
+   "failed": 0,
+   "crossings": 97,
+   "counters": {
+    "rescale_ok": 58,
+    "rescale_repaired": 0,
+    "rescale_failed": 0,
+    "rescale_reasons": {}
+   },
+   "seconds": 0.08563041687011719,
+   "rescale": {
+    "radius_mm": 15.0,
+    "rescaled_bodies": 58,
+    "repaired_bodies": 0,
+    "failed_bodies": 0,
+    "repair_required": 0,
+    "reasons": {}
+   },
+   "failed_keys": [],
+   "failed_records": []
+  },
+  {
+   "z_mm": 0.175,
+   "tasks": 40,
+   "routed": 40,
+   "failed": 0,
+   "crossings": 81,
+   "counters": {
+    "rescale_ok": 40,
+    "rescale_repaired": 0,
+    "rescale_failed": 0,
+    "rescale_reasons": {}
+   },
+   "seconds": 0.06836509704589844,
+   "rescale": {
+    "radius_mm": 15.0,
+    "rescaled_bodies": 40,
+    "repaired_bodies": 0,
+    "failed_bodies": 0,
+    "repair_required": 0,
+    "reasons": {}
+   },
+   "failed_keys": [],
+   "failed_records": []
+  },
+  {
+   "z_mm": 0.225,
+   "tasks": 40,
+   "routed": 40,
+   "failed": 0,
+   "crossings": 81,
+   "counters": {
+    "rescale_ok": 40,
+    "rescale_repaired": 0,
+    "rescale_failed": 0,
+    "rescale_reasons": {}
+   },
+   "seconds": 0.09197592735290527,
+   "rescale": {
+    "radius_mm": 15.0,
+    "rescaled_bodies": 40,
+    "repaired_bodies": 0,
+    "failed_bodies": 0,
+    "repair_required": 0,
+    "reasons": {}
+   },
+   "failed_keys": [],
+   "failed_records": []
+  },
+  {
+   "z_mm": 0.275,
+   "tasks": 51,
+   "routed": 51,
+   "failed": 0,
+   "crossings": 48,
+   "counters": {
+    "rescale_ok": 51,
+    "rescale_repaired": 0,
+    "rescale_failed": 0,
+    "rescale_reasons": {}
+   },
+   "seconds": 0.12799763679504395,
+   "rescale": {
+    "radius_mm": 15.0,
+    "rescaled_bodies": 51,
+    "repaired_bodies": 0,
+    "failed_bodies": 0,
+    "repair_required": 0,
+    "reasons": {}
+   },
+   "failed_keys": [],
+   "failed_records": []
+  },
+  {
+   "z_mm": 0.325,
+   "tasks": 50,
+   "routed": 50,
+   "failed": 0,
+   "crossings": 45,
+   "counters": {
+    "rescale_ok": 50,
+    "rescale_repaired": 0,
+    "rescale_failed": 0,
+    "rescale_reasons": {}
+   },
+   "seconds": 0.10213088989257812,
+   "rescale": {
+    "radius_mm": 15.0,
+    "rescaled_bodies": 50,
+    "repaired_bodies": 0,
+    "failed_bodies": 0,
+    "repair_required": 0,
+    "reasons": {}
+   },
+   "failed_keys": [],
+   "failed_records": []
+  },
+  {
+   "z_mm": 0.375,
+   "tasks": 47,
+   "routed": 47,
+   "failed": 0,
+   "crossings": 72,
+   "counters": {
+    "rescale_ok": 47,
+    "rescale_repaired": 0,
+    "rescale_failed": 0,
+    "rescale_reasons": {}
+   },
+   "seconds": 0.08140349388122559,
+   "rescale": {
+    "radius_mm": 15.0,
+    "rescaled_bodies": 47,
+    "repaired_bodies": 0,
+    "failed_bodies": 0,
+    "repair_required": 0,
+    "reasons": {}
+   },
+   "failed_keys": [],
+   "failed_records": []
+  },
+  {
+   "z_mm": 0.425,
+   "tasks": 54,
+   "routed": 54,
+   "failed": 0,
+   "crossings": 96,
+   "counters": {
+    "rescale_ok": 54,
+    "rescale_repaired": 0,
+    "rescale_failed": 0,
+    "rescale_reasons": {}
+   },
+   "seconds": 0.07294893264770508,
+   "rescale": {
+    "radius_mm": 15.0,
+    "rescaled_bodies": 54,
+    "repaired_bodies": 0,
+    "failed_bodies": 0,
+    "repair_required": 0,
+    "reasons": {}
+   },
+   "failed_keys": [],
+   "failed_records": []
+  },
+  {
+   "z_mm": 0.475,
+   "tasks": 46,
+   "routed": 46,
+   "failed": 0,
+   "crossings": 69,
+   "counters": {
+    "rescale_ok": 46,
+    "rescale_repaired": 0,
+    "rescale_failed": 0,
+    "rescale_reasons": {}
+   },
+   "seconds": 0.05222010612487793,
+   "rescale": {
+    "radius_mm": 15.0,
+    "rescaled_bodies": 46,
+    "repaired_bodies": 0,
+    "failed_bodies": 0,
+    "repair_required": 0,
+    "reasons": {}
+   },
+   "failed_keys": [],
+   "failed_records": []
+  },
+  {
+   "z_mm": 0.525,
+   "tasks": 49,
+   "routed": 49,
+   "failed": 0,
+   "crossings": 89,
+   "counters": {
+    "rescale_ok": 49,
+    "rescale_repaired": 0,
+    "rescale_failed": 0,
+    "rescale_reasons": {}
+   },
+   "seconds": 0.06602072715759277,
+   "rescale": {
+    "radius_mm": 15.0,
+    "rescaled_bodies": 49,
+    "repaired_bodies": 0,
+    "failed_bodies": 0,
+    "repair_required": 0,
+    "reasons": {}
+   },
+   "failed_keys": [],
+   "failed_records": []
+  },
+  {
+   "z_mm": 0.575,
+   "tasks": 56,
+   "routed": 56,
+   "failed": 0,
+   "crossings": 97,
+   "counters": {
+    "rescale_ok": 56,
+    "rescale_repaired": 0,
+    "rescale_failed": 0,
+    "rescale_reasons": {}
+   },
+   "seconds": 0.06790924072265625,
+   "rescale": {
+    "radius_mm": 15.0,
+    "rescaled_bodies": 56,
+    "repaired_bodies": 0,
+    "failed_bodies": 0,
+    "repair_required": 0,
+    "reasons": {}
+   },
+   "failed_keys": [],
+   "failed_records": []
+  },
+  {
+   "z_mm": 0.625,
+   "tasks": 47,
+   "routed": 47,
+   "failed": 0,
+   "crossings": 77,
+   "counters": {
+    "rescale_ok": 47,
+    "rescale_repaired": 0,
+    "rescale_failed": 0,
+    "rescale_reasons": {}
+   },
+   "seconds": 0.05344963073730469,
+   "rescale": {
+    "radius_mm": 15.0,
+    "rescaled_bodies": 47,
+    "repaired_bodies": 0,
+    "failed_bodies": 0,
+    "repair_required": 0,
+    "reasons": {}
+   },
+   "failed_keys": [],
+   "failed_records": []
+  }
+ ],
+ "rescale": [
+  {
+   "z_mm": -0.325,
+   "radius_mm": 15.0,
+   "rescaled_bodies": 36,
+   "repaired_bodies": 0,
+   "failed_bodies": 0,
+   "repair_required": 0,
+   "reasons": {}
+  },
+  {
+   "z_mm": -0.275,
+   "radius_mm": 15.0,
+   "rescaled_bodies": 66,
+   "repaired_bodies": 0,
+   "failed_bodies": 0,
+   "repair_required": 0,
+   "reasons": {}
+  },
+  {
+   "z_mm": -0.225,
+   "radius_mm": 15.0,
+   "rescaled_bodies": 68,
+   "repaired_bodies": 0,
+   "failed_bodies": 0,
+   "repair_required": 0,
+   "reasons": {}
+  },
+  {
+   "z_mm": -0.175,
+   "radius_mm": 15.0,
+   "rescaled_bodies": 91,
+   "repaired_bodies": 0,
+   "failed_bodies": 0,
+   "repair_required": 0,
+   "reasons": {}
+  },
+  {
+   "z_mm": -0.125,
+   "radius_mm": 15.0,
+   "rescaled_bodies": 69,
+   "repaired_bodies": 0,
+   "failed_bodies": 0,
+   "repair_required": 0,
+   "reasons": {}
+  },
+  {
+   "z_mm": -0.075,
+   "radius_mm": 15.0,
+   "rescaled_bodies": 67,
+   "repaired_bodies": 0,
+   "failed_bodies": 0,
+   "repair_required": 0,
+   "reasons": {}
+  },
+  {
+   "z_mm": -0.025,
+   "radius_mm": 15.0,
+   "rescaled_bodies": 52,
+   "repaired_bodies": 0,
+   "failed_bodies": 0,
+   "repair_required": 0,
+   "reasons": {}
+  },
+  {
+   "z_mm": 0.025,
+   "radius_mm": 15.0,
+   "rescaled_bodies": 58,
+   "repaired_bodies": 0,
+   "failed_bodies": 0,
+   "repair_required": 0,
+   "reasons": {}
+  },
+  {
+   "z_mm": 0.075,
+   "radius_mm": 15.0,
+   "rescaled_bodies": 65,
+   "repaired_bodies": 0,
+   "failed_bodies": 0,
+   "repair_required": 0,
+   "reasons": {}
+  },
+  {
+   "z_mm": 0.125,
+   "radius_mm": 15.0,
+   "rescaled_bodies": 58,
+   "repaired_bodies": 0,
+   "failed_bodies": 0,
+   "repair_required": 0,
+   "reasons": {}
+  },
+  {
+   "z_mm": 0.175,
+   "radius_mm": 15.0,
+   "rescaled_bodies": 40,
+   "repaired_bodies": 0,
+   "failed_bodies": 0,
+   "repair_required": 0,
+   "reasons": {}
+  },
+  {
+   "z_mm": 0.225,
+   "radius_mm": 15.0,
+   "rescaled_bodies": 40,
+   "repaired_bodies": 0,
+   "failed_bodies": 0,
+   "repair_required": 0,
+   "reasons": {}
+  },
+  {
+   "z_mm": 0.275,
+   "radius_mm": 15.0,
+   "rescaled_bodies": 51,
+   "repaired_bodies": 0,
+   "failed_bodies": 0,
+   "repair_required": 0,
+   "reasons": {}
+  },
+  {
+   "z_mm": 0.325,
+   "radius_mm": 15.0,
+   "rescaled_bodies": 50,
+   "repaired_bodies": 0,
+   "failed_bodies": 0,
+   "repair_required": 0,
+   "reasons": {}
+  },
+  {
+   "z_mm": 0.375,
+   "radius_mm": 15.0,
+   "rescaled_bodies": 47,
+   "repaired_bodies": 0,
+   "failed_bodies": 0,
+   "repair_required": 0,
+   "reasons": {}
+  },
+  {
+   "z_mm": 0.425,
+   "radius_mm": 15.0,
+   "rescaled_bodies": 54,
+   "repaired_bodies": 0,
+   "failed_bodies": 0,
+   "repair_required": 0,
+   "reasons": {}
+  },
+  {
+   "z_mm": 0.475,
+   "radius_mm": 15.0,
+   "rescaled_bodies": 46,
+   "repaired_bodies": 0,
+   "failed_bodies": 0,
+   "repair_required": 0,
+   "reasons": {}
+  },
+  {
+   "z_mm": 0.525,
+   "radius_mm": 15.0,
+   "rescaled_bodies": 49,
+   "repaired_bodies": 0,
+   "failed_bodies": 0,
+   "repair_required": 0,
+   "reasons": {}
+  },
+  {
+   "z_mm": 0.575,
+   "radius_mm": 15.0,
+   "rescaled_bodies": 56,
+   "repaired_bodies": 0,
+   "failed_bodies": 0,
+   "repair_required": 0,
+   "reasons": {}
+  },
+  {
+   "z_mm": 0.625,
+   "radius_mm": 15.0,
+   "rescaled_bodies": 47,
+   "repaired_bodies": 0,
+   "failed_bodies": 0,
+   "repair_required": 0,
+   "reasons": {}
+  }
+ ],
+ "failures": [],
+ "audit_geometry": {
+  "planar_bodies": 2974,
+  "total_body_length_mm": 150472.270395148,
+  "mean_body_length_mm": 50.595921451,
+  "p95_body_length_mm": 208.31194490192345,
+  "max_body_length_mm": 282.3119449019234,
+  "cumulative_abs_sweep_rad": 2586.802876557,
+  "j_kappa": 172.453525103809,
+  "arc_count": 1848,
+  "radius_histogram": {
+   "15.0": 1848
+  },
+  "min_radius_mm": 15.0,
+  "mean_radius_mm": 15.0
+ },
+ "audit_per_plane": [
+  {
+   "z_mm": -0.325,
+   "parts": 36,
+   "crossings": 2,
+   "crossing_pairs": 2,
+   "violations": 0
+  },
+  {
+   "z_mm": -0.275,
+   "parts": 66,
+   "crossings": 25,
+   "crossing_pairs": 25,
+   "violations": 0
+  },
+  {
+   "z_mm": -0.225,
+   "parts": 68,
+   "crossings": 0,
+   "crossing_pairs": 0,
+   "violations": 0
+  },
+  {
+   "z_mm": -0.175,
+   "parts": 91,
+   "crossings": 4,
+   "crossing_pairs": 2,
+   "violations": 0
+  },
+  {
+   "z_mm": -0.125,
+   "parts": 69,
+   "crossings": 102,
+   "crossing_pairs": 96,
+   "violations": 0
+  },
+  {
+   "z_mm": -0.075,
+   "parts": 67,
+   "crossings": 79,
+   "crossing_pairs": 71,
+   "violations": 0
+  },
+  {
+   "z_mm": -0.025,
+   "parts": 52,
+   "crossings": 73,
+   "crossing_pairs": 66,
+   "violations": 0
+  },
+  {
+   "z_mm": 0.025,
+   "parts": 996,
+   "crossings": 76,
+   "crossing_pairs": 71,
+   "violations": 0
+  },
+  {
+   "z_mm": 0.075,
+   "parts": 65,
+   "crossings": 70,
+   "crossing_pairs": 60,
+   "violations": 0
+  },
+  {
+   "z_mm": 0.125,
+   "parts": 58,
+   "crossings": 97,
+   "crossing_pairs": 95,
+   "violations": 0
+  },
+  {
+   "z_mm": 0.175,
+   "parts": 40,
+   "crossings": 81,
+   "crossing_pairs": 74,
+   "violations": 0
+  },
+  {
+   "z_mm": 0.225,
+   "parts": 40,
+   "crossings": 81,
+   "crossing_pairs": 79,
+   "violations": 0
+  },
+  {
+   "z_mm": 0.275,
+   "parts": 51,
+   "crossings": 48,
+   "crossing_pairs": 45,
+   "violations": 0
+  },
+  {
+   "z_mm": 0.325,
+   "parts": 50,
+   "crossings": 45,
+   "crossing_pairs": 43,
+   "violations": 0
+  },
+  {
+   "z_mm": 0.375,
+   "parts": 47,
+   "crossings": 72,
+   "crossing_pairs": 72,
+   "violations": 0
+  },
+  {
+   "z_mm": 0.425,
+   "parts": 54,
+   "crossings": 96,
+   "crossing_pairs": 96,
+   "violations": 0
+  },
+  {
+   "z_mm": 0.475,
+   "parts": 46,
+   "crossings": 69,
+   "crossing_pairs": 69,
+   "violations": 0
+  },
+  {
+   "z_mm": 0.525,
+   "parts": 975,
+   "crossings": 89,
+   "crossing_pairs": 83,
+   "violations": 0
+  },
+  {
+   "z_mm": 0.575,
+   "parts": 56,
+   "crossings": 97,
+   "crossing_pairs": 97,
+   "violations": 0
+  },
+  {
+   "z_mm": 0.625,
+   "parts": 47,
+   "crossings": 77,
+   "crossing_pairs": 75,
+   "violations": 0
+  }
+ ],
+ "audit_angle_thresholds": {
+  "lt_15": 78,
+  "lt_30": 161,
+  "lt_45": 304,
+  "lt_60": 575,
+  "lt_90": 1147
+ },
+ "policy": {
+  "policy": "fixed_radius",
+  "radius_mm": 15.0,
+  "description": "all arcs at one fixed radius"
+ }
+}
