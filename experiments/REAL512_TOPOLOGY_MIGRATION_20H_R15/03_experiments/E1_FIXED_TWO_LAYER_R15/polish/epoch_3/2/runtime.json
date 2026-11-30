@@ -1,0 +1,55 @@
+{
+  "seed": 51152,
+  "interface": 2,
+  "epoch": 3,
+  "initial_routed": 255,
+  "routed": 256,
+  "seconds": 3.8360965000028955,
+  "tally": {
+    "generated": 639,
+    "valid_geometry_candidate": 533,
+    "pair_evaluations": 49288,
+    "swap_accepts": 1
+  },
+  "rejections": {
+    "spacing": 592,
+    "tangent_touch": 494,
+    "fillet_fit": 106,
+    "double_cross": 12
+  },
+  "history": [
+    {
+      "round": 0,
+      "accepted_in_round": 0,
+      "routed": 255,
+      "generated": 132,
+      "valid_geometry_candidate": 109,
+      "pair_evaluations": 10060
+    },
+    {
+      "round": 1,
+      "accepted_in_round": 0,
+      "routed": 255,
+      "generated": 280,
+      "valid_geometry_candidate": 229,
+      "pair_evaluations": 20456
+    },
+    {
+      "round": 2,
+      "accepted_in_round": 0,
+      "routed": 255,
+      "generated": 444,
+      "valid_geometry_candidate": 366,
+      "pair_evaluations": 33341
+    },
+    {
+      "round": 3,
+      "accepted_in_round": 1,
+      "routed": 256,
+      "generated": 639,
+      "valid_geometry_candidate": 533,
+      "pair_evaluations": 49288,
+      "swap_accepts": 1
+    }
+  ]
+}

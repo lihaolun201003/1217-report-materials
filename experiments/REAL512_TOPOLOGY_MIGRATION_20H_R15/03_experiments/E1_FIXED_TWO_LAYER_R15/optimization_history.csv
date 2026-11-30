@@ -1,3 +1,5 @@
-seed,interface,generated,geometry_illegal,pair_evaluations,cached_pair_evaluations,accepted,elapsed_seconds,reject_reasons
-51101,1,5679,2,755428,1767023,253,65.43774290000147,"Counter({'tangent_touch': 15005, 'spacing': 13229, 'double_cross': 1854, 'overlap': 14, 'multi_arc_build': 2})"
-51104,2,5874,1,664198,312177,256,61.162737699996796,"Counter({'tangent_touch': 8491, 'spacing': 7011, 'double_cross': 1247, 'overlap': 12, 'crossing_window_excessive': 5, 'crossing_window_overlap': 3, 'multi_arc_build': 1})"
+seed,interface,generated,geometry_illegal,pair_evaluations,cached_pair_evaluations,accepted,elapsed_seconds,reject_reasons,routed,valid_geometry_candidate,swap_accepts
+51101,1,5679,2,755428,1767023,253,85.38648950000061,"{'spacing': 13229, 'tangent_touch': 15005, 'double_cross': 1854, 'overlap': 14, 'multi_arc_build': 2}",,,
+51104,2,5874,1,664198,312177,256,80.91459590000159,"{'spacing': 7011, 'tangent_touch': 8491, 'double_cross': 1247, 'overlap': 12, 'crossing_window_overlap': 3, 'crossing_window_excessive': 5, 'multi_arc_build': 1}",,,
+51151,1,253,,19456,,,0.7831107999954838,,256,225,1
+51152,2,639,,49288,,,3.8360965000028955,,256,533,1

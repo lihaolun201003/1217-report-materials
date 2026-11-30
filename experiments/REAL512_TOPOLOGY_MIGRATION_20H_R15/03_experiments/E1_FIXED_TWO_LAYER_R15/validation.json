@@ -1,9 +1,9 @@
 {
   "stage": "E1",
   "passed": true,
-  "full_solution_pass": false,
+  "full_solution_pass": true,
   "fingerprint": "63afd9598e5333f2e1b9862df460c5c765b6f59e1afc9b5b73c930c60d0a091c",
-  "routes_export_sha256": "e5a2fc882a77e37fd542d6c086c12c5e218285d3773e9f9515bb33dceb564e55",
+  "routes_export_sha256": "f0889bcd27e00e3fb858ff22c81126e10922621f8a8028bdd83886ad46a1cd4c",
   "check_pass": {
     "coverage": true,
     "structure": true,
@@ -26,18 +26,18 @@
       "violations": [],
       "details": {
         "check": "structure",
-        "routes_checked": 471,
-        "parts_total": 471,
-        "flats_total": 471,
+        "routes_checked": 512,
+        "parts_total": 512,
+        "flats_total": 512,
         "transitions_total": 0,
         "junctions_checked": 0,
         "max_position_gap_mm": 0.0,
         "max_z_gap_mm": 0.0,
         "max_tangent_gap": 0.0,
         "world_structure_flagged": 0,
-        "tagged_parts": 471,
+        "tagged_parts": 512,
         "missing_tags": 0,
-        "direct_routes": 471,
+        "direct_routes": 512,
         "non_direct_routes": 0,
         "native_routes": 0,
         "violations": 0,
@@ -51,11 +51,11 @@
       "violations": [],
       "details": {
         "check": "native_metadata",
-        "routes_checked": 471,
+        "routes_checked": 512,
         "native_routes": 0,
-        "baseline_routes": 471,
-        "flat_parts": 471,
-        "body_flats": 471,
+        "baseline_routes": 512,
+        "flat_parts": 512,
+        "body_flats": 512,
         "native_body_flats": 0,
         "mid_transitions": 0,
         "excursions": 0,
@@ -64,8 +64,8 @@
         "native_route_ids": [],
         "mid_transition_counts": [],
         "min_route_pitch_mm": null,
-        "distinct_heights": 471,
-        "total_length_mm": 76631.593338,
+        "distinct_heights": 512,
+        "total_length_mm": 83201.614977,
         "max_route_length_mm": 281.066873,
         "max_body_flats_per_route": 0,
         "violations": 0,
@@ -79,12 +79,36 @@
       "violations": [],
       "details": {
         "check": "radius",
-        "routes_checked": 471,
-        "flat_arc_count": 958,
+        "routes_checked": 512,
+        "flat_arc_count": 1075,
         "flat_arc_radii": [
           15.0,
+          15.093791673,
+          15.754219959,
+          16.161106956,
+          16.199040732,
+          16.454030284,
+          16.668517925,
           17.0,
+          17.110306125,
+          17.615149321,
+          17.659452161,
+          17.725114641,
+          17.999341007,
           18.0,
+          18.297605154,
+          19.090742611,
+          19.234750041,
+          19.391075918,
+          19.49623813,
+          19.620578998,
+          19.626939951,
+          20.55585202,
+          20.683137129,
+          20.755142399,
+          20.789743971,
+          20.801047563,
+          20.900373746,
           21.0,
           22.0
         ],
@@ -96,9 +120,9 @@
         "transition_min_required_mm": 14.999999,
         "multi_transition_route_support": true,
         "min_flat_arc_radius_mm": 15.0,
-        "violations": 230,
+        "violations": 276,
         "violation_kinds": {
-          "flat_arc_radius_not_r15": 230
+          "flat_arc_radius_not_r15": 276
         },
         "offending_route_ids": [
           12,
@@ -113,6 +137,8 @@
           45,
           51,
           52,
+          56,
+          59,
           61,
           64,
           66,
@@ -133,40 +159,57 @@
           124,
           129,
           133,
+          134,
           135,
           136,
           140,
+          153,
           161,
           163,
           165,
           168,
+          173,
           174,
           178,
+          183,
           186,
           187,
+          194,
+          195,
           196,
           197,
           202,
+          204,
           206,
+          207,
+          209,
           210,
           213,
+          215,
           216,
+          217,
+          218,
           223,
+          227,
           234,
           240,
           244,
+          246,
           248,
           252,
           253,
           255,
+          261,
           265,
-          267,
+          268,
           269,
           272,
           273,
           274,
+          277,
           279,
           288,
+          298,
           304,
           306,
           307,
@@ -180,16 +223,19 @@
           331,
           332,
           334,
+          341,
           345,
           346,
           349,
           357,
+          358,
           359,
           362,
           371,
           375,
           378,
           379,
+          384,
           401,
           402,
           407,
@@ -199,6 +245,7 @@
           432,
           433,
           437,
+          439,
           440,
           442,
           456,
@@ -217,7 +264,7 @@
           499,
           511
         ],
-        "offending_route_count": 115
+        "offending_route_count": 138
       }
     },
     "glass": {
@@ -225,13 +272,13 @@
       "violations": [],
       "details": {
         "check": "glass",
-        "routes_checked": 471,
-        "samples": 132736,
+        "routes_checked": 512,
+        "samples": 143523,
         "min_centerline_margin_mm": -0.0,
         "min_edge_margin_mm": -0.025,
         "min_z_mm": 0.025,
         "max_z_mm": 0.525,
-        "edge_margin_negative_route_count": 471,
+        "edge_margin_negative_route_count": 512,
         "waveguide_half_width_mm": 0.025,
         "bounds": {
           "x": [
@@ -553,7 +600,7 @@
       "violations": [],
       "details": {
         "search_crossing_count": null,
-        "export_crossing_count": 25605
+        "export_crossing_count": 30266
       }
     },
     "strict_D56": {
@@ -567,15 +614,15 @@
         "method": "fresh four_side_1024.l3d.world.World(model stack from the run layer_planes body heights, clearance=0.05); check_route(route, check_self=True) in route-id order, then add_route",
         "clearance_mm": 0.05,
         "body_plane_count": 18,
-        "routes_checked": 471,
-        "routes_added": 471,
+        "routes_checked": 512,
+        "routes_added": 512,
         "world": {
           "clearance_mm": 0.05,
           "body_plane_count": 18
         },
         "violation_kinds": {},
         "min_clearance_scan": {
-          "flat_segments": 325005,
+          "flat_segments": 351193,
           "transition_segments": 0,
           "query_radius_mm": 0.2,
           "transition_vs_flat": {
@@ -589,11 +636,11 @@
             "pairs": []
           },
           "min_3d_clearance_mm": null,
-          "runtime_seconds": 0.14
+          "runtime_seconds": 0.13
         },
         "min_3d_clearance_mm": null,
         "min_3d_clearance_lower_bound_mm": null,
-        "runtime_seconds": 11.47,
+        "runtime_seconds": 10.95,
         "violations": 0,
         "offending_route_ids": [],
         "offending_route_count": 0
@@ -601,9 +648,9 @@
     },
     "independent_events": {
       "details": {
-        "strict_events": 25605,
-        "analytic_events": 25605,
-        "projection_cross_height_events": 25830,
+        "strict_events": 30266,
+        "analytic_events": 30266,
+        "projection_cross_height_events": 30535,
         "skipped": {
           "unknown_primitive_kind": 0,
           "missing_z": 0
@@ -617,18 +664,18 @@
   },
   "summary": {
     "stage": "E1",
-    "routed": 471,
+    "routed": 512,
     "routes": 512,
-    "complete": false,
+    "complete": true,
     "geometry_pass": true,
-    "final_legal_full": false,
+    "final_legal_full": true,
     "used_heights": 2,
-    "length_mm": 76631.59333843994,
+    "length_mm": 83201.61497659796,
     "length": {
-      "count": 471,
+      "count": 512,
       "min": 150.000256126,
-      "mean": 162.69977354233546,
-      "median": 157.490727262,
+      "mean": 162.50315425116796,
+      "median": 156.9616448335,
       "p95": 193.128797857,
       "max": 281.066872546
     },
@@ -636,32 +683,32 @@
     "min_3d_mm": 0.5,
     "min_3d_transition_scan_mm": null,
     "min_non_crossing_mm": 0.08199951786562085,
-    "arc_count": 958,
-    "absolute_bend_deg": 22827.89767107691,
-    "events": 25605,
-    "pairs": 24730,
-    "projected_cross_height_events": 25830,
+    "arc_count": 1075,
+    "absolute_bend_deg": 24512.037110986064,
+    "events": 30266,
+    "pairs": 29357,
+    "projected_cross_height_events": 30535,
     "per_route": {
-      "count": 471,
+      "count": 512,
       "min": 7,
-      "mean": 108.72611464968153,
-      "median": 107.0,
-      "p95": 185.5,
-      "max": 356
+      "mean": 118.2265625,
+      "median": 115.5,
+      "p95": 199.0,
+      "max": 383
     },
     "angles_deg": {
-      "count": 25605,
+      "count": 30266,
       "min": 5.010414887786354,
-      "mean": 42.48477394710958,
-      "median": 41.709289364987704,
-      "p95": 78.17423933883147,
+      "mean": 42.07806667969627,
+      "median": 40.96492852538854,
+      "p95": 78.3235048623142,
       "max": 90.0
     },
     "angles_below": {
-      "10": 1007,
-      "20": 4085,
-      "30": 8134,
-      "45": 14127
+      "10": 1275,
+      "20": 5024,
+      "30": 9847,
+      "45": 17023
     },
     "angles_histogram": {
       "edges": [
@@ -677,13 +724,13 @@
       ],
       "count": [
         0,
-        1007,
-        3078,
-        4049,
-        5993,
-        5859,
-        3865,
-        1754
+        1275,
+        3749,
+        4823,
+        7176,
+        6693,
+        4444,
+        2106
       ]
     },
     "logical": 0,
@@ -692,7 +739,7 @@
     "vertical_arcs": 0,
     "routes_with_transition": 0,
     "transitions_per_route": {
-      "count": 471,
+      "count": 512,
       "min": 0,
       "mean": 0.0,
       "median": 0.0,
@@ -700,12 +747,12 @@
       "max": 0
     },
     "routes_by_transition_count": {
-      "0": 471
+      "0": 512
     },
     "routes_by_heights": {
-      "1": 471
+      "1": 512
     },
     "height_switches_per_m": 0.0
   },
-  "runtime_seconds": 17.928479700000025
+  "runtime_seconds": 17.246257200007676
 }

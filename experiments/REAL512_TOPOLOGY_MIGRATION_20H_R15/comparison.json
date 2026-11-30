@@ -68,18 +68,18 @@
     },
     "E1": {
       "stage": "E1",
-      "routed": 471,
+      "routed": 512,
       "routes": 512,
-      "complete": false,
+      "complete": true,
       "geometry_pass": true,
-      "final_legal_full": false,
+      "final_legal_full": true,
       "used_heights": 2,
-      "length_mm": 76631.59333843994,
+      "length_mm": 83201.61497659796,
       "length": {
-        "count": 471,
+        "count": 512,
         "min": 150.000256126,
-        "mean": 162.69977354233546,
-        "median": 157.490727262,
+        "mean": 162.50315425116796,
+        "median": 156.9616448335,
         "p95": 193.128797857,
         "max": 281.066872546
       },
@@ -87,32 +87,32 @@
       "min_3d_mm": 0.5,
       "min_3d_transition_scan_mm": null,
       "min_non_crossing_mm": 0.08199951786562085,
-      "arc_count": 958,
-      "absolute_bend_deg": 22827.89767107691,
-      "events": 25605,
-      "pairs": 24730,
-      "projected_cross_height_events": 25830,
+      "arc_count": 1075,
+      "absolute_bend_deg": 24512.037110986064,
+      "events": 30266,
+      "pairs": 29357,
+      "projected_cross_height_events": 30535,
       "per_route": {
-        "count": 471,
+        "count": 512,
         "min": 7,
-        "mean": 108.72611464968153,
-        "median": 107.0,
-        "p95": 185.5,
-        "max": 356
+        "mean": 118.2265625,
+        "median": 115.5,
+        "p95": 199.0,
+        "max": 383
       },
       "angles_deg": {
-        "count": 25605,
+        "count": 30266,
         "min": 5.010414887786354,
-        "mean": 42.48477394710958,
-        "median": 41.709289364987704,
-        "p95": 78.17423933883147,
+        "mean": 42.07806667969627,
+        "median": 40.96492852538854,
+        "p95": 78.3235048623142,
         "max": 90.0
       },
       "angles_below": {
-        "10": 1007,
-        "20": 4085,
-        "30": 8134,
-        "45": 14127
+        "10": 1275,
+        "20": 5024,
+        "30": 9847,
+        "45": 17023
       },
       "angles_histogram": {
         "edges": [
@@ -128,13 +128,13 @@
         ],
         "count": [
           0,
-          1007,
-          3078,
-          4049,
-          5993,
-          5859,
-          3865,
-          1754
+          1275,
+          3749,
+          4823,
+          7176,
+          6693,
+          4444,
+          2106
         ]
       },
       "logical": 0,
@@ -143,7 +143,7 @@
       "vertical_arcs": 0,
       "routes_with_transition": 0,
       "transitions_per_route": {
-        "count": 471,
+        "count": 512,
         "min": 0,
         "mean": 0.0,
         "median": 0.0,
@@ -151,10 +151,10 @@
         "max": 0
       },
       "routes_by_transition_count": {
-        "0": 471
+        "0": 512
       },
       "routes_by_heights": {
-        "1": 471
+        "1": 512
       },
       "height_switches_per_m": 0.0
     },
@@ -655,13 +655,15 @@
   },
   "optimization_wall_seconds": {
     "E0": null,
-    "E1": 72.40305349999107,
+    "E1": 131.6662895999907,
     "E2": 52.950664500007406,
     "E3": 407.09716240000853,
-    "E4": 338.7570160000032
+    "E4": 358.88993669999763
   },
   "best": "E4",
   "branch": "experiment/real512-topology-migration-20h-r15",
+  "positive_improvement_E2_vs_E1": 0.9677195532941254,
+  "positive_improvement_E4_vs_E1": 0.9895592413929822,
   "positive_improvement_E3_vs_E2": 0.6755373592630501,
   "positive_improvement_E4_vs_E3": 0.0031545741324921135
 }

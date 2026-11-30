@@ -154,10 +154,18 @@ def export_against_checkpoint(out, key, indexed, count):
     problems = []
     expected_count = None
     if key == "E1":
-        selected = read_json(out / "runtime.json")["selected"]
+        runtime = read_json(out / "runtime.json")
         expected = {}
-        for run in selected:
-            path = out / "search" / str(run["interface"]) / str(run["seed"]) / "routes_l3d.json"
+        if runtime.get("polish"):
+            paths = [out / "polish" / ("epoch_" + str(run["epoch"])) / str(run["interface"]) /
+                     "routes_l3d.json" for run in runtime["polish"]]
+            if not all(path.exists() for path in paths):
+                paths = [out / "polish" / str(run["interface"]) / "routes_l3d.json"
+                         for run in runtime["polish"]]
+        else:
+            paths = [out / "search" / str(run["interface"]) / str(run["seed"]) / "routes_l3d.json"
+                     for run in runtime["selected"]]
+        for path in paths:
             expected.update({r["route_id"]: r for r in read_json(path)["routes"]})
         if expected != indexed:
             problems.append(dict(kind="selected_E1_seed_geometry_mismatch"))

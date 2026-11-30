@@ -1,17 +1,33 @@
 {
-  "seconds": 338.7570160000032,
+  "seconds": 358.88993669999763,
   "main": "E4-B",
   "arms": [
     {
       "arm": "E4-A",
       "seed": 51401,
+      "epoch": 0,
       "requested_evaluations": 2400,
       "actual_evaluations": 2400,
       "generation_calls": 2580,
       "generated_valid": 2400,
       "flat_legal_scored": 2136,
       "accepted": 1513,
-      "seconds": 338.265044499989,
+      "seconds": 358.3706869999878,
+      "tally": {
+        "route_evaluations": 2400,
+        "pair_evaluations": 180580,
+        "world_evaluations": 1576,
+        "accepted": 1513,
+        "unchanged_height_cache_hits": 3783
+      },
+      "rejections": {
+        "spacing": 210,
+        "no_eligible_window": 859,
+        "objective": 560,
+        "flat_vs_transition": 64,
+        "tangent_touch": 57,
+        "double_cross": 57
+      },
       "input_fingerprint": "63afd9598e5333f2e1b9862df460c5c765b6f59e1afc9b5b73c930c60d0a091c",
       "identical_start_routes_sha256": "837c1bc623f43ebb0cd6b63f7975d017b98b81010e6185e37d8bd122f9037253",
       "best_score": [
@@ -48,13 +64,31 @@
     {
       "arm": "E4-B",
       "seed": 51401,
+      "epoch": 0,
       "requested_evaluations": 2400,
       "actual_evaluations": 2400,
       "generation_calls": 3919,
       "generated_valid": 2400,
       "flat_legal_scored": 1919,
       "accepted": 1210,
-      "seconds": 274.3068731000094,
+      "seconds": 266.01058990000456,
+      "tally": {
+        "route_evaluations": 2400,
+        "pair_evaluations": 169698,
+        "world_evaluations": 1296,
+        "accepted": 1210,
+        "unchanged_height_cache_hits": 3579
+      },
+      "rejections": {
+        "flat_vs_transition": 105,
+        "fillet_fit": 2448,
+        "no_eligible_window": 1922,
+        "spacing": 362,
+        "objective": 623,
+        "double_cross": 96,
+        "tangent_touch": 98,
+        "canonical_body_gate": 21
+      },
       "input_fingerprint": "63afd9598e5333f2e1b9862df460c5c765b6f59e1afc9b5b73c930c60d0a091c",
       "identical_start_routes_sha256": "837c1bc623f43ebb0cd6b63f7975d017b98b81010e6185e37d8bd122f9037253",
       "best_score": [

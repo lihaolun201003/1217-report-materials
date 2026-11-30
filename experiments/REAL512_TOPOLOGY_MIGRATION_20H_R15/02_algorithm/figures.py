@@ -198,22 +198,56 @@ def stage_figures(key):
     save(fig, f"{key}/engineering_distributions.png")
 
 
+def coldstart_search_figures():
+    fig, axes = plt.subplots(1, 2, figsize=(11, 4.4), layout="constrained")
+    e1 = read_json(stage("E1") / "runtime.json")
+    epochs = defaultdict(int)
+    for item in e1.get("polish_epochs", []):
+        epochs[item["epoch"]] += item["routed"]
+    labels = ["Initial legal subset"] + [f"Repair {i}" for i in sorted(epochs)]
+    counts = [sum(256 - len(read_json(
+        stage("E1") / "search" / str(r["interface"]) / str(r["seed"]) /
+        "routes_l3d.json")["failed"]) for r in e1["selected"])] + [epochs[i] for i in sorted(epochs)]
+    axes[0].plot(labels, counts, "o-", color="#248977", linewidth=2)
+    axes[0].bar_label(axes[0].bar(labels, counts, color="none"), fmt="%.0f", padding=4)
+    axes[0].axhline(512, color="#999999", ls=":")
+    axes[0].set(ylim=(min(counts)-7, 520), ylabel="Routed channels", title="E1 fixed two-layer coverage")
+
+    e2_seeds = read_csv(stage("E2") / "seed_comparison.csv")
+    y = [int(r["flat_events"]) for r in e2_seeds]
+    labels = [r["seed"] for r in e2_seeds]
+    colors = ["#276f8a" if row["all_world_violations"] == "0" else "#c98268" for row in e2_seeds]
+    bars = axes[1].bar(labels, y, color=colors)
+    axes[1].bar_label(bars, padding=4)
+    axes[1].set(ylim=(0, 1200), xlabel="Assignment seed", ylabel="Same-height events",
+                title="E2 geometry-aware assignment")
+    axes[1].legend(handles=[plt.Rectangle((0,0),1,1,color="#276f8a", label="3D world passed"),
+                            plt.Rectangle((0,0),1,1,color="#c98268", label="3D conflict")],
+                   fontsize=8)
+    save(fig, "E1_E2_search_coverage_and_seeds.png")
+
+
 def comparisons():
     summaries = [read_json(stage(k) / "validation.json")["summary"] for k in STAGES]
     fig, axes = plt.subplots(1, 2, figsize=(11, 4.5), layout="constrained")
     comp = summaries[1:]
+    partial = not comp[0]["complete"]
     for ax, label, field in zip(axes, ("Same-height crossing events", "Total length (m)"), ("events", "length_mm")):
         values = [r[field] / (1000 if field == "length_mm" else 1) for r in comp]
-        bars = ax.bar(["E1*", "E2", "E3", "E4"], values,
+        bars = ax.bar(["E1*" if partial else "E1", "E2", "E3", "E4"], values,
                       color=["#989da3", "#3c8394", "#248977", "#355c7c"])
-        bars[0].set_hatch("//")
+        if partial:
+            bars[0].set_hatch("//")
         ax.bar_label(bars, fmt="%.1f" if field == "length_mm" else "%.0f", padding=4)
         ax.set_title(label)
         ax.set_ylim(0, max(values)*1.17)
         if field == "events":
             ax.set_yscale("log")
             ax.set_ylim(100, 68000)
-    fig.suptitle(f"* E1 partial coverage ({comp[0]['routed']}/512). E2–E4 cover all 512 routes")
+    if partial:
+        fig.suptitle(f"* E1 partial coverage ({comp[0]['routed']}/512). E2–E4 cover all 512 routes")
+    else:
+        fig.suptitle("Matched 512-channel experiment · 150 × 150 mm, R15")
     save(fig, "E1_E4_crossings_and_length.png")
 
     e3 = read_csv(stage("E3") / "optimization_history.csv")
@@ -292,4 +326,5 @@ if __name__ == "__main__":
     e0_figures()
     for stage_name in ("E1", "E2", "E3", "E4"):
         stage_figures(stage_name)
+    coldstart_search_figures()
     comparisons()

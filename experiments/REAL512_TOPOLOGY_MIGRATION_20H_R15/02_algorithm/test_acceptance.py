@@ -39,6 +39,19 @@ class AcceptanceControls(unittest.TestCase):
         self.assertIn("transition_declared_radius_not_r15",
                       [v["kind"] for v in radius_check([lifted])["violations"]])
 
+    def test_49_micron_layer_pitch_is_rejected(self):
+        model_planes = copy.deepcopy(PLANES)
+        model_planes[3]["z_mm"] -= .001
+        checks = native.check_model(model_planes, "49 um negative control")
+        self.assertTrue(checks["violations"])
+
+    def test_strict_d56_rejects_79_micron_parallel_gap(self):
+        a = d56.prepare_route([dict(kind="line", p0=[1., 10.], p1=[149., 10.])], 1)
+        b = d56.prepare_route([dict(kind="line", p0=[1., 10.079], p1=[149., 10.079])], 2)
+        check = d56.evaluate_pair(a, b, clearance=CLEARANCE, policy="strict")
+        self.assertFalse(check["valid"])
+        self.assertIn("spacing", [v["kind"] for v in check["violations"]])
+
     def test_bad_port_and_transition_pose_are_rejected(self):
         route = make_route(self.record, self.ports, 8)
         self.assertEqual(native.check_structure([route], MODEL, self.ports)["violations"], [])

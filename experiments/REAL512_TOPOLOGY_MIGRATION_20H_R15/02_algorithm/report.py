@@ -163,9 +163,13 @@ def detailed_reports(folders, reports):
     e4_events = read_csv(stage("E4") / "crossing_events.csv")
     xs = Counter(int(float(r["x"])//10)*10 for r in e4_events)
     hot = "、".join(f"{i}–{i+10} mm（{n} 次）" for i, n in xs.most_common(4))
-    atomic_text(OUT / "failure_analysis.md", f"""# 未布通线路与剩余交叉
+    outcome_e1 = ("最终两接口均实现 256/256。较短的弯曲窗口提高了最后两条近端口线路的交叉角，"
+                  "与其阻挡线路联合重布后通过原 D56 验收。"
+                  if e1["complete"] else
+                  "现有搜索仍有线路未找到合法候选，固定双层完全布通的理论可行性仍待确认。")
+    atomic_text(OUT / "failure_analysis.md", f"""# 候选修复与剩余交叉
 
-E1 已布通 {e1['routed']} 路，未布通 {512-e1['routed']} 路。初始全 512 路自由角 R15 候选的严格 D56 审计报告 {first['tangent_touch']} 次近切接触拒绝及 {first['spacing']} 次间距拒绝。经过两接口各两种子、自由角和历史 G6 组合圆弧、重排和局部交换后，仍有线路未找到不与已有合法线路冲突的候选。冻结端口密度和 R15 限制了靠近端口处能迅速改变相对方向的空间。四组结果与 [失败线路](../03_experiments/E1_FIXED_TWO_LAYER_R15/failed_routes.csv) 可复核。现有搜索没有得出固定双层完全布通的不可行性证明。
+E1 最终布通 {e1['routed']} 路，未布通 {512-e1['routed']} 路。初始全 512 路自由角 R15 候选的严格 D56 审计报告 {first['tangent_touch']} 次近切接触拒绝及 {first['spacing']} 次间距拒绝。两接口各两种子先用自由角和历史 G6 组合圆弧进行逐路插入和交换。追加热点阶段尝试更短的移位窗口、弧线位置扰动及与阻挡线路的共同改线。{outcome_e1}中途候选及拒绝原因见 [E1 运行记录](../03_experiments/E1_FIXED_TWO_LAYER_R15/runtime.json)，最终失败表见 [failed_routes.csv](../03_experiments/E1_FIXED_TWO_LAYER_R15/failed_routes.csv)。
 
 E2 的候选失效主要来自组合代理忽略的平面接触、以及少数候选在相邻高度扇出位置的过渡互扰。E2 几何感知重分层后有完整合法种子，其他种子保留其失败扫描。E3 局部搜索的主要具体拒绝原因为过渡对平段（{reasons.get('transition_vs_flat',0):,}）、同层间距（{reasons.get('spacing',0):,}）和近切接触（{reasons.get('tangent_touch',0):,}）。拒绝计数按原因，单候选可能包含多条违规。
 
@@ -213,8 +217,11 @@ def main(code_commit=None):
     e4_gain = (e3["events"]-e4["events"])/e3["events"]
     cross_table = table(compare_rows(stats, runtime),
                         ["指标","E0 原工程","E1 固定双层","E2 全局分层","E3 局部三维","E4 组合圆弧"])
+    e2_gain = (e1["events"] - e2["events"]) / e1["events"] if e1["complete"] else None
+    total_gain = (e1["events"] - e4["events"]) / e1["events"] if e1["complete"] else None
     ordered = dict(results={name: reports[name]["summary"] for name in folders},
                    optimization_wall_seconds=runtime, best=best, branch=BRANCH,
+                   positive_improvement_E2_vs_E1=e2_gain, positive_improvement_E4_vs_E1=total_gain,
                    positive_improvement_E3_vs_E2=e3_gain, positive_improvement_E4_vs_E3=e4_gain)
     json_out(ROOT / "comparison.json", ordered)
     comp_csv = []
@@ -237,19 +244,29 @@ def main(code_commit=None):
     detailed_reports(folders, reports)
     cutoff = "达到个位数交叉。" if reports[best]["summary"]["events"] < 10 else "仍高于 100 次，个位数目标未达到。"
     commit_text = chr(96) + code_commit + chr(96) if code_commit else "待本地归档提交"
+    e1_context = ("E1–E4 均为完整布通，按本实验的相同端口、板面和 R15 工况比较。"
+                  if e1["complete"] else
+                  f"E1 的交叉和长度按 {e1['routed']} 路有效子集计，未纳入完整方案排名。")
+    e1_answer = (f"在固定双层的追加搜索中实现 {e1['routed']}/512，最终 {e1['events']:,} 次交叉。"
+                 "覆盖率优先搜索依次得到 471、506、510 和 512 路。"
+                 if e1["complete"] else
+                 f"在所用搜索预算内得到 {e1['routed']}/512 的合法布通，"
+                 f"{512-e1['routed']} 路未找到合法候选。")
+    overall = (f"相对完整的 E1 固定双层基线，E2 的交叉事件减少 {e2_gain:.2%}，"
+               f"E4 减少 {total_gain:.2%}。" if e2_gain is not None else "")
     report = f"""# 真实 512 通道三维光波导布线实验 E0–E4
 
-**真实拓扑成功迁移，512/512 条有序连接和 1,024 个端口均通过复核。** 复用 1130 的 20 高度算法几何和验证器后，E2 在冻结条件下实现了 512/512 条合法布通，交叉事件为 {e2['events']:,} 次。E3 降至 {e3['events']:,} 次，E4 主实验 E4-B 降至 {e4['events']:,} 次。
+**真实拓扑成功迁移，512/512 条有序连接和 1,024 个端口均通过复核。** 复用 1130 的 20 高度算法几何和验证器后，E2 在冻结条件下实现了 512/512 条合法布通，交叉事件为 {e2['events']:,} 次。E3 降至 {e3['events']:,} 次，E4 主实验 E4-B 降至 {e4['events']:,} 次。{overall}
 
 ## 对照结果
 
 {cross_table}
 
-E0 为 120 mm × 362 mm 的 CAD 外部工程参考，E1–E4 均用同一个 150 mm × 150 mm MPO 输入指纹。E0 的物理高度和三维净距未知。E1 的交叉和长度按 {e1['routed']} 路有效子集计，未纳入完整方案排名。E1 的平均每路交叉使用其已布通路数。模拟优化时间与独立验收时间分别记录。
+E0 为 120 mm × 362 mm 的 CAD 外部工程参考，E1–E4 均用同一个 150 mm × 150 mm MPO 输入指纹。E0 的物理高度和三维净距未知。{e1_context}模拟优化时间与独立验收时间分别记录。
 
 ## 研究问题
 
-1. **固定双层布通。** E1 在所用搜索预算内得到 {e1['routed']}/512（{e1['routed']/512:.2%}）的合法布通，{512-e1['routed']} 路未找到合法候选。固定双层完整布通的理论可行性仍待确认。
+1. **固定双层布通。** {e1_answer}
 2. **泛化与冷启动。** 五个独立种子在迁移拓扑上运行，其中两个通过全布通三维世界检查。E2 采用 R15 实体双圆弧端口过渡、几何冲突引导和三维校验，保留的全布通最优种子有 {e2['events']:,} 次交叉、{e2['pairs']:,} 个交叉线路对。端口两侧保持原记录方向。[五种子结果](../03_experiments/E2_NATIVE_3D_20_HEIGHT/seed_comparison.csv)
 3. **局部三维增益。** E3 相对 E2 减少 {e2['events']-e3['events']:,} 次交叉（{e3_gain:.2%}）。局部升降的贡献来自多个跨直线与圆弧的窗口。两个接口来源的线路在 0.075、0.125 和 0.175 mm 三个主体高度共享空间，完整三维净距已复验。优化轨迹逐次记录消除及新增的事件。
 4. **组合圆弧增益。** 在 E3 的相同物理层序列和全部过渡冻结的条件下，E4-B 相对 E3 减少 {e3['events']-e4['events']:,} 次交叉（改善率 {e4_gain:.2%}）。同预算的 E4-A 为 {single['events']:,} 次、{single['pairs']:,} 对，E4-B 为 {combo['events']:,} 次、{combo['pairs']:,} 对。
@@ -262,7 +279,7 @@ E0 为 120 mm × 362 mm 的 CAD 外部工程参考，E1–E4 均用同一个 150
 - [阶段明细](../comparison.csv) · [交叉与长度图](../06_figures/E1_E4_crossings_and_length.png)
 - [端口迁移](../00_inputs/topology_migration_report.md) · [拓扑分析](topology_analysis_report.md)
 - [算法适配](algorithm_adaptation_report.md) · [单圆弧与组合圆弧](single_vs_multi_arc_report.md)
-- [几何可行性](engineering_feasibility_report.md) · [复现说明](../REPRODUCTION.md)
+- [几何可行性](engineering_feasibility_report.md) · [复现说明](../REPRODUCTION.md) · [E1/E4 重跑一致性](../05_validation/replay_verification.json)
 
 本地分支为 `{BRANCH}`，原始导入基点为 `{BASE}`。结果证据提交为{commit_text}。1217 远程为公开仓库，实验数据和派生几何全部保存在本地，推送次数为零。 [1217 远程](https://github.com/lihaolun201003/1217-report-materials)
 """
