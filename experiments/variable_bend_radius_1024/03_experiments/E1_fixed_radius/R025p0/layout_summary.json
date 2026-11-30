@@ -1,0 +1,4122 @@
+{
+ "schema": "vbr_e1_fixed_radius_v1",
+ "radius_mm": 25.0,
+ "summary": {
+  "experiment": "R25",
+  "mode": "rescale",
+  "policy": "fixed_radius",
+  "radius_mm": 25.0,
+  "radii_mm": "",
+  "seed": 0,
+  "routed_bodies": 930,
+  "expected_bodies": 1110,
+  "failed_bodies": 180,
+  "routed_all": false,
+  "crossings": 2554,
+  "crossing_pairs": 1806,
+  "routes_with_crossings": 720,
+  "max_crossings_per_route": 44,
+  "p95_crossings_per_route": 19,
+  "mean_crossings_per_route": 4.988281,
+  "min_crossing_angle_deg": 5.00370896,
+  "n_lt_15": 260,
+  "n_lt_30": 720,
+  "n_lt_45": 1096,
+  "n_lt_60": 1881,
+  "total_body_length_mm": 138434.550400808,
+  "mean_body_length_mm": 49.547083179,
+  "p95_body_length_mm": 214.72099583374484,
+  "max_body_length_mm": 278.01990816987245,
+  "cumulative_abs_sweep_rad": 2048.197943625,
+  "j_kappa": 81.927917745,
+  "arc_segments": 1634,
+  "bodies_with_mixed_radii": 0,
+  "min_radius_mm": 25.0,
+  "mean_radius_mm": 25.0,
+  "d56_evaluations": 4606,
+  "candidates_generated": 4606,
+  "legal_candidates": 1867,
+  "accepted_moves": 0,
+  "plane_violations": 0,
+  "seconds": 39.582,
+  "matched_routes": 850,
+  "matched_crossings": 2554,
+  "matched_crossings_baseline": 1156,
+  "matched_delta": 1398,
+  "matched_n_lt_45": 1096
+ },
+ "matched_subset": {
+  "routes_in_subset": 850,
+  "crossings_this_layout": 2554,
+  "crossings_same_subset_baseline": 1156,
+  "delta_vs_baseline": 1398,
+  "min_angle_deg": 5.00370896,
+  "n_lt_45": 1096
+ },
+ "plane_results": [
+  {
+   "z_mm": -0.325,
+   "tasks": 36,
+   "routed": 36,
+   "failed": 0,
+   "crossings": 24,
+   "counters": {
+    "rescale_ok": 36,
+    "rescale_repaired": 0,
+    "rescale_failed": 0,
+    "rescale_reasons": {}
+   },
+   "seconds": 0.10386037826538086,
+   "rescale": {
+    "radius_mm": 25.0,
+    "rescaled_bodies": 36,
+    "repaired_bodies": 0,
+    "failed_bodies": 0,
+    "repair_required": 0,
+    "reasons": {}
+   },
+   "failed_keys": [],
+   "failed_records": []
+  },
+  {
+   "z_mm": -0.275,
+   "tasks": 66,
+   "routed": 35,
+   "failed": 31,
+   "crossings": 51,
+   "counters": {
+    "candidates_generated": 28,
+    "legal_candidates": 14,
+    "d56_evaluations": 28,
+    "rescale_ok": 33,
+    "rescale_repaired": 2,
+    "rescale_failed": 31,
+    "rescale_reasons": {
+     "negative_straight_length": 31,
+     "tangent_touch": 1,
+     "spacing": 1
+    }
+   },
+   "seconds": 1.996565580368042,
+   "rescale": {
+    "radius_mm": 25.0,
+    "rescaled_bodies": 33,
+    "repaired_bodies": 2,
+    "failed_bodies": 31,
+    "repair_required": 33,
+    "reasons": {
+     "negative_straight_length": 31,
+     "tangent_touch": 1,
+     "spacing": 1
+    }
+   },
+   "failed_keys": [
+    65001,
+    66001,
+    67001,
+    68001,
+    69001,
+    70001,
+    71001,
+    72001,
+    89001,
+    90001,
+    91001,
+    92001,
+    93001,
+    94001,
+    95001,
+    313001,
+    316001,
+    319001,
+    322001,
+    325001,
+    328001,
+    331001,
+    385001,
+    388001,
+    391001,
+    394001,
+    397001,
+    400001,
+    403001,
+    96001,
+    334001
+   ],
+   "failed_records": [
+    {
+     "key": 65001,
+     "route_id": 65,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 66001,
+     "route_id": 66,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 67001,
+     "route_id": 67,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 68001,
+     "route_id": 68,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 69001,
+     "route_id": 69,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 70001,
+     "route_id": 70,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 71001,
+     "route_id": 71,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 72001,
+     "route_id": 72,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 89001,
+     "route_id": 89,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 90001,
+     "route_id": 90,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 91001,
+     "route_id": 91,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 92001,
+     "route_id": 92,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 93001,
+     "route_id": 93,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 94001,
+     "route_id": 94,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 95001,
+     "route_id": 95,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 313001,
+     "route_id": 313,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 316001,
+     "route_id": 316,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 319001,
+     "route_id": 319,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 322001,
+     "route_id": 322,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 325001,
+     "route_id": 325,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 328001,
+     "route_id": 328,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 331001,
+     "route_id": 331,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 385001,
+     "route_id": 385,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 388001,
+     "route_id": 388,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 391001,
+     "route_id": 391,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 394001,
+     "route_id": 394,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 397001,
+     "route_id": 397,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 400001,
+     "route_id": 400,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 403001,
+     "route_id": 403,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 96001,
+     "route_id": 96,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 334001,
+     "route_id": 334,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    }
+   ]
+  },
+  {
+   "z_mm": -0.225,
+   "tasks": 68,
+   "routed": 48,
+   "failed": 20,
+   "crossings": 36,
+   "counters": {
+    "d56_evaluations": 20,
+    "candidates_generated": 20,
+    "legal_candidates": 18,
+    "rescale_ok": 46,
+    "rescale_repaired": 2,
+    "rescale_failed": 20,
+    "rescale_reasons": {
+     "spacing": 2,
+     "negative_straight_length": 20
+    }
+   },
+   "seconds": 1.5277862548828125,
+   "rescale": {
+    "radius_mm": 25.0,
+    "rescaled_bodies": 46,
+    "repaired_bodies": 2,
+    "failed_bodies": 20,
+    "repair_required": 22,
+    "reasons": {
+     "spacing": 2,
+     "negative_straight_length": 20
+    }
+   },
+   "failed_keys": [
+    291001,
+    293001,
+    294001,
+    296001,
+    297001,
+    299001,
+    300001,
+    302001,
+    303001,
+    305001,
+    306001,
+    308001,
+    309001,
+    311001,
+    288001,
+    290001,
+    58001,
+    292001,
+    57001,
+    289001
+   ],
+   "failed_records": [
+    {
+     "key": 291001,
+     "route_id": 291,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 293001,
+     "route_id": 293,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 294001,
+     "route_id": 294,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 296001,
+     "route_id": 296,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 297001,
+     "route_id": 297,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 299001,
+     "route_id": 299,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 300001,
+     "route_id": 300,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 302001,
+     "route_id": 302,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 303001,
+     "route_id": 303,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 305001,
+     "route_id": 305,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 306001,
+     "route_id": 306,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 308001,
+     "route_id": 308,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 309001,
+     "route_id": 309,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 311001,
+     "route_id": 311,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 288001,
+     "route_id": 288,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 290001,
+     "route_id": 290,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 58001,
+     "route_id": 58,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 292001,
+     "route_id": 292,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 57001,
+     "route_id": 57,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 289001,
+     "route_id": 289,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    }
+   ]
+  },
+  {
+   "z_mm": -0.175,
+   "tasks": 91,
+   "routed": 45,
+   "failed": 46,
+   "crossings": 256,
+   "counters": {
+    "candidates_generated": 286,
+    "legal_candidates": 90,
+    "d56_evaluations": 286,
+    "rescale_ok": 36,
+    "rescale_repaired": 9,
+    "rescale_failed": 46,
+    "rescale_reasons": {
+     "negative_straight_length": 42,
+     "double_cross": 11,
+     "spacing": 2
+    }
+   },
+   "seconds": 4.3752522468566895,
+   "rescale": {
+    "radius_mm": 25.0,
+    "rescaled_bodies": 36,
+    "repaired_bodies": 9,
+    "failed_bodies": 46,
+    "repair_required": 55,
+    "reasons": {
+     "negative_straight_length": 42,
+     "double_cross": 11,
+     "spacing": 2
+    }
+   },
+   "failed_keys": [
+    312001,
+    315001,
+    318001,
+    321001,
+    324001,
+    327001,
+    330001,
+    384001,
+    387001,
+    390001,
+    393001,
+    396001,
+    399001,
+    402001,
+    333001,
+    405001,
+    314001,
+    317001,
+    320001,
+    323001,
+    326001,
+    329001,
+    332001,
+    386001,
+    389001,
+    392001,
+    395001,
+    398001,
+    401001,
+    404001,
+    280001,
+    286001,
+    295001,
+    298001,
+    301001,
+    304001,
+    307001,
+    310001,
+    54001,
+    56001,
+    59001,
+    60001,
+    61001,
+    62001,
+    63001,
+    64001
+   ],
+   "failed_records": [
+    {
+     "key": 312001,
+     "route_id": 312,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 315001,
+     "route_id": 315,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 318001,
+     "route_id": 318,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 321001,
+     "route_id": 321,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 324001,
+     "route_id": 324,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 327001,
+     "route_id": 327,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 330001,
+     "route_id": 330,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 384001,
+     "route_id": 384,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 387001,
+     "route_id": 387,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 390001,
+     "route_id": 390,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 393001,
+     "route_id": 393,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 396001,
+     "route_id": 396,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 399001,
+     "route_id": 399,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 402001,
+     "route_id": 402,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 333001,
+     "route_id": 333,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 405001,
+     "route_id": 405,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 314001,
+     "route_id": 314,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 317001,
+     "route_id": 317,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 320001,
+     "route_id": 320,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 323001,
+     "route_id": 323,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 326001,
+     "route_id": 326,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 329001,
+     "route_id": 329,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 332001,
+     "route_id": 332,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 386001,
+     "route_id": 386,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 389001,
+     "route_id": 389,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 392001,
+     "route_id": 392,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 395001,
+     "route_id": 395,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 398001,
+     "route_id": 398,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 401001,
+     "route_id": 401,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 404001,
+     "route_id": 404,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 280001,
+     "route_id": 280,
+     "reason": "spacing",
+     "evaluated": 22,
+     "rejection_counts": {
+      "spacing": 22
+     }
+    },
+    {
+     "key": 286001,
+     "route_id": 286,
+     "reason": "spacing",
+     "evaluated": 22,
+     "rejection_counts": {
+      "double_cross": 5,
+      "spacing": 17
+     }
+    },
+    {
+     "key": 295001,
+     "route_id": 295,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 298001,
+     "route_id": 298,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 301001,
+     "route_id": 301,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 304001,
+     "route_id": 304,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 307001,
+     "route_id": 307,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 310001,
+     "route_id": 310,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 54001,
+     "route_id": 54,
+     "reason": "spacing",
+     "evaluated": 22,
+     "rejection_counts": {
+      "spacing": 22
+     }
+    },
+    {
+     "key": 56001,
+     "route_id": 56,
+     "reason": "spacing",
+     "evaluated": 22,
+     "rejection_counts": {
+      "double_cross": 5,
+      "spacing": 17
+     }
+    },
+    {
+     "key": 59001,
+     "route_id": 59,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 60001,
+     "route_id": 60,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 61001,
+     "route_id": 61,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 62001,
+     "route_id": 62,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 63001,
+     "route_id": 63,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 64001,
+     "route_id": 64,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    }
+   ]
+  },
+  {
+   "z_mm": -0.125,
+   "tasks": 69,
+   "routed": 64,
+   "failed": 5,
+   "crossings": 247,
+   "counters": {
+    "d56_evaluations": 259,
+    "candidates_generated": 259,
+    "legal_candidates": 137,
+    "rescale_ok": 55,
+    "rescale_repaired": 9,
+    "rescale_failed": 5,
+    "rescale_reasons": {
+     "negative_straight_length": 14
+    }
+   },
+   "seconds": 2.7192087173461914,
+   "rescale": {
+    "radius_mm": 25.0,
+    "rescaled_bodies": 55,
+    "repaired_bodies": 9,
+    "failed_bodies": 5,
+    "repair_required": 14,
+    "reasons": {
+     "negative_straight_length": 14
+    }
+   },
+   "failed_keys": [
+    238001,
+    214001,
+    152001,
+    235001,
+    135001
+   ],
+   "failed_records": [
+    {
+     "key": 238001,
+     "route_id": 238,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 214001,
+     "route_id": 214,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 152001,
+     "route_id": 152,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 235001,
+     "route_id": 235,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 135001,
+     "route_id": 135,
+     "reason": "spacing",
+     "evaluated": 12,
+     "rejection_counts": {
+      "spacing": 8,
+      "tangent_touch": 4
+     }
+    }
+   ]
+  },
+  {
+   "z_mm": -0.075,
+   "tasks": 67,
+   "routed": 64,
+   "failed": 3,
+   "crossings": 252,
+   "counters": {
+    "d56_evaluations": 221,
+    "candidates_generated": 221,
+    "legal_candidates": 104,
+    "rescale_ok": 56,
+    "rescale_repaired": 8,
+    "rescale_failed": 3,
+    "rescale_reasons": {
+     "negative_straight_length": 10,
+     "tangent_touch": 1
+    }
+   },
+   "seconds": 2.110715389251709,
+   "rescale": {
+    "radius_mm": 25.0,
+    "rescaled_bodies": 56,
+    "repaired_bodies": 8,
+    "failed_bodies": 3,
+    "repair_required": 11,
+    "reasons": {
+     "negative_straight_length": 10,
+     "tangent_touch": 1
+    }
+   },
+   "failed_keys": [
+    100003,
+    508001,
+    10001
+   ],
+   "failed_records": [
+    {
+     "key": 100003,
+     "route_id": 100,
+     "reason": "tangent_touch",
+     "evaluated": 1,
+     "rejection_counts": {
+      "tangent_touch": 1
+     }
+    },
+    {
+     "key": 508001,
+     "route_id": 508,
+     "reason": "spacing",
+     "evaluated": 12,
+     "rejection_counts": {
+      "spacing": 8,
+      "tangent_touch": 4
+     }
+    },
+    {
+     "key": 10001,
+     "route_id": 10,
+     "reason": "outside_board",
+     "evaluated": 4,
+     "rejection_counts": {
+      "spacing": 4,
+      "outside_board": 8
+     }
+    }
+   ]
+  },
+  {
+   "z_mm": -0.025,
+   "tasks": 52,
+   "routed": 49,
+   "failed": 3,
+   "crossings": 259,
+   "counters": {
+    "d56_evaluations": 501,
+    "candidates_generated": 501,
+    "legal_candidates": 210,
+    "rescale_ok": 35,
+    "rescale_repaired": 14,
+    "rescale_failed": 3,
+    "rescale_reasons": {
+     "negative_straight_length": 17
+    }
+   },
+   "seconds": 3.5430424213409424,
+   "rescale": {
+    "radius_mm": 25.0,
+    "rescaled_bodies": 35,
+    "repaired_bodies": 14,
+    "failed_bodies": 3,
+    "repair_required": 17,
+    "reasons": {
+     "negative_straight_length": 17
+    }
+   },
+   "failed_keys": [
+    167001,
+    496002,
+    160001
+   ],
+   "failed_records": [
+    {
+     "key": 167001,
+     "route_id": 167,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 496002,
+     "route_id": 496,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 160001,
+     "route_id": 160,
+     "reason": "outside_board",
+     "evaluated": 4,
+     "rejection_counts": {
+      "spacing": 4,
+      "outside_board": 8
+     }
+    }
+   ]
+  },
+  {
+   "z_mm": 0.025,
+   "tasks": 58,
+   "routed": 52,
+   "failed": 6,
+   "crossings": 148,
+   "counters": {
+    "candidates_generated": 101,
+    "legal_candidates": 60,
+    "d56_evaluations": 101,
+    "rescale_ok": 47,
+    "rescale_repaired": 5,
+    "rescale_failed": 6,
+    "rescale_reasons": {
+     "negative_straight_length": 10,
+     "spacing": 1
+    }
+   },
+   "seconds": 1.4484834671020508,
+   "rescale": {
+    "radius_mm": 25.0,
+    "rescaled_bodies": 47,
+    "repaired_bodies": 5,
+    "failed_bodies": 6,
+    "repair_required": 11,
+    "reasons": {
+     "negative_straight_length": 10,
+     "spacing": 1
+    }
+   },
+   "failed_keys": [
+    215000,
+    239000,
+    236000,
+    153000,
+    428000,
+    470000
+   ],
+   "failed_records": [
+    {
+     "key": 215000,
+     "route_id": 215,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 239000,
+     "route_id": 239,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 236000,
+     "route_id": 236,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 153000,
+     "route_id": 153,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 428000,
+     "route_id": 428,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 470000,
+     "route_id": 470,
+     "reason": "outside_board",
+     "evaluated": 8,
+     "rejection_counts": {
+      "spacing": 4,
+      "double_cross": 4,
+      "outside_board": 4
+     }
+    }
+   ]
+  },
+  {
+   "z_mm": 0.075,
+   "tasks": 65,
+   "routed": 59,
+   "failed": 6,
+   "crossings": 87,
+   "counters": {
+    "d56_evaluations": 14,
+    "candidates_generated": 14,
+    "legal_candidates": 11,
+    "rescale_ok": 55,
+    "rescale_repaired": 4,
+    "rescale_failed": 6,
+    "rescale_reasons": {
+     "negative_straight_length": 8,
+     "double_cross": 1,
+     "closure_overdetermined": 1
+    }
+   },
+   "seconds": 0.777909517288208,
+   "rescale": {
+    "radius_mm": 25.0,
+    "rescaled_bodies": 55,
+    "repaired_bodies": 4,
+    "failed_bodies": 6,
+    "repair_required": 10,
+    "reasons": {
+     "negative_straight_length": 8,
+     "double_cross": 1,
+     "closure_overdetermined": 1
+    }
+   },
+   "failed_keys": [
+    237001,
+    151001,
+    213001,
+    231001,
+    422001,
+    458001
+   ],
+   "failed_records": [
+    {
+     "key": 237001,
+     "route_id": 237,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 151001,
+     "route_id": 151,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 213001,
+     "route_id": 213,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 231001,
+     "route_id": 231,
+     "reason": "double_cross",
+     "evaluated": 1,
+     "rejection_counts": {
+      "double_cross": 1
+     }
+    },
+    {
+     "key": 422001,
+     "route_id": 422,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 458001,
+     "route_id": 458,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    }
+   ]
+  },
+  {
+   "z_mm": 0.125,
+   "tasks": 58,
+   "routed": 54,
+   "failed": 4,
+   "crossings": 127,
+   "counters": {
+    "candidates_generated": 24,
+    "legal_candidates": 10,
+    "d56_evaluations": 24,
+    "rescale_ok": 52,
+    "rescale_repaired": 2,
+    "rescale_failed": 4,
+    "rescale_reasons": {
+     "negative_straight_length": 5,
+     "tangent_touch": 1
+    }
+   },
+   "seconds": 0.6802606582641602,
+   "rescale": {
+    "radius_mm": 25.0,
+    "rescaled_bodies": 52,
+    "repaired_bodies": 2,
+    "failed_bodies": 4,
+    "repair_required": 6,
+    "reasons": {
+     "negative_straight_length": 5,
+     "tangent_touch": 1
+    }
+   },
+   "failed_keys": [
+    854001,
+    878001,
+    902001,
+    926001
+   ],
+   "failed_records": [
+    {
+     "key": 854001,
+     "route_id": 854,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 878001,
+     "route_id": 878,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 902001,
+     "route_id": 902,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 926001,
+     "route_id": 926,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    }
+   ]
+  },
+  {
+   "z_mm": 0.175,
+   "tasks": 40,
+   "routed": 31,
+   "failed": 9,
+   "crossings": 150,
+   "counters": {
+    "d56_evaluations": 995,
+    "candidates_generated": 995,
+    "legal_candidates": 520,
+    "rescale_ok": 11,
+    "rescale_repaired": 20,
+    "rescale_failed": 9,
+    "rescale_reasons": {
+     "negative_straight_length": 23,
+     "closure_overdetermined": 4,
+     "tangent_touch": 2
+    }
+   },
+   "seconds": 5.7856926918029785,
+   "rescale": {
+    "radius_mm": 25.0,
+    "rescaled_bodies": 11,
+    "repaired_bodies": 20,
+    "failed_bodies": 9,
+    "repair_required": 29,
+    "reasons": {
+     "negative_straight_length": 23,
+     "closure_overdetermined": 4,
+     "tangent_touch": 2
+    }
+   },
+   "failed_keys": [
+    835001,
+    859001,
+    12001,
+    775001,
+    799001,
+    406001,
+    803001,
+    787001,
+    791001
+   ],
+   "failed_records": [
+    {
+     "key": 835001,
+     "route_id": 835,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 859001,
+     "route_id": 859,
+     "reason": "double_cross",
+     "evaluated": 1,
+     "rejection_counts": {
+      "double_cross": 1
+     }
+    },
+    {
+     "key": 12001,
+     "route_id": 12,
+     "reason": "outside_board",
+     "evaluated": 16,
+     "rejection_counts": {
+      "spacing": 6,
+      "double_cross": 10,
+      "outside_board": 28
+     }
+    },
+    {
+     "key": 775001,
+     "route_id": 775,
+     "reason": "outside_board",
+     "evaluated": 6,
+     "rejection_counts": {
+      "tangent_touch": 1,
+      "spacing": 5,
+      "outside_board": 16
+     }
+    },
+    {
+     "key": 799001,
+     "route_id": 799,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 406001,
+     "route_id": 406,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 803001,
+     "route_id": 803,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 787001,
+     "route_id": 787,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 791001,
+     "route_id": 791,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    }
+   ]
+  },
+  {
+   "z_mm": 0.225,
+   "tasks": 40,
+   "routed": 26,
+   "failed": 14,
+   "crossings": 102,
+   "counters": {
+    "d56_evaluations": 448,
+    "candidates_generated": 448,
+    "legal_candidates": 279,
+    "rescale_ok": 17,
+    "rescale_repaired": 9,
+    "rescale_failed": 14,
+    "rescale_reasons": {
+     "double_cross": 2,
+     "negative_straight_length": 19,
+     "closure_overdetermined": 1,
+     "spacing": 1
+    }
+   },
+   "seconds": 3.407191038131714,
+   "rescale": {
+    "radius_mm": 25.0,
+    "rescaled_bodies": 17,
+    "repaired_bodies": 9,
+    "failed_bodies": 14,
+    "repair_required": 23,
+    "reasons": {
+     "double_cross": 2,
+     "negative_straight_length": 19,
+     "closure_overdetermined": 1,
+     "spacing": 1
+    }
+   },
+   "failed_keys": [
+    5001,
+    927001,
+    800001,
+    804001,
+    40001,
+    788001,
+    792001,
+    834001,
+    785001,
+    335001,
+    789001,
+    797001,
+    407001,
+    801001
+   ],
+   "failed_records": [
+    {
+     "key": 5001,
+     "route_id": 5,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 927001,
+     "route_id": 927,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 800001,
+     "route_id": 800,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 804001,
+     "route_id": 804,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 40001,
+     "route_id": 40,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 788001,
+     "route_id": 788,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 792001,
+     "route_id": 792,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 834001,
+     "route_id": 834,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 785001,
+     "route_id": 785,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 335001,
+     "route_id": 335,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 789001,
+     "route_id": 789,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 797001,
+     "route_id": 797,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 407001,
+     "route_id": 407,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 801001,
+     "route_id": 801,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    }
+   ]
+  },
+  {
+   "z_mm": 0.275,
+   "tasks": 51,
+   "routed": 47,
+   "failed": 4,
+   "crossings": 147,
+   "counters": {
+    "d56_evaluations": 1095,
+    "candidates_generated": 1095,
+    "legal_candidates": 247,
+    "rescale_ok": 38,
+    "rescale_repaired": 9,
+    "rescale_failed": 4,
+    "rescale_reasons": {
+     "negative_straight_length": 13
+    }
+   },
+   "seconds": 5.225749731063843,
+   "rescale": {
+    "radius_mm": 25.0,
+    "rescaled_bodies": 38,
+    "repaired_bodies": 9,
+    "failed_bodies": 4,
+    "repair_required": 13,
+    "reasons": {
+     "negative_straight_length": 13
+    }
+   },
+   "failed_keys": [
+    810001,
+    806001,
+    811001,
+    807001
+   ],
+   "failed_records": [
+    {
+     "key": 810001,
+     "route_id": 810,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 806001,
+     "route_id": 806,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 811001,
+     "route_id": 811,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 807001,
+     "route_id": 807,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    }
+   ]
+  },
+  {
+   "z_mm": 0.325,
+   "tasks": 50,
+   "routed": 45,
+   "failed": 5,
+   "crossings": 153,
+   "counters": {
+    "d56_evaluations": 588,
+    "candidates_generated": 588,
+    "legal_candidates": 146,
+    "rescale_ok": 38,
+    "rescale_repaired": 7,
+    "rescale_failed": 5,
+    "rescale_reasons": {
+     "negative_straight_length": 9,
+     "double_cross": 1,
+     "tangent_touch": 2
+    }
+   },
+   "seconds": 3.157857894897461,
+   "rescale": {
+    "radius_mm": 25.0,
+    "rescaled_bodies": 38,
+    "repaired_bodies": 7,
+    "failed_bodies": 5,
+    "repair_required": 12,
+    "reasons": {
+     "negative_straight_length": 9,
+     "double_cross": 1,
+     "tangent_touch": 2
+    }
+   },
+   "failed_keys": [
+    812001,
+    808001,
+    809001,
+    805001,
+    460001
+   ],
+   "failed_records": [
+    {
+     "key": 812001,
+     "route_id": 812,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 808001,
+     "route_id": 808,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 809001,
+     "route_id": 809,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 805001,
+     "route_id": 805,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 460001,
+     "route_id": 460,
+     "reason": "tangent_touch",
+     "evaluated": 1,
+     "rejection_counts": {
+      "tangent_touch": 1
+     }
+    }
+   ]
+  },
+  {
+   "z_mm": 0.375,
+   "tasks": 47,
+   "routed": 42,
+   "failed": 5,
+   "crossings": 59,
+   "counters": {
+    "candidates_generated": 0,
+    "legal_candidates": 0,
+    "rescale_ok": 42,
+    "rescale_repaired": 0,
+    "rescale_failed": 5,
+    "rescale_reasons": {
+     "negative_straight_length": 4,
+     "closure_overdetermined": 1
+    }
+   },
+   "seconds": 0.37422919273376465,
+   "rescale": {
+    "radius_mm": 25.0,
+    "rescaled_bodies": 42,
+    "repaired_bodies": 0,
+    "failed_bodies": 5,
+    "repair_required": 5,
+    "reasons": {
+     "negative_straight_length": 4,
+     "closure_overdetermined": 1
+    }
+   },
+   "failed_keys": [
+    838001,
+    842001,
+    846001,
+    850001,
+    833001
+   ],
+   "failed_records": [
+    {
+     "key": 838001,
+     "route_id": 838,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 842001,
+     "route_id": 842,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 846001,
+     "route_id": 846,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 850001,
+     "route_id": 850,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 833001,
+     "route_id": 833,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    }
+   ]
+  },
+  {
+   "z_mm": 0.425,
+   "tasks": 54,
+   "routed": 47,
+   "failed": 7,
+   "crossings": 115,
+   "counters": {
+    "d56_evaluations": 17,
+    "candidates_generated": 17,
+    "legal_candidates": 14,
+    "rescale_ok": 43,
+    "rescale_repaired": 4,
+    "rescale_failed": 7,
+    "rescale_reasons": {
+     "negative_straight_length": 10,
+     "spacing": 1
+    }
+   },
+   "seconds": 0.8673770427703857,
+   "rescale": {
+    "radius_mm": 25.0,
+    "rescaled_bodies": 43,
+    "repaired_bodies": 4,
+    "failed_bodies": 7,
+    "repair_required": 11,
+    "reasons": {
+     "negative_straight_length": 10,
+     "spacing": 1
+    }
+   },
+   "failed_keys": [
+    853001,
+    877001,
+    901001,
+    786001,
+    798001,
+    790001,
+    802001
+   ],
+   "failed_records": [
+    {
+     "key": 853001,
+     "route_id": 853,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 877001,
+     "route_id": 877,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 901001,
+     "route_id": 901,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 786001,
+     "route_id": 786,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 798001,
+     "route_id": 798,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 790001,
+     "route_id": 790,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 802001,
+     "route_id": 802,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    }
+   ]
+  },
+  {
+   "z_mm": 0.475,
+   "tasks": 46,
+   "routed": 41,
+   "failed": 5,
+   "crossings": 59,
+   "counters": {
+    "candidates_generated": 0,
+    "legal_candidates": 0,
+    "rescale_ok": 41,
+    "rescale_repaired": 0,
+    "rescale_failed": 5,
+    "rescale_reasons": {
+     "negative_straight_length": 4,
+     "closure_overdetermined": 1
+    }
+   },
+   "seconds": 0.39475369453430176,
+   "rescale": {
+    "radius_mm": 25.0,
+    "rescaled_bodies": 41,
+    "repaired_bodies": 0,
+    "failed_bodies": 5,
+    "repair_required": 5,
+    "reasons": {
+     "negative_straight_length": 4,
+     "closure_overdetermined": 1
+    }
+   },
+   "failed_keys": [
+    837001,
+    841001,
+    845001,
+    849001,
+    836001
+   ],
+   "failed_records": [
+    {
+     "key": 837001,
+     "route_id": 837,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 841001,
+     "route_id": 841,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 845001,
+     "route_id": 845,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 849001,
+     "route_id": 849,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 836001,
+     "route_id": 836,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    }
+   ]
+  },
+  {
+   "z_mm": 0.525,
+   "tasks": 49,
+   "routed": 49,
+   "failed": 0,
+   "crossings": 105,
+   "counters": {
+    "d56_evaluations": 3,
+    "candidates_generated": 3,
+    "legal_candidates": 3,
+    "rescale_ok": 46,
+    "rescale_repaired": 3,
+    "rescale_failed": 0,
+    "rescale_reasons": {
+     "negative_straight_length": 1,
+     "closure_overdetermined": 2
+    }
+   },
+   "seconds": 0.30419301986694336,
+   "rescale": {
+    "radius_mm": 25.0,
+    "rescaled_bodies": 46,
+    "repaired_bodies": 3,
+    "failed_bodies": 0,
+    "repair_required": 3,
+    "reasons": {
+     "negative_straight_length": 1,
+     "closure_overdetermined": 2
+    }
+   },
+   "failed_keys": [],
+   "failed_records": []
+  },
+  {
+   "z_mm": 0.575,
+   "tasks": 56,
+   "routed": 52,
+   "failed": 4,
+   "crossings": 92,
+   "counters": {
+    "candidates_generated": 0,
+    "legal_candidates": 0,
+    "rescale_ok": 52,
+    "rescale_repaired": 0,
+    "rescale_failed": 4,
+    "rescale_reasons": {
+     "negative_straight_length": 4
+    }
+   },
+   "seconds": 0.34275221824645996,
+   "rescale": {
+    "radius_mm": 25.0,
+    "rescaled_bodies": 52,
+    "repaired_bodies": 0,
+    "failed_bodies": 4,
+    "repair_required": 4,
+    "reasons": {
+     "negative_straight_length": 4
+    }
+   },
+   "failed_keys": [
+    851001,
+    855001,
+    879001,
+    903001
+   ],
+   "failed_records": [
+    {
+     "key": 851001,
+     "route_id": 851,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 855001,
+     "route_id": 855,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 879001,
+     "route_id": 879,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 903001,
+     "route_id": 903,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    }
+   ]
+  },
+  {
+   "z_mm": 0.625,
+   "tasks": 47,
+   "routed": 44,
+   "failed": 3,
+   "crossings": 85,
+   "counters": {
+    "candidates_generated": 6,
+    "legal_candidates": 4,
+    "d56_evaluations": 6,
+    "rescale_ok": 42,
+    "rescale_repaired": 2,
+    "rescale_failed": 3,
+    "rescale_reasons": {
+     "negative_straight_length": 5
+    }
+   },
+   "seconds": 0.4386916160583496,
+   "rescale": {
+    "radius_mm": 25.0,
+    "rescaled_bodies": 42,
+    "repaired_bodies": 2,
+    "failed_bodies": 3,
+    "repair_required": 5,
+    "reasons": {
+     "negative_straight_length": 5
+    }
+   },
+   "failed_keys": [
+    856001,
+    880001,
+    904001
+   ],
+   "failed_records": [
+    {
+     "key": 856001,
+     "route_id": 856,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 880001,
+     "route_id": 880,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    },
+    {
+     "key": 904001,
+     "route_id": 904,
+     "reason": "no_candidate_generated",
+     "evaluated": 0,
+     "rejection_counts": {}
+    }
+   ]
+  }
+ ],
+ "rescale": [
+  {
+   "z_mm": -0.325,
+   "radius_mm": 25.0,
+   "rescaled_bodies": 36,
+   "repaired_bodies": 0,
+   "failed_bodies": 0,
+   "repair_required": 0,
+   "reasons": {}
+  },
+  {
+   "z_mm": -0.275,
+   "radius_mm": 25.0,
+   "rescaled_bodies": 33,
+   "repaired_bodies": 2,
+   "failed_bodies": 31,
+   "repair_required": 33,
+   "reasons": {
+    "negative_straight_length": 31,
+    "tangent_touch": 1,
+    "spacing": 1
+   }
+  },
+  {
+   "z_mm": -0.225,
+   "radius_mm": 25.0,
+   "rescaled_bodies": 46,
+   "repaired_bodies": 2,
+   "failed_bodies": 20,
+   "repair_required": 22,
+   "reasons": {
+    "spacing": 2,
+    "negative_straight_length": 20
+   }
+  },
+  {
+   "z_mm": -0.175,
+   "radius_mm": 25.0,
+   "rescaled_bodies": 36,
+   "repaired_bodies": 9,
+   "failed_bodies": 46,
+   "repair_required": 55,
+   "reasons": {
+    "negative_straight_length": 42,
+    "double_cross": 11,
+    "spacing": 2
+   }
+  },
+  {
+   "z_mm": -0.125,
+   "radius_mm": 25.0,
+   "rescaled_bodies": 55,
+   "repaired_bodies": 9,
+   "failed_bodies": 5,
+   "repair_required": 14,
+   "reasons": {
+    "negative_straight_length": 14
+   }
+  },
+  {
+   "z_mm": -0.075,
+   "radius_mm": 25.0,
+   "rescaled_bodies": 56,
+   "repaired_bodies": 8,
+   "failed_bodies": 3,
+   "repair_required": 11,
+   "reasons": {
+    "negative_straight_length": 10,
+    "tangent_touch": 1
+   }
+  },
+  {
+   "z_mm": -0.025,
+   "radius_mm": 25.0,
+   "rescaled_bodies": 35,
+   "repaired_bodies": 14,
+   "failed_bodies": 3,
+   "repair_required": 17,
+   "reasons": {
+    "negative_straight_length": 17
+   }
+  },
+  {
+   "z_mm": 0.025,
+   "radius_mm": 25.0,
+   "rescaled_bodies": 47,
+   "repaired_bodies": 5,
+   "failed_bodies": 6,
+   "repair_required": 11,
+   "reasons": {
+    "negative_straight_length": 10,
+    "spacing": 1
+   }
+  },
+  {
+   "z_mm": 0.075,
+   "radius_mm": 25.0,
+   "rescaled_bodies": 55,
+   "repaired_bodies": 4,
+   "failed_bodies": 6,
+   "repair_required": 10,
+   "reasons": {
+    "negative_straight_length": 8,
+    "double_cross": 1,
+    "closure_overdetermined": 1
+   }
+  },
+  {
+   "z_mm": 0.125,
+   "radius_mm": 25.0,
+   "rescaled_bodies": 52,
+   "repaired_bodies": 2,
+   "failed_bodies": 4,
+   "repair_required": 6,
+   "reasons": {
+    "negative_straight_length": 5,
+    "tangent_touch": 1
+   }
+  },
+  {
+   "z_mm": 0.175,
+   "radius_mm": 25.0,
+   "rescaled_bodies": 11,
+   "repaired_bodies": 20,
+   "failed_bodies": 9,
+   "repair_required": 29,
+   "reasons": {
+    "negative_straight_length": 23,
+    "closure_overdetermined": 4,
+    "tangent_touch": 2
+   }
+  },
+  {
+   "z_mm": 0.225,
+   "radius_mm": 25.0,
+   "rescaled_bodies": 17,
+   "repaired_bodies": 9,
+   "failed_bodies": 14,
+   "repair_required": 23,
+   "reasons": {
+    "double_cross": 2,
+    "negative_straight_length": 19,
+    "closure_overdetermined": 1,
+    "spacing": 1
+   }
+  },
+  {
+   "z_mm": 0.275,
+   "radius_mm": 25.0,
+   "rescaled_bodies": 38,
+   "repaired_bodies": 9,
+   "failed_bodies": 4,
+   "repair_required": 13,
+   "reasons": {
+    "negative_straight_length": 13
+   }
+  },
+  {
+   "z_mm": 0.325,
+   "radius_mm": 25.0,
+   "rescaled_bodies": 38,
+   "repaired_bodies": 7,
+   "failed_bodies": 5,
+   "repair_required": 12,
+   "reasons": {
+    "negative_straight_length": 9,
+    "double_cross": 1,
+    "tangent_touch": 2
+   }
+  },
+  {
+   "z_mm": 0.375,
+   "radius_mm": 25.0,
+   "rescaled_bodies": 42,
+   "repaired_bodies": 0,
+   "failed_bodies": 5,
+   "repair_required": 5,
+   "reasons": {
+    "negative_straight_length": 4,
+    "closure_overdetermined": 1
+   }
+  },
+  {
+   "z_mm": 0.425,
+   "radius_mm": 25.0,
+   "rescaled_bodies": 43,
+   "repaired_bodies": 4,
+   "failed_bodies": 7,
+   "repair_required": 11,
+   "reasons": {
+    "negative_straight_length": 10,
+    "spacing": 1
+   }
+  },
+  {
+   "z_mm": 0.475,
+   "radius_mm": 25.0,
+   "rescaled_bodies": 41,
+   "repaired_bodies": 0,
+   "failed_bodies": 5,
+   "repair_required": 5,
+   "reasons": {
+    "negative_straight_length": 4,
+    "closure_overdetermined": 1
+   }
+  },
+  {
+   "z_mm": 0.525,
+   "radius_mm": 25.0,
+   "rescaled_bodies": 46,
+   "repaired_bodies": 3,
+   "failed_bodies": 0,
+   "repair_required": 3,
+   "reasons": {
+    "negative_straight_length": 1,
+    "closure_overdetermined": 2
+   }
+  },
+  {
+   "z_mm": 0.575,
+   "radius_mm": 25.0,
+   "rescaled_bodies": 52,
+   "repaired_bodies": 0,
+   "failed_bodies": 4,
+   "repair_required": 4,
+   "reasons": {
+    "negative_straight_length": 4
+   }
+  },
+  {
+   "z_mm": 0.625,
+   "radius_mm": 25.0,
+   "rescaled_bodies": 42,
+   "repaired_bodies": 2,
+   "failed_bodies": 3,
+   "repair_required": 5,
+   "reasons": {
+    "negative_straight_length": 5
+   }
+  }
+ ],
+ "failures": [
+  {
+   "key": 65001,
+   "route_id": 65,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.275
+  },
+  {
+   "key": 66001,
+   "route_id": 66,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.275
+  },
+  {
+   "key": 67001,
+   "route_id": 67,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.275
+  },
+  {
+   "key": 68001,
+   "route_id": 68,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.275
+  },
+  {
+   "key": 69001,
+   "route_id": 69,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.275
+  },
+  {
+   "key": 70001,
+   "route_id": 70,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.275
+  },
+  {
+   "key": 71001,
+   "route_id": 71,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.275
+  },
+  {
+   "key": 72001,
+   "route_id": 72,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.275
+  },
+  {
+   "key": 89001,
+   "route_id": 89,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.275
+  },
+  {
+   "key": 90001,
+   "route_id": 90,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.275
+  },
+  {
+   "key": 91001,
+   "route_id": 91,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.275
+  },
+  {
+   "key": 92001,
+   "route_id": 92,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.275
+  },
+  {
+   "key": 93001,
+   "route_id": 93,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.275
+  },
+  {
+   "key": 94001,
+   "route_id": 94,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.275
+  },
+  {
+   "key": 95001,
+   "route_id": 95,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.275
+  },
+  {
+   "key": 313001,
+   "route_id": 313,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.275
+  },
+  {
+   "key": 316001,
+   "route_id": 316,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.275
+  },
+  {
+   "key": 319001,
+   "route_id": 319,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.275
+  },
+  {
+   "key": 322001,
+   "route_id": 322,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.275
+  },
+  {
+   "key": 325001,
+   "route_id": 325,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.275
+  },
+  {
+   "key": 328001,
+   "route_id": 328,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.275
+  },
+  {
+   "key": 331001,
+   "route_id": 331,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.275
+  },
+  {
+   "key": 385001,
+   "route_id": 385,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.275
+  },
+  {
+   "key": 388001,
+   "route_id": 388,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.275
+  },
+  {
+   "key": 391001,
+   "route_id": 391,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.275
+  },
+  {
+   "key": 394001,
+   "route_id": 394,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.275
+  },
+  {
+   "key": 397001,
+   "route_id": 397,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.275
+  },
+  {
+   "key": 400001,
+   "route_id": 400,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.275
+  },
+  {
+   "key": 403001,
+   "route_id": 403,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.275
+  },
+  {
+   "key": 96001,
+   "route_id": 96,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.275
+  },
+  {
+   "key": 334001,
+   "route_id": 334,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.275
+  },
+  {
+   "key": 291001,
+   "route_id": 291,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.225
+  },
+  {
+   "key": 293001,
+   "route_id": 293,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.225
+  },
+  {
+   "key": 294001,
+   "route_id": 294,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.225
+  },
+  {
+   "key": 296001,
+   "route_id": 296,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.225
+  },
+  {
+   "key": 297001,
+   "route_id": 297,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.225
+  },
+  {
+   "key": 299001,
+   "route_id": 299,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.225
+  },
+  {
+   "key": 300001,
+   "route_id": 300,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.225
+  },
+  {
+   "key": 302001,
+   "route_id": 302,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.225
+  },
+  {
+   "key": 303001,
+   "route_id": 303,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.225
+  },
+  {
+   "key": 305001,
+   "route_id": 305,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.225
+  },
+  {
+   "key": 306001,
+   "route_id": 306,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.225
+  },
+  {
+   "key": 308001,
+   "route_id": 308,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.225
+  },
+  {
+   "key": 309001,
+   "route_id": 309,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.225
+  },
+  {
+   "key": 311001,
+   "route_id": 311,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.225
+  },
+  {
+   "key": 288001,
+   "route_id": 288,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.225
+  },
+  {
+   "key": 290001,
+   "route_id": 290,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.225
+  },
+  {
+   "key": 58001,
+   "route_id": 58,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.225
+  },
+  {
+   "key": 292001,
+   "route_id": 292,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.225
+  },
+  {
+   "key": 57001,
+   "route_id": 57,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.225
+  },
+  {
+   "key": 289001,
+   "route_id": 289,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.225
+  },
+  {
+   "key": 312001,
+   "route_id": 312,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 315001,
+   "route_id": 315,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 318001,
+   "route_id": 318,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 321001,
+   "route_id": 321,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 324001,
+   "route_id": 324,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 327001,
+   "route_id": 327,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 330001,
+   "route_id": 330,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 384001,
+   "route_id": 384,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 387001,
+   "route_id": 387,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 390001,
+   "route_id": 390,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 393001,
+   "route_id": 393,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 396001,
+   "route_id": 396,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 399001,
+   "route_id": 399,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 402001,
+   "route_id": 402,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 333001,
+   "route_id": 333,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 405001,
+   "route_id": 405,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 314001,
+   "route_id": 314,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 317001,
+   "route_id": 317,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 320001,
+   "route_id": 320,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 323001,
+   "route_id": 323,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 326001,
+   "route_id": 326,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 329001,
+   "route_id": 329,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 332001,
+   "route_id": 332,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 386001,
+   "route_id": 386,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 389001,
+   "route_id": 389,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 392001,
+   "route_id": 392,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 395001,
+   "route_id": 395,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 398001,
+   "route_id": 398,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 401001,
+   "route_id": 401,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 404001,
+   "route_id": 404,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 280001,
+   "route_id": 280,
+   "reason": "spacing",
+   "evaluated": 22,
+   "rejection_counts": {
+    "spacing": 22
+   },
+   "z_mm": -0.175
+  },
+  {
+   "key": 286001,
+   "route_id": 286,
+   "reason": "spacing",
+   "evaluated": 22,
+   "rejection_counts": {
+    "double_cross": 5,
+    "spacing": 17
+   },
+   "z_mm": -0.175
+  },
+  {
+   "key": 295001,
+   "route_id": 295,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 298001,
+   "route_id": 298,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 301001,
+   "route_id": 301,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 304001,
+   "route_id": 304,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 307001,
+   "route_id": 307,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 310001,
+   "route_id": 310,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 54001,
+   "route_id": 54,
+   "reason": "spacing",
+   "evaluated": 22,
+   "rejection_counts": {
+    "spacing": 22
+   },
+   "z_mm": -0.175
+  },
+  {
+   "key": 56001,
+   "route_id": 56,
+   "reason": "spacing",
+   "evaluated": 22,
+   "rejection_counts": {
+    "double_cross": 5,
+    "spacing": 17
+   },
+   "z_mm": -0.175
+  },
+  {
+   "key": 59001,
+   "route_id": 59,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 60001,
+   "route_id": 60,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 61001,
+   "route_id": 61,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 62001,
+   "route_id": 62,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 63001,
+   "route_id": 63,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 64001,
+   "route_id": 64,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.175
+  },
+  {
+   "key": 238001,
+   "route_id": 238,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.125
+  },
+  {
+   "key": 214001,
+   "route_id": 214,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.125
+  },
+  {
+   "key": 152001,
+   "route_id": 152,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.125
+  },
+  {
+   "key": 235001,
+   "route_id": 235,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.125
+  },
+  {
+   "key": 135001,
+   "route_id": 135,
+   "reason": "spacing",
+   "evaluated": 12,
+   "rejection_counts": {
+    "spacing": 8,
+    "tangent_touch": 4
+   },
+   "z_mm": -0.125
+  },
+  {
+   "key": 100003,
+   "route_id": 100,
+   "reason": "tangent_touch",
+   "evaluated": 1,
+   "rejection_counts": {
+    "tangent_touch": 1
+   },
+   "z_mm": -0.075
+  },
+  {
+   "key": 508001,
+   "route_id": 508,
+   "reason": "spacing",
+   "evaluated": 12,
+   "rejection_counts": {
+    "spacing": 8,
+    "tangent_touch": 4
+   },
+   "z_mm": -0.075
+  },
+  {
+   "key": 10001,
+   "route_id": 10,
+   "reason": "outside_board",
+   "evaluated": 4,
+   "rejection_counts": {
+    "spacing": 4,
+    "outside_board": 8
+   },
+   "z_mm": -0.075
+  },
+  {
+   "key": 167001,
+   "route_id": 167,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.025
+  },
+  {
+   "key": 496002,
+   "route_id": 496,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": -0.025
+  },
+  {
+   "key": 160001,
+   "route_id": 160,
+   "reason": "outside_board",
+   "evaluated": 4,
+   "rejection_counts": {
+    "spacing": 4,
+    "outside_board": 8
+   },
+   "z_mm": -0.025
+  },
+  {
+   "key": 215000,
+   "route_id": 215,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.025
+  },
+  {
+   "key": 239000,
+   "route_id": 239,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.025
+  },
+  {
+   "key": 236000,
+   "route_id": 236,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.025
+  },
+  {
+   "key": 153000,
+   "route_id": 153,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.025
+  },
+  {
+   "key": 428000,
+   "route_id": 428,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.025
+  },
+  {
+   "key": 470000,
+   "route_id": 470,
+   "reason": "outside_board",
+   "evaluated": 8,
+   "rejection_counts": {
+    "spacing": 4,
+    "double_cross": 4,
+    "outside_board": 4
+   },
+   "z_mm": 0.025
+  },
+  {
+   "key": 237001,
+   "route_id": 237,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.075
+  },
+  {
+   "key": 151001,
+   "route_id": 151,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.075
+  },
+  {
+   "key": 213001,
+   "route_id": 213,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.075
+  },
+  {
+   "key": 231001,
+   "route_id": 231,
+   "reason": "double_cross",
+   "evaluated": 1,
+   "rejection_counts": {
+    "double_cross": 1
+   },
+   "z_mm": 0.075
+  },
+  {
+   "key": 422001,
+   "route_id": 422,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.075
+  },
+  {
+   "key": 458001,
+   "route_id": 458,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.075
+  },
+  {
+   "key": 854001,
+   "route_id": 854,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.125
+  },
+  {
+   "key": 878001,
+   "route_id": 878,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.125
+  },
+  {
+   "key": 902001,
+   "route_id": 902,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.125
+  },
+  {
+   "key": 926001,
+   "route_id": 926,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.125
+  },
+  {
+   "key": 835001,
+   "route_id": 835,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.175
+  },
+  {
+   "key": 859001,
+   "route_id": 859,
+   "reason": "double_cross",
+   "evaluated": 1,
+   "rejection_counts": {
+    "double_cross": 1
+   },
+   "z_mm": 0.175
+  },
+  {
+   "key": 12001,
+   "route_id": 12,
+   "reason": "outside_board",
+   "evaluated": 16,
+   "rejection_counts": {
+    "spacing": 6,
+    "double_cross": 10,
+    "outside_board": 28
+   },
+   "z_mm": 0.175
+  },
+  {
+   "key": 775001,
+   "route_id": 775,
+   "reason": "outside_board",
+   "evaluated": 6,
+   "rejection_counts": {
+    "tangent_touch": 1,
+    "spacing": 5,
+    "outside_board": 16
+   },
+   "z_mm": 0.175
+  },
+  {
+   "key": 799001,
+   "route_id": 799,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.175
+  },
+  {
+   "key": 406001,
+   "route_id": 406,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.175
+  },
+  {
+   "key": 803001,
+   "route_id": 803,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.175
+  },
+  {
+   "key": 787001,
+   "route_id": 787,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.175
+  },
+  {
+   "key": 791001,
+   "route_id": 791,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.175
+  },
+  {
+   "key": 5001,
+   "route_id": 5,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.225
+  },
+  {
+   "key": 927001,
+   "route_id": 927,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.225
+  },
+  {
+   "key": 800001,
+   "route_id": 800,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.225
+  },
+  {
+   "key": 804001,
+   "route_id": 804,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.225
+  },
+  {
+   "key": 40001,
+   "route_id": 40,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.225
+  },
+  {
+   "key": 788001,
+   "route_id": 788,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.225
+  },
+  {
+   "key": 792001,
+   "route_id": 792,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.225
+  },
+  {
+   "key": 834001,
+   "route_id": 834,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.225
+  },
+  {
+   "key": 785001,
+   "route_id": 785,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.225
+  },
+  {
+   "key": 335001,
+   "route_id": 335,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.225
+  },
+  {
+   "key": 789001,
+   "route_id": 789,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.225
+  },
+  {
+   "key": 797001,
+   "route_id": 797,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.225
+  },
+  {
+   "key": 407001,
+   "route_id": 407,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.225
+  },
+  {
+   "key": 801001,
+   "route_id": 801,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.225
+  },
+  {
+   "key": 810001,
+   "route_id": 810,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.275
+  },
+  {
+   "key": 806001,
+   "route_id": 806,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.275
+  },
+  {
+   "key": 811001,
+   "route_id": 811,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.275
+  },
+  {
+   "key": 807001,
+   "route_id": 807,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.275
+  },
+  {
+   "key": 812001,
+   "route_id": 812,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.325
+  },
+  {
+   "key": 808001,
+   "route_id": 808,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.325
+  },
+  {
+   "key": 809001,
+   "route_id": 809,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.325
+  },
+  {
+   "key": 805001,
+   "route_id": 805,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.325
+  },
+  {
+   "key": 460001,
+   "route_id": 460,
+   "reason": "tangent_touch",
+   "evaluated": 1,
+   "rejection_counts": {
+    "tangent_touch": 1
+   },
+   "z_mm": 0.325
+  },
+  {
+   "key": 838001,
+   "route_id": 838,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.375
+  },
+  {
+   "key": 842001,
+   "route_id": 842,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.375
+  },
+  {
+   "key": 846001,
+   "route_id": 846,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.375
+  },
+  {
+   "key": 850001,
+   "route_id": 850,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.375
+  },
+  {
+   "key": 833001,
+   "route_id": 833,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.375
+  },
+  {
+   "key": 853001,
+   "route_id": 853,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.425
+  },
+  {
+   "key": 877001,
+   "route_id": 877,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.425
+  },
+  {
+   "key": 901001,
+   "route_id": 901,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.425
+  },
+  {
+   "key": 786001,
+   "route_id": 786,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.425
+  },
+  {
+   "key": 798001,
+   "route_id": 798,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.425
+  },
+  {
+   "key": 790001,
+   "route_id": 790,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.425
+  },
+  {
+   "key": 802001,
+   "route_id": 802,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.425
+  },
+  {
+   "key": 837001,
+   "route_id": 837,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.475
+  },
+  {
+   "key": 841001,
+   "route_id": 841,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.475
+  },
+  {
+   "key": 845001,
+   "route_id": 845,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.475
+  },
+  {
+   "key": 849001,
+   "route_id": 849,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.475
+  },
+  {
+   "key": 836001,
+   "route_id": 836,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.475
+  },
+  {
+   "key": 851001,
+   "route_id": 851,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.575
+  },
+  {
+   "key": 855001,
+   "route_id": 855,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.575
+  },
+  {
+   "key": 879001,
+   "route_id": 879,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.575
+  },
+  {
+   "key": 903001,
+   "route_id": 903,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.575
+  },
+  {
+   "key": 856001,
+   "route_id": 856,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.625
+  },
+  {
+   "key": 880001,
+   "route_id": 880,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.625
+  },
+  {
+   "key": 904001,
+   "route_id": 904,
+   "reason": "no_candidate_generated",
+   "evaluated": 0,
+   "rejection_counts": {},
+   "z_mm": 0.625
+  }
+ ],
+ "audit_geometry": {
+  "planar_bodies": 2794,
+  "total_body_length_mm": 138434.550400808,
+  "mean_body_length_mm": 49.547083179,
+  "p95_body_length_mm": 214.72099583374484,
+  "max_body_length_mm": 278.01990816987245,
+  "cumulative_abs_sweep_rad": 2048.197943625,
+  "j_kappa": 81.927917745,
+  "arc_count": 1634,
+  "radius_histogram": {
+   "25.0": 1634
+  },
+  "min_radius_mm": 25.0,
+  "mean_radius_mm": 25.0
+ },
+ "audit_per_plane": [
+  {
+   "z_mm": -0.325,
+   "parts": 36,
+   "crossings": 24,
+   "crossing_pairs": 13,
+   "violations": 0
+  },
+  {
+   "z_mm": -0.275,
+   "parts": 35,
+   "crossings": 51,
+   "crossing_pairs": 38,
+   "violations": 0
+  },
+  {
+   "z_mm": -0.225,
+   "parts": 48,
+   "crossings": 36,
+   "crossing_pairs": 18,
+   "violations": 0
+  },
+  {
+   "z_mm": -0.175,
+   "parts": 45,
+   "crossings": 256,
+   "crossing_pairs": 128,
+   "violations": 0
+  },
+  {
+   "z_mm": -0.125,
+   "parts": 64,
+   "crossings": 247,
+   "crossing_pairs": 172,
+   "violations": 0
+  },
+  {
+   "z_mm": -0.075,
+   "parts": 64,
+   "crossings": 252,
+   "crossing_pairs": 166,
+   "violations": 0
+  },
+  {
+   "z_mm": -0.025,
+   "parts": 49,
+   "crossings": 259,
+   "crossing_pairs": 160,
+   "violations": 0
+  },
+  {
+   "z_mm": 0.025,
+   "parts": 990,
+   "crossings": 148,
+   "crossing_pairs": 103,
+   "violations": 0
+  },
+  {
+   "z_mm": 0.075,
+   "parts": 59,
+   "crossings": 87,
+   "crossing_pairs": 63,
+   "violations": 0
+  },
+  {
+   "z_mm": 0.125,
+   "parts": 54,
+   "crossings": 127,
+   "crossing_pairs": 109,
+   "violations": 0
+  },
+  {
+   "z_mm": 0.175,
+   "parts": 31,
+   "crossings": 150,
+   "crossing_pairs": 91,
+   "violations": 0
+  },
+  {
+   "z_mm": 0.225,
+   "parts": 26,
+   "crossings": 102,
+   "crossing_pairs": 75,
+   "violations": 0
+  },
+  {
+   "z_mm": 0.275,
+   "parts": 47,
+   "crossings": 147,
+   "crossing_pairs": 95,
+   "violations": 0
+  },
+  {
+   "z_mm": 0.325,
+   "parts": 45,
+   "crossings": 153,
+   "crossing_pairs": 96,
+   "violations": 0
+  },
+  {
+   "z_mm": 0.375,
+   "parts": 42,
+   "crossings": 59,
+   "crossing_pairs": 59,
+   "violations": 0
+  },
+  {
+   "z_mm": 0.425,
+   "parts": 47,
+   "crossings": 115,
+   "crossing_pairs": 105,
+   "violations": 0
+  },
+  {
+   "z_mm": 0.475,
+   "parts": 41,
+   "crossings": 59,
+   "crossing_pairs": 59,
+   "violations": 0
+  },
+  {
+   "z_mm": 0.525,
+   "parts": 975,
+   "crossings": 105,
+   "crossing_pairs": 91,
+   "violations": 0
+  },
+  {
+   "z_mm": 0.575,
+   "parts": 52,
+   "crossings": 92,
+   "crossing_pairs": 92,
+   "violations": 0
+  },
+  {
+   "z_mm": 0.625,
+   "parts": 44,
+   "crossings": 85,
+   "crossing_pairs": 79,
+   "violations": 0
+  }
+ ],
+ "audit_angle_thresholds": {
+  "lt_15": 260,
+  "lt_30": 720,
+  "lt_45": 1096,
+  "lt_60": 1881,
+  "lt_90": 2482
+ },
+ "policy": {
+  "policy": "fixed_radius",
+  "radius_mm": 25.0,
+  "description": "all arcs at one fixed radius"
+ }
+}

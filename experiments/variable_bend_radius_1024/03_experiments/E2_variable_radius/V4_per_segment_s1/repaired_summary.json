@@ -1,0 +1,29 @@
+{
+ "payload_in": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\V4_per_segment_s1\\routes_l3d.json",
+ "payload_out": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\V4_per_segment_s1\\routes_l3d_repaired.json",
+ "violations_before": 8,
+ "repaired_bodies": 8,
+ "failed_bodies": 0,
+ "remaining_body_parts": 1110,
+ "crossings": 1278,
+ "crossing_pairs": 1220,
+ "min_crossing_angle_deg": 5.000228908,
+ "audit_valid": true,
+ "total_body_length_mm": 149330.652929313,
+ "policy": {
+  "policy": "v4_per_segment_adaptive",
+  "radius_candidates_mm": [
+   15.0,
+   17.5,
+   20.0,
+   22.5,
+   25.0,
+   30.0,
+   40.0,
+   50.0
+  ],
+  "description": "per-arc radius inside one body; adjacent arcs stay tangent by construction"
+ },
+ "arm": "V4_per_segment_s1",
+ "source_payload": "03_experiments\\E2_variable_radius\\V4_per_segment_s1\\routes_l3d.json"
+}

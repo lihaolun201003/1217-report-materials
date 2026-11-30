@@ -1,0 +1,20 @@
+{
+ "payload_in": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\F20_fixed_R20_s1\\routes_l3d.json",
+ "payload_out": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\F20_fixed_R20_s1\\routes_l3d_repaired.json",
+ "violations_before": 7,
+ "repaired_bodies": 4,
+ "failed_bodies": 3,
+ "remaining_body_parts": 1107,
+ "crossings": 1301,
+ "crossing_pairs": 1242,
+ "min_crossing_angle_deg": 5.153763467,
+ "audit_valid": true,
+ "total_body_length_mm": 149849.967052715,
+ "policy": {
+  "policy": "fixed_radius",
+  "radius_mm": 20.0,
+  "description": "all arcs at one fixed radius"
+ },
+ "arm": "F20_fixed_R20_s1",
+ "source_payload": "03_experiments\\E2_variable_radius\\F20_fixed_R20_s1\\routes_l3d.json"
+}

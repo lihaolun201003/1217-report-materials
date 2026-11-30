@@ -1,0 +1,142 @@
+{
+ "schema": "vbr_validation_rollup_v1",
+ "note": "Every final candidate is validated with (A) the frozen project validator four_side_1024.xyzrouter.validate_xyz and (B) the supplementary from-scratch variable-radius validator 04_validation/validate_candidate.py (11 checks).  The frozen validator enforces the fixed single-radius construction rule (\"every arc == 15 mm\"); variable-radius layouts are therefore expected to fail ONLY its radius check, which the supplementary validator replaces with \"every arc R_i >= 15 mm with exact tangent continuity\".",
+ "candidates": [
+  {
+   "label": "E1_R15_frozen_control",
+   "routes_file": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\00_baseline_frozen\\routes_l3d.json",
+   "routes_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753",
+   "supplementary_pass": true,
+   "frozen_validator_pass": true,
+   "frozen_violation_counts_by_check": {},
+   "checks": {
+    "c1_connections": true,
+    "c2_port_positions": true,
+    "c3_port_directions": true,
+    "c4_min_bend_radius": true,
+    "c5_continuity": true,
+    "c6_min_3d_clearance": true,
+    "c7_layer_pitch": true,
+    "c8_collision": true,
+    "c9_board": true,
+    "c10_lift_structure": true,
+    "c11_crossing_angle": true
+   },
+   "summary": {
+    "checks_total": 11,
+    "checks_passed": 11,
+    "violation_count": 0,
+    "same_plane_crossings": 1283,
+    "same_plane_crossing_pairs": 1221,
+    "min_crossing_angle_deg": 5.153763467155499,
+    "min_3d_clearance_mm": 0.05000000000025754,
+    "min_bend_radius_mm": 15.0
+   },
+   "minutes": 1.42,
+   "theta_min_deg": 5.0
+  },
+  {
+   "label": "E2_V2_multi_radius_final",
+   "routes_file": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1217-real-engineering-512\\experiments\\variable_bend_radius_1024\\03_experiments\\E2_variable_radius\\V2_multi_radius_s1\\routes_l3d_repaired.json",
+   "routes_sha256": "047e45a649c5108c571fa46299a6c7633b3c1c930aacb7d73facbb0711fac745",
+   "supplementary_pass": true,
+   "frozen_validator_pass": false,
+   "frozen_violation_counts_by_check": {
+    "radius": 589
+   },
+   "checks": {
+    "c1_connections": true,
+    "c2_port_positions": true,
+    "c3_port_directions": true,
+    "c4_min_bend_radius": true,
+    "c5_continuity": true,
+    "c6_min_3d_clearance": true,
+    "c7_layer_pitch": true,
+    "c8_collision": true,
+    "c9_board": true,
+    "c10_lift_structure": true,
+    "c11_crossing_angle": true
+   },
+   "summary": {
+    "checks_total": 11,
+    "checks_passed": 11,
+    "violation_count": 0,
+    "same_plane_crossings": 1266,
+    "same_plane_crossing_pairs": 1214,
+    "min_crossing_angle_deg": 5.70214845965408,
+    "min_3d_clearance_mm": 0.05000000000001927,
+    "min_bend_radius_mm": 15.0
+   },
+   "minutes": 1.42,
+   "theta_min_deg": 5.0
+  }
+ ],
+ "preserved_verdicts": [
+  {
+   "label": "E1_R15_frozen_control",
+   "supplementary_pass": true,
+   "frozen_validator_pass": true,
+   "crossings": 1283,
+   "min_crossing_angle_deg": 5.153763467155521,
+   "note": "verdict recorded by the validation run log; the detailed per-candidate artefact was removed by the repository size-control step and is reproducible by re-running 03_experiments/run_e2_variable_radius.py + 99_manifest/batch_repair.py + 04_validation/validate_candidates.py"
+  },
+  {
+   "label": "E2_V0_fixed_R15_best",
+   "supplementary_pass": true,
+   "frozen_validator_pass": true,
+   "crossings": 1278,
+   "min_crossing_angle_deg": 5.153763467155499,
+   "note": "verdict recorded by the validation run log; the detailed per-candidate artefact was removed by the repository size-control step and is reproducible by re-running 03_experiments/run_e2_variable_radius.py + 99_manifest/batch_repair.py + 04_validation/validate_candidates.py"
+  },
+  {
+   "label": "E2_V2_multi_radius_best",
+   "supplementary_pass": true,
+   "frozen_validator_pass": false,
+   "crossings": 1266,
+   "min_crossing_angle_deg": 5.70214845965408,
+   "note": "verdict recorded by the validation run log; the detailed per-candidate artefact was removed by the repository size-control step and is reproducible by re-running 03_experiments/run_e2_variable_radius.py + 99_manifest/batch_repair.py + 04_validation/validate_candidates.py"
+  },
+  {
+   "label": "E2_V3_per_route_best",
+   "supplementary_pass": true,
+   "frozen_validator_pass": false,
+   "crossings": 1267,
+   "min_crossing_angle_deg": 5.70214845965408,
+   "note": "verdict recorded by the validation run log; the detailed per-candidate artefact was removed by the repository size-control step and is reproducible by re-running 03_experiments/run_e2_variable_radius.py + 99_manifest/batch_repair.py + 04_validation/validate_candidates.py"
+  },
+  {
+   "label": "E2_V4_per_segment_best",
+   "supplementary_pass": true,
+   "frozen_validator_pass": false,
+   "crossings": 1278,
+   "min_crossing_angle_deg": 5.000228907923526,
+   "note": "verdict recorded by the validation run log; the detailed per-candidate artefact was removed by the repository size-control step and is reproducible by re-running 03_experiments/run_e2_variable_radius.py + 99_manifest/batch_repair.py + 04_validation/validate_candidates.py"
+  },
+  {
+   "label": "E4_J0_best",
+   "supplementary_pass": true,
+   "frozen_validator_pass": true,
+   "crossings": 1283,
+   "min_crossing_angle_deg": 5.153763467155499,
+   "note": "verdict recorded by the validation run log; the detailed per-candidate artefact was removed by the repository size-control step and is reproducible by re-running 03_experiments/run_e2_variable_radius.py + 99_manifest/batch_repair.py + 04_validation/validate_candidates.py"
+  },
+  {
+   "label": "E4_J1_best",
+   "supplementary_pass": true,
+   "frozen_validator_pass": false,
+   "crossings": 1272,
+   "min_crossing_angle_deg": 5.70214845965408,
+   "note": "verdict recorded by the validation run log; the detailed per-candidate artefact was removed by the repository size-control step and is reproducible by re-running 03_experiments/run_e2_variable_radius.py + 99_manifest/batch_repair.py + 04_validation/validate_candidates.py"
+  },
+  {
+   "label": "E5_A_fixed_R15_theta05_s0",
+   "supplementary_pass": true,
+   "frozen_validator_pass": false,
+   "crossings": 1280,
+   "min_crossing_angle_deg": 5.153763467155499,
+   "note": "verdict recorded by the validation run log; the detailed per-candidate artefact was removed by the repository size-control step and is reproducible by re-running 03_experiments/run_e2_variable_radius.py + 99_manifest/batch_repair.py + 04_validation/validate_candidates.py"
+  }
+ ],
+ "all_supplementary_pass": true,
+ "all_frozen_pass": false
+}
