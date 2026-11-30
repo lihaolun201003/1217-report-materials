@@ -45,4 +45,4 @@ E0 为 120 mm × 362 mm 的 CAD 外部工程参考，E1–E4 均用同一个 150
 - [算法适配](algorithm_adaptation_report.md) · [单圆弧与组合圆弧](single_vs_multi_arc_report.md)
 - [几何可行性](engineering_feasibility_report.md) · [复现说明](../REPRODUCTION.md) · [E1/E4 重跑一致性](../05_validation/replay_verification.json)
 
-本地分支为 `experiment/real512-topology-migration-20h-r15`，原始导入基点为 `7d146574c213435b68bccb15a53fcf41578f54dc`。结果证据提交为待本地归档提交。1217 远程为公开仓库，实验数据和派生几何全部保存在本地，推送次数为零。 [1217 远程](https://github.com/lihaolun201003/1217-report-materials)
+本地分支为 `experiment/real512-topology-migration-20h-r15`，原始导入基点为 `7d146574c213435b68bccb15a53fcf41578f54dc`。结果证据提交为`5d898a92078276109dedf2968a0340246f892108`。1217 远程为公开仓库，实验数据和派生几何全部保存在本地，推送次数为零。 [1217 远程](https://github.com/lihaolun201003/1217-report-materials)
