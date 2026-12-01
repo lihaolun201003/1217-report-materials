@@ -93,6 +93,15 @@
       "p99": -114.03719787528465,
       "max": -113.74757563279852
     },
+    "nearby_75um_full_length_scenario_xt_db": {
+      "count": 1024,
+      "min": -242.16151525454893,
+      "mean": -232.1634841235254,
+      "median": -231.27399499701502,
+      "p95": -227.39519748942797,
+      "p99": -226.46449349931476,
+      "max": -226.17487125682862
+    },
     "fund_crossing_il_covered_subtotal_db": {
       "count": 1024,
       "min": 0.0,
@@ -234,5 +243,6 @@
   },
   "coupling_status": "Unresolved per route: layer and neighbour separation/run-length coverage required",
   "conditional_layer_scope": "Single hypothetical phase-matched, 50 µm parallel neighbour, full route length and phase-1 scalar coefficient envelope",
+  "conditional_proximity_scope": "One hypothetical 75 µm parallel neighbour over full route, separate from known same-layer transverse crossings",
   "matrix_ready": false
 }

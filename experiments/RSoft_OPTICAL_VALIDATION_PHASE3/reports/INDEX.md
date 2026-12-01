@@ -7,5 +7,6 @@
 - [升降结构](../S_BEND_FINAL_REPORT.md)
 - [整板预算](../BOARD_OPTICAL_PERFORMANCE.md)
 - [方案对照](../SCHEME_COMPARISON_REPORT.md)
+- [CPU 与内存](../CPU_RESOURCE_REPORT.md)
 - [复现说明](../REPRODUCTION.md)
 - [文件索引](../MANIFEST.json)

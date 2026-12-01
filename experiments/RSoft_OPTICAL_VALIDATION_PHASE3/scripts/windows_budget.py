@@ -45,8 +45,9 @@ def dispatch_slot(root, solver):
             msvcrt.locking(lock.fileno(), msvcrt.LK_UNLCK, 1)
 
 
-def await_headroom(root, estimated_bytes):
-    deadline = time.monotonic() + 1800
+def await_headroom(root, estimated_bytes, solver):
+    start = time.monotonic()
+    deadline = start + (600 if estimated_bytes >= 1500 * MIB else 1800)
     hot_samples = 0
     while True:
         check_pause(root)
@@ -60,8 +61,16 @@ def await_headroom(root, estimated_bytes):
         reserve = .21 if estimated_bytes >= 800 * MIB else .25
         sample["estimated_post_launch_memory_percent"] = (
             100 * (memory.used + estimated_bytes) / memory.total)
+        sample["single_beamprop_memory_fallback"] = False
         if (memory.percent <= 75 and memory.available >= memory.total * reserve + estimated_bytes
                 and cpu < 85):
+            return sample
+        if (solver == "bsimw32" and estimated_bytes <= 350 * MIB and
+                time.monotonic() - start >= 120 and cpu < 85 and memory.percent <= 77 and
+                sample["estimated_post_launch_memory_percent"] <= 79 and
+                not any(p.info["name"].casefold() in ("fullwave.exe", "fwmpirun.exe")
+                        for p in psutil.process_iter(["name"]) if p.info["name"])):
+            sample["single_beamprop_memory_fallback"] = True
             return sample
         if time.monotonic() >= deadline:
             raise TimeoutError(f"Native dispatch deferred: {sample}, estimated job bytes {estimated_bytes}, "

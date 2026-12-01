@@ -40,5 +40,6 @@
 灵敏度由角度样本变化、数值控制和配对曲率变化构造。缺失系数保留为空。已覆盖串扰统计取有正功率样本的线路。层间及邻近耦合仍需逐路间距和并行长度、相位及方向性模式传输证据。
 
 逐路表另列单个 50 μm 等间距假想平行邻居的全路线相位匹配场景。固定使用 Phase 1 标量耦合系数包络 7.276×10⁻¹² μm⁻¹。该列用于间距灵敏度，具体邻居、作用长度、升降影响和多邻居联合项仍缺逐路证据。
+75 μm 输入按同一方法给出邻近并行场景，与已另计的同层横交事件分开。
 
 [逐路工程预算](08_board_prediction/board_crossing_engineering_budget.csv) · [有序线路对](08_board_prediction/board_direct_xt_pairs.csv) · [逐事件来源](08_board_prediction/crossing_event_engineering_estimates.csv)

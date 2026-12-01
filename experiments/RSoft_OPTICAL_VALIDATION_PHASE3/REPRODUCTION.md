@@ -37,6 +37,7 @@
     python scripts/fullwave_port_fields.py --angle 90 --grid .24 --stop 145
     python scripts/fullwave_port_fields.py --angle 45 --grid .22 --stop 150
     python scripts/fullwave_port_fields.py --angle 90 --grid .24 --stop 175 --periods 8
+    python scripts/fullwave_port_fields.py --angle 90 --grid .18 --stop 160 --periods 8 --half --only control
     python scripts/reduce_port_fields.py
     python scripts/convergence_runs.py --heights 250 --grid .125 --offset .5 --workers 1 --timeout 4500
     python scripts/convergence_runs.py --heights 350 450 --grid .10 --boundary BC_TBC --workers 1 --timeout 4500

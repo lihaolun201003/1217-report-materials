@@ -109,12 +109,17 @@ def main():
     base = table(directory / "board_engineering_budget.csv")
     by_id = {int(r["route_id"]): r for r in base}
     coupling_reference = ROOT / "00_baseline_audit" / "reference_geometry" / "phase1_parallel_green_overlap.csv"
-    parallel_50 = None
+    coupling_rows = {}
     if coupling_reference.is_file():
-        parallel_50 = next(r for r in table(coupling_reference) if float(r["spacing_um"]) == 50)
+        coupling_rows = {float(r["spacing_um"]): r for r in table(coupling_reference)}
     events = table(ROOT / "06_real_geometry_crossing" / "local_frames.csv")
     assert len(base) == 1024 and len(events) == 1283
     curly = table(ROOT / "06_real_geometry_crossing" / "paired_curvature_sensitivity.csv")
+    tested_grids = defaultdict(set)
+    for row in curly:
+        if float(row["angle_deg"]) <= 50:
+            tested_grids[row["event_id"], row["scope"]].add(float(row["grid_um"]))
+    curly = [row for row in curly if len(tested_grids[row["event_id"], row["scope"]]) >= 2]
     sensitivity = {(s, k): max((abs(float(r[k])) for r in curly if r["scope"] == s and r[k]), default=None)
                    for s in SCOPES for k in ("difference_il_db", "difference_xt_db")}
     local = defaultdict(list)
@@ -124,6 +129,10 @@ def main():
         angle = float(e["angle_deg"])
         rotated = e["bpm_secondary_reversed"] == "True"
         direction = "backward_xt_db" if rotated else "forward_xt_db"
+        interaction = 7 / math.sin(math.radians(angle))
+        curvature = sum(abs(float(e[f"kappa_{side}_um_inv"])) for side in "ab")
+        tangent_variation = math.degrees(curvature * interaction / 2)
+        sag = curvature * interaction**2 / 8
         for scope in SCOPES:
             il, iu, solver, status, il_src = lookup(library[scope, "excess_il_db"], angle, "excess_il_db")
             xt, xu, xsolver, xs, xt_src = lookup(library[scope, direction], angle, direction)
@@ -137,6 +146,9 @@ def main():
                 loss_sensitivity = iu + extra_il if iu is not None and extra_il is not None else None
                 xt_sensitivity = xu + extra_xt if xu is not None and extra_xt is not None else None
                 event_rows.append(dict(event_id=e["event_id"], angle_deg=angle, structure=e["structure"], scope=scope,
+                                       core_overlap_length_proxy_um=interaction,
+                                       relative_tangent_variation_proxy_deg=tangent_variation,
+                                       combined_sag_proxy_um=sag,
                                        aggressor=a, victim=b, branch=direction, il_db=il, il_solver=solver,
                                        il_status=status, il_source=il_src, loss_sensitivity_db=loss_sensitivity,
                                        xt_local_db=xt, xt_status=xs, xt_solver=xsolver, xt_source=xt_src,
@@ -148,12 +160,14 @@ def main():
     pairs = []
     for row in base:
         route = int(row["route_id"])
-        if parallel_50:
+        if coupling_rows:
             # Hypothetical full-length straight parallel neighbour at the
             # layer pitch. The real parallel run length and count are unknown.
             length_um = 1000 * float(row["length_mm"])
-            kappa = float(parallel_50["scalar_kappa_envelope_um_inv"])
-            row["adjacent_layer_50um_full_length_scenario_xt_db"] = db(min(1., (kappa*length_um)**2))
+            for separation, key in ((50, "adjacent_layer_50um_full_length_scenario_xt_db"),
+                                    (75, "nearby_75um_full_length_scenario_xt_db")):
+                kappa = float(coupling_rows[separation]["scalar_kappa_envelope_um_inv"])
+                row[key] = db(min(1., (kappa*length_um)**2))
         for scope in SCOPES:
             prefix = f"{scope}_"
             losses = local[route, scope]
@@ -208,6 +222,8 @@ def main():
         coupling_status="Unresolved per route: layer and neighbour separation/run-length coverage required",
         conditional_layer_scope="Single hypothetical phase-matched, 50 µm parallel neighbour, "
                                 "full route length and phase-1 scalar coefficient envelope",
+        conditional_proximity_scope="One hypothetical 75 µm parallel neighbour over full route, "
+                                    "separate from known same-layer transverse crossings",
         matrix_ready=False)
     write_json(directory / "crossing_engineering_summary.json", summary)
     board_file = ROOT / "board_summary.json"

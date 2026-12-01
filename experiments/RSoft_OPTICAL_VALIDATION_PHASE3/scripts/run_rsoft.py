@@ -97,7 +97,7 @@ def _run(install, group, name, solver, design, expected, retries, opts, timeout,
         if (ROOT / "PAUSED").is_file():
             raise SystemExit("Phase 3 paused before solver launch.")
         try:
-            headroom = budget.await_headroom(ROOT, estimated_bytes)
+            headroom = budget.await_headroom(ROOT, estimated_bytes, solver)
         except TimeoutError as exc:
             write_json(case / "deferred.json", {"reason": str(exc), "estimated_bytes": estimated_bytes})
             print(f"DEFERRED {name} {exc}", flush=True)
