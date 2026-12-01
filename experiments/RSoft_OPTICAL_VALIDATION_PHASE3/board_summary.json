@@ -71,5 +71,243 @@
     "A": "partial engineering budget",
     "B": "missing directional guided-modes transfer",
     "C": "missing complex scattering"
+  },
+  "engineering_crossings": {
+    "routes": 1024,
+    "events": 1283,
+    "ordered_route_pairs": 2442,
+    "stats": {
+      "planar_r15_resolution_budget_db": {
+        "count": 1024,
+        "min": 0.0,
+        "mean": 1.1700208620843004e-05,
+        "median": 1.4550573117335028e-05,
+        "p95": 2.1138969686943433e-05,
+        "p99": 2.182585967600254e-05,
+        "max": 2.6779277078318167e-05
+      },
+      "sbend_fund_budget_db": {
+        "count": 1024,
+        "min": 0.0,
+        "mean": 0.1515927855423377,
+        "median": 0.11797426579087897,
+        "p95": 0.2771479463760611,
+        "p99": 0.2771479463760611,
+        "max": 0.4784540565316636
+      },
+      "prop_plus_fund_budget_db": {
+        "count": 1024,
+        "min": 0.2703097245096172,
+        "mean": 0.9162276562535537,
+        "median": 0.9204664537351785,
+        "p95": 1.3496955152343193,
+        "p99": 1.4778185095956113,
+        "max": 1.5519888081852846
+      },
+      "prop_plus_fund_sampled_sensitivity_lo_db": {
+        "count": 1024,
+        "min": 0.2703097245096172,
+        "mean": 0.9144734779010981,
+        "median": 0.9191516769007566,
+        "p95": 1.3467443493032891,
+        "p99": 1.4757221798327682,
+        "max": 1.5482839024348123
+      },
+      "prop_plus_fund_sampled_sensitivity_hi_db": {
+        "count": 1024,
+        "min": 0.2703097245096172,
+        "mean": 0.9179818346060096,
+        "median": 0.9217812305696004,
+        "p95": 1.3526466811653495,
+        "p99": 1.4799148393584547,
+        "max": 1.555693713935757
+      },
+      "sbend_guided_budget_db": {
+        "count": 1024,
+        "min": 0.0,
+        "mean": 0.11471563806088354,
+        "median": 0.10708836875221424,
+        "p95": 0.1788764347961264,
+        "p99": 0.1985958101059368,
+        "max": 0.34132353392051024
+      },
+      "prop_plus_guided_budget_db": {
+        "count": 1024,
+        "min": 0.2703097245096172,
+        "mean": 0.8793505087720996,
+        "median": 0.8853287540207736,
+        "p95": 1.3128580296678138,
+        "p99": 1.4412021716749777,
+        "max": 1.5251622195309908
+      },
+      "prop_plus_guided_sampled_sensitivity_lo_db": {
+        "count": 1024,
+        "min": 0.2703097245096172,
+        "mean": 0.8777283450533623,
+        "median": 0.8844056779374766,
+        "p95": 1.3113238236098579,
+        "p99": 1.4399503639273687,
+        "max": 1.523024404422499
+      },
+      "prop_plus_guided_sampled_sensitivity_hi_db": {
+        "count": 1024,
+        "min": 0.2703097245096172,
+        "mean": 0.8809726724908369,
+        "median": 0.8854731932436808,
+        "p95": 1.3162444217383131,
+        "p99": 1.4424539794225866,
+        "max": 1.5273000346394827
+      },
+      "adjacent_layer_50um_full_length_scenario_xt_db": {
+        "count": 1024,
+        "min": -129.7342196305188,
+        "mean": -119.73618849949528,
+        "median": -118.84669937298489,
+        "p95": -114.96790186539785,
+        "p99": -114.03719787528465,
+        "max": -113.74757563279852
+      },
+      "fund_crossing_il_covered_subtotal_db": {
+        "count": 1024,
+        "min": 0.0,
+        "mean": 0.17886031009349157,
+        "median": 0.10105429015235853,
+        "p95": 0.6220954458459378,
+        "p99": 0.9543061505999098,
+        "max": 1.2105454711475514
+      },
+      "fund_engineering_il_complete_for_crossings_db": {
+        "count": 1024,
+        "min": 0.2703097245096172,
+        "mean": 1.0950879663470454,
+        "median": 1.0086122037027925,
+        "p95": 1.7423921010668952,
+        "p99": 2.051541443240072,
+        "max": 2.384980317629779
+      },
+      "fund_crossing_il_sensitivity_db": {
+        "count": 1024,
+        "min": 0.0,
+        "mean": 0.059858372248245015,
+        "median": 0.04570702241302591,
+        "p95": 0.1838069924407786,
+        "p99": 0.27540891662113276,
+        "max": 0.5614068191585895
+      },
+      "fund_direct_xt_covered_incoherent_db": {
+        "count": 169,
+        "min": -78.73319120000892,
+        "mean": -47.51002926941744,
+        "median": -46.787112908708615,
+        "p95": -20.166908719054256,
+        "p99": -16.435798144646405,
+        "max": -15.715526889129992
+      },
+      "fund_direct_xt_covered_same_aggressor_phase_envelope_db": {
+        "count": 169,
+        "min": -78.73319120000892,
+        "mean": -47.372567723436774,
+        "median": -46.787112908708615,
+        "p95": -20.15725713755287,
+        "p99": -16.435798144646405,
+        "max": -15.715526889129992
+      },
+      "fund_worst_covered_direct_pair_xt_db": {
+        "count": 169,
+        "min": -78.73319120000892,
+        "mean": -47.85488777729371,
+        "median": -46.787112908708615,
+        "p95": -20.313053756430538,
+        "p99": -16.59575447726249,
+        "max": -16.124720917351922
+      },
+      "fund_direct_xt_complete_incoherent_db": {
+        "count": 25,
+        "min": -78.73319120000892,
+        "mean": -49.346815486274444,
+        "median": -51.05948264518621,
+        "p95": -21.901615945010185,
+        "p99": -19.241484284814888,
+        "max": -18.550714012015984
+      },
+      "guided_crossing_il_covered_subtotal_db": {
+        "count": 963,
+        "min": 0.0,
+        "mean": 0.0738644424329342,
+        "median": 0.02569247859309987,
+        "p95": 0.42432123772224495,
+        "p99": 0.6236946789816016,
+        "max": 0.7441363370837836
+      },
+      "guided_engineering_il_complete_for_crossings_db": {
+        "count": 529,
+        "min": 0.2703097245096172,
+        "mean": 0.8329754945262654,
+        "median": 0.8205619513526988,
+        "p95": 1.3167624117706282,
+        "p99": 1.5246635788220457,
+        "max": 1.8577477128895858
+      },
+      "guided_crossing_il_sensitivity_db": {
+        "count": 529,
+        "min": 0.0,
+        "mean": 0.005895192271285282,
+        "median": 0.0,
+        "p95": 0.036091724006719506,
+        "p99": 0.07089660413722464,
+        "max": 0.10421011193731823
+      },
+      "guided_direct_xt_covered_incoherent_db": {
+        "count": 172,
+        "min": -73.8953298028787,
+        "mean": -44.13224477966988,
+        "median": -45.46683060112889,
+        "p95": -16.188289690885476,
+        "p99": -15.497958886817568,
+        "max": -13.778008692619181
+      },
+      "guided_direct_xt_covered_same_aggressor_phase_envelope_db": {
+        "count": 172,
+        "min": -73.8953298028787,
+        "mean": -43.981886275463054,
+        "median": -45.46683060112889,
+        "p95": -16.171196063427242,
+        "p99": -15.497958886817568,
+        "max": -13.778008692619181
+      },
+      "guided_worst_covered_direct_pair_xt_db": {
+        "count": 172,
+        "min": -73.8953298028787,
+        "mean": -44.51443664301076,
+        "median": -45.46683060112889,
+        "p95": -17.487841431184105,
+        "p99": -15.850340791944319,
+        "max": -15.153518115220104
+      },
+      "guided_direct_xt_complete_incoherent_db": {
+        "count": 27,
+        "min": -73.8953298028787,
+        "mean": -46.43120363483339,
+        "median": -57.21551732881969,
+        "p95": -18.270424072665126,
+        "p99": -16.67152819455532,
+        "max": -16.18827773312866
+      }
+    },
+    "missing": {
+      "fund_crossing_il_missing_events": 0,
+      "fund_direct_xt_missing_events": 2260,
+      "guided_crossing_il_missing_events": 1530,
+      "guided_direct_xt_missing_events": 2254
+    },
+    "curvature_sensitivity": {
+      "fund_difference_il_db": 0.009650777275452785,
+      "fund_difference_xt_db": 0.8808872230019773,
+      "guided_difference_il_db": 0.0055640499129826215,
+      "guided_difference_xt_db": 0.35477438150215335
+    },
+    "coupling_status": "Unresolved per route: layer and neighbour separation/run-length coverage required",
+    "conditional_layer_scope": "Single hypothetical phase-matched, 50 µm parallel neighbour, full route length and phase-1 scalar coefficient envelope",
+    "matrix_ready": false
   }
 }

@@ -27,3 +27,33 @@
 
 大型原始场文件保存在本地归档，解压到实验目录时应保持内部相对路径。MANIFEST.json 标记了归档文件与原生输出的字节数及校验哈希。已归档的大场输出也可由对应的 design.ind 与 execution.json 重建。
 
+## 暂停后恢复
+
+恢复阶段增加 pywin32。运行器在 Windows Job Object 内启动求解进程树，FullWAVE 和 BeamPROP 分别只占一个调度位。优先级、亲和性、主机占用及暂停策略见 [CPU 与内存记录](CPU_RESOURCE_REPORT.md)。
+
+暂停前的输入和输出索引位于 logs/pause_checkpoint.json 与 logs/completed_at_pause.csv。新一次尝试与旧尝试使用独立目录。需要恢复时先核对 RSoft 2020.03 二进制 SHA-256，再移除实验根目录的 PAUSED。创建 PAUSED 会停止提交并中断当前尝试。
+
+    python scripts/fullwave_port_fields.py --angle 45 --grid .30 --stop 145
+    python scripts/fullwave_port_fields.py --angle 90 --grid .24 --stop 145
+    python scripts/fullwave_port_fields.py --angle 45 --grid .22 --stop 150
+    python scripts/fullwave_port_fields.py --angle 90 --grid .24 --stop 175 --periods 8
+    python scripts/reduce_port_fields.py
+    python scripts/convergence_runs.py --heights 250 --grid .125 --offset .5 --workers 1 --timeout 4500
+    python scripts/convergence_runs.py --heights 350 450 --grid .10 --boundary BC_TBC --workers 1 --timeout 4500
+    python scripts/convergence_runs.py --heights 450 --grid .10 --offset .5 --workers 1 --timeout 4500
+    python scripts/convergence_runs.py --heights 450 --grid .10 --pad 30 --workers 1 --timeout 4500
+    python scripts/phase3_runs.py fw --angles 90 --grid .15 --ports 10 --stop 110 --half --modal --dt .0655 --retries 0
+    python scripts/phase3_runs.py fw --angles 90 --grid .12 --ports 10 --stop 150 --half --modal --retries 0
+    python scripts/phase3_runs.py fw --angles 45 --grid .10 --pad 18 --xpad 16 --ypad 8.5 --stop 120 --ports 12 --half --ortho --retries 0
+    python scripts/real_crossing.py <冻结G4的routes_l3d.json> --events 8 256 36 --grid .25
+    python scripts/reduce_sbend.py
+    python scripts/reduce_phase3.py
+    python scripts/compare_phase3.py
+    python scripts/board_budget.py
+    python scripts/board_crossings.py
+    python scripts/write_reports.py
+    python scripts/resume_reports.py
+    python scripts/figures_phase3.py
+
+复场试验使用本机 FullWAVE 2020.03 手册第 5.B、5.C.7、5.F 及附录 D 的端口坐标、重叠监视器、DFT 和功率量纲。原生空间场和时间轨迹随算例发布。用于逐路场景的原生来源与工程插值端点在 CSV 中逐项列出。
+

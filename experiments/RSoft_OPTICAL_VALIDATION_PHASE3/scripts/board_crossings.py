@@ -1,0 +1,220 @@
+"""Estimate direct, single-crossing contributions to the frozen board budget."""
+from bisect import bisect_left
+from collections import defaultdict
+from itertools import groupby
+import json
+import math
+
+import numpy as np
+
+from reduce_crossings import db, table
+from run_rsoft import ALPHA_DB_CM, ROOT, write_json
+from summarize import csv_table
+
+
+STANDARD = (5, 5.153763, 7.5, 10, 12.5, 15, 20, 25, 30, 35, 40, 45, 50, 55,
+            60, 65, 70, 75, 80, 85, 90)
+SCOPES = ("fund", "guided")
+
+
+def number(row, key):
+    return float(row[key]) if row.get(key) else None
+
+
+def observations(rows, scope, metric):
+    groups = defaultdict(list)
+    for r in rows:
+        angle, solver = float(r["angle_deg"]), r["solver"]
+        if r["scope"] != scope or r["structure"] != "line_line" or number(r, metric) is None:
+            continue
+        if solver == "BeamPROP normal core" and angle <= 50 and metric != "backward_xt_db":
+            groups["BeamPROP"].append(r)
+        elif solver.startswith("FullWAVE") and angle >= 30 and scope == "fund":
+            # At 90° the finest existing cross-port result is below the
+            # detection criterion. The coarser observed values remain evidence.
+            if angle == 90 and metric != "excess_il_db":
+                continue
+            if not r["il_status"].startswith("diagnostic"):
+                groups["FullWAVE"].append(r)
+    return {group: sorted((a, min(records, key=lambda r: (
+        r["solver"] == "FullWAVE Phase2", number(r, "grid_um") or math.inf)))
+        for a, records in groupby(sorted(group_rows, key=lambda r: float(r["angle_deg"])),
+                                  key=lambda r: float(r["angle_deg"])))
+        for group, group_rows in groups.items()}
+
+
+def lookup(sources, angle, metric):
+    preference = ("BeamPROP", "FullWAVE") if angle <= 30 else ("FullWAVE", "BeamPROP")
+    for solver in preference:
+        knots = sources.get(solver, [])
+        max_gap = 5 if solver == "BeamPROP" and angle > 30 else 15
+        angles = [a for a, _ in knots]
+        index = bisect_left(angles, angle)
+        if index < len(knots) and abs(angles[index] - angle) < 1e-7:
+            endpoints = [knots[index]]
+        elif 0 < index < len(knots) and angles[index] - angles[index-1] <= max_gap:
+            endpoints = knots[index-1:index+1]
+        else:
+            continue
+        value = np.interp(angle, [a for a, _ in endpoints], [number(r, metric) for _, r in endpoints])
+        spread_key = "il_observed_spread_db" if metric == "excess_il_db" else "xt_observed_spread_db"
+        values = [number(r, "il_max_sampled_difference_db") if metric == "excess_il_db" else None
+                  for _, r in endpoints] + [number(r, spread_key) for _, r in endpoints]
+        # Include the bracket variation for a sensitivity scenario. No statistical bound is inferred.
+        variation = [abs(number(r, metric)-value) for _, r in endpoints] if len(endpoints) > 1 else []
+        spread = max([v for v in values if v is not None] + variation, default=None)
+        state = ("interpolated_estimate" if len(endpoints) > 1 else
+                 endpoints[0][1]["il_status" if metric == "excess_il_db" else
+                                 "xt_forward_status" if metric == "forward_xt_db" else "xt_backward_status"])
+        return float(value), spread, solver, state, " | ".join(r["source"] for _, r in endpoints)
+    return None, None, None, "unresolved", None
+
+
+def main():
+    source = table(ROOT / "crossing_database.csv")
+    metrics = ("excess_il_db", "forward_xt_db", "backward_xt_db")
+    library = {(s, m): observations(source, s, m) for s in SCOPES for m in metrics}
+    angle_rows = [
+        dict(angle_deg=a, scope=s, metric=m, value_db=v, observed_sensitivity_db=u,
+             solver=solver, status=state, source=path)
+        for a in STANDARD for (s, m), knots in library.items()
+        for v, u, solver, state, path in (lookup(knots, a, m),)]
+    for row in angle_rows:
+        if row["value_db"] is not None or row["metric"] == "excess_il_db":
+            continue
+        key = row["metric"].replace("_xt_db", "_conditional_threshold_db")
+        candidates = [r for r in source if r["scope"] == row["scope"] and
+                      float(r["angle_deg"]) == row["angle_deg"] and number(r, key) is not None]
+        if candidates:
+            best = min(candidates, key=lambda r: number(r, "grid_um") or math.inf)
+            row.update(conditional_threshold_db=number(best, key), solver=best["solver"],
+                       status="conditional_resolution_threshold", source=best["source"])
+    csv_table(ROOT / "05_crossing_database" / "engineering_angle_table.csv", angle_rows)
+    wide = []
+    for angle in STANDARD:
+        combined = {"angle_deg": angle}
+        for row in angle_rows:
+            if row["angle_deg"] != angle:
+                continue
+            metric = row["metric"].removesuffix("_db")
+            key = f"{row['scope']}_{metric}"
+            combined[f"{key}_db"] = row["value_db"]
+            combined[f"{key}_solver"] = row["solver"]
+            combined[f"{key}_sensitivity_db"] = row["observed_sensitivity_db"]
+            combined[f"{key}_confidence"] = row["status"]
+            combined[f"{key}_conditional_threshold_db"] = row.get("conditional_threshold_db")
+        wide.append(combined)
+    csv_table(ROOT / "crossing_engineering_database.csv", wide)
+    directory = ROOT / "08_board_prediction"
+    base = table(directory / "board_engineering_budget.csv")
+    by_id = {int(r["route_id"]): r for r in base}
+    coupling_reference = ROOT / "00_baseline_audit" / "reference_geometry" / "phase1_parallel_green_overlap.csv"
+    parallel_50 = None
+    if coupling_reference.is_file():
+        parallel_50 = next(r for r in table(coupling_reference) if float(r["spacing_um"]) == 50)
+    events = table(ROOT / "06_real_geometry_crossing" / "local_frames.csv")
+    assert len(base) == 1024 and len(events) == 1283
+    curly = table(ROOT / "06_real_geometry_crossing" / "paired_curvature_sensitivity.csv")
+    sensitivity = {(s, k): max((abs(float(r[k])) for r in curly if r["scope"] == s and r[k]), default=None)
+                   for s in SCOPES for k in ("difference_il_db", "difference_xt_db")}
+    local = defaultdict(list)
+    direct = defaultdict(list)
+    event_rows = []
+    for e in events:
+        angle = float(e["angle_deg"])
+        rotated = e["bpm_secondary_reversed"] == "True"
+        direction = "backward_xt_db" if rotated else "forward_xt_db"
+        for scope in SCOPES:
+            il, iu, solver, status, il_src = lookup(library[scope, "excess_il_db"], angle, "excess_il_db")
+            xt, xu, xsolver, xs, xt_src = lookup(library[scope, direction], angle, direction)
+            curved = e["structure"] != "line_line"
+            for aggressor, victim in ("ab", "ba"):
+                a, b = int(e["route_" + aggressor]), int(e["route_" + victim])
+                path_mm = float(e[f"s_{aggressor}_mm"]) + float(by_id[b]["length_mm"]) - float(e[f"s_{victim}_mm"])
+                attenuation = path_mm * ALPHA_DB_CM / 10
+                extra_il = sensitivity[scope, "difference_il_db"] if curved else 0.
+                extra_xt = sensitivity[scope, "difference_xt_db"] if curved else 0.
+                loss_sensitivity = iu + extra_il if iu is not None and extra_il is not None else None
+                xt_sensitivity = xu + extra_xt if xu is not None and extra_xt is not None else None
+                event_rows.append(dict(event_id=e["event_id"], angle_deg=angle, structure=e["structure"], scope=scope,
+                                       aggressor=a, victim=b, branch=direction, il_db=il, il_solver=solver,
+                                       il_status=status, il_source=il_src, loss_sensitivity_db=loss_sensitivity,
+                                       xt_local_db=xt, xt_status=xs, xt_solver=xsolver, xt_source=xt_src,
+                                       xt_sensitivity_db=xt_sensitivity, two_leg_propagation_db=attenuation,
+                                       xt_at_victim_output_db=xt-attenuation if xt is not None else None))
+                local[a, scope].append((il, loss_sensitivity))
+                direct[b, scope].append((a, xt-attenuation if xt is not None else None, xt_sensitivity))
+    csv_table(directory / "crossing_event_engineering_estimates.csv", event_rows)
+    pairs = []
+    for row in base:
+        route = int(row["route_id"])
+        if parallel_50:
+            # Hypothetical full-length straight parallel neighbour at the
+            # layer pitch. The real parallel run length and count are unknown.
+            length_um = 1000 * float(row["length_mm"])
+            kappa = float(parallel_50["scalar_kappa_envelope_um_inv"])
+            row["adjacent_layer_50um_full_length_scenario_xt_db"] = db(min(1., (kappa*length_um)**2))
+        for scope in SCOPES:
+            prefix = f"{scope}_"
+            losses = local[route, scope]
+            measured = [v for v, _ in losses if v is not None]
+            known = len(measured) == len(losses)
+            total = sum(measured) if measured or known else None
+            budget = number(row, f"prop_plus_{scope}_budget_db")
+            errors = [e for _, e in losses if e is not None]
+            row[prefix+"crossing_il_missing_events"] = len(losses) - len(measured)
+            row[prefix+"crossing_il_covered_subtotal_db"] = total
+            row[prefix+"engineering_il_complete_for_crossings_db"] = budget + total if known and budget is not None else None
+            row[prefix+"crossing_il_sensitivity_db"] = sum(errors) if len(errors) == len(losses) else None
+            by_aggressor = defaultdict(list)
+            for a, xt, error in direct[route, scope]:
+                by_aggressor[a].append((xt, error))
+            powers, envelopes = [], []
+            missing = 0
+            for a, terms in sorted(by_aggressor.items()):
+                resolved = [(10**(v/10), u) for v, u in terms if v is not None]
+                missing += len(terms) - len(resolved)
+                power = sum(p for p, _ in resolved)
+                envelope = sum(math.sqrt(p) for p, _ in resolved)**2
+                upper = (sum(p*10**(u/10) for p, u in resolved)
+                         if resolved and all(u is not None for _, u in resolved) else None)
+                if resolved:
+                    powers.append(power)
+                    envelopes.append(envelope)
+                pairs.append(dict(aggressor=a, victim=route, scope=scope, events=len(terms),
+                                  missing_events=len(terms)-len(resolved), covered_incoherent_xt_db=db(power),
+                                  covered_same_phase_xt_db=db(envelope), covered_upper_sensitivity_db=db(upper)))
+            row[prefix+"direct_xt_missing_events"] = missing
+            row[prefix+"direct_xt_covered_incoherent_db"] = db(sum(powers))
+            row[prefix+"direct_xt_covered_same_aggressor_phase_envelope_db"] = db(sum(envelopes))
+            row[prefix+"worst_covered_direct_pair_xt_db"] = db(max(powers, default=0))
+            row[prefix+"direct_xt_complete_incoherent_db"] = db(sum(powers)) if not missing else None
+    csv_table(directory / "board_crossing_engineering_budget.csv", base)
+    csv_table(directory / "board_direct_xt_pairs.csv", pairs)
+    stats = {}
+    for key in base[0]:
+        if not key.endswith("_db") or key in ("nominal_prop_db",):
+            continue
+        values = [float(r[key]) for r in base if r.get(key) not in ("", None)]
+        if values:
+            stats[key] = dict(count=len(values), min=min(values), mean=float(np.mean(values)),
+                              median=float(np.median(values)), p95=float(np.percentile(values, 95)),
+                              p99=float(np.percentile(values, 99)), max=max(values))
+    summary = dict(
+        routes=len(base), events=len(events), ordered_route_pairs=len(pairs)//len(SCOPES),
+        stats=stats, missing={f"{scope}_{k}": sum(r[f"{scope}_{k}"] for r in base) for scope in SCOPES
+                              for k in ("crossing_il_missing_events", "direct_xt_missing_events")},
+        curvature_sensitivity={f"{s}_{k}": v for (s, k), v in sensitivity.items()},
+        coupling_status="Unresolved per route: layer and neighbour separation/run-length coverage required",
+        conditional_layer_scope="Single hypothetical phase-matched, 50 µm parallel neighbour, "
+                                "full route length and phase-1 scalar coefficient envelope",
+        matrix_ready=False)
+    write_json(directory / "crossing_engineering_summary.json", summary)
+    board_file = ROOT / "board_summary.json"
+    board_summary = json.loads(board_file.read_text(encoding="utf-8"))
+    board_summary["engineering_crossings"] = summary
+    write_json(board_file, board_summary)
+
+
+if __name__ == "__main__":
+    main()

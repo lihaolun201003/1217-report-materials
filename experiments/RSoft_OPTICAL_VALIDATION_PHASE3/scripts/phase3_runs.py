@@ -99,7 +99,8 @@ def fullwave(install,a,g,pad,ypad,pml,stop,ports,half,modal,mpi,only,shift,dt, *
                 return False
             rs.write_json(ROOT/"logs"/f"{name}_config.json",dict(angle_deg=a,grid_um=g,pad_um=pad,xpad_um=xpad,vertical_pad_um=ypad,pml_um=pml,stop_time_um=stop,ports_um=ports,half=half,modal=modal or ortho,orthogonal=ortho,mpi=mpi,shift=shift,dt=dt,pair=pair,tag=tag))
             path=rs.run(install,"02_fullwave_convergence",name,"fullwave",design,
-                        ("out.tmn",),retries,timeout=4800,inputs=data,mpi=mpi)
+                        ("out.tmn",),retries,timeout=4800,inputs=data,mpi=mpi,
+                        estimated_bytes=95*cells+250*2**20)
         if path is None:
             return False
     return True

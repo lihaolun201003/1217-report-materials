@@ -18,6 +18,9 @@ def published(path):
         return True
     if rel.name in {".gitattributes","PAUSED"}:
         return True
+    if (rel.parts[0] == "01_fullwave_solver_audit" and rel.parts[1].startswith("phasor_")
+            and re.fullmatch(r"out_m\d+_f\d+_[eh][xyz]\.(?:dat|pcs)", rel.name)):
+        return True
     if rel.suffix in {".md",".csv",".py",".ind",".pdf",".png",".mon",".tmn",".ptm",".json",".dataindex"}:
         return True
     return rel.name in {"log.txt","stdout.log","stderr.log","mpiexeclog.txt"}

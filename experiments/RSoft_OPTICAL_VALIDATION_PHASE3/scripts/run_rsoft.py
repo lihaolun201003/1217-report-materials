@@ -9,6 +9,7 @@ import subprocess
 import time
 
 import psutil
+import windows_budget as budget
 
 ROOT = Path(__file__).resolve().parents[1]
 WAVELENGTH = 1.31
@@ -57,7 +58,14 @@ def install_path(explicit):
     return Path(result).resolve(strict=True).parent.parent
 
 
-def run(install, group, name, solver, design, expected, retries, opts=None, timeout=600, inputs=None, mpi=1):
+def run(install, group, name, solver, design, expected, retries, opts=None, timeout=600,
+        inputs=None, mpi=1, estimated_bytes=350 * budget.MIB):
+    with budget.dispatch_slot(ROOT, solver):
+        return _run(install, group, name, solver, design, expected, retries, opts, timeout,
+                    inputs, mpi, estimated_bytes)
+
+
+def _run(install, group, name, solver, design, expected, retries, opts, timeout, inputs, mpi, estimated_bytes):
     if (ROOT / "PAUSED").is_file():
         raise SystemExit("Phase 3 is paused. Remove PAUSED only after explicit authorization.")
     home = ROOT / group / name
@@ -88,6 +96,13 @@ def run(install, group, name, solver, design, expected, retries, opts=None, time
     for _ in range(retries + 1):
         if (ROOT / "PAUSED").is_file():
             raise SystemExit("Phase 3 paused before solver launch.")
+        try:
+            headroom = budget.await_headroom(ROOT, estimated_bytes)
+        except TimeoutError as exc:
+            write_json(case / "deferred.json", {"reason": str(exc), "estimated_bytes": estimated_bytes})
+            print(f"DEFERRED {name} {exc}", flush=True)
+            return None
+        budget.check_pause(ROOT)
         attempt = case / f"attempt-{time.time_ns()}"
         attempt.mkdir()
         (attempt / "design.ind").write_bytes(design)
@@ -97,16 +112,25 @@ def run(install, group, name, solver, design, expected, retries, opts=None, time
         cmd=[str(launcher),*flags,"-hide","design.ind","prefix=out","wait=0"]
         cmd.extend(f"{k}={v}" for k, v in (opts or {}).items())
         meta = {"command": cmd, "cwd": str(attempt), "parameters": parameters,
-                "timeout_s": timeout, "rsoft_install": str(install)}
+                "timeout_s": timeout, "rsoft_install": str(install), "dispatch_headroom": headroom,
+                "estimated_job_bytes": estimated_bytes}
         write_json(attempt / "execution.json", meta)
         start = time.monotonic()
         peak = 0
         ranks_peak = 0
         next_sample = start
+        threads = int((opts or {}).get("num_threads", 1))
+        pressure_start = None
+        samples = []
         with (attempt / "stdout.log").open("wb") as stdout, (attempt / "stderr.log").open("wb") as stderr:
             env = os.environ.copy()
             env["PATH"] = str(exe.parent) + os.pathsep + env.get("PATH", "")
-            with subprocess.Popen(cmd, cwd=attempt, env=env, stdout=stdout, stderr=stderr) as process:
+            with budget.launch(cmd, mpi=mpi, threads=threads, cwd=attempt, env=env,
+                               stdout=stdout, stderr=stderr) as (process, job, cpus):
+                meta.update(logical_cpu_affinity=cpus, priority="below_normal",
+                            mpi_ranks=mpi, threads_per_rank=threads)
+                write_json(attempt / "execution.json", meta)
+                psutil.cpu_percent()
                 try:
                     handle = psutil.Process(process.pid)
                 except psutil.NoSuchProcess:
@@ -132,6 +156,22 @@ def run(install, group, name, solver, design, expected, retries, opts=None, time
                                 pass
                         ranks_peak = max(ranks_peak, rank_memory)
 
+                    now = time.monotonic()
+                    if not samples or now - samples[-1]["elapsed_s"] - start >= 5:
+                        sample = budget.sample(job)
+                        sample["elapsed_s"] = round(now - start, 3)
+                        samples.append(sample)
+                        if sample["available_bytes"] < psutil.virtual_memory().total * .15:
+                            pressure_start = pressure_start or now
+                        else:
+                            pressure_start = None
+                        if len(samples) == 1 or len(samples) % 6 == 0:
+                            write_json(attempt / "resource_trace.json", samples)
+                    if (ROOT / "PAUSED").exists() or (pressure_start and now - pressure_start >= 20):
+                        meta.update(status="INTERRUPTED", cancelled=True,
+                                    cancellation_reason="PAUSED sentinel" if (ROOT / "PAUSED").exists()
+                                    else "host available memory below 15% for 20 seconds")
+                        process.kill()
                     if time.monotonic() - start > timeout:
                         if mpi>1 and handle is not None:
                             try:
@@ -146,6 +186,8 @@ def run(install, group, name, solver, design, expected, retries, opts=None, time
                         meta["timed_out"] = True
                     time.sleep(0.1)
                 meta["return_code"] = process.returncode
+                meta["final_job_sample"] = budget.sample(job)
+        write_json(attempt / "resource_trace.json", samples)
         meta["time_s"] = round(time.monotonic() - start, 3)
         meta["peak_working_set_bytes"] = peak or None
         meta["sampled_mpi_rank_aggregate_rss_bytes"] = ranks_peak or None
@@ -163,8 +205,12 @@ def run(install, group, name, solver, design, expected, retries, opts=None, time
                         and (attempt / "out.dataindex").is_file())
         meta["post_solve_exit_exception"] = fem_finished
         meta["success"] = ((meta["return_code"] == 0 or fem_finished) and not meta["missing_outputs"]
-                           and not issues and not meta.get("timed_out"))
+                           and not issues and not meta.get("timed_out") and not meta.get("cancelled"))
         write_json(attempt / "execution.json", meta)
+        if meta.get("cancelled"):
+            write_json(attempt / "INTERRUPTED.json", {"status": "INTERRUPTED",
+                       "cancellation_reason": meta["cancellation_reason"]})
+            return None
         state = "POST-SOLVE EXCEPTION" if fem_finished and meta["success"] else (
             "OK" if meta["success"] else "FAILED")
         print(f"{state} {name} {meta['time_s']} s {attempt}", flush=True)

@@ -57,6 +57,24 @@ def main():
     ax.grid(alpha=.2)
     finish(fig,"board_engineering_budget")
 
+    scenario = ROOT/"08_board_prediction"/"board_crossing_engineering_budget.csv"
+    if scenario.is_file():
+        rows = table(scenario)
+        fig, axes = plt.subplots(1, 2, figsize=(10, 4), layout="constrained")
+        for scope, label in (("fund", "Fundamental"), ("guided", "Guided modes")):
+            for axis, key in zip(axes, ("engineering_il_complete_for_crossings_db",
+                                        "direct_xt_covered_incoherent_db")):
+                values = sorted(float(row[f"{scope}_{key}"]) for row in rows if row.get(f"{scope}_{key}"))
+                if values:
+                    axis.plot(values, np.arange(1, len(values)+1)/len(values), label=f"{label} (N={len(values)})")
+        axes[0].set(xlabel="Route engineering loss (dB)", title="Routes with crossing-loss inputs")
+        axes[1].set(xlabel="Direct crosstalk subtotal (dB)", title="Routes with resolved contributions")
+        for axis in axes:
+            axis.set(ylabel="Empirical cumulative fraction")
+            axis.grid(alpha=.2)
+            axis.legend(fontsize=8)
+        finish(fig, "board_crossing_engineering")
+
 
 if __name__=="__main__":
     main()

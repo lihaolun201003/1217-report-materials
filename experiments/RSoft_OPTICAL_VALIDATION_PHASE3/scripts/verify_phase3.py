@@ -29,6 +29,22 @@ def verify(root,published):
     summary=json.loads((root/"board_summary.json").read_text(encoding="utf-8"))
     assert board==summary["routes"]==1024 and summary["crossing_events"]==1283
     assert not summary["matrix_ready"] and not (root/"crosstalk_matrix.npz").exists()
+    engineering_path = root/"08_board_prediction"/"board_crossing_engineering_budget.csv"
+    if engineering_path.is_file():
+        engineering = table(engineering_path)
+        events = table(root/"08_board_prediction"/"crossing_event_engineering_estimates.csv")
+        pairs = table(root/"08_board_prediction"/"board_direct_xt_pairs.csv")
+        angles = table(root/"crossing_engineering_database.csv")
+        assert len(engineering) == len({r["route_id"] for r in engineering}) == 1024
+        assert len(events) == len({(r["event_id"], r["aggressor"], r["scope"]) for r in events}) == 5132
+        assert len(pairs) == len({(r["aggressor"], r["victim"], r["scope"]) for r in pairs}) == 4884
+        assert len(angles) == 21
+        for r in engineering:
+            for scope in ("fund", "guided"):
+                if int(r[f"{scope}_crossing_il_missing_events"]):
+                    assert not r[f"{scope}_engineering_il_complete_for_crossings_db"]
+                if int(r[f"{scope}_direct_xt_missing_events"]):
+                    assert not r[f"{scope}_direct_xt_complete_incoherent_db"]
     db=table(root/"crossing_database.csv")
     assert len({float(r["angle_deg"]) for r in db if r["structure"]=="line_line"})>=24
     for r in db:

@@ -124,6 +124,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("routes", type=Path)
     parser.add_argument("--angles", type=float, nargs="+", default=(20,30,45))
+    parser.add_argument("--events", type=int, nargs="+")
     parser.add_argument("--grid", type=float, nargs="+", default=(.175,))
     parser.add_argument("--audit-only", action="store_true")
     args = parser.parse_args()
@@ -133,15 +134,22 @@ def main():
     install = rs.install_path(None)
     inputs = basis()
     choices = []
-    for shape in ("line_arc","arc_arc"):
-        for target in args.angles:
-            near = [r for r in rows if r["structure"] == shape and abs(float(r["angle_deg"])-target) < 3
-                    and min(r["available_a_um"], r["available_b_um"]) > 100]
-            if near:
-                chosen = min(near, key=lambda r: abs(float(r["angle_deg"])-target))
-                if chosen not in choices:
-                    choices.append(chosen)
-    csv_table(ROOT / "06_real_geometry_crossing" / "representatives.csv", choices)
+    if args.events:
+        by_event = {int(row["event_id"]): row for row in rows if row["structure"] != "line_line"}
+        choices = [by_event[event] for event in args.events]
+    else:
+        for shape in ("line_arc","arc_arc"):
+            for target in args.angles:
+                near = [r for r in rows if r["structure"] == shape and abs(float(r["angle_deg"])-target) < 3
+                        and min(r["available_a_um"], r["available_b_um"]) > 100]
+                if near:
+                    chosen = min(near, key=lambda r: abs(float(r["angle_deg"])-target))
+                    if chosen not in choices:
+                        choices.append(chosen)
+    inventory = ROOT / "06_real_geometry_crossing" / "representatives.csv"
+    previous = table(inventory) if inventory.exists() else []
+    selected = {int(r["event_id"]): r for r in previous + choices}
+    csv_table(inventory, [selected[event] for event in sorted(selected)])
     all_ok = True
     for row in choices:
         a = abs(row["theta_b_deg"])

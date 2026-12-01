@@ -46,9 +46,12 @@ def full_table(group):
                      k["port_distance_um"]==r["port_distance_um"] and k["port"]==port),{})
                for port in ("cross_plus","cross_minus")]
         result.append([r["grid_um"],r["stop_time_um"],r["half"],r["shift"],r["pml_um"],r["port_distance_um"],
+                       f"{r.get('xpad_um') or r['pad_um']} / {r['vertical_pad_um']} / {r['pad_um']}",
+                       r.get("dt") or "0",
                        fmt(r["fund_excess_il_db"]),fmt(r.get("guided_excess_il_db")),
                        " / ".join(fmt(k.get("fund_xt_candidate_db"),2) for k in sides)])
-    return grid(("网格 μm","cT μm","半域","格点平移","PML μm","端口 μm","基模附加 IL dB","六模附加 IL 候选 dB",
+    return grid(("网格 μm","cT μm","半域","格点平移","PML μm","端口 μm","计算域 X/Y/Z 半宽 μm","时间步 μm（0 为自动）",
+                 "基模附加 IL dB","六模附加 IL 候选 dB",
                  "P3/P4 基模 XT 候选 dB"),result)
 
 
@@ -70,7 +73,7 @@ def main():
           f"{full:.5f} dB。已测几何改动解释约 {(new-old)/(full-old)*100:.1f}% 的原差异，剩余 {full-new:.5f} dB。"
           if new is not None else f"45° 的前期 BeamPROP 和 FullWAVE 结果分别为 {old:.5f} 和 {full:.5f} dB。")
     f90base=next((r for r in f90 if r["port"]=="cross_plus" and number(r,"grid_um")==.15 and
-                  number(r,"port_distance_um")==10 and number(r,"pml_um")==2),{})
+                  number(r,"port_distance_um")==10 and number(r,"pml_um")==2 and not float(r.get("dt") or 0)),{})
     p90=fmt(f90base.get("fund_xt_candidate_db"),2)
     symmetry=rows("04_cross_solver_validation/same_mesh_symmetry_validation.csv")
     err={a:max((abs(number(r,"paired_il_difference_db")) for r in symmetry if r["port"]=="through" and

@@ -1,0 +1,76 @@
+{
+  "command": [
+    "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\bsimw32.exe",
+    "-hide",
+    "design.ind",
+    "prefix=out",
+    "wait=0",
+    "monitor_step_size=25",
+    "num_threads=2"
+  ],
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\experiments\\RSoft_OPTICAL_VALIDATION_PHASE3\\07_s_bend_final\\h250_g0.125_z1_p24_o0.5_BC_STBC_bend\\150c3d06cac9bd79\\attempt-1796099306096164200",
+  "parameters": {
+    "solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+    "input_sha256": "9fbab4fc6008474a023a4b4549f6bae95cc50d719322fee50c83eeb3d3030d95",
+    "auxiliary_sha256": {
+      "basis0.dat": "9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a",
+      "basis1.dat": "db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83",
+      "basis2.dat": "7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d"
+    },
+    "options": {
+      "monitor_step_size": 25,
+      "num_threads": 2
+    },
+    "expected": [
+      "out.mon",
+      "out.fld"
+    ]
+  },
+  "timeout_s": 4500,
+  "rsoft_install": "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft",
+  "dispatch_headroom": {
+    "timestamp": "2026-12-01T12:28:26.096164+08:00",
+    "cpu_percent": 7.7,
+    "memory_percent": 66.6,
+    "available_bytes": 5636034560
+  },
+  "estimated_job_bytes": 367001600,
+  "logical_cpu_affinity": [
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "priority": "below_normal",
+  "mpi_ranks": 1,
+  "threads_per_rank": 2,
+  "return_code": 0,
+  "final_job_sample": {
+    "timestamp": "2026-12-01T12:35:07.495290+08:00",
+    "cpu_percent": 19.0,
+    "memory_percent": 73.2,
+    "available_bytes": 4517916672,
+    "active_job_processes": 0,
+    "total_job_processes": 1,
+    "peak_job_commit_bytes": 97366016
+  },
+  "time_s": 401.406,
+  "peak_working_set_bytes": 93978624,
+  "sampled_mpi_rank_aggregate_rss_bytes": null,
+  "missing_outputs": [],
+  "solver_errors": [],
+  "post_solve_exit_exception": false,
+  "success": true
+}
