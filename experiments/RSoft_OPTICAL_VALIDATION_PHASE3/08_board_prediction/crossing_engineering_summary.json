@@ -285,6 +285,33 @@
       "p95": -18.270424072665126,
       "p99": -16.67152819455532,
       "max": -16.18827773312866
+    },
+    "guided_relative_scenario_crossing_il_db": {
+      "count": 1024,
+      "min": 0.0,
+      "mean": 0.16446412089095344,
+      "median": 0.09694497670686057,
+      "p95": 0.5666834487126617,
+      "p99": 0.8649944783311683,
+      "max": 1.113432576589667
+    },
+    "guided_relative_scenario_board_il_db": {
+      "count": 1024,
+      "min": 0.2703097245096172,
+      "mean": 1.043814629663053,
+      "median": 0.9838572851376743,
+      "p95": 1.6779799535076112,
+      "p99": 1.9377605602828194,
+      "max": 2.2581972224274534
+    },
+    "guided_relative_scenario_crossing_sensitivity_db": {
+      "count": 1018,
+      "min": 0.0,
+      "mean": 0.047466810012216976,
+      "median": 0.0368818745449913,
+      "p95": 0.14508038435809173,
+      "p99": 0.2224360087954498,
+      "max": 0.46585375846644933
     }
   },
   "missing": {
@@ -293,6 +320,8 @@
     "guided_crossing_il_missing_events": 1530,
     "guided_direct_xt_missing_events": 2254
   },
+  "guided_relative_scenario_missing_events": 0,
+  "guided_relative_scenario_assumption": "Matched ratios of imported native guided overlaps cancel common scale in through loss",
   "curvature_sensitivity": {
     "fund_difference_il_db": 0.009650777275452785,
     "fund_difference_xt_db": 0.8808872230019773,

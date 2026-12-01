@@ -21,7 +21,7 @@ def number(row, key):
     return float(row[key]) if row.get(key) else None
 
 
-def observations(rows, scope, metric):
+def observations(rows, scope, metric, allow_relative_fullwave=False):
     groups = defaultdict(list)
     for r in rows:
         angle, solver = float(r["angle_deg"]), r["solver"]
@@ -29,7 +29,8 @@ def observations(rows, scope, metric):
             continue
         if solver == "BeamPROP normal core" and angle <= 50 and metric != "backward_xt_db":
             groups["BeamPROP"].append(r)
-        elif solver.startswith("FullWAVE") and angle >= 30 and scope == "fund":
+        elif solver.startswith("FullWAVE") and angle >= 30 and (scope == "fund" or
+                (allow_relative_fullwave and metric == "excess_il_db")):
             # At 90° the finest existing cross-port result is below the
             # detection criterion. The coarser observed values remain evidence.
             if angle == 90 and metric != "excess_il_db":
@@ -74,6 +75,7 @@ def main():
     source = table(ROOT / "crossing_database.csv")
     metrics = ("excess_il_db", "forward_xt_db", "backward_xt_db")
     library = {(s, m): observations(source, s, m) for s in SCOPES for m in metrics}
+    relative_guided = observations(source, "guided", "excess_il_db", allow_relative_fullwave=True)
     angle_rows = [
         dict(angle_deg=a, scope=s, metric=m, value_db=v, observed_sensitivity_db=u,
              solver=solver, status=state, source=path)
@@ -103,6 +105,10 @@ def main():
             combined[f"{key}_sensitivity_db"] = row["observed_sensitivity_db"]
             combined[f"{key}_confidence"] = row["status"]
             combined[f"{key}_conditional_threshold_db"] = row.get("conditional_threshold_db")
+        alt, error, solver, status, path = lookup(relative_guided, angle, "excess_il_db")
+        combined.update(guided_relative_scenario_il_db=alt, guided_relative_scenario_sensitivity_db=error,
+                        guided_relative_scenario_solver=solver, guided_relative_scenario_status=status,
+                        guided_relative_scenario_source=path)
         wide.append(combined)
     csv_table(ROOT / "crossing_engineering_database.csv", wide)
     directory = ROOT / "08_board_prediction"
@@ -126,6 +132,7 @@ def main():
     sensitivity = {(s, k): max((abs(float(r[k])) for r in curly if r["scope"] == s and r[k]), default=None)
                    for s in SCOPES for k in ("difference_il_db", "difference_xt_db")}
     local = defaultdict(list)
+    provisional_guided = defaultdict(list)
     direct = defaultdict(list)
     event_rows = []
     for e in events:
@@ -154,7 +161,7 @@ def main():
                 extra_xt = sensitivity[scope, "difference_xt_db"] if curved else 0.
                 loss_sensitivity = iu + extra_il if iu is not None and extra_il is not None else None
                 xt_sensitivity = xu + extra_xt if xu is not None and extra_xt is not None else None
-                event_rows.append(dict(event_id=e["event_id"], angle_deg=angle, structure=e["structure"], scope=scope,
+                event = dict(event_id=e["event_id"], angle_deg=angle, structure=e["structure"], scope=scope,
                                        core_overlap_length_proxy_um=interaction,
                                        relative_tangent_variation_proxy_deg=tangent_variation,
                                        combined_sag_proxy_um=sag,
@@ -164,7 +171,17 @@ def main():
                                        applied_curvature_il_db=il_delta, applied_curvature_xt_db=xt_delta,
                                        curvature_source=curve["curved_source"] if curve else None,
                                        xt_sensitivity_db=xt_sensitivity, two_leg_propagation_db=attenuation,
-                                       xt_at_victim_output_db=local_xt-attenuation if local_xt is not None else None))
+                                       xt_at_victim_output_db=local_xt-attenuation if local_xt is not None else None)
+                if scope == "guided":
+                    alt, spread, method, state, path = lookup(relative_guided, angle, "excess_il_db")
+                    if alt is not None and curve:
+                        alt += float(curve["difference_il_db"])
+                    error = spread + extra_il if spread is not None and extra_il is not None else None
+                    provisional_guided[a].append((alt, error, method))
+                    event.update(guided_relative_scenario_il_db=alt, guided_relative_scenario_solver=method,
+                                 guided_relative_scenario_state=state, guided_relative_scenario_source=path,
+                                 guided_relative_scenario_sensitivity_db=error)
+                event_rows.append(event)
                 local[a, scope].append((local_il, loss_sensitivity))
                 direct[b, scope].append((a, local_xt-attenuation if local_xt is not None else None, xt_sensitivity))
     csv_table(directory / "crossing_event_engineering_estimates.csv", event_rows)
@@ -220,6 +237,17 @@ def main():
             row[prefix+"direct_xt_covered_same_aggressor_phase_envelope_db"] = db(sum(envelopes))
             row[prefix+"worst_covered_direct_pair_xt_db"] = db(max(powers, default=0))
             row[prefix+"direct_xt_complete_incoherent_db"] = db(sum(powers)) if not missing else None
+        guided_inputs = provisional_guided[route]
+        alt_missing = sum(v is None for v, _, _ in guided_inputs)
+        alt_il = sum(v for v, _, _ in guided_inputs) if not alt_missing else None
+        alt_budget = number(row, "prop_plus_guided_budget_db")
+        row["guided_relative_scenario_fullwave_events"] = sum(s == "FullWAVE" for _, _, s in guided_inputs)
+        row["guided_relative_scenario_missing_events"] = alt_missing
+        row["guided_relative_scenario_crossing_il_db"] = alt_il
+        row["guided_relative_scenario_board_il_db"] = (
+            alt_budget + alt_il if alt_budget is not None and alt_il is not None else None)
+        row["guided_relative_scenario_crossing_sensitivity_db"] = (
+            sum(u for _, u, _ in guided_inputs) if all(u is not None for _, u, _ in guided_inputs) else None)
     csv_table(directory / "board_crossing_engineering_budget.csv", base)
     csv_table(directory / "board_direct_xt_pairs.csv", pairs)
     stats = {}
@@ -238,6 +266,8 @@ def main():
             key=lambda r: r["covered_incoherent_xt_db"], default=None) for scope in SCOPES},
         stats=stats, missing={f"{scope}_{k}": sum(r[f"{scope}_{k}"] for r in base) for scope in SCOPES
                               for k in ("crossing_il_missing_events", "direct_xt_missing_events")},
+        guided_relative_scenario_missing_events=sum(r["guided_relative_scenario_missing_events"] for r in base),
+        guided_relative_scenario_assumption="Matched ratios of imported native guided overlaps cancel common scale in through loss",
         curvature_sensitivity={f"{s}_{k}": v for (s, k), v in sensitivity.items()},
         coupling_status="Unresolved per route: layer and neighbour separation/run-length coverage required",
         conditional_layer_scope="Single hypothetical phase-matched, 50 µm parallel neighbour, "

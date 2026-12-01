@@ -1,0 +1,74 @@
+{
+  "command": [
+    "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\fwmpirun.exe",
+    "-np",
+    "4",
+    "-hosts",
+    "localhost",
+    "-hide",
+    "design.ind",
+    "prefix=out",
+    "wait=0"
+  ],
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\experiments\\RSoft_OPTICAL_VALIDATION_PHASE3\\01_fullwave_solver_audit\\phasor_a45_g0.1_t120_w8_half_refde0c3de1f15c_pair\\89fe6174e2988185\\attempt-1796119831430119800",
+  "parameters": {
+    "solver_sha256": "7de27453636534f92fe536b658528ce7815b6b247024b11dff908a59eb83bb6a",
+    "input_sha256": "4f3086288ecba8e20251188eccb8b5f99bcb539299a6638718ef7b6b72f1bb4b",
+    "auxiliary_sha256": {},
+    "options": {},
+    "expected": [
+      "out.tmn"
+    ],
+    "mpi": 4,
+    "launcher_sha256": "d901c50be6f912327e52c38aabee12b3db8efb589ac55db36d34e9c287d4814b"
+  },
+  "timeout_s": 2100,
+  "rsoft_install": "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft",
+  "dispatch_headroom": {
+    "timestamp": "2026-12-01T18:10:31.430119+08:00",
+    "cpu_percent": 5.7,
+    "memory_percent": 68.3,
+    "available_bytes": 5337358336,
+    "estimated_post_launch_memory_percent": 78.41551571636201,
+    "single_beamprop_memory_fallback": false
+  },
+  "estimated_job_bytes": 1698544000,
+  "logical_cpu_affinity": [
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "priority": "below_normal",
+  "mpi_ranks": 4,
+  "threads_per_rank": 1,
+  "return_code": 0,
+  "final_job_sample": {
+    "timestamp": "2026-12-01T18:17:20.833631+08:00",
+    "cpu_percent": 10.8,
+    "memory_percent": 72.2,
+    "available_bytes": 4688396288,
+    "active_job_processes": 0,
+    "total_job_processes": 8,
+    "peak_job_commit_bytes": 1474375680
+  },
+  "time_s": 409.407,
+  "peak_working_set_bytes": 7811072,
+  "sampled_mpi_rank_aggregate_rss_bytes": 1468653568,
+  "missing_outputs": [],
+  "solver_errors": [],
+  "post_solve_exit_exception": false,
+  "success": true
+}

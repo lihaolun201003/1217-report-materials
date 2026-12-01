@@ -67,6 +67,11 @@ def main():
                 values = sorted(float(row[f"{scope}_{key}"]) for row in rows if row.get(f"{scope}_{key}"))
                 if values:
                     axis.plot(values, np.arange(1, len(values)+1)/len(values), label=f"{label} (N={len(values)})")
+        provisional = sorted(float(row["guided_relative_scenario_board_il_db"])
+                             for row in rows if row.get("guided_relative_scenario_board_il_db"))
+        if provisional:
+            axes[0].step(provisional, np.arange(1, len(provisional)+1)/len(provisional), where="post",
+                         linestyle="--", label=f"Guided matched-ratio scenario (N={len(provisional)})")
         axes[0].set(xlabel="Route engineering loss (dB)", title="Routes with crossing-loss inputs")
         axes[1].set(xlabel="Direct crosstalk subtotal (dB)", title="Routes with resolved contributions")
         for axis in axes:

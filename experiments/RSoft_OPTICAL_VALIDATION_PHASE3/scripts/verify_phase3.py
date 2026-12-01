@@ -40,6 +40,8 @@ def verify(root,published):
         assert len(pairs) == len({(r["aggressor"], r["victim"], r["scope"]) for r in pairs}) == 4884
         assert len(angles) == 21
         for r in engineering:
+            if int(r.get("guided_relative_scenario_missing_events") or 0):
+                assert not r["guided_relative_scenario_board_il_db"]
             for scope in ("fund", "guided"):
                 if int(r[f"{scope}_crossing_il_missing_events"]):
                     assert not r[f"{scope}_engineering_il_complete_for_crossings_db"]

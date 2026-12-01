@@ -48,7 +48,8 @@
     python scripts/phase3_runs.py fw --angles 45 --grid .10 --pad 18 --xpad 16 --ypad 8.5 --stop 120 --ports 12 --half --ortho --retries 0
     python scripts/phase3_runs.py fw --angles 45 --grid .12 --pad 18 --xpad 16 --ypad 8.5 --stop 120 --ports 12 --half --ortho --retries 0
     python scripts/phase3_runs.py fw --angles 45 --grid .12 --pad 18 --xpad 16 --ypad 8.5 --stop 120 --ports 12 --half --ortho --dt 0.05458333333333333 --retries 0
-    python scripts/fullwave_port_fields.py --reference-config logs/a45_g0.1_4cdfa237d83f_control_config.json --periods 8 --only control
+    python scripts/phase3_runs.py fw --angles 45 --grid .18 --pad 20 --stop 120 --ports 10 12 14 --half --modal --pml 3 --retries 0
+    python scripts/fullwave_port_fields.py --reference-config logs/a45_g0.1_4cdfa237d83f_control_config.json --periods 8
     python scripts/real_crossing.py <冻结G4的routes_l3d.json> --events 8 256 36 --grid .25 .175
     python scripts/reduce_sbend.py
     python scripts/reduce_phase3.py

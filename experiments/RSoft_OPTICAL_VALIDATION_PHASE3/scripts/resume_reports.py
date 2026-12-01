@@ -6,7 +6,7 @@ from statistics import median
 
 import psutil
 
-from reduce_crossings import table
+from reduce_crossings import db, table
 from run_rsoft import ROOT, write_json
 from summarize import csv_table
 
@@ -153,7 +153,7 @@ def performance_sections():
                 deltas.append(f"分辨线 {float(threshold):.2f} dB")
             else:
                 deltas.append("未分辨")
-        lines.append(f"- {label}对照的基模附加插损变化 {difference:+.6f} dB，P3/P4 {deltas[0]} / {deltas[1]}。")
+        lines.append(f"- {label}对照的基模附加插损变化 {difference:+.3g} dB，P3/P4 {deltas[0]} / {deltas[1]}。")
     if lines:
         calibration.extend(("", "## 90° 恢复对照", "", *lines))
     c45 = [r for r in fullwave if float(r["angle_deg"]) == 45 and float(r["grid_um"]) == .1
@@ -184,6 +184,41 @@ def performance_sections():
         if compact and minus["fund_conditional_threshold_db"]:
             calibration.append(f"- 0.10 μm 的 P4 基模条件分辨线是 "
                                f"{float(minus['fund_conditional_threshold_db']):.2f} dB。")
+        boundary = [r for r in fullwave if float(r["angle_deg"]) == 45 and float(r["grid_um"]) == .18
+                    and float(r["port_distance_um"]) == 12 and float(r["pad_um"]) == 20
+                    and float(r["stop_time_um"]) == 120 and r["half"] == "True"]
+        base = next((r for r in boundary if r["port"] == "through" and float(r["pml_um"]) == 2), None)
+        test = next((r for r in boundary if r["port"] == "through" and float(r["pml_um"]) == 3), None)
+        if base and test:
+            difference = float(test["fund_excess_il_db"]) - float(base["fund_excess_il_db"])
+            margins = []
+            for port in ("cross_plus", "cross_minus"):
+                before, after = (next(r for r in boundary if r["pair"] == trial["pair"] and r["port"] == port)
+                                 for trial in (base, test))
+                margins.append(f"{float(before['fund_above_floor_db']):.2f}→"
+                               f"{float(after['fund_above_floor_db']):.2f} dB")
+            calibration.append(f"- 0.18 μm 的 PML 厚度从 2 μm 加至 3 μm，"
+                               f"基模附加插损变化 {difference:+.3g} dB，P3/P4 信号相对实测背景为 "
+                               f"{margins[0]} 和 {margins[1]}。")
+        independent = [r for r in p0 if float(r["angle_deg"]) == 45 and float(r["grid_um"]) == .1
+                       and float(r["aperture_half_um"]) == 8 and r["half_time_step_h_phase_trial"] == "True"]
+        projected = next((r for r in independent if r["port"] == "through"), None)
+        if projected:
+            calibration.append(f"- 同域 0.10 μm 的独立复场配对得到基模 "
+                               f"{float(projected['fund_excess_il_db']):.5f} dB、"
+                               f"六模 {float(projected['guided_excess_il_db']):.5f} dB。")
+            margins = []
+            for port in ("cross_plus", "cross_minus"):
+                side = next((r for r in independent if r["port"] == port and
+                             r["component_frame"] == "global_rotated"), None)
+                if side and float(side["guided_control_power"]) > 0:
+                    ratio = float(side["guided_relative_power"]) / float(side["guided_control_power"])
+                    margin = db(ratio)
+                    margins.append(f"{margin:+.2f} dB" if margin is not None else "未分辨")
+                else:
+                    margins.append("未分辨")
+            calibration.append(f"- 独立复场六模 P3/P4 相对匹配空白的功率差分别为 {margins[0]}、{margins[1]}。"
+                               "绝对值还受直波导校准和倾斜端口孔径灵敏度约束。")
     patch_report("FULLWAVE_CONVERGENCE_REPORT.md", "\n".join(calibration))
     missing = summary["missing"]
     board = [
@@ -205,6 +240,10 @@ def performance_sections():
             if values:
                 stats = " | ".join(f"{values[k]:.4f}" for k in ("min","mean","median","p95","p99","max"))
                 board.append(f"| {label}{name} | {values['count']} | {stats} |")
+    relative_guided = summary["stats"].get("guided_relative_scenario_board_il_db")
+    if relative_guided:
+        stats = " | ".join(f"{relative_guided[k]:.4f}" for k in ("min","mean","median","p95","p99","max"))
+        board.append(f"| 全导模配对相对值场景 | {relative_guided['count']} | {stats} |")
     board.extend((
         "",
         "灵敏度由角度样本变化、数值控制和配对曲率变化构造。缺失系数保留为空。"
@@ -212,6 +251,8 @@ def performance_sections():
         "相位及方向性模式传输证据。",
         "对有两级网格曲率配对的事件，实测激励方向可在直交叉估计上叠加配对差值。"
         "反向激励仍沿用直交叉工程代理，并保留曲率敏感性。",
+        "全导模配对相对值场景假设直通端口的导入参考归一化误差在结构和匹配直线之间抵消。"
+        "这一场景仅用于附加插损，绝对串扰仍按独立校准的证据门槛处理。",
         "",
         "逐路表另列单个 50 μm 等间距假想平行邻居的全路线相位匹配场景。"
         "固定使用 Phase 1 标量耦合系数包络 7.276×10⁻¹² μm⁻¹。该列用于间距灵敏度，"
@@ -243,6 +284,7 @@ def performance_sections():
 5° 附近长相互作用区和高频中大角度事件的几何差异。
 
 [角度工程表](05_crossing_database/engineering_angle_table.csv)
+[21 角度汇总](crossing_engineering_database.csv)
 
 ## 新增 R15 曲率对照
 
