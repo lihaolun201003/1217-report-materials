@@ -55,6 +55,9 @@ def verify(root,published):
             raise ValueError(f"Unknown native source: {source}")
         if r["solver"]=="BeamPROP normal core" and r["backward_xt_db"]:
             raise ValueError("Unidirectional BPM result has backward XT")
+        if r["solver"].startswith("FullWAVE") and r["scope"] == "guided":
+            if r["raw_il_db"] or r["forward_xt_db"] or r["backward_xt_db"]:
+                raise ValueError("Uncalibrated native guided power reached the evidence database")
         if r["solver"].endswith("legacy geometry") and r["il_status"]!="legacy_geometry_excluded":
             raise ValueError("Legacy projection width cannot feed the corrected database")
     print(f"Verified {len(cross)} frozen events, {len(unique)} unique pairs and {board} budget routes.")

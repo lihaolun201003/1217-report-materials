@@ -120,6 +120,9 @@ def main():
         if float(row["angle_deg"]) <= 50:
             tested_grids[row["event_id"], row["scope"]].add(float(row["grid_um"]))
     curly = [row for row in curly if len(tested_grids[row["event_id"], row["scope"]]) >= 2]
+    measured_curvature = {}
+    for row in sorted(curly, key=lambda row: float(row["grid_um"])):
+        measured_curvature.setdefault((row["event_id"], row["scope"]), row)
     sensitivity = {(s, k): max((abs(float(r[k])) for r in curly if r["scope"] == s and r[k]), default=None)
                    for s in SCOPES for k in ("difference_il_db", "difference_xt_db")}
     local = defaultdict(list)
@@ -139,6 +142,12 @@ def main():
             curved = e["structure"] != "line_line"
             for aggressor, victim in ("ab", "ba"):
                 a, b = int(e["route_" + aggressor]), int(e["route_" + victim])
+                curve = measured_curvature.get((e["event_id"], scope)) if aggressor == "a" else None
+                il_delta = number(curve, "difference_il_db") if curve and il is not None else None
+                xt_delta = (number(curve, "difference_xt_db")
+                            if curve and xt is not None and direction == "forward_xt_db" else None)
+                local_il = il + il_delta if il_delta is not None else il
+                local_xt = xt + xt_delta if xt_delta is not None else xt
                 path_mm = float(e[f"s_{aggressor}_mm"]) + float(by_id[b]["length_mm"]) - float(e[f"s_{victim}_mm"])
                 attenuation = path_mm * ALPHA_DB_CM / 10
                 extra_il = sensitivity[scope, "difference_il_db"] if curved else 0.
@@ -149,13 +158,15 @@ def main():
                                        core_overlap_length_proxy_um=interaction,
                                        relative_tangent_variation_proxy_deg=tangent_variation,
                                        combined_sag_proxy_um=sag,
-                                       aggressor=a, victim=b, branch=direction, il_db=il, il_solver=solver,
+                                       aggressor=a, victim=b, branch=direction, il_db=local_il, il_solver=solver,
                                        il_status=status, il_source=il_src, loss_sensitivity_db=loss_sensitivity,
-                                       xt_local_db=xt, xt_status=xs, xt_solver=xsolver, xt_source=xt_src,
+                                       xt_local_db=local_xt, xt_status=xs, xt_solver=xsolver, xt_source=xt_src,
+                                       applied_curvature_il_db=il_delta, applied_curvature_xt_db=xt_delta,
+                                       curvature_source=curve["curved_source"] if curve else None,
                                        xt_sensitivity_db=xt_sensitivity, two_leg_propagation_db=attenuation,
-                                       xt_at_victim_output_db=xt-attenuation if xt is not None else None))
-                local[a, scope].append((il, loss_sensitivity))
-                direct[b, scope].append((a, xt-attenuation if xt is not None else None, xt_sensitivity))
+                                       xt_at_victim_output_db=local_xt-attenuation if local_xt is not None else None))
+                local[a, scope].append((local_il, loss_sensitivity))
+                direct[b, scope].append((a, local_xt-attenuation if local_xt is not None else None, xt_sensitivity))
     csv_table(directory / "crossing_event_engineering_estimates.csv", event_rows)
     pairs = []
     for row in base:
@@ -176,10 +187,16 @@ def main():
             total = sum(measured) if measured or known else None
             budget = number(row, f"prop_plus_{scope}_budget_db")
             errors = [e for _, e in losses if e is not None]
+            crossing_error = sum(errors) if len(errors) == len(losses) else None
             row[prefix+"crossing_il_missing_events"] = len(losses) - len(measured)
             row[prefix+"crossing_il_covered_subtotal_db"] = total
             row[prefix+"engineering_il_complete_for_crossings_db"] = budget + total if known and budget is not None else None
-            row[prefix+"crossing_il_sensitivity_db"] = sum(errors) if len(errors) == len(losses) else None
+            row[prefix+"crossing_il_sensitivity_db"] = crossing_error
+            for side, sign in (("lo", -1), ("hi", 1)):
+                prior = number(row, f"prop_plus_{scope}_sampled_sensitivity_{side}_db")
+                row[prefix+f"engineering_il_sampled_sensitivity_{side}_db"] = (
+                    prior + total + sign * crossing_error
+                    if known and prior is not None and crossing_error is not None else None)
             by_aggressor = defaultdict(list)
             for a, xt, error in direct[route, scope]:
                 by_aggressor[a].append((xt, error))
@@ -216,6 +233,9 @@ def main():
                               p99=float(np.percentile(values, 99)), max=max(values))
     summary = dict(
         routes=len(base), events=len(events), ordered_route_pairs=len(pairs)//len(SCOPES),
+        worst_covered_pair={scope: max(
+            (r for r in pairs if r["scope"] == scope and r["covered_incoherent_xt_db"] is not None),
+            key=lambda r: r["covered_incoherent_xt_db"], default=None) for scope in SCOPES},
         stats=stats, missing={f"{scope}_{k}": sum(r[f"{scope}_{k}"] for r in base) for scope in SCOPES
                               for k in ("crossing_il_missing_events", "direct_xt_missing_events")},
         curvature_sensitivity={f"{s}_{k}": v for (s, k), v in sensitivity.items()},

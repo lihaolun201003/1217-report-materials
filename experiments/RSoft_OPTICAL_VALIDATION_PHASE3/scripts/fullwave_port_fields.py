@@ -1,6 +1,8 @@
 """Capture complex FullWAVE port fields for an independent power normalization."""
 import argparse
+import json
 import math
+from pathlib import Path
 import re
 
 import run_rsoft as rs
@@ -8,8 +10,11 @@ from convergence_runs import symbols
 from crossing_runs import fdtd_design
 
 
-def design(angle, grid, pair, distance=12, pad=20, stop=145, pml=2, ypad=9, periods=1, half=False):
+def design(angle, grid, pair, distance=12, pad=20, stop=145, pml=2, ypad=9, periods=1,
+           half=False, xpad=None):
     source = fdtd_design(angle, grid, pad, ypad, pml, stop, (distance,), pair, False, True)
+    if xpad is not None:
+        source = symbols(source, {"boundary_min": -xpad, "boundary_max": xpad})
     if half:
         source = symbols(source, {"boundary_min_y": 0, "fdtd_bc_bottom": "FDTD_BC_SYMMETRIC"})
     if periods > 1:
@@ -38,19 +43,38 @@ def main():
     parser.add_argument("--half", action="store_true")
     parser.add_argument("--mpi", type=int, choices=(1, 2, 4), default=4)
     parser.add_argument("--only", choices=("control", "pair", "both"), default="both")
+    parser.add_argument("--reference-config", type=Path)
     args = parser.parse_args()
     install = rs.install_path(None)
+    settings = {}
+    estimate = 450 * 2**20
+    config_tag = ""
+    if args.reference_config:
+        config = json.loads(args.reference_config.read_text(encoding="utf-8"))
+        if len(config["ports_um"]) != 1 or config["shift"] or config["dt"]:
+            raise ValueError("Use a single-port, zero-shift, automatic-time-step reference configuration")
+        args.angle, args.grid, args.stop = config["angle_deg"], config["grid_um"], config["stop_time_um"]
+        args.half, args.mpi = config["half"], config["mpi"]
+        settings = dict(distance=config["ports_um"][0], pad=config["pad_um"], pml=config["pml_um"],
+                        ypad=config["vertical_pad_um"], xpad=config["xpad_um"])
+        pml = settings["pml"]
+        cells = math.prod(math.ceil(width / args.grid) for width in (
+            2*(settings["pad"]+pml), 2*(settings["xpad"]+pml),
+            (1 if args.half else 2)*(settings["ypad"]+pml)))
+        estimate = 95*cells + 250*2**20
+        config_tag = "_ref" + rs.digest(args.reference_config)[:12]
     for pair in (False, True):
         variant = "pair" if pair else "control"
         if args.only not in ("both", variant):
             continue
         suffix = f"_w{args.periods}" if args.periods != 1 else ""
         suffix += "_half" if args.half else ""
-        name = f"phasor_a{args.angle:g}_g{args.grid:g}_t{args.stop:g}{suffix}_{variant}"
+        name = f"phasor_a{args.angle:g}_g{args.grid:g}_t{args.stop:g}{suffix}{config_tag}_{variant}"
         result = rs.run(install, "01_fullwave_solver_audit", name, "fullwave",
-                        design(args.angle, args.grid, pair, stop=args.stop, periods=args.periods, half=args.half),
+                        design(args.angle, args.grid, pair, stop=args.stop, periods=args.periods,
+                               half=args.half, **settings),
                         ("out.tmn",),
-                        0, timeout=2100, mpi=args.mpi, estimated_bytes=450 * 2**20)
+                        0, timeout=2100, mpi=args.mpi, estimated_bytes=estimate)
         if result is None:
             raise SystemExit(1)
         files = [p for p in result.glob("out*") if re.search(r"_(?:e|h)[xyz]\.dat$", p.name)]

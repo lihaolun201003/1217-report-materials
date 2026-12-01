@@ -108,21 +108,44 @@ def native_timestep(run):
     return float(match[1])
 
 
+def straight_reference(interps, control, half):
+    dt = native_timestep(control)
+    fluxes, guided_forward, guided_backward = [], [], []
+    for index in (12, 13):
+        x, y, fields = port_data(control, index, 0, False, half)
+        fields[2:] *= np.exp(-1j * math.pi * dt / 1.31)
+        amplitudes, flux, _ = project(interps, x, y, fields, 8)
+        fluxes.append(flux)
+        guided_forward.append(float(np.sum(abs(amplitudes[:6])**2)))
+        guided_backward.append(float(np.sum(abs(amplitudes[6:])**2)))
+    native = native_tmn(control)
+    flux_db = db(fluxes[1] / fluxes[0])
+    return dict(native_flux_ratio=native[2,128][0] / native[10,128][0],
+                phasor_flux_ratio=fluxes[1] / fluxes[0], phasor_flux_db=flux_db,
+                forward_guided_ratio=guided_forward[1] / guided_forward[0],
+                backward_guide_through_fraction=guided_backward[1] / guided_forward[0],
+                within_005_db_straight_target=flux_db is not None and abs(flux_db) <= .005)
+
+
 def analyze():
     folder = "01_fullwave_solver_audit"
     runs = dict(native_files(folder))
     interps = reference()
     rows = []
+    straight = []
     for name, control in runs.items():
-        match = re.fullmatch(r"phasor_a([\d.]+)_g([\d.]+)_t([\d.]+)(?:_w(\d+))?(_half)?_control", name)
+        match = re.fullmatch(r"phasor_a([\d.]+)_g([\d.]+)_t([\d.]+)(?:_w(\d+))?(_half)?"
+                             r"(?:_ref[\da-f]+)?_control", name)
         if not match:
-            continue
-        pair = runs.get(name.removesuffix("control") + "pair")
-        if pair is None:
             continue
         angle, grid, stop = map(float, match.groups()[:3])
         periods = int(match[4] or 1)
         half = bool(match[5])
+        straight.append(dict(angle_deg=angle, grid_um=grid, ct_um=stop, half=half, dft_periods=periods,
+                             source=control.relative_to(ROOT).as_posix(), **straight_reference(interps, control, half)))
+        pair = runs.get(name.removesuffix("control") + "pair")
+        if pair is None:
+            continue
         controls, crossing = native_tmn(control), native_tmn(pair)
         io = dict(zip(PORTS, (10, 2, 4, 6)))
         delta = native_timestep(control)
@@ -193,6 +216,7 @@ def analyze():
                                      aperture_gram_condition=cond, pair=pair.relative_to(ROOT).as_posix(),
                                      control=control.relative_to(ROOT).as_posix()))
     csv_table(ROOT / folder / "phasor_port_power_audit.csv", rows)
+    csv_table(ROOT / folder / "phasor_straight_reference_audit.csv", straight)
 
 
 if __name__ == "__main__":

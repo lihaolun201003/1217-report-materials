@@ -102,6 +102,27 @@ def performance_sections():
                            f"{float(r['native_control_flux_ratio']):.5f} | {float(r['phasor_control_flux_ratio']):.5f} | "
                            f"{float(r['fund_excess_il_db']):.5f} / {float(r['guided_excess_il_db']):.5f} |")
     calibration.append("\n[端口数据与诊断](01_fullwave_solver_audit/phasor_port_power_audit.csv)")
+    straight_file = ROOT/"01_fullwave_solver_audit"/"phasor_straight_reference_audit.csv"
+    if straight_file.is_file():
+        straight = table(straight_file)
+        compatible = [r for r in straight if r["phasor_flux_db"]]
+        if compatible:
+            best = min(compatible, key=lambda r: abs(float(r["phasor_flux_db"])))
+            calibration.extend((
+                "",
+                f"直波导复场通量比最接近 1 的配置为 {float(best['grid_um']):g} μm、"
+                f"cT={float(best['ct_um']):g} μm，误差为 {float(best['phasor_flux_db']):+.5f} dB。",
+                "0.24 μm 的 90° 对照同时延长了终止时刻和 DFT 窗，两项变化的贡献未拆开。",
+            ))
+        fine = next((r for r in straight if r["half"] == "True" and float(r["grid_um"]) == .18), None)
+        if fine:
+            calibration.extend((
+                "",
+                f"0.18 μm 半域直波导对照在重建镜面对称字段后，复场通量比为 "
+                f"{float(fine['phasor_flux_ratio']):.5f}，原生通量比为 {float(fine['native_flux_ratio']):.5f}。"
+                "该对照未通过 0.005 dB 校准门槛，全导模绝对功率仍待校准。",
+            ))
+        calibration.append("\n[独立直波导校准](01_fullwave_solver_audit/phasor_straight_reference_audit.csv)")
     fullwave = table(ROOT/"02_fullwave_convergence"/"native_port_metrics.csv")
     cases90 = [r for r in fullwave if float(r["angle_deg"]) == 90 and
                float(r["port_distance_um"]) == 10 and r["half"] == "True" and
@@ -135,6 +156,34 @@ def performance_sections():
         lines.append(f"- {label}对照的基模附加插损变化 {difference:+.6f} dB，P3/P4 {deltas[0]} / {deltas[1]}。")
     if lines:
         calibration.extend(("", "## 90° 恢复对照", "", *lines))
+    c45 = [r for r in fullwave if float(r["angle_deg"]) == 45 and float(r["grid_um"]) == .1
+           and float(r["port_distance_um"]) == 12 and r["half"] == "True"]
+    center = next((r for r in c45 if r["port"] == "through"), None)
+    if center:
+        calibration.extend((
+            "", "## 45° 的 0.10 μm 半域对照", "",
+            f"匹配直波导的原生监视器六模透射比为 {float(center['guided_control']):.6f}。"
+            f"配对去嵌得到基模 {float(center['fund_excess_il_db']):.5f} dB、"
+            f"六模 {float(center['guided_excess_il_db']):.5f} dB。六模结果保留为配对候选。",
+            "该组 X/Y/Z 半宽为 16/8.5/18 μm。与既有细网格的差含计算域灵敏度。",
+        ))
+        compact = [r for r in fullwave if float(r["angle_deg"]) == 45 and float(r["grid_um"]) == .12
+                   and float(r.get("xpad_um") or r["pad_um"]) == 16 and r["half"] == "True"
+                   and float(r["port_distance_um"]) == 12]
+        plus_fine = next(r for r in c45 if r["pair"] == center["pair"] and r["port"] == "cross_plus")
+        minus = next(r for r in c45 if r["pair"] == center["pair"] and r["port"] == "cross_minus")
+        for coarse in (r for r in compact if r["port"] == "through"):
+            delta_fund = float(center["fund_excess_il_db"]) - float(coarse["fund_excess_il_db"])
+            delta_guided = float(center["guided_excess_il_db"]) - float(coarse["guided_excess_il_db"])
+            plus_coarse = next(r for r in compact if r["pair"] == coarse["pair"] and r["port"] == "cross_plus")
+            xt_before, xt_after = plus_coarse.get("fund_xt_candidate_db"), plus_fine.get("fund_xt_candidate_db")
+            xt = f"{float(xt_after)-float(xt_before):+.3f} dB" if xt_before and xt_after else "未分辨"
+            mode = "固定为 0.10 μm 的时间步" if float(coarse["dt"]) else "自动时间步随网格变化"
+            calibration.append(f"- 同域 0.12→0.10 μm（{mode}）的基模、六模附加插损变化为 "
+                               f"{delta_fund:+.5f}、{delta_guided:+.5f} dB，P3 基模串扰变化 {xt}。")
+        if compact and minus["fund_conditional_threshold_db"]:
+            calibration.append(f"- 0.10 μm 的 P4 基模条件分辨线是 "
+                               f"{float(minus['fund_conditional_threshold_db']):.2f} dB。")
     patch_report("FULLWAVE_CONVERGENCE_REPORT.md", "\n".join(calibration))
     missing = summary["missing"]
     board = [
@@ -161,6 +210,8 @@ def performance_sections():
         "灵敏度由角度样本变化、数值控制和配对曲率变化构造。缺失系数保留为空。"
         "已覆盖串扰统计取有正功率样本的线路。层间及邻近耦合仍需逐路间距和并行长度、"
         "相位及方向性模式传输证据。",
+        "对有两级网格曲率配对的事件，实测激励方向可在直交叉估计上叠加配对差值。"
+        "反向激励仍沿用直交叉工程代理，并保留曲率敏感性。",
         "",
         "逐路表另列单个 50 μm 等间距假想平行邻居的全路线相位匹配场景。"
         "固定使用 Phase 1 标量耦合系数包络 7.276×10⁻¹² μm⁻¹。该列用于间距灵敏度，"
@@ -171,6 +222,17 @@ def performance_sections():
         "[有序线路对](08_board_prediction/board_direct_xt_pairs.csv) · "
         "[逐事件来源](08_board_prediction/crossing_event_engineering_estimates.csv)"))
     patch_report("BOARD_OPTICAL_PERFORMANCE.md", "\n".join(board))
+    curve_rows = table(ROOT/"06_real_geometry_crossing"/"paired_curvature_sensitivity.csv")
+    curve_details = []
+    for event in ("8", "256", "36"):
+        candidates = [r for r in curve_rows if r["event_id"] == event and r["scope"] == "fund"]
+        if not candidates:
+            continue
+        finest = min(candidates, key=lambda r: float(r["grid_um"]))
+        grid_count = len({r["grid_um"] for r in candidates})
+        xt = f"{float(finest['difference_xt_db']):+.3f}" if finest["difference_xt_db"] else "未分辨"
+        curve_details.append(f"| {event} | {float(finest['angle_deg']):.5f} | {grid_count} | "
+                             f"{float(finest['difference_il_db']):+.6f} | {xt} |")
     patch_report("CROSSING_DATABASE_REPORT.md", """
 ## 优先角度工程输入
 
@@ -181,6 +243,16 @@ def performance_sections():
 5° 附近长相互作用区和高频中大角度事件的几何差异。
 
 [角度工程表](05_crossing_database/engineering_angle_table.csv)
+
+## 新增 R15 曲率对照
+
+表中为最细已完成网格的 BeamPROP 前向样本。较大角度的前向结果用于几何灵敏度诊断。
+
+| G4 事件 | 角度 ° | 已配对网格数 | 基模插损差 dB | 前向基模串扰差 dB |
+|---|---:|---:|---:|---:|
+""" + "\n".join(curve_details) + """
+
+[曲率配对数据](06_real_geometry_crossing/paired_curvature_sensitivity.csv)
 """)
     patch_report("BEAMPROP_FULLWAVE_COMPARISON.md", """
 ## 恢复阶段的比较口径

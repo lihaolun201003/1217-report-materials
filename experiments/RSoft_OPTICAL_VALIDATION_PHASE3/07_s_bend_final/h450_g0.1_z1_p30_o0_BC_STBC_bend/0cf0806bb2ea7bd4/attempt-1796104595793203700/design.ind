@@ -1,0 +1,123 @@
+sim_tool = ST_BEAMPROP
+dimension = 3
+eim = 0
+structure = STRUCT_CHANNEL
+profile_type = PROF_STEPINDEX
+free_space_wavelength = 1.31
+background_index = 1.5
+delta = 0.0065
+width = 7.0
+height = 7.0
+grid_size = 0.1
+grid_size_y = 0.1
+boundary_min = -30.0
+boundary_max = 480.0
+boundary_min_y = -30.0
+boundary_max_y = 30.0
+alpha = 0
+background_alpha = 0
+vector = 0
+step_size = 1
+bc_type = BC_STBC
+scheme = SCHEME_CN
+field_output_format = OUTPUT_AMP_PHASE_3D
+monitor_output = 1
+pade_order = 1
+pade_order_denominator = 0
+slice_display_mode = DISPLAY_CONTOURMAPXZ
+slice_step_size = 20
+slice_output_format = OUTPUT_AMPLITUDE
+slice_output_both = 1
+
+segment 1
+	begin.x = 0.000000000000
+	begin.y = 0
+	begin.z = 0.000000000000
+	end.x = 0.000000000000
+	end.y = 0
+	end.z = 100.000000000000
+end segment
+
+segment 2
+	begin.x = 0.000000000000
+	begin.y = 0
+	begin.z = 100.000000000000
+	end.x = 225.000000000000
+	end.y = 0
+	end.z = 2688.315089010611
+	position_taper = TAPER_ARC
+	arc_type = ARC_FREE
+	arc_radius = 15000.0
+	arc_iangle = 0.000000000000
+	arc_fangle = 9.936367072141
+end segment
+
+segment 3
+	begin.x = 225.000000000000
+	begin.y = 0
+	begin.z = 2688.315089010611
+	end.x = 450.000000000000
+	end.y = 0
+	end.z = 5276.630178021222
+	position_taper = TAPER_ARC
+	arc_type = ARC_FREE
+	arc_radius = 15000.0
+	arc_iangle = 9.936367072141
+	arc_fangle = 0.000000000000
+end segment
+
+segment 4
+	begin.x = 450.000000000000
+	begin.y = 0
+	begin.z = 5276.630178021222
+	end.x = 450.000000000000
+	end.y = 0
+	end.z = 5376.630178021222
+end segment
+
+pathway 1
+	1
+	2
+	3
+	4
+end pathway
+
+launch_field 1
+	launch_pathway = 1
+	launch_type = LAUNCH_FILE
+	launch_file = basis0.dat
+end launch_field
+
+monitor 1
+	pathway = 1
+	monitor_type = MONITOR_FILE_POWER
+	monitor_file = basis0.dat
+	monitor_mode = 0
+	monitor_tilt = 1
+end monitor
+
+monitor 2
+	pathway = 0
+	monitor_type = MONITOR_TOTAL_POWER
+	monitor_mode = 0
+	monitor_tilt = 0
+end monitor
+
+
+monitor 3
+	pathway = 1
+	monitor_type = MONITOR_FILE_POWER
+	monitor_file = basis1.dat
+	monitor_mode = 1
+	monitor_tilt = 1
+end monitor
+
+monitor 4
+	pathway = 1
+	monitor_type = MONITOR_FILE_POWER
+	monitor_file = basis2.dat
+	monitor_mode = 2
+	monitor_tilt = 1
+end monitor
+
+

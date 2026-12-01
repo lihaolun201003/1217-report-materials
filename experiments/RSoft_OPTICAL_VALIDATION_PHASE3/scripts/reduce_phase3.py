@@ -206,7 +206,9 @@ def classify(rows, bp):
                 candidates = [r[xtkey] for r in rows if r["angle_deg"] == a and r["half"] is half and
                               r["port"] == "cross_plus" and r.get(xtkey) is not None]
                 status = "half_domain_candidate" if half else "finite_precision_candidate"
-                calibrated = scope=="fund" or best.get("guided_reference_state")=="orthogonal_input_projected"
+                # Native orthogonal overlaps improve matched guided IL. Absolute
+                # guided power still requires the independent E/H validation.
+                calibrated = scope == "fund"
                 fxt, bxt = (f.get(xtkey),back.get(xtkey)) if calibrated else (None,None)
                 xt_status = "unresolved" if calibrated else "unresolved_uncalibrated_modal_power"
                 sources.append(dict(angle_deg=a, structure="line_line", solver="FullWAVE symmetry trial" if half else "FullWAVE",
