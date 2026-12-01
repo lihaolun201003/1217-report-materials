@@ -1,0 +1,73 @@
+{
+  "command": [
+    "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft\\bin\\fwmpirun.exe",
+    "-np",
+    "4",
+    "-hosts",
+    "localhost",
+    "-hide",
+    "design.ind",
+    "prefix=out",
+    "wait=0"
+  ],
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\experiments\\RSoft_OPTICAL_VALIDATION_PHASE4\\02_crossing_crosstalk\\fw_a65_g0.24_d12_control\\85b227b8fb96dffe\\attempt-1796121736662276800",
+  "parameters": {
+    "solver_sha256": "7de27453636534f92fe536b658528ce7815b6b247024b11dff908a59eb83bb6a",
+    "input_sha256": "28ac36c89df4529ca4b896ef414a057c46deeb2469593c2ace57caa71d15190b",
+    "auxiliary_sha256": {},
+    "options": {},
+    "expected": [
+      "out.tmn"
+    ],
+    "mpi": 4,
+    "launcher_sha256": "d901c50be6f912327e52c38aabee12b3db8efb589ac55db36d34e9c287d4814b"
+  },
+  "timeout_s": 1250,
+  "rsoft_install": "C:\\Synopsys\\PhotonicSolutions\\2020.03\\RSoft",
+  "dispatch_headroom": {
+    "cpu_percent": 6.9,
+    "memory_percent": 66.9,
+    "available_bytes": 5579612160,
+    "estimated_post_launch_memory_percent": 69.29465207328374,
+    "other_solver_running": false
+  },
+  "estimated_job_bytes": 403701760,
+  "logical_cpu_affinity": [
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "priority": "below_normal",
+  "mpi_ranks": 4,
+  "threads_per_rank": 1,
+  "return_code": 0,
+  "final_job_sample": {
+    "timestamp": "2026-12-01T18:43:04.568848+08:00",
+    "cpu_percent": 14.3,
+    "memory_percent": 67.0,
+    "available_bytes": 5557460992,
+    "active_job_processes": 0,
+    "total_job_processes": 8,
+    "peak_job_commit_bytes": 202567680
+  },
+  "time_s": 47.906,
+  "peak_working_set_bytes": 7770112,
+  "sampled_mpi_rank_aggregate_rss_bytes": 241651712,
+  "missing_outputs": [],
+  "solver_errors": [],
+  "post_solve_exit_exception": false,
+  "success": true
+}

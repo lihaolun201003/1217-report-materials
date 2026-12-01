@@ -1,0 +1,11 @@
+# RSoft 光学验证 Phase 4
+
+- [科研汇总](FINAL_EXPERIMENT_REPORT.md)
+- [功率归一化](POWER_NORMALIZATION_REPORT.md)
+- [交叉串扰](CROSSING_CROSSTALK_REPORT.md)
+- [交叉数据库](FINAL_CROSSING_DATABASE_REPORT.md)
+- [整板性能与矩阵](BOARD_OPTICAL_PERFORMANCE.md)
+- [五方案比较](SCHEME_COMPARISON_REPORT.md)
+- [CPU 与内存](CPU_RESOURCE_REPORT.md)
+- [复现](REPRODUCTION.md)
+- [Manifest](MANIFEST.json)

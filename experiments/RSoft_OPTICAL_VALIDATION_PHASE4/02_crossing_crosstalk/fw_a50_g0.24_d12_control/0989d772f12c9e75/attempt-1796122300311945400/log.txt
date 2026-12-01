@@ -1,0 +1,26 @@
+spawning cmd=mpiexec -np 4 -machinefile machines_23456.txt -localroot -env I_MPI_WAIT_MODE 1 -noprompt -wdir "C:\Users\lihao\Desktop\Graduation Project\experiments\RSoft_OPTICAL_VALIDATION_PHASE4\02_crossing_crosstalk\fw_a50_g0.24_d12_control\0989d772f12c9e75\attempt-1796122300311945400" C:\Synopsys\PhotonicSolutions\2020.03\RSoft\bin\fullwave.exe -hide design.ind fdtd_usefloat=1 prefix=out wait=0 cliq_file=cliques_23456.txt rsoft_completion_file=done_23456.txt >mpiexeclog.txt!
+Rank 2: MPI_Init Called, NumProcs=4, mypid=27104.
+Rank 3: MPI_Init Called, NumProcs=4, mypid=31372.
+Rank 1: MPI_Init Called, NumProcs=4, mypid=20544.
+Using MPI Enabled Code
+My Rank is 2.
+My Rank is 3.
+NumProcs is 4.
+My Rank is 0.
+FDTD Auto Time Step = 0.109167, Stability Limit = 0.138564
+Rank 2: FDTD estimated simulation memory usage: 21.3604 MB
+Rank 3: FDTD estimated simulation memory usage: 21.3604 MB
+FDTD grid info: NX=158 NY=43 NZ=167, NT=1328
+Rank 1: FDTD estimated simulation memory usage: 21.3604 MB
+Rank 0: FDTD estimated simulation memory usage: 21.3604 MB
+Rank 0: NX=39
+Rank 1: NX=42
+Rank 2: NX=42
+Rank 3: NX=38
+Rank 3: FDTD estimated monitor memory usage: 0.005328 MB
+Rank 2: FDTD actual memory usage: 0 + 0 (base) = 0 MB
+Rank 3: FDTD actual memory usage: 0 + 0 (base) = 0 MB
+Rank 1: FDTD actual memory usage: 0 + 0 (base) = 0 MB
+Rank 0: FDTD estimated monitor memory usage: 14.5199 MB
+Rank 0: FDTD actual memory usage: 0 + 0 (base) = 0 MB
+Actual Computation Time = 0.345 min (WALL = 0.345)

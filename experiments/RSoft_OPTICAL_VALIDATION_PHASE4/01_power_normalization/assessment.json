@@ -1,0 +1,20 @@
+{
+  "registered_phase3_control": {
+    "source": "01_fullwave_solver_audit/phasor_a45_g0.1_t120_w8_half_refde0c3de1f15c_control/506e01bbdf258c00/attempt-1796104593781883500",
+    "angle_deg": "45.0",
+    "grid_um": "0.1",
+    "half": "True",
+    "ct_um": "120.0",
+    "aperture_um": 8.0,
+    "magnetic_half_step_trial": 1,
+    "native_flux_ratio": "0.9993112904662592",
+    "trapezoid_db": 0.005441560259369772,
+    "simpson_db": 0.005438478829295185,
+    "projected_forward_db": 0.006157659831531336,
+    "backward_fraction": 0.005816202201114326,
+    "projection_condition": 1.1017555302220152
+  },
+  "absolute_guided_qualified": false,
+  "reason": "Aperture, native-versus-complex flux and weak side-port background require independent closure",
+  "paired_relative_guided_usable_as_engineering_scenario": true
+}
