@@ -1,0 +1,16 @@
+# 1217 汇报研究材料
+
+## 1024 通道三维光波导光学仿真
+
+[RSoft 最终归档](experiments/RSoft_FINAL/)汇总 Phase 1–4 的局部原生求解、1024 通道整板工程预算和五方案对照。最终数据库版本为 `RSoft_7um_1310nm_OpticalDB_v1.0`。
+
+- [科研综合报告](experiments/RSoft_FINAL/RSOFT_FINAL_REPORT.md) · [PDF](experiments/RSoft_FINAL/RSOFT_FINAL_REPORT.pdf) · [Word](experiments/RSoft_FINAL/RSOFT_FINAL_REPORT.docx)
+- [执行摘要](experiments/RSoft_FINAL/EXECUTIVE_SUMMARY.md) · [最终结果表](experiments/RSoft_FINAL/FINAL_RESULTS_TABLE.md) · [科研图件](experiments/RSoft_FINAL/figures/)
+- [数据库接入指南](experiments/RSoft_FINAL/OPTICAL_DATABASE_GUIDE.md) · [原始证据与归档](experiments/RSoft_FINAL/evidence/)
+
+大型原始光场保留于本地历史归档。仓库中的[历史文件与哈希索引](experiments/RSoft_FINAL/archive/)记录原始文件位置及恢复方法。
+
+## 其他研究
+
+- [实验索引](experiments/)
+- [512 通道真实拓扑迁移](REAL512_TOPOLOGY_MIGRATION_20H_R15/)

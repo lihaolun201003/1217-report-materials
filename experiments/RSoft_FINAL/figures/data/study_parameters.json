@@ -1,0 +1,25 @@
+{
+  "wavelength_nm": 1310,
+  "core_width_um": 7,
+  "core_height_um": 7,
+  "alpha_db_per_cm": 0.05,
+  "radius_mm": 15,
+  "layer_pitch_um": 50,
+  "board_mm": [
+    150,
+    150
+  ],
+  "channels": 1024,
+  "fundamental_neff": 1.503744364,
+  "s_bend_acceptance_db": {
+    "fund": 0.005,
+    "guided": 0.002
+  },
+  "resolutions": {
+    "A": "达到设置的数值控制目标",
+    "B": "有限精度候选或工程估计",
+    "C": "有独立证据的严格上界",
+    "D": "仅有配置分辨信息",
+    "E": "缺少合格数据"
+  }
+}

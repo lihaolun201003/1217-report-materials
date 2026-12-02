@@ -1,0 +1,96 @@
+{
+  "by_phase": [
+    {
+      "phase": 1,
+      "recorded_native_invocations": 283,
+      "native_success": 270,
+      "failed": 10,
+      "interrupted": 3,
+      "successful_index_only_exports": 2,
+      "optical_solver_invocations": 281,
+      "optical_solver_success": 268,
+      "prelaunch_failures_excluded": 0,
+      "execution_index_rows": 280,
+      "confirmed_manual_smoke_runs": 3
+    },
+    {
+      "phase": 2,
+      "recorded_native_invocations": 231,
+      "native_success": 227,
+      "failed": 0,
+      "interrupted": 4,
+      "successful_index_only_exports": 24,
+      "optical_solver_invocations": 207,
+      "optical_solver_success": 203,
+      "prelaunch_failures_excluded": 0,
+      "execution_index_rows": 231,
+      "confirmed_manual_smoke_runs": 0
+    },
+    {
+      "phase": 3,
+      "recorded_native_invocations": 578,
+      "native_success": 563,
+      "failed": 4,
+      "interrupted": 11,
+      "successful_index_only_exports": 52,
+      "optical_solver_invocations": 526,
+      "optical_solver_success": 511,
+      "prelaunch_failures_excluded": 2,
+      "execution_index_rows": 578,
+      "confirmed_manual_smoke_runs": 0
+    },
+    {
+      "phase": 4,
+      "recorded_native_invocations": 38,
+      "native_success": 38,
+      "failed": 0,
+      "interrupted": 0,
+      "successful_index_only_exports": 0,
+      "optical_solver_invocations": 38,
+      "optical_solver_success": 38,
+      "prelaunch_failures_excluded": 0,
+      "execution_index_rows": 38,
+      "confirmed_manual_smoke_runs": 0
+    }
+  ],
+  "total": {
+    "recorded_native_invocations": 1130,
+    "native_success": 1098,
+    "failed": 14,
+    "interrupted": 18,
+    "successful_index_only_exports": 78,
+    "optical_solver_invocations": 1052,
+    "optical_solver_success": 1020,
+    "prelaunch_failures_excluded": 2,
+    "execution_index_rows": 1127,
+    "confirmed_manual_smoke_runs": 3
+  },
+  "cache_and_reuse": {
+    "documented_distinct_inherited_successful_attempts_by_consuming_phase": {
+      "1": 0,
+      "2": 128,
+      "3": 203,
+      "4": 243
+    },
+    "documented_distinct_inherited_successful_attempts_total": 556,
+    "phase4_checkpoint_decisions": {
+      "ready": 30
+    },
+    "exact_runtime_cache_hit_event_count": null,
+    "runtime_cache_count_reason": "Native runners print cache-hit events to transient stdout without a persistent event ledger."
+  },
+  "confirmed_nonlaunch_records": [
+    {
+      "phase": 3,
+      "path": "02_fullwave_convergence/a45_g0.18_p20_y10_pml2_t120_ports10-12-14_half1_m1_s0_dt0_mpi4_control/28628304012eda84/attempt-1796050950566921000",
+      "status": "prelaunch_windows_path_error",
+      "source": "logs/prelaunch_path_errors.json"
+    },
+    {
+      "phase": 3,
+      "path": "02_fullwave_convergence/a90_g0.15_p18_y10_pml2_t110_ports8-10-12_half1_m1_s0_dt0_mpi4_control/dfc9eaa0a3e1e6f8/attempt-1796050950567922200",
+      "status": "prelaunch_windows_path_error",
+      "source": "logs/prelaunch_path_errors.json"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "length_mm": 156597.22152165702,
+  "scopes": {
+    "fund": {
+      "summary": {
+        "min": 0.27031699979617596,
+        "mean": 1.0941314402629283,
+        "median": 1.005927279016303,
+        "p95": 1.7424389395723043,
+        "p99": 2.0569161521224926,
+        "max": 2.394848827709744
+      },
+      "worst_route_id": 623,
+      "worst_route_terms_db": {
+        "propagation_db": 1.2367274731740971,
+        "planar_envelope_db": 1.5153391062444512e-05,
+        "fund_s_bend_db": 0.25550523693861577,
+        "fund_crossing_covered_db": 0.9026009642059685
+      },
+      "mean_terms_db": {
+        "propagation_db": 0.7646348707112156,
+        "planar_envelope_db": 1.1700208620842877e-05,
+        "fund_s_bend_db": 0.15159278554233718,
+        "fund_crossing_covered_db": 0.17789208380075358
+      },
+      "xt_event_coverage": 660,
+      "xt_complete_ordered_pairs": 612
+    },
+    "guided": {
+      "summary": {
+        "min": 0.27031699979617596,
+        "mean": 1.044136745452369,
+        "median": 0.9838698451666548,
+        "p95": 1.6806531709219914,
+        "p99": 1.940066400348675,
+        "max": 2.2656848636453315
+      },
+      "worst_route_id": 623,
+      "worst_route_terms_db": {
+        "propagation_db": 1.2367274731740971,
+        "planar_envelope_db": 1.5153391062444512e-05,
+        "guided_s_bend_db": 0.1788764347961264,
+        "guided_crossing_covered_db": 0.8500658022840457
+      },
+      "mean_terms_db": {
+        "propagation_db": 0.7646348707112156,
+        "planar_envelope_db": 1.1700208620842877e-05,
+        "guided_s_bend_db": 0.11471563806088425,
+        "guided_crossing_covered_db": 0.16477453647164864
+      },
+      "xt_event_coverage": 260,
+      "xt_complete_ordered_pairs": 218
+    }
+  }
+}

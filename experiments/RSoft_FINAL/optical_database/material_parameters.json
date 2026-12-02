@@ -1,0 +1,38 @@
+{
+  "software": {
+    "name": "RSoft",
+    "version": "2020.03",
+    "solvers": [
+      "BeamPROP",
+      "FemSIM",
+      "FullWAVE"
+    ]
+  },
+  "wavelength_nm": 1310,
+  "core_width_um": 7,
+  "core_height_um": 7,
+  "core_index": 1.5065,
+  "cladding_index": 1.5,
+  "index_difference": 0.0065,
+  "index_profile": "step_index",
+  "minimum_design_radius_mm": 15,
+  "routing_occupancy_width_um": 50,
+  "centreline_spacing": "Measured locally between centre lines; geometry-dependent.",
+  "physical_layer_pitch_um": 50,
+  "nominal_alpha_db_per_cm": 0.05,
+  "board_size_mm": [
+    150,
+    150
+  ],
+  "main_channel_count": 1024,
+  "material_basis": "Nominal simulation inputs; device fabrication and measurements are pending.",
+  "data_version": "RSoft_7um_1310nm_OpticalDB_v1.0",
+  "normal_core_um": "7 x 7",
+  "unit": "named_by_field",
+  "method": "experiment_specification",
+  "source": "experiments/RSoft_OPTICAL_VALIDATION_1024/README.md",
+  "precision_state": "nominal_input",
+  "record_type": "nominal_input",
+  "validity": "applicable",
+  "applicability": "final nominal study configuration"
+}

@@ -1,0 +1,346 @@
+[
+  {
+    "figure": "01_research_framework",
+    "title": "局部光学仿真与整板工程评价框架",
+    "note": "研究流程示意。整板结果来自局部数据与真实布线几何的工程映射。",
+    "dpi": 320,
+    "sources": [
+      {
+        "path": "experiments/RSoft_FINAL/figures/data/study_parameters.json",
+        "sha256": "92c968b686bbd7beacf32a2d9b0852610a43101e6bcf3c720ca39846f17556b2"
+      },
+      {
+        "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE4/board_summary.json",
+        "sha256": "76bd0abd6426cda8c01babcc6d59cfd71ba6383b76c6d13ecd57dd8f4593be00"
+      }
+    ]
+  },
+  {
+    "figure": "02_solver_roles",
+    "title": "三种 RSoft 求解器的研究任务分工",
+    "note": "方法分工示意。局部求解任务来源于所列证据。",
+    "dpi": 320,
+    "sources": [
+      {
+        "path": "experiments/RSoft_FINAL/figures/data/study_parameters.json",
+        "sha256": "92c968b686bbd7beacf32a2d9b0852610a43101e6bcf3c720ca39846f17556b2"
+      },
+      {
+        "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/s_bend_final.csv",
+        "sha256": "ebd18927a2cc90c1ad6cce4cd6a8e7cfe8be765ec9918f63569e518619dbd50f"
+      },
+      {
+        "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE4/crossing_database_final.csv",
+        "sha256": "cf7f16be04c7afb7b4425c7e2f482aaafa94d12253b9e8ee28a7ac5629ed17b0"
+      },
+      {
+        "path": "experiments/RSoft_FINAL/figures/data/parallel_supermodes.csv",
+        "sha256": "485bbac9ee92d71411f38ca21940c404ebded4c9a159d43f85e86c066cd89907"
+      },
+      {
+        "path": "experiments/RSoft_FINAL/figures/data/fundamental_mode_field.csv",
+        "sha256": "b98002bb044144d54a5008d840f47265dff44dbf643a0b878633e801045d61fb"
+      }
+    ]
+  },
+  {
+    "figure": "03_fundamental_mode",
+    "title": "7 × 7 μm 单根直波导的基模模场",
+    "note": "FemSIM 原生基模一支的纵向 Poynting 通量密度，按显示窗峰值归一化。白色虚线为芯区边界。",
+    "dpi": 320,
+    "sources": [
+      {
+        "path": "experiments/RSoft_FINAL/figures/data/fundamental_mode_field.csv",
+        "sha256": "b98002bb044144d54a5008d840f47265dff44dbf643a0b878633e801045d61fb"
+      },
+      {
+        "path": "experiments/RSoft_FINAL/figures/data/study_parameters.json",
+        "sha256": "92c968b686bbd7beacf32a2d9b0852610a43101e6bcf3c720ca39846f17556b2"
+      }
+    ]
+  },
+  {
+    "figure": "04_propagation_loss",
+    "title": "直波导长度与传播损耗",
+    "note": "右图为仿真设置复核，名义材料衰减系数属于模型输入。",
+    "dpi": 320,
+    "sources": [
+      {
+        "path": "experiments/RSoft_FINAL/figures/data/propagation_fit.json",
+        "sha256": "fe0ea32c08ed44a46f318b15d9bbb07e2c82beb09a09bcacec9dff63935e42f6"
+      },
+      {
+        "path": "experiments/RSoft_FINAL/figures/data/study_parameters.json",
+        "sha256": "92c968b686bbd7beacf32a2d9b0852610a43101e6bcf3c720ca39846f17556b2"
+      }
+    ]
+  },
+  {
+    "figure": "05_planar_bend_envelope",
+    "title": "平面圆弧弯曲辐射损耗的观测数值包络",
+    "note": "图中为 FemSIM 复有效折射率虚部的最大绝对观测值所换算的包络。含边界与数值分辨率影响。",
+    "dpi": 320,
+    "sources": [
+      {
+        "path": "experiments/RSoft_FINAL/figures/data/bend_arc_envelope.csv",
+        "sha256": "6f30e46efc906585371ec8cc193be3b55c3f167424ed51629ac46e63385f0a96"
+      }
+    ]
+  },
+  {
+    "figure": "06_local_mode_mismatch",
+    "title": "R15 曲率接头及基模重叠",
+    "note": "上排中心线为曲率符号示意。下排为原生 FemSIM 一支基模纵向通量沿另一横向积分的投影。标注 dB 来自两个偏振基模子空间的功率重叠，独立于图示投影的峰值归一化。",
+    "dpi": 320,
+    "sources": [
+      {
+        "path": "experiments/RSoft_FINAL/figures/data/fundamental_overlap.csv",
+        "sha256": "14968f366aa8dafd1da676514eae3a59187920a098ea22d62e074a64a55f9e88"
+      },
+      {
+        "path": "experiments/RSoft_FINAL/figures/data/mode_profiles.csv",
+        "sha256": "03a2ee434aa1db916b2941ad9c5a30ffa889ca4619611de2fc2679dec161e78e"
+      }
+    ]
+  },
+  {
+    "figure": "07_s_bend_geometry",
+    "title": "完整 R15 双圆弧升降几何",
+    "note": "以线路 1 中的 +100 μm 升降结构为实例，按来源半径与转角解析重建。显示坐标轴采用不同纵横尺度。",
+    "dpi": 320,
+    "sources": [
+      {
+        "path": "experiments/RSoft_FINAL/figures/data/s_bend_geometry_reference.csv",
+        "sha256": "1cfa0d2970e230a90f34775e66a61b1bac1c38e173b2a39bf72f12e5adb0a826"
+      },
+      {
+        "path": "experiments/RSoft_FINAL/figures/data/study_parameters.json",
+        "sha256": "92c968b686bbd7beacf32a2d9b0852610a43101e6bcf3c720ca39846f17556b2"
+      }
+    ]
+  },
+  {
+    "figure": "08_s_bend_losses",
+    "title": "R15 完整升降结构的基模与全导模附加损耗",
+    "note": "连线用于引导阅读。误差棒为观测差。全部十组高度达到项目设定的数值验收目标。",
+    "dpi": 320,
+    "sources": [
+      {
+        "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/s_bend_final.csv",
+        "sha256": "ebd18927a2cc90c1ad6cce4cd6a8e7cfe8be765ec9918f63569e518619dbd50f"
+      }
+    ]
+  },
+  {
+    "figure": "09_s_bend_convergence",
+    "title": "完整升降结构典型高度的横向网格收敛",
+    "note": "选择 BC_STBC、传播步长 1 μm、边距 24 μm、零网格平移下的可比较序列。星号标出冻结样本。",
+    "dpi": 320,
+    "sources": [
+      {
+        "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE2/01_s_bend_convergence/all_cases.csv",
+        "sha256": "b4a90b7ec56b5e0b69055e2a3845f4f5459ea22d65dbbdb6656bf7e4cd8691f2"
+      },
+      {
+        "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/07_s_bend_final/all_cases.csv",
+        "sha256": "62135e8dfcfc2f7452217c4178a0d6475124a3f8770f00c638e2565f94802ad0"
+      },
+      {
+        "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/s_bend_final.csv",
+        "sha256": "ebd18927a2cc90c1ad6cce4cd6a8e7cfe8be765ec9918f63569e518619dbd50f"
+      }
+    ]
+  },
+  {
+    "figure": "10_crossing_insertion_loss",
+    "title": "21 个目标角度的交叉附加插入损耗",
+    "note": "按求解器和证据状态绘制，误差棒仅显示非零观测变化。FullWAVE 全导模配对值不表征绝对功率校准。",
+    "dpi": 320,
+    "sources": [
+      {
+        "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE4/crossing_database_final.csv",
+        "sha256": "cf7f16be04c7afb7b4425c7e2f482aaafa94d12253b9e8ee28a7ac5629ed17b0"
+      }
+    ]
+  },
+  {
+    "figure": "11_crossing_crosstalk",
+    "title": "交叉角度、模态口径与方向串扰",
+    "note": "只绘制数据库中的候选、受控值和单独标记的 D 类条件分辨线。保留非单调变化，无缺失补零或连线。",
+    "dpi": 320,
+    "sources": [
+      {
+        "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE4/crossing_database_final.csv",
+        "sha256": "cf7f16be04c7afb7b4425c7e2f482aaafa94d12253b9e8ee28a7ac5629ed17b0"
+      }
+    ]
+  },
+  {
+    "figure": "12_fullwave_convergence",
+    "title": "45° 与 90° 交叉的 FullWAVE 网格与控制比较",
+    "note": "实线连接相同域、边界和中央端口的自动时间步序列。空心标记保留其他中央端口控制配置及条件分辨线。",
+    "dpi": 320,
+    "sources": [
+      {
+        "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/native_port_metrics.csv",
+        "sha256": "f322e84903434c312cb9179b4e2fd3c4b5a9a109386bb36b35208eacdd5fb7f2"
+      },
+      {
+        "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE4/02_crossing_crosstalk/native_and_inherited_evidence.csv",
+        "sha256": "04ce63995cfffac7144d6f371df546831fcdd69fee026848289305f6422f0745"
+      }
+    ]
+  },
+  {
+    "figure": "13_normal_core_correction",
+    "title": "倾斜波导的 7 μm 法向芯区宽度修正",
+    "note": "图示以 45° 为例。计算截面宽度采用 7/cosθ。右图是 Phase 3 同组几何诊断引用的附加插损比较。",
+    "dpi": 320,
+    "sources": [
+      {
+        "path": "experiments/RSoft_FINAL/figures/data/normal_core_45deg.csv",
+        "sha256": "fd921ca04713102b27003076096bced4cbc34597ad97b6ce676b0d1c53004e36"
+      }
+    ]
+  },
+  {
+    "figure": "14_real_curvature_crossing",
+    "title": "真实圆弧交叉与理想直线交叉的配对对照",
+    "note": "局部中心线按事件表的角度及有符号曲率重建，图轴比例不同。事件 581 与其他样本按不同纵标绘制。",
+    "dpi": 320,
+    "sources": [
+      {
+        "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/06_real_geometry_crossing/paired_curvature_sensitivity.csv",
+        "sha256": "27657a0333a145256b16cbb6090da64ccb30ed9e3e04ccb930c086835ca9d785"
+      },
+      {
+        "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE4/04_geometry_mapping/minimum_angle_curvature_control.csv",
+        "sha256": "f6d3f945dfec0821561be4013ccc95ff0f6b3b6dbb111db6aa207474e3442989"
+      },
+      {
+        "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE4/04_geometry_mapping/G4_events.csv",
+        "sha256": "ed1eaec9c982650a3b6894058bd0db20afeafbb6061cf43ebc105acaefc84ac8"
+      }
+    ]
+  },
+  {
+    "figure": "15_interlayer_coupling",
+    "title": "平行波导耦合与相邻层重叠长度",
+    "note": "中心间距大于等于 25 μm 的原生超模分裂未分辨。50 μm 标记对应名义物理层间距，实际三维中心间距还取决于横向偏移。",
+    "dpi": 320,
+    "sources": [
+      {
+        "path": "experiments/RSoft_FINAL/figures/data/parallel_green_overlap.csv",
+        "sha256": "4413d30c7b255c1a8fc9e11bd5bc2b271cbea1137852e74fd93c7e123da243ac"
+      },
+      {
+        "path": "experiments/RSoft_FINAL/figures/data/parallel_supermodes.csv",
+        "sha256": "485bbac9ee92d71411f38ca21940c404ebded4c9a159d43f85e86c066cd89907"
+      },
+      {
+        "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE4/05_board_prediction/adjacent_layer_parallel_scenario.csv",
+        "sha256": "a3068d007f014be6d081292bc6ba2afef37bc134a1cf783a7f8c2ca178cdcbc7"
+      }
+    ]
+  },
+  {
+    "figure": "16_board_loss_distribution",
+    "title": "G4 的 1024 条线路工程损耗分布",
+    "note": "全导模使用相对配对场景。虚线为各自的 P95，样本为冻结模型的逐路结果。",
+    "dpi": 320,
+    "sources": [
+      {
+        "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE4/board_per_route_final.csv",
+        "sha256": "b1cd680af9aaabeb9fa6c9475a7f4cebbbee3e1b2c0c57522fa645ee942b2a6e"
+      },
+      {
+        "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE4/board_summary.json",
+        "sha256": "76bd0abd6426cda8c01babcc6d59cfd71ba6383b76c6d13ecd57dd8f4593be00"
+      }
+    ]
+  },
+  {
+    "figure": "17_board_loss_contributions",
+    "title": "G4 各类损耗的工程预算贡献",
+    "note": "箱须为 5% 与 95% 分位。平面弧数值包络参与场景预算。完整升降项已含内部效应。",
+    "dpi": 320,
+    "sources": [
+      {
+        "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE4/board_per_route_final.csv",
+        "sha256": "b1cd680af9aaabeb9fa6c9475a7f4cebbbee3e1b2c0c57522fa645ee942b2a6e"
+      }
+    ]
+  },
+  {
+    "figure": "18_direct_crosstalk_coverage",
+    "title": "直接串扰矩阵、有向事件覆盖率与缺失状态",
+    "note": "灰点表示有交叉但缺少完整有向值，浅底表示其余无可用矩阵值。右图按 2566 个有向交叉事件统计，矩阵使用严格有效掩码展示完整有向线路对。事件计数与有向线路对计数不同。",
+    "dpi": 320,
+    "sources": [
+      {
+        "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE4/board_direct_crosstalk_matrix.npz",
+        "sha256": "002ddb5265467c3aad46750e8072985a324035ac78f398df5822d76c747f4cb3"
+      },
+      {
+        "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE4/board_crosstalk_validity_mask.npz",
+        "sha256": "6f34c4e08c10418d2d3fde4db4ef6a0b8c8d87643c919e8720e3c169d62733a8"
+      },
+      {
+        "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE4/05_board_prediction/coverage.csv",
+        "sha256": "646be3ef5d13fe1877d20fe05dc3f6f21395eab93e1e72f89beb8960c30c9ff0"
+      }
+    ]
+  },
+  {
+    "figure": "19_scheme_comparison",
+    "title": "五种冻结布线方案的统一光学工程场景比较",
+    "note": "均值压力区间是敏感性情景。已覆盖最坏单对串扰随可用事件集合而变，百分比为各方案有向事件覆盖率。",
+    "dpi": 320,
+    "sources": [
+      {
+        "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE4/scheme_comparison.csv",
+        "sha256": "2c6fa2f00c9f3d404e6b3220af8c2560f24f2bb69b176d7bc7e72af9caefb9f4"
+      }
+    ]
+  },
+  {
+    "figure": "20_evidence_boundaries",
+    "title": "光学研究结论与证据边界",
+    "note": "依跨阶段已验收数据、有限精度候选及 Phase 4 工程场景整理。",
+    "dpi": 320,
+    "sources": [
+      {
+        "path": "experiments/RSoft_FINAL/figures/data/study_parameters.json",
+        "sha256": "92c968b686bbd7beacf32a2d9b0852610a43101e6bcf3c720ca39846f17556b2"
+      },
+      {
+        "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/s_bend_final.csv",
+        "sha256": "ebd18927a2cc90c1ad6cce4cd6a8e7cfe8be765ec9918f63569e518619dbd50f"
+      },
+      {
+        "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE4/board_summary.json",
+        "sha256": "76bd0abd6426cda8c01babcc6d59cfd71ba6383b76c6d13ecd57dd8f4593be00"
+      },
+      {
+        "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE4/crossing_database_final.csv",
+        "sha256": "cf7f16be04c7afb7b4425c7e2f482aaafa94d12253b9e8ee28a7ac5629ed17b0"
+      },
+      {
+        "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE4/01_power_normalization/assessment.json",
+        "sha256": "cfaf9535b0e545fd7a42bec0f7cf70dbb6df24379c72736349c8c808bfd2782b"
+      }
+    ]
+  },
+  {
+    "figure": "S01_guided_mode_fields",
+    "title": "7 × 7 μm 单根直波导的六个全矢量导引态",
+    "note": "逐态绘制原生 FemSIM 纵向通量密度。归一化颜色用于比较模场形状，数值不表示各态的实际激励功率。近简并高阶态随本征基选择可以旋转或混合。网格每隔一个原生采样点提取显示。",
+    "dpi": 320,
+    "sources": [
+      {
+        "path": "experiments/RSoft_FINAL/figures/data/guided_mode_fields.csv",
+        "sha256": "abf85297fcf03bd547108577cb299f9796c71b4610c125586d2107420c9684fa"
+      }
+    ]
+  }
+]
