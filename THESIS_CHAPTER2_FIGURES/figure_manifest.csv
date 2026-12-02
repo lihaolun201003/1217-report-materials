@@ -1,0 +1,16 @@
+﻿figure,title_zh,filename,source,route_ids,script,svg,pdf,png
+图2-2,光波导损耗与串扰机制示意图,fig_2_02_loss_and_crosstalk,"解析圆弧；定性模式场；APL 87, 191107 (2005) 与 JLT 17, 1682–1692 (1999)",,scripts/fig_2_02.py,fig_2_02_loss_and_crosstalk.svg,fig_2_02_loss_and_crosstalk.pdf,fig_2_02_loss_and_crosstalk.png
+图2-4,三维玻璃光波导布线空间及四边端口分布示意图,fig_2_04_routing_space,fslw/config.py、fslw/ports.py、inputs.py；冻结 layer_planes.json,,scripts/fig_2_04.py,fig_2_04_routing_space.svg,fig_2_04_routing_space.pdf,fig_2_04_routing_space.png
+图2-5,双排16列光学接口几何结构示意图,fig_2_05_mpo_port_array,fslw/config.py、fslw/ports.py、inputs.py；20 高度接口 Z 值,,scripts/fig_2_05.py,fig_2_05_mpo_port_array.svg,fig_2_05_mpo_port_array.pdf,fig_2_05_mpo_port_array.png
+图2-6,四边接口的三种基本光波导连接关系,fig_2_06_connection_topology,解析直线与圆弧；inputs.py 边界定义,,scripts/fig_2_06.py,fig_2_06_connection_topology.svg,fig_2_06_connection_topology.pdf,fig_2_06_connection_topology.png
+图2-7,玻璃基板截面及20个物理布线高度分布示意图,fig_2_07_twenty_height_model,冻结 layer_planes.json；coldstart20/model20.py,,scripts/fig_2_07.py,fig_2_07_twenty_height_model.svg,fig_2_07_twenty_height_model.pdf,fig_2_07_twenty_height_model.png
+图2-8,三种基本三维光波导路径形式,fig_2_08_three_route_types,冻结 routes_l3d.json；crossing_stats.json；validation.json,852;856;458,scripts/fig_2_08.py,fig_2_08_three_route_types.svg,fig_2_08_three_route_types.pdf,fig_2_08_three_route_types.png
+图2-9,直波导与圆弧波导的基本几何参数,fig_2_09_line_and_arc,解析直线与一般角度圆弧,,scripts/fig_2_09.py,fig_2_09_line_and_arc.svg,fig_2_09_line_and_arc.pdf,fig_2_09_line_and_arc.png
+图2-10,U型光波导连接结构及几何参数,fig_2_10_u_structure,解析 U 型闭合条件,,scripts/fig_2_10.py,fig_2_10_u_structure.svg,fig_2_10_u_structure.pdf,fig_2_10_u_structure.png
+图2-11,Z型光波导连接结构及几何参数,fig_2_11_z_structure,解析 Z 型；patent_structures.py,,scripts/fig_2_11.py,fig_2_11_z_structure.svg,fig_2_11_z_structure.pdf,fig_2_11_z_structure.png
+图2-12,S型组合圆弧结构及几何关系,fig_2_12_s_structure,解析 S 型；patent_structures.py,,scripts/fig_2_12.py,fig_2_12_s_structure.svg,fig_2_12_s_structure.pdf,fig_2_12_s_structure.png
+图2-13,相邻侧光波导转向连接结构,fig_2_13_adjacent_turn,直线与解析四分之一圆弧,,scripts/fig_2_13.py,fig_2_13_adjacent_turn.svg,fig_2_13_adjacent_turn.pdf,fig_2_13_adjacent_turn.png
+图2-14,面向不同端口连接关系的多圆弧组合结构,fig_2_14_multi_arc_structures,冻结 routes_l3d.json；patent_structures.py 6a–6d、7a–7c,2;4;233;31;836;634;947,scripts/fig_2_14.py,fig_2_14_multi_arc_structures.svg,fig_2_14_multi_arc_structures.pdf,fig_2_14_multi_arc_structures.png
+图2-15,双圆弧S型光波导升降结构,fig_2_15_vertical_transition,冻结 process_rules.json；variable_bend_radius_1024/SPEC.md；解析双圆弧,,scripts/fig_2_15.py,fig_2_15_vertical_transition.svg,fig_2_15_vertical_transition.pdf,fig_2_15_vertical_transition.png
+图2-16,同高度光波导间距及局部交叉约束示意图,fig_2_16_same_plane_constraints,d56/index.py 正交直线分支；冻结 process_rules.json；fslw/config.py,,scripts/fig_2_16.py,fig_2_16_same_plane_constraints.svg,fig_2_16_same_plane_constraints.pdf,fig_2_16_same_plane_constraints.png
+图2-17,跨高度波导及升降结构的三维间距约束示意图,fig_2_17_3d_clearance_constraints,冻结 process_rules.json；解析 R15 曲线与线段最近距离,,scripts/fig_2_17.py,fig_2_17_3d_clearance_constraints.svg,fig_2_17_3d_clearance_constraints.pdf,fig_2_17_3d_clearance_constraints.png

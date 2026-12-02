@@ -1,0 +1,804 @@
+{
+  "status": "PASS",
+  "figure_count": 15,
+  "fonts": {
+    "Times New Roman": "times.ttf",
+    "SimSun": "simsun.ttc"
+  },
+  "frozen_baseline": {
+    "hashes": {
+      "routes_l3d": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753",
+      "layer_planes": "40e3940260aad26afacd4858f09d39068e14b2117a6217cea4dd66a5e85a099f",
+      "process_rules": "da223ccd107286d1122db08abc1a46ec569a2be1955ce779f943f17b2c3de592",
+      "crossing_stats": "02ee0533bb338d8c020b1abaad7334be3809994cd2e95eb880a408086c05203d",
+      "validation": "b6526b6dc537d2f8c64e96f054eb130cd13194cea12570912d431cbe99162367"
+    },
+    "routed": 1024,
+    "crossings": 1283,
+    "validator_violations": 0
+  },
+  "figures": {
+    "2-2": {
+      "status": "PASS",
+      "geometry": {
+        "straight_arc": {
+          "join_gap": 0.0,
+          "tangent_vector_gap": 0.0,
+          "radius_residual": 4.440892098500626e-16,
+          "endpoint_residual": 2.482534153247273e-16,
+          "radius_tangent_dot": 2.220446049250313e-16
+        }
+      },
+      "exports": {
+        "svg_paths": 353,
+        "pdf_vector_drawings": 240,
+        "pdf_width_mm": 149.99999576144748,
+        "raster_px": [
+          3543,
+          2148
+        ],
+        "raster_dpi": [
+          599.9988,
+          599.9988
+        ]
+      }
+    },
+    "2-4": {
+      "status": "PASS",
+      "geometry": {
+        "sides": 4,
+        "interfaces": 64,
+        "ports": 2048,
+        "interface_pitch_residual_mm": 0.0,
+        "thickness_residual_mm": 0.0
+      },
+      "exports": {
+        "svg_paths": 79,
+        "pdf_vector_drawings": 2076,
+        "pdf_width_mm": 149.99999576144748,
+        "raster_px": [
+          3543,
+          2166
+        ],
+        "raster_dpi": [
+          599.9988,
+          599.9988
+        ]
+      }
+    },
+    "2-5": {
+      "status": "PASS",
+      "geometry": {
+        "ports_shape": [
+          4,
+          16,
+          2,
+          16,
+          3
+        ],
+        "unique_coordinates": 2048,
+        "column_pitch_residual_mm": 0.0,
+        "row_pitch_residual_mm": 0.0,
+        "group_pitch_residual_mm": 0.0,
+        "first_center_residual_mm": 0.0
+      },
+      "exports": {
+        "svg_paths": 77,
+        "pdf_vector_drawings": 121,
+        "pdf_width_mm": 149.99999576144748,
+        "raster_px": [
+          3543,
+          1698
+        ],
+        "raster_dpi": [
+          599.9988,
+          599.9988
+        ]
+      }
+    },
+    "2-6": {
+      "status": "PASS",
+      "geometry": {
+        "a": {
+          "join_gap": 0.0,
+          "tangent_vector_gap": 0.0,
+          "radius_residual": 8.881784197001252e-16,
+          "endpoint_residual": 0.0,
+          "radius_tangent_dot": 9.797174393178826e-17,
+          "edge_residual": 8.881784197001252e-16,
+          "tangent_angle_residual": 0.0
+        },
+        "b": {
+          "join_gap": 0.0,
+          "tangent_vector_gap": 0.0,
+          "radius_residual": 8.881784197001252e-16,
+          "endpoint_residual": 8.881784197001252e-16,
+          "radius_tangent_dot": 1.1102230246251565e-15,
+          "edge_residual": 0.0,
+          "tangent_angle_residual": 0.0
+        },
+        "c": {
+          "join_gap": 0.0,
+          "tangent_vector_gap": 0.0,
+          "radius_residual": 8.881784197001252e-16,
+          "endpoint_residual": 4.440892098500626e-16,
+          "radius_tangent_dot": 1.8982025386783975e-16,
+          "edge_residual": 0.0,
+          "tangent_angle_residual": 0.0
+        }
+      },
+      "exports": {
+        "svg_paths": 53,
+        "pdf_vector_drawings": 34,
+        "pdf_width_mm": 149.99999576144748,
+        "raster_px": [
+          3543,
+          1278
+        ],
+        "raster_dpi": [
+          599.9988,
+          599.9988
+        ]
+      }
+    },
+    "2-7": {
+      "status": "PASS",
+      "geometry": {
+        "ordered_planes": {
+          "L2": -0.325,
+          "L3": -0.275,
+          "L4": -0.225,
+          "L5": -0.175,
+          "L6": -0.125,
+          "L7": -0.075,
+          "L20": -0.025,
+          "Z1_INTERFACE": 0.025,
+          "L8": 0.075,
+          "L9": 0.125,
+          "L10": 0.175,
+          "L11": 0.225,
+          "L12": 0.275,
+          "L13": 0.325,
+          "L14": 0.375,
+          "L15": 0.425,
+          "L16": 0.475,
+          "Z2_INTERFACE": 0.525,
+          "L17": 0.575,
+          "L18": 0.625
+        },
+        "height_residual_mm": 1.1102230246251565e-16,
+        "surface_margin_residual_mm": 3.469446951953614e-17,
+        "thickness_residual_mm": 0.0,
+        "interface_gap_residual_mm": 0.0
+      },
+      "exports": {
+        "svg_paths": 100,
+        "pdf_vector_drawings": 51,
+        "pdf_width_mm": 149.99999576144748,
+        "raster_px": [
+          3543,
+          2916
+        ],
+        "raster_dpi": [
+          599.9988,
+          599.9988
+        ]
+      }
+    },
+    "2-8": {
+      "status": "PASS",
+      "geometry": {
+        "852": {
+          "port_coordinate_residual_mm": 0.0,
+          "part_join_residual_mm": 0.0,
+          "part_tangent_vector_gap": 0.0,
+          "primitive_maxima": {
+            "join_gap": 0.0,
+            "tangent_vector_gap": 2.220446049250313e-16,
+            "radius_residual": 5.329070518200751e-15,
+            "endpoint_residual": 3.552713678800501e-15,
+            "radius_tangent_dot": 3.613327038121281e-15
+          },
+          "source": "S03:2:10",
+          "target": "W04:2:9",
+          "heights_mm": [
+            0.525
+          ],
+          "transitions": 0
+        },
+        "856": {
+          "port_coordinate_residual_mm": 0.0,
+          "part_join_residual_mm": 3.9968028886505635e-15,
+          "part_tangent_vector_gap": 1.2246467991473532e-16,
+          "primitive_maxima": {
+            "join_gap": 0.0,
+            "tangent_vector_gap": 2.220446049250313e-16,
+            "radius_residual": 3.552713678800501e-15,
+            "endpoint_residual": 3.552713678800501e-15,
+            "radius_tangent_dot": 3.613327038121281e-15
+          },
+          "source": "S03:2:9",
+          "target": "W03:2:9",
+          "heights_mm": [
+            0.525,
+            0.625
+          ],
+          "transitions": 2
+        },
+        "458": {
+          "port_coordinate_residual_mm": 0.0,
+          "part_join_residual_mm": 1.5543122344752192e-15,
+          "part_tangent_vector_gap": 0.0,
+          "primitive_maxima": {
+            "join_gap": 0.0,
+            "tangent_vector_gap": 2.220446049250313e-16,
+            "radius_residual": 8.881784197001252e-15,
+            "endpoint_residual": 1.7763568394002505e-15,
+            "radius_tangent_dot": 1.9984014443252818e-15
+          },
+          "source": "W13:1:11",
+          "target": "E11:1:13",
+          "heights_mm": [
+            0.025,
+            0.075,
+            0.125
+          ],
+          "transitions": 6
+        }
+      },
+      "exports": {
+        "svg_paths": 173,
+        "pdf_vector_drawings": 103,
+        "pdf_width_mm": 149.99999576144748,
+        "raster_px": [
+          3543,
+          1848
+        ],
+        "raster_dpi": [
+          599.9988,
+          599.9988
+        ]
+      }
+    },
+    "2-9": {
+      "status": "PASS",
+      "geometry": {
+        "line": {
+          "join_gap": 0.0,
+          "tangent_vector_gap": 0.0,
+          "radius_residual": 0.0,
+          "endpoint_residual": 0.0,
+          "radius_tangent_dot": 0.0,
+          "length_error": 0.0
+        },
+        "arc": {
+          "join_gap": 0.0,
+          "tangent_vector_gap": 0.0,
+          "radius_residual": 4.440892098500626e-16,
+          "endpoint_residual": 1.3322676295501878e-15,
+          "radius_tangent_dot": 1.1657341758564144e-15,
+          "center_residual": 2.220446049250313e-16,
+          "length_error": 0.0
+        }
+      },
+      "exports": {
+        "svg_paths": 56,
+        "pdf_vector_drawings": 32,
+        "pdf_width_mm": 149.99999576144748,
+        "raster_px": [
+          3543,
+          1542
+        ],
+        "raster_dpi": [
+          599.9988,
+          599.9988
+        ]
+      }
+    },
+    "2-10": {
+      "status": "PASS",
+      "geometry": {
+        "a": {
+          "join_gap": 0.0,
+          "tangent_vector_gap": 0.0,
+          "radius_residual": 6.661338147750939e-16,
+          "endpoint_residual": 1.0042103753008296e-16,
+          "radius_tangent_dot": 1.5285206077320584e-16,
+          "offset_residual": 0.0,
+          "side_closure_residual": 2.220446049250313e-16,
+          "endpoint_turn_residual": 0.0,
+          "length_residual": 0.0
+        },
+        "b": {
+          "join_gap": 0.0,
+          "tangent_vector_gap": 0.0,
+          "radius_residual": 4.440892098500626e-16,
+          "endpoint_residual": 1.0042103753008296e-16,
+          "radius_tangent_dot": 1.5285206077320584e-16,
+          "offset_residual": 0.0,
+          "side_closure_residual": 2.220446049250313e-16,
+          "endpoint_turn_residual": 0.0,
+          "length_residual": 0.0
+        }
+      },
+      "exports": {
+        "svg_paths": 91,
+        "pdf_vector_drawings": 60,
+        "pdf_width_mm": 149.99999576144748,
+        "raster_px": [
+          3543,
+          1602
+        ],
+        "raster_dpi": [
+          599.9988,
+          599.9988
+        ]
+      }
+    },
+    "2-11": {
+      "status": "PASS",
+      "geometry": {
+        "join_gap": 0.0,
+        "tangent_vector_gap": 0.0,
+        "radius_residual": 4.440892098500626e-16,
+        "endpoint_residual": 1.2547070551297297e-16,
+        "radius_tangent_dot": 1.4489185657874805e-16,
+        "displacement_residual": 4.440892098500626e-16,
+        "tangent_residual": 0.0,
+        "length_residual": 0.0
+      },
+      "exports": {
+        "svg_paths": 53,
+        "pdf_vector_drawings": 33,
+        "pdf_width_mm": 149.99999576144748,
+        "raster_px": [
+          3543,
+          1776
+        ],
+        "raster_dpi": [
+          599.9988,
+          599.9988
+        ]
+      }
+    },
+    "2-12": {
+      "status": "PASS",
+      "geometry": {
+        "join_gap": 0.0,
+        "tangent_vector_gap": 0.0,
+        "radius_residual": 4.440892098500626e-16,
+        "endpoint_residual": 6.280369834735101e-16,
+        "radius_tangent_dot": 2.220446049250313e-16,
+        "midpoint_residual": 4.440892098500626e-16,
+        "displacement_residual": 8.881784197001252e-16,
+        "center_residual": 8.881784197001252e-16,
+        "radical_residual": 0.0,
+        "terminal_tangent_residual": 0.0
+      },
+      "exports": {
+        "svg_paths": 67,
+        "pdf_vector_drawings": 43,
+        "pdf_width_mm": 149.99999576144748,
+        "raster_px": [
+          3543,
+          1932
+        ],
+        "raster_dpi": [
+          599.9988,
+          599.9988
+        ]
+      }
+    },
+    "2-13": {
+      "status": "PASS",
+      "geometry": {
+        "join_gap": 0.0,
+        "tangent_vector_gap": 0.0,
+        "radius_residual": 6.661338147750939e-16,
+        "endpoint_residual": 1.1102230246251565e-16,
+        "radius_tangent_dot": 1.0225800772880401e-16,
+        "edge_residual": 0.0,
+        "turn_residual": 0.0,
+        "length_residual": 0.0
+      },
+      "exports": {
+        "svg_paths": 40,
+        "pdf_vector_drawings": 24,
+        "pdf_width_mm": 149.99999576144748,
+        "raster_px": [
+          3543,
+          1752
+        ],
+        "raster_dpi": [
+          599.9988,
+          599.9988
+        ]
+      }
+    },
+    "2-14": {
+      "status": "PASS",
+      "geometry": {
+        "6a": {
+          "join_gap": 0.0,
+          "tangent_vector_gap": 4.710277376051325e-16,
+          "radius_residual": 3.552713678800501e-15,
+          "endpoint_residual": 1.0658141036401503e-14,
+          "radius_tangent_dot": 1.509903313490213e-14,
+          "route_id": 2,
+          "flat_part_index": 2,
+          "sequence": "S",
+          "indices": [
+            1,
+            2
+          ],
+          "classifier_units": [
+            {
+              "kind": "S",
+              "first": 1,
+              "last": 2
+            }
+          ],
+          "displacement_uv_mm": [
+            21.176342932621772,
+            8.750000000000002
+          ],
+          "terminal_direction_residual": 2.4492935982947064e-16,
+          "block_residual_mm": 7.105427357601002e-15,
+          "composition_endpoint_residual_mm": 7.105427357601002e-15
+        },
+        "6b": {
+          "join_gap": 0.0,
+          "tangent_vector_gap": 3.1401849173675503e-16,
+          "radius_residual": 5.329070518200751e-15,
+          "endpoint_residual": 0.0,
+          "radius_tangent_dot": 4.440892098500626e-15,
+          "route_id": 4,
+          "flat_part_index": 2,
+          "sequence": "S+S",
+          "indices": [
+            0,
+            3
+          ],
+          "classifier_units": [
+            {
+              "kind": "S",
+              "first": 0,
+              "last": 1
+            },
+            {
+              "kind": "S",
+              "first": 2,
+              "last": 3
+            }
+          ],
+          "displacement_uv_mm": [
+            46.898383835692144,
+            26.25
+          ],
+          "terminal_direction_residual": 2.4492935982947064e-16,
+          "block_residual_mm": 3.552713678800501e-15,
+          "composition_endpoint_residual_mm": 7.105427357601002e-15
+        },
+        "6c": {
+          "join_gap": 0.0,
+          "tangent_vector_gap": 2.4492935982947064e-16,
+          "radius_residual": 1.9539925233402755e-14,
+          "endpoint_residual": 2.0097183471152322e-14,
+          "radius_tangent_dot": 1.179867074068705e-14,
+          "route_id": 233,
+          "flat_part_index": 0,
+          "sequence": "S+Z",
+          "indices": [
+            0,
+            4
+          ],
+          "classifier_units": [
+            {
+              "kind": "S",
+              "first": 0,
+              "last": 1
+            },
+            {
+              "kind": "Z",
+              "first": 2,
+              "last": 4
+            }
+          ],
+          "displacement_uv_mm": [
+            50.53008534276586,
+            26.250000000000007
+          ],
+          "terminal_direction_residual": 0.0,
+          "block_residual_mm": 7.105427357601002e-15,
+          "composition_endpoint_residual_mm": 2.4868995751603507e-14
+        },
+        "6d": {
+          "join_gap": 0.0,
+          "tangent_vector_gap": 2.4492935982947064e-16,
+          "radius_residual": 7.105427357601002e-15,
+          "endpoint_residual": 3.552713678800501e-15,
+          "radius_tangent_dot": 2.7554552980815444e-15,
+          "route_id": 31,
+          "flat_part_index": 2,
+          "sequence": "Z+S",
+          "indices": [
+            0,
+            5
+          ],
+          "classifier_units": [
+            {
+              "kind": "Z",
+              "first": 0,
+              "last": 2
+            },
+            {
+              "kind": "S",
+              "first": 4,
+              "last": 5
+            }
+          ],
+          "displacement_uv_mm": [
+            99.74413340345087,
+            43.75
+          ],
+          "terminal_direction_residual": 0.0,
+          "block_residual_mm": 7.105427357601002e-15,
+          "composition_endpoint_residual_mm": 1.4210854715202004e-14
+        },
+        "7a": {
+          "join_gap": 0.0,
+          "tangent_vector_gap": 3.1401849173675503e-16,
+          "radius_residual": 7.105427357601002e-15,
+          "endpoint_residual": 3.552713678800501e-15,
+          "radius_tangent_dot": 5.329070518200751e-15,
+          "route_id": 836,
+          "flat_part_index": 2,
+          "sequence": "S+Q",
+          "indices": [
+            0,
+            3
+          ],
+          "classifier_units": [
+            {
+              "kind": "S",
+              "first": 0,
+              "last": 1
+            },
+            {
+              "kind": "Q",
+              "first": 3,
+              "last": 3
+            }
+          ],
+          "displacement_uv_mm": [
+            68.6436710306819,
+            24.8936710306819
+          ],
+          "terminal_direction_residual": 2.220446049250313e-16,
+          "block_residual_mm": 5.329070518200751e-15,
+          "composition_endpoint_residual_mm": 1.0658141036401503e-14
+        },
+        "7b": {
+          "join_gap": 0.0,
+          "tangent_vector_gap": 2.4492935982947064e-16,
+          "radius_residual": 1.5987211554602254e-14,
+          "endpoint_residual": 0.0,
+          "radius_tangent_dot": 4.6629367034256575e-15,
+          "route_id": 634,
+          "flat_part_index": 2,
+          "sequence": "Q+S",
+          "indices": [
+            1,
+            3
+          ],
+          "classifier_units": [
+            {
+              "kind": "Q",
+              "first": 1,
+              "last": 1
+            },
+            {
+              "kind": "S",
+              "first": 2,
+              "last": 3
+            }
+          ],
+          "displacement_uv_mm": [
+            42.463773790841884,
+            44.89260036557508
+          ],
+          "terminal_direction_residual": 0.0,
+          "block_residual_mm": 3.552713678800501e-15,
+          "composition_endpoint_residual_mm": 7.105427357601002e-15
+        },
+        "7c": {
+          "join_gap": 0.0,
+          "tangent_vector_gap": 2.482534153247273e-16,
+          "radius_residual": 8.881784197001252e-15,
+          "endpoint_residual": 1.4210854715202004e-14,
+          "radius_tangent_dot": 1.1546319456101628e-14,
+          "route_id": 947,
+          "flat_part_index": 2,
+          "sequence": "S+S+Q",
+          "indices": [
+            1,
+            6
+          ],
+          "classifier_units": [
+            {
+              "kind": "S",
+              "first": 1,
+              "last": 2
+            },
+            {
+              "kind": "S",
+              "first": 3,
+              "last": 4
+            },
+            {
+              "kind": "Q",
+              "first": 6,
+              "last": 6
+            }
+          ],
+          "displacement_uv_mm": [
+            55.833704077738915,
+            -30.055809699738905
+          ],
+          "terminal_direction_residual": 2.220446049250313e-16,
+          "block_residual_mm": 2.1316282072803006e-14,
+          "composition_endpoint_residual_mm": 2.1316282072803006e-14
+        }
+      },
+      "exports": {
+        "svg_paths": 131,
+        "pdf_vector_drawings": 83,
+        "pdf_width_mm": 149.99999576144748,
+        "raster_px": [
+          3543,
+          3330
+        ],
+        "raster_dpi": [
+          599.9988,
+          599.9988
+        ]
+      }
+    },
+    "2-15": {
+      "status": "PASS",
+      "geometry": {
+        "physical_r15": {
+          "join_gap": 0.0,
+          "tangent_vector_gap": 0.0,
+          "radius_residual": 1.7763568394002505e-15,
+          "endpoint_residual": 1.5350472058772065e-15,
+          "radius_tangent_dot": 2.6645352591003757e-15,
+          "h_mm": 0.5,
+          "projection_mm": 5.454356057317863,
+          "height_residual_mm": 3.3306690738754696e-16,
+          "projection_residual_mm": 6.217248937900877e-15,
+          "length_residual_mm": 0.0,
+          "terminal_tangent_residual": 0.0
+        },
+        "equal_scale_derivation": {
+          "join_gap": 0.0,
+          "tangent_vector_gap": 0.0,
+          "radius_residual": 4.440892098500626e-16,
+          "endpoint_residual": 8.881784197001252e-16,
+          "radius_tangent_dot": 8.881784197001252e-16,
+          "height_residual": 1.1102230246251565e-15,
+          "projection_residual": 4.440892098500626e-16
+        }
+      },
+      "exports": {
+        "svg_paths": 126,
+        "pdf_vector_drawings": 47,
+        "pdf_width_mm": 149.99999576144748,
+        "raster_px": [
+          3543,
+          1812
+        ],
+        "raster_dpi": [
+          599.9988,
+          599.9988
+        ]
+      }
+    },
+    "2-16": {
+      "status": "PASS",
+      "geometry": {
+        "effective_width_um": 50.0,
+        "edge_gap_um": 30.0,
+        "same_plane_centerline_um": 80.0,
+        "parallel_sum_residual_um": 0.0,
+        "d56_crossing_angle_deg": 90,
+        "d56_angle_threshold_deg": 5,
+        "d56_local_half_window_um": 81.0,
+        "d56_sagitta_um": 0.5,
+        "d56_window_residual_um": 0.0,
+        "noncrossing_illegal_distance_um": 60,
+        "overlap_centerline_distance_um": 0
+      },
+      "exports": {
+        "svg_paths": 137,
+        "pdf_vector_drawings": 54,
+        "pdf_width_mm": 149.99999576144748,
+        "raster_px": [
+          3543,
+          2688
+        ],
+        "raster_dpi": [
+          599.9988,
+          599.9988
+        ]
+      }
+    },
+    "2-17": {
+      "status": "PASS",
+      "geometry": {
+        "a": {
+          "minimum_um": 50.0,
+          "gap_residual_mm": 6.938893903907228e-18
+        },
+        "b": {
+          "minimum_um": 61.99999999999872,
+          "expected_um": 62.0,
+          "check_residual_mm": 1.27675647831893e-15,
+          "nearest_lift_xyz_mm": [
+            1.825850000715022,
+            0.0,
+            0.13653897224804012
+          ],
+          "nearest_flat_xyz_mm": [
+            1.8333968473846443,
+            0.0,
+            0.075
+          ],
+          "per_arc_minima_um": [
+            61.99999999999872,
+            299.7839528691692
+          ]
+        },
+        "c": {
+          "minimum_um": 31.99999999999885,
+          "expected_um": 32.0,
+          "check_residual_mm": 1.1518563880486e-15,
+          "nearest_lift_xyz_mm": [
+            1.5646302340879166,
+            0.0,
+            0.10682543906333031
+          ],
+          "nearest_flat_xyz_mm": [
+            1.5679681119206383,
+            0.0,
+            0.075
+          ],
+          "per_arc_minima_um": [
+            31.99999999999885,
+            557.0909675987189
+          ]
+        },
+        "lift": {
+          "join_gap": 0.0,
+          "tangent_vector_gap": 0.0,
+          "radius_residual": 1.7763568394002505e-15,
+          "endpoint_residual": 1.7763568394002505e-15,
+          "radius_tangent_dot": 9.18485099360515e-16
+        }
+      },
+      "exports": {
+        "svg_paths": 116,
+        "pdf_vector_drawings": 28,
+        "pdf_width_mm": 149.99999576144748,
+        "raster_px": [
+          3543,
+          1770
+        ],
+        "raster_dpi": [
+          599.9988,
+          599.9988
+        ]
+      }
+    }
+  }
+}
