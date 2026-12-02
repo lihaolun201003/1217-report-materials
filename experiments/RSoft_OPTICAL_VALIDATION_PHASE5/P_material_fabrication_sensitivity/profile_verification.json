@@ -1,0 +1,119 @@
+{
+  "status": "verified_scalar_engineering_comparison",
+  "evidence_grade": "B_scoped_scalar_comparison",
+  "nominal_model": {
+    "lambda_um": 1.31,
+    "n_cladding": 1.5,
+    "peak_delta_n": 0.0065,
+    "support_um": [
+      7,
+      7
+    ],
+    "profile": "square_step"
+  },
+  "profiles": {
+    "square_step": "Delta_n inside |x|, |y| <= 3.5 um",
+    "square_cosine_graded": "Delta_n*cos^2(pi*x/7)*cos^2(pi*y/7) inside same support",
+    "ellipse_step": "Delta_n inside (x/3.5)^2 + (y/2.75)^2 <= 1",
+    "square_linear_asymmetric": "Delta_n*(0.75+0.25*x/3.5) inside same square support"
+  },
+  "profile_parameters_are": "hypothetical; fixed peak contrast, integrated material loading varies",
+  "operator": "scalar 2D five-point Helmholtz, q=beta^2-k0^2*nclad^2",
+  "boundary": "zero Dirichlet at square transverse window",
+  "longitudinal_step": null,
+  "pml": null,
+  "launch_and_output": "straight real transverse eigenmodes; no ports or powered propagation",
+  "reported_mode_count": "resolved scalar spatial modes in the tested window; vector polarization multiplicity absent",
+  "q_cutoff_screen_um_inv2": 0.0003,
+  "guided_counts": {
+    "square_step": {
+      "per_configuration": {
+        "coarse": 3,
+        "mid": 3,
+        "fine": 3,
+        "wide": 3,
+        "wider": 3
+      },
+      "near_cutoff_modes": {
+        "coarse": 0,
+        "mid": 0,
+        "fine": 0,
+        "wide": 0,
+        "wider": 0
+      }
+    },
+    "square_cosine_graded": {
+      "per_configuration": {
+        "coarse": 1,
+        "mid": 1,
+        "fine": 1,
+        "wide": 1,
+        "wider": 1
+      },
+      "near_cutoff_modes": {
+        "coarse": 0,
+        "mid": 0,
+        "fine": 0,
+        "wide": 0,
+        "wider": 0
+      }
+    },
+    "ellipse_step": {
+      "per_configuration": {
+        "coarse": 1,
+        "mid": 1,
+        "fine": 1,
+        "wide": 1,
+        "wider": 1
+      },
+      "near_cutoff_modes": {
+        "coarse": 0,
+        "mid": 0,
+        "fine": 0,
+        "wide": 0,
+        "wider": 0
+      }
+    },
+    "square_linear_asymmetric": {
+      "per_configuration": {
+        "coarse": 1,
+        "mid": 1,
+        "fine": 1,
+        "wide": 1,
+        "wider": 1
+      },
+      "near_cutoff_modes": {
+        "coarse": 0,
+        "mid": 0,
+        "fine": 0,
+        "wide": 0,
+        "wider": 0
+      }
+    }
+  },
+  "mfd": "four times intensity standard deviation after centroid removal, axis-specific",
+  "integral": "integral of n^2-nclad^2; exact via moments of normalized Delta_n profile",
+  "confined_power": "scalar L2 fraction weighted by geometric support indicator",
+  "max_abs_stencil_residual_um_inv2": 5.941428916988744e-12,
+  "max_abs_rayleigh_difference_um_inv2": 6.161737786669619e-15,
+  "max_unit_normalization_error": 5.10702591327572e-15,
+  "maximum_material_quadrature_relative_deviation": 0.001244599205182162,
+  "material_quadrature": "cell-exact for square support; 8x8 subcell midpoint for ellipse",
+  "nominal_independent_L_FemSIM_Ey_neff": 1.503744364,
+  "nominal_scalar_neff": 1.5037472177123807,
+  "nominal_neff_scalar_minus_native": 2.853712380845863e-06,
+  "cases": 20,
+  "raw_eigenmodes": 120,
+  "single_process_with_one_blas_thread": true,
+  "numpy_version": "2.2.6",
+  "scipy_version": "1.15.3",
+  "v2_admissions": 0,
+  "source_sha256": {
+    "L_interlayer_proximity\\fem\\scalar\\scalar_cases.csv": "84baf9b69f119afae0a2ab81c2d2e679f56e7d78ccc979d584f2ccff20bba498"
+  },
+  "output_sha256": {
+    "profile_raw_modes.csv": "49e623d6bee53040797e8b6c4e9710fa0211ef44aa885c1129a4ac56019ba39a",
+    "profile_summary.csv": "21b78009a1c77f8b7c4e8827e353335be37cf3c6e8dc71ebf22f08c2da7efac9",
+    "profile_resource_samples.csv": "987df644d02d6a0364d182181244084a32be8608a77dfcbd9b8d66d473360029"
+  }
+}

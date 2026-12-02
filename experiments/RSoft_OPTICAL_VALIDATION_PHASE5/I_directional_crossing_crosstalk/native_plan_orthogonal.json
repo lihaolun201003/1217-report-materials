@@ -1,0 +1,1784 @@
+{
+  "orth_P1": {
+    "source": "P1",
+    "geometry": "crossing",
+    "angle_deg": 90.0,
+    "grid_um": 0.32,
+    "stop_ct_um": 145,
+    "dt_ct_um": 0.09,
+    "pml_um": 2,
+    "aperture_um": 14,
+    "xz_half_um": 15,
+    "y_bounds_um": [
+      -11,
+      11
+    ],
+    "monitor_step_ct_um": 0.131,
+    "source_xyz_um": [
+      0.0,
+      0,
+      -12.0
+    ],
+    "fdtd_launch_direction": 3,
+    "launch_angle_deg": 0.0,
+    "launch_power_requested": 1,
+    "requested_mode": 0,
+    "launch_tilt": 1,
+    "monitors": {
+      "P1": {
+        "net": 3,
+        "field": 4,
+        "xyz_um": [
+          0.0,
+          0,
+          -8.0
+        ],
+        "normal": [
+          0.0,
+          0,
+          -1.0
+        ],
+        "phi_deg": 180.0
+      },
+      "P2": {
+        "net": 5,
+        "field": 6,
+        "xyz_um": [
+          0.0,
+          0,
+          8.0
+        ],
+        "normal": [
+          0.0,
+          0,
+          1.0
+        ],
+        "phi_deg": 0.0
+      },
+      "P3": {
+        "net": 7,
+        "field": 8,
+        "xyz_um": [
+          8.0,
+          0,
+          0.0
+        ],
+        "normal": [
+          1.0,
+          0,
+          0.0
+        ],
+        "phi_deg": 90.0
+      },
+      "P4": {
+        "net": 9,
+        "field": 10,
+        "xyz_um": [
+          -8.0,
+          0,
+          0.0
+        ],
+        "normal": [
+          -1.0,
+          0,
+          0.0
+        ],
+        "phi_deg": -90.0
+      }
+    },
+    "material": {
+      "wavelength_um": 1.31,
+      "core_um": [
+        7,
+        7
+      ],
+      "n_core": 1.5065,
+      "n_clad": 1.5,
+      "modeled_alpha": 0,
+      "nominal_routing_alpha_db_cm": 0.05
+    }
+  },
+  "orth_P2": {
+    "source": "P2",
+    "geometry": "crossing",
+    "angle_deg": 90.0,
+    "grid_um": 0.32,
+    "stop_ct_um": 145,
+    "dt_ct_um": 0.09,
+    "pml_um": 2,
+    "aperture_um": 14,
+    "xz_half_um": 15,
+    "y_bounds_um": [
+      -11,
+      11
+    ],
+    "monitor_step_ct_um": 0.131,
+    "source_xyz_um": [
+      0.0,
+      0,
+      12.0
+    ],
+    "fdtd_launch_direction": -3,
+    "launch_angle_deg": 180.0,
+    "launch_power_requested": 1,
+    "requested_mode": 0,
+    "launch_tilt": 1,
+    "monitors": {
+      "P1": {
+        "net": 3,
+        "field": 4,
+        "xyz_um": [
+          0.0,
+          0,
+          -8.0
+        ],
+        "normal": [
+          0.0,
+          0,
+          -1.0
+        ],
+        "phi_deg": 180.0
+      },
+      "P2": {
+        "net": 5,
+        "field": 6,
+        "xyz_um": [
+          0.0,
+          0,
+          8.0
+        ],
+        "normal": [
+          0.0,
+          0,
+          1.0
+        ],
+        "phi_deg": 0.0
+      },
+      "P3": {
+        "net": 7,
+        "field": 8,
+        "xyz_um": [
+          8.0,
+          0,
+          0.0
+        ],
+        "normal": [
+          1.0,
+          0,
+          0.0
+        ],
+        "phi_deg": 90.0
+      },
+      "P4": {
+        "net": 9,
+        "field": 10,
+        "xyz_um": [
+          -8.0,
+          0,
+          0.0
+        ],
+        "normal": [
+          -1.0,
+          0,
+          0.0
+        ],
+        "phi_deg": -90.0
+      }
+    },
+    "material": {
+      "wavelength_um": 1.31,
+      "core_um": [
+        7,
+        7
+      ],
+      "n_core": 1.5065,
+      "n_clad": 1.5,
+      "modeled_alpha": 0,
+      "nominal_routing_alpha_db_cm": 0.05
+    }
+  },
+  "orth_P3": {
+    "source": "P3",
+    "geometry": "crossing",
+    "angle_deg": 90.0,
+    "grid_um": 0.32,
+    "stop_ct_um": 145,
+    "dt_ct_um": 0.09,
+    "pml_um": 2,
+    "aperture_um": 14,
+    "xz_half_um": 15,
+    "y_bounds_um": [
+      -11,
+      11
+    ],
+    "monitor_step_ct_um": 0.131,
+    "source_xyz_um": [
+      12.0,
+      0,
+      0.0
+    ],
+    "fdtd_launch_direction": -1,
+    "launch_angle_deg": -90.0,
+    "launch_power_requested": 1,
+    "requested_mode": 0,
+    "launch_tilt": 1,
+    "monitors": {
+      "P1": {
+        "net": 3,
+        "field": 4,
+        "xyz_um": [
+          0.0,
+          0,
+          -8.0
+        ],
+        "normal": [
+          0.0,
+          0,
+          -1.0
+        ],
+        "phi_deg": 180.0
+      },
+      "P2": {
+        "net": 5,
+        "field": 6,
+        "xyz_um": [
+          0.0,
+          0,
+          8.0
+        ],
+        "normal": [
+          0.0,
+          0,
+          1.0
+        ],
+        "phi_deg": 0.0
+      },
+      "P3": {
+        "net": 7,
+        "field": 8,
+        "xyz_um": [
+          8.0,
+          0,
+          0.0
+        ],
+        "normal": [
+          1.0,
+          0,
+          0.0
+        ],
+        "phi_deg": 90.0
+      },
+      "P4": {
+        "net": 9,
+        "field": 10,
+        "xyz_um": [
+          -8.0,
+          0,
+          0.0
+        ],
+        "normal": [
+          -1.0,
+          0,
+          0.0
+        ],
+        "phi_deg": -90.0
+      }
+    },
+    "material": {
+      "wavelength_um": 1.31,
+      "core_um": [
+        7,
+        7
+      ],
+      "n_core": 1.5065,
+      "n_clad": 1.5,
+      "modeled_alpha": 0,
+      "nominal_routing_alpha_db_cm": 0.05
+    }
+  },
+  "orth_P4": {
+    "source": "P4",
+    "geometry": "crossing",
+    "angle_deg": 90.0,
+    "grid_um": 0.32,
+    "stop_ct_um": 145,
+    "dt_ct_um": 0.09,
+    "pml_um": 2,
+    "aperture_um": 14,
+    "xz_half_um": 15,
+    "y_bounds_um": [
+      -11,
+      11
+    ],
+    "monitor_step_ct_um": 0.131,
+    "source_xyz_um": [
+      -12.0,
+      0,
+      0.0
+    ],
+    "fdtd_launch_direction": 1,
+    "launch_angle_deg": 90.0,
+    "launch_power_requested": 1,
+    "requested_mode": 0,
+    "launch_tilt": 1,
+    "monitors": {
+      "P1": {
+        "net": 3,
+        "field": 4,
+        "xyz_um": [
+          0.0,
+          0,
+          -8.0
+        ],
+        "normal": [
+          0.0,
+          0,
+          -1.0
+        ],
+        "phi_deg": 180.0
+      },
+      "P2": {
+        "net": 5,
+        "field": 6,
+        "xyz_um": [
+          0.0,
+          0,
+          8.0
+        ],
+        "normal": [
+          0.0,
+          0,
+          1.0
+        ],
+        "phi_deg": 0.0
+      },
+      "P3": {
+        "net": 7,
+        "field": 8,
+        "xyz_um": [
+          8.0,
+          0,
+          0.0
+        ],
+        "normal": [
+          1.0,
+          0,
+          0.0
+        ],
+        "phi_deg": 90.0
+      },
+      "P4": {
+        "net": 9,
+        "field": 10,
+        "xyz_um": [
+          -8.0,
+          0,
+          0.0
+        ],
+        "normal": [
+          -1.0,
+          0,
+          0.0
+        ],
+        "phi_deg": -90.0
+      }
+    },
+    "material": {
+      "wavelength_um": 1.31,
+      "core_um": [
+        7,
+        7
+      ],
+      "n_core": 1.5065,
+      "n_clad": 1.5,
+      "modeled_alpha": 0,
+      "nominal_routing_alpha_db_cm": 0.05
+    }
+  },
+  "orth_P1_blank_fine": {
+    "source": "P1",
+    "geometry": "blank",
+    "angle_deg": 90.0,
+    "grid_um": 0.27,
+    "stop_ct_um": 145,
+    "dt_ct_um": 0.09,
+    "pml_um": 2,
+    "aperture_um": 14,
+    "xz_half_um": 15,
+    "y_bounds_um": [
+      -11,
+      11
+    ],
+    "monitor_step_ct_um": 0.131,
+    "source_xyz_um": [
+      0.0,
+      0,
+      -12.0
+    ],
+    "fdtd_launch_direction": 3,
+    "launch_angle_deg": 0.0,
+    "launch_power_requested": 1,
+    "requested_mode": 0,
+    "launch_tilt": 1,
+    "monitors": {
+      "P1": {
+        "net": 2,
+        "field": 3,
+        "xyz_um": [
+          0.0,
+          0,
+          -8.0
+        ],
+        "normal": [
+          0.0,
+          0,
+          -1.0
+        ],
+        "phi_deg": 180.0
+      },
+      "P2": {
+        "net": 4,
+        "field": 5,
+        "xyz_um": [
+          0.0,
+          0,
+          8.0
+        ],
+        "normal": [
+          0.0,
+          0,
+          1.0
+        ],
+        "phi_deg": 0.0
+      },
+      "P3": {
+        "net": 6,
+        "field": 7,
+        "xyz_um": [
+          8.0,
+          0,
+          0.0
+        ],
+        "normal": [
+          1.0,
+          0,
+          0.0
+        ],
+        "phi_deg": 90.0
+      },
+      "P4": {
+        "net": 8,
+        "field": 9,
+        "xyz_um": [
+          -8.0,
+          0,
+          0.0
+        ],
+        "normal": [
+          -1.0,
+          0,
+          0.0
+        ],
+        "phi_deg": -90.0
+      }
+    },
+    "material": {
+      "wavelength_um": 1.31,
+      "core_um": [
+        7,
+        7
+      ],
+      "n_core": 1.5065,
+      "n_clad": 1.5,
+      "modeled_alpha": 0,
+      "nominal_routing_alpha_db_cm": 0.05
+    }
+  },
+  "orth_P1_blank_late": {
+    "source": "P1",
+    "geometry": "blank",
+    "angle_deg": 90.0,
+    "grid_um": 0.32,
+    "stop_ct_um": 190,
+    "dt_ct_um": 0.09,
+    "pml_um": 2,
+    "aperture_um": 14,
+    "xz_half_um": 15,
+    "y_bounds_um": [
+      -11,
+      11
+    ],
+    "monitor_step_ct_um": 0.131,
+    "source_xyz_um": [
+      0.0,
+      0,
+      -12.0
+    ],
+    "fdtd_launch_direction": 3,
+    "launch_angle_deg": 0.0,
+    "launch_power_requested": 1,
+    "requested_mode": 0,
+    "launch_tilt": 1,
+    "monitors": {
+      "P1": {
+        "net": 2,
+        "field": 3,
+        "xyz_um": [
+          0.0,
+          0,
+          -8.0
+        ],
+        "normal": [
+          0.0,
+          0,
+          -1.0
+        ],
+        "phi_deg": 180.0
+      },
+      "P2": {
+        "net": 4,
+        "field": 5,
+        "xyz_um": [
+          0.0,
+          0,
+          8.0
+        ],
+        "normal": [
+          0.0,
+          0,
+          1.0
+        ],
+        "phi_deg": 0.0
+      },
+      "P3": {
+        "net": 6,
+        "field": 7,
+        "xyz_um": [
+          8.0,
+          0,
+          0.0
+        ],
+        "normal": [
+          1.0,
+          0,
+          0.0
+        ],
+        "phi_deg": 90.0
+      },
+      "P4": {
+        "net": 8,
+        "field": 9,
+        "xyz_um": [
+          -8.0,
+          0,
+          0.0
+        ],
+        "normal": [
+          -1.0,
+          0,
+          0.0
+        ],
+        "phi_deg": -90.0
+      }
+    },
+    "material": {
+      "wavelength_um": 1.31,
+      "core_um": [
+        7,
+        7
+      ],
+      "n_core": 1.5065,
+      "n_clad": 1.5,
+      "modeled_alpha": 0,
+      "nominal_routing_alpha_db_cm": 0.05
+    }
+  },
+  "orth_P1_blank_pml": {
+    "source": "P1",
+    "geometry": "blank",
+    "angle_deg": 90.0,
+    "grid_um": 0.32,
+    "stop_ct_um": 145,
+    "dt_ct_um": 0.09,
+    "pml_um": 3,
+    "aperture_um": 14,
+    "xz_half_um": 15,
+    "y_bounds_um": [
+      -11,
+      11
+    ],
+    "monitor_step_ct_um": 0.131,
+    "source_xyz_um": [
+      0.0,
+      0,
+      -12.0
+    ],
+    "fdtd_launch_direction": 3,
+    "launch_angle_deg": 0.0,
+    "launch_power_requested": 1,
+    "requested_mode": 0,
+    "launch_tilt": 1,
+    "monitors": {
+      "P1": {
+        "net": 2,
+        "field": 3,
+        "xyz_um": [
+          0.0,
+          0,
+          -8.0
+        ],
+        "normal": [
+          0.0,
+          0,
+          -1.0
+        ],
+        "phi_deg": 180.0
+      },
+      "P2": {
+        "net": 4,
+        "field": 5,
+        "xyz_um": [
+          0.0,
+          0,
+          8.0
+        ],
+        "normal": [
+          0.0,
+          0,
+          1.0
+        ],
+        "phi_deg": 0.0
+      },
+      "P3": {
+        "net": 6,
+        "field": 7,
+        "xyz_um": [
+          8.0,
+          0,
+          0.0
+        ],
+        "normal": [
+          1.0,
+          0,
+          0.0
+        ],
+        "phi_deg": 90.0
+      },
+      "P4": {
+        "net": 8,
+        "field": 9,
+        "xyz_um": [
+          -8.0,
+          0,
+          0.0
+        ],
+        "normal": [
+          -1.0,
+          0,
+          0.0
+        ],
+        "phi_deg": -90.0
+      }
+    },
+    "material": {
+      "wavelength_um": 1.31,
+      "core_um": [
+        7,
+        7
+      ],
+      "n_core": 1.5065,
+      "n_clad": 1.5,
+      "modeled_alpha": 0,
+      "nominal_routing_alpha_db_cm": 0.05
+    }
+  },
+  "orth_P1_blank_window": {
+    "source": "P1",
+    "geometry": "blank",
+    "angle_deg": 90.0,
+    "grid_um": 0.32,
+    "stop_ct_um": 145,
+    "dt_ct_um": 0.09,
+    "pml_um": 2,
+    "aperture_um": 14,
+    "xz_half_um": 17,
+    "y_bounds_um": [
+      -11,
+      11
+    ],
+    "monitor_step_ct_um": 0.131,
+    "source_xyz_um": [
+      0.0,
+      0,
+      -12.0
+    ],
+    "fdtd_launch_direction": 3,
+    "launch_angle_deg": 0.0,
+    "launch_power_requested": 1,
+    "requested_mode": 0,
+    "launch_tilt": 1,
+    "monitors": {
+      "P1": {
+        "net": 2,
+        "field": 3,
+        "xyz_um": [
+          0.0,
+          0,
+          -8.0
+        ],
+        "normal": [
+          0.0,
+          0,
+          -1.0
+        ],
+        "phi_deg": 180.0
+      },
+      "P2": {
+        "net": 4,
+        "field": 5,
+        "xyz_um": [
+          0.0,
+          0,
+          8.0
+        ],
+        "normal": [
+          0.0,
+          0,
+          1.0
+        ],
+        "phi_deg": 0.0
+      },
+      "P3": {
+        "net": 6,
+        "field": 7,
+        "xyz_um": [
+          8.0,
+          0,
+          0.0
+        ],
+        "normal": [
+          1.0,
+          0,
+          0.0
+        ],
+        "phi_deg": 90.0
+      },
+      "P4": {
+        "net": 8,
+        "field": 9,
+        "xyz_um": [
+          -8.0,
+          0,
+          0.0
+        ],
+        "normal": [
+          -1.0,
+          0,
+          0.0
+        ],
+        "phi_deg": -90.0
+      }
+    },
+    "material": {
+      "wavelength_um": 1.31,
+      "core_um": [
+        7,
+        7
+      ],
+      "n_core": 1.5065,
+      "n_clad": 1.5,
+      "modeled_alpha": 0,
+      "nominal_routing_alpha_db_cm": 0.05
+    }
+  },
+  "orth_P1_blank_aperture": {
+    "source": "P1",
+    "geometry": "blank",
+    "angle_deg": 90.0,
+    "grid_um": 0.32,
+    "stop_ct_um": 145,
+    "dt_ct_um": 0.09,
+    "pml_um": 2,
+    "aperture_um": 12,
+    "xz_half_um": 15,
+    "y_bounds_um": [
+      -11,
+      11
+    ],
+    "monitor_step_ct_um": 0.131,
+    "source_xyz_um": [
+      0.0,
+      0,
+      -12.0
+    ],
+    "fdtd_launch_direction": 3,
+    "launch_angle_deg": 0.0,
+    "launch_power_requested": 1,
+    "requested_mode": 0,
+    "launch_tilt": 1,
+    "monitors": {
+      "P1": {
+        "net": 2,
+        "field": 3,
+        "xyz_um": [
+          0.0,
+          0,
+          -8.0
+        ],
+        "normal": [
+          0.0,
+          0,
+          -1.0
+        ],
+        "phi_deg": 180.0
+      },
+      "P2": {
+        "net": 4,
+        "field": 5,
+        "xyz_um": [
+          0.0,
+          0,
+          8.0
+        ],
+        "normal": [
+          0.0,
+          0,
+          1.0
+        ],
+        "phi_deg": 0.0
+      },
+      "P3": {
+        "net": 6,
+        "field": 7,
+        "xyz_um": [
+          8.0,
+          0,
+          0.0
+        ],
+        "normal": [
+          1.0,
+          0,
+          0.0
+        ],
+        "phi_deg": 90.0
+      },
+      "P4": {
+        "net": 8,
+        "field": 9,
+        "xyz_um": [
+          -8.0,
+          0,
+          0.0
+        ],
+        "normal": [
+          -1.0,
+          0,
+          0.0
+        ],
+        "phi_deg": -90.0
+      }
+    },
+    "material": {
+      "wavelength_um": 1.31,
+      "core_um": [
+        7,
+        7
+      ],
+      "n_core": 1.5065,
+      "n_clad": 1.5,
+      "modeled_alpha": 0,
+      "nominal_routing_alpha_db_cm": 0.05
+    }
+  },
+  "orth_P1_blank_dt": {
+    "source": "P1",
+    "geometry": "blank",
+    "angle_deg": 90.0,
+    "grid_um": 0.32,
+    "stop_ct_um": 145,
+    "dt_ct_um": 0.075,
+    "pml_um": 2,
+    "aperture_um": 14,
+    "xz_half_um": 15,
+    "y_bounds_um": [
+      -11,
+      11
+    ],
+    "monitor_step_ct_um": 0.131,
+    "source_xyz_um": [
+      0.0,
+      0,
+      -12.0
+    ],
+    "fdtd_launch_direction": 3,
+    "launch_angle_deg": 0.0,
+    "launch_power_requested": 1,
+    "requested_mode": 0,
+    "launch_tilt": 1,
+    "monitors": {
+      "P1": {
+        "net": 2,
+        "field": 3,
+        "xyz_um": [
+          0.0,
+          0,
+          -8.0
+        ],
+        "normal": [
+          0.0,
+          0,
+          -1.0
+        ],
+        "phi_deg": 180.0
+      },
+      "P2": {
+        "net": 4,
+        "field": 5,
+        "xyz_um": [
+          0.0,
+          0,
+          8.0
+        ],
+        "normal": [
+          0.0,
+          0,
+          1.0
+        ],
+        "phi_deg": 0.0
+      },
+      "P3": {
+        "net": 6,
+        "field": 7,
+        "xyz_um": [
+          8.0,
+          0,
+          0.0
+        ],
+        "normal": [
+          1.0,
+          0,
+          0.0
+        ],
+        "phi_deg": 90.0
+      },
+      "P4": {
+        "net": 8,
+        "field": 9,
+        "xyz_um": [
+          -8.0,
+          0,
+          0.0
+        ],
+        "normal": [
+          -1.0,
+          0,
+          0.0
+        ],
+        "phi_deg": -90.0
+      }
+    },
+    "material": {
+      "wavelength_um": 1.31,
+      "core_um": [
+        7,
+        7
+      ],
+      "n_core": 1.5065,
+      "n_clad": 1.5,
+      "modeled_alpha": 0,
+      "nominal_routing_alpha_db_cm": 0.05
+    }
+  },
+  "orth_P1_crossing_fine": {
+    "source": "P1",
+    "geometry": "crossing",
+    "angle_deg": 90.0,
+    "grid_um": 0.27,
+    "stop_ct_um": 145,
+    "dt_ct_um": 0.09,
+    "pml_um": 2,
+    "aperture_um": 14,
+    "xz_half_um": 15,
+    "y_bounds_um": [
+      -11,
+      11
+    ],
+    "monitor_step_ct_um": 0.131,
+    "source_xyz_um": [
+      0.0,
+      0,
+      -12.0
+    ],
+    "fdtd_launch_direction": 3,
+    "launch_angle_deg": 0.0,
+    "launch_power_requested": 1,
+    "requested_mode": 0,
+    "launch_tilt": 1,
+    "monitors": {
+      "P1": {
+        "net": 3,
+        "field": 4,
+        "xyz_um": [
+          0.0,
+          0,
+          -8.0
+        ],
+        "normal": [
+          0.0,
+          0,
+          -1.0
+        ],
+        "phi_deg": 180.0
+      },
+      "P2": {
+        "net": 5,
+        "field": 6,
+        "xyz_um": [
+          0.0,
+          0,
+          8.0
+        ],
+        "normal": [
+          0.0,
+          0,
+          1.0
+        ],
+        "phi_deg": 0.0
+      },
+      "P3": {
+        "net": 7,
+        "field": 8,
+        "xyz_um": [
+          8.0,
+          0,
+          0.0
+        ],
+        "normal": [
+          1.0,
+          0,
+          0.0
+        ],
+        "phi_deg": 90.0
+      },
+      "P4": {
+        "net": 9,
+        "field": 10,
+        "xyz_um": [
+          -8.0,
+          0,
+          0.0
+        ],
+        "normal": [
+          -1.0,
+          0,
+          0.0
+        ],
+        "phi_deg": -90.0
+      }
+    },
+    "material": {
+      "wavelength_um": 1.31,
+      "core_um": [
+        7,
+        7
+      ],
+      "n_core": 1.5065,
+      "n_clad": 1.5,
+      "modeled_alpha": 0,
+      "nominal_routing_alpha_db_cm": 0.05
+    }
+  },
+  "orth_P1_crossing_late": {
+    "source": "P1",
+    "geometry": "crossing",
+    "angle_deg": 90.0,
+    "grid_um": 0.32,
+    "stop_ct_um": 190,
+    "dt_ct_um": 0.09,
+    "pml_um": 2,
+    "aperture_um": 14,
+    "xz_half_um": 15,
+    "y_bounds_um": [
+      -11,
+      11
+    ],
+    "monitor_step_ct_um": 0.131,
+    "source_xyz_um": [
+      0.0,
+      0,
+      -12.0
+    ],
+    "fdtd_launch_direction": 3,
+    "launch_angle_deg": 0.0,
+    "launch_power_requested": 1,
+    "requested_mode": 0,
+    "launch_tilt": 1,
+    "monitors": {
+      "P1": {
+        "net": 3,
+        "field": 4,
+        "xyz_um": [
+          0.0,
+          0,
+          -8.0
+        ],
+        "normal": [
+          0.0,
+          0,
+          -1.0
+        ],
+        "phi_deg": 180.0
+      },
+      "P2": {
+        "net": 5,
+        "field": 6,
+        "xyz_um": [
+          0.0,
+          0,
+          8.0
+        ],
+        "normal": [
+          0.0,
+          0,
+          1.0
+        ],
+        "phi_deg": 0.0
+      },
+      "P3": {
+        "net": 7,
+        "field": 8,
+        "xyz_um": [
+          8.0,
+          0,
+          0.0
+        ],
+        "normal": [
+          1.0,
+          0,
+          0.0
+        ],
+        "phi_deg": 90.0
+      },
+      "P4": {
+        "net": 9,
+        "field": 10,
+        "xyz_um": [
+          -8.0,
+          0,
+          0.0
+        ],
+        "normal": [
+          -1.0,
+          0,
+          0.0
+        ],
+        "phi_deg": -90.0
+      }
+    },
+    "material": {
+      "wavelength_um": 1.31,
+      "core_um": [
+        7,
+        7
+      ],
+      "n_core": 1.5065,
+      "n_clad": 1.5,
+      "modeled_alpha": 0,
+      "nominal_routing_alpha_db_cm": 0.05
+    }
+  },
+  "orth_P1_crossing_pml": {
+    "source": "P1",
+    "geometry": "crossing",
+    "angle_deg": 90.0,
+    "grid_um": 0.32,
+    "stop_ct_um": 145,
+    "dt_ct_um": 0.09,
+    "pml_um": 3,
+    "aperture_um": 14,
+    "xz_half_um": 15,
+    "y_bounds_um": [
+      -11,
+      11
+    ],
+    "monitor_step_ct_um": 0.131,
+    "source_xyz_um": [
+      0.0,
+      0,
+      -12.0
+    ],
+    "fdtd_launch_direction": 3,
+    "launch_angle_deg": 0.0,
+    "launch_power_requested": 1,
+    "requested_mode": 0,
+    "launch_tilt": 1,
+    "monitors": {
+      "P1": {
+        "net": 3,
+        "field": 4,
+        "xyz_um": [
+          0.0,
+          0,
+          -8.0
+        ],
+        "normal": [
+          0.0,
+          0,
+          -1.0
+        ],
+        "phi_deg": 180.0
+      },
+      "P2": {
+        "net": 5,
+        "field": 6,
+        "xyz_um": [
+          0.0,
+          0,
+          8.0
+        ],
+        "normal": [
+          0.0,
+          0,
+          1.0
+        ],
+        "phi_deg": 0.0
+      },
+      "P3": {
+        "net": 7,
+        "field": 8,
+        "xyz_um": [
+          8.0,
+          0,
+          0.0
+        ],
+        "normal": [
+          1.0,
+          0,
+          0.0
+        ],
+        "phi_deg": 90.0
+      },
+      "P4": {
+        "net": 9,
+        "field": 10,
+        "xyz_um": [
+          -8.0,
+          0,
+          0.0
+        ],
+        "normal": [
+          -1.0,
+          0,
+          0.0
+        ],
+        "phi_deg": -90.0
+      }
+    },
+    "material": {
+      "wavelength_um": 1.31,
+      "core_um": [
+        7,
+        7
+      ],
+      "n_core": 1.5065,
+      "n_clad": 1.5,
+      "modeled_alpha": 0,
+      "nominal_routing_alpha_db_cm": 0.05
+    }
+  },
+  "orth_P1_crossing_window": {
+    "source": "P1",
+    "geometry": "crossing",
+    "angle_deg": 90.0,
+    "grid_um": 0.32,
+    "stop_ct_um": 145,
+    "dt_ct_um": 0.09,
+    "pml_um": 2,
+    "aperture_um": 14,
+    "xz_half_um": 17,
+    "y_bounds_um": [
+      -11,
+      11
+    ],
+    "monitor_step_ct_um": 0.131,
+    "source_xyz_um": [
+      0.0,
+      0,
+      -12.0
+    ],
+    "fdtd_launch_direction": 3,
+    "launch_angle_deg": 0.0,
+    "launch_power_requested": 1,
+    "requested_mode": 0,
+    "launch_tilt": 1,
+    "monitors": {
+      "P1": {
+        "net": 3,
+        "field": 4,
+        "xyz_um": [
+          0.0,
+          0,
+          -8.0
+        ],
+        "normal": [
+          0.0,
+          0,
+          -1.0
+        ],
+        "phi_deg": 180.0
+      },
+      "P2": {
+        "net": 5,
+        "field": 6,
+        "xyz_um": [
+          0.0,
+          0,
+          8.0
+        ],
+        "normal": [
+          0.0,
+          0,
+          1.0
+        ],
+        "phi_deg": 0.0
+      },
+      "P3": {
+        "net": 7,
+        "field": 8,
+        "xyz_um": [
+          8.0,
+          0,
+          0.0
+        ],
+        "normal": [
+          1.0,
+          0,
+          0.0
+        ],
+        "phi_deg": 90.0
+      },
+      "P4": {
+        "net": 9,
+        "field": 10,
+        "xyz_um": [
+          -8.0,
+          0,
+          0.0
+        ],
+        "normal": [
+          -1.0,
+          0,
+          0.0
+        ],
+        "phi_deg": -90.0
+      }
+    },
+    "material": {
+      "wavelength_um": 1.31,
+      "core_um": [
+        7,
+        7
+      ],
+      "n_core": 1.5065,
+      "n_clad": 1.5,
+      "modeled_alpha": 0,
+      "nominal_routing_alpha_db_cm": 0.05
+    }
+  },
+  "orth_P1_crossing_aperture": {
+    "source": "P1",
+    "geometry": "crossing",
+    "angle_deg": 90.0,
+    "grid_um": 0.32,
+    "stop_ct_um": 145,
+    "dt_ct_um": 0.09,
+    "pml_um": 2,
+    "aperture_um": 12,
+    "xz_half_um": 15,
+    "y_bounds_um": [
+      -11,
+      11
+    ],
+    "monitor_step_ct_um": 0.131,
+    "source_xyz_um": [
+      0.0,
+      0,
+      -12.0
+    ],
+    "fdtd_launch_direction": 3,
+    "launch_angle_deg": 0.0,
+    "launch_power_requested": 1,
+    "requested_mode": 0,
+    "launch_tilt": 1,
+    "monitors": {
+      "P1": {
+        "net": 3,
+        "field": 4,
+        "xyz_um": [
+          0.0,
+          0,
+          -8.0
+        ],
+        "normal": [
+          0.0,
+          0,
+          -1.0
+        ],
+        "phi_deg": 180.0
+      },
+      "P2": {
+        "net": 5,
+        "field": 6,
+        "xyz_um": [
+          0.0,
+          0,
+          8.0
+        ],
+        "normal": [
+          0.0,
+          0,
+          1.0
+        ],
+        "phi_deg": 0.0
+      },
+      "P3": {
+        "net": 7,
+        "field": 8,
+        "xyz_um": [
+          8.0,
+          0,
+          0.0
+        ],
+        "normal": [
+          1.0,
+          0,
+          0.0
+        ],
+        "phi_deg": 90.0
+      },
+      "P4": {
+        "net": 9,
+        "field": 10,
+        "xyz_um": [
+          -8.0,
+          0,
+          0.0
+        ],
+        "normal": [
+          -1.0,
+          0,
+          0.0
+        ],
+        "phi_deg": -90.0
+      }
+    },
+    "material": {
+      "wavelength_um": 1.31,
+      "core_um": [
+        7,
+        7
+      ],
+      "n_core": 1.5065,
+      "n_clad": 1.5,
+      "modeled_alpha": 0,
+      "nominal_routing_alpha_db_cm": 0.05
+    }
+  },
+  "orth_P1_crossing_dt": {
+    "source": "P1",
+    "geometry": "crossing",
+    "angle_deg": 90.0,
+    "grid_um": 0.32,
+    "stop_ct_um": 145,
+    "dt_ct_um": 0.075,
+    "pml_um": 2,
+    "aperture_um": 14,
+    "xz_half_um": 15,
+    "y_bounds_um": [
+      -11,
+      11
+    ],
+    "monitor_step_ct_um": 0.131,
+    "source_xyz_um": [
+      0.0,
+      0,
+      -12.0
+    ],
+    "fdtd_launch_direction": 3,
+    "launch_angle_deg": 0.0,
+    "launch_power_requested": 1,
+    "requested_mode": 0,
+    "launch_tilt": 1,
+    "monitors": {
+      "P1": {
+        "net": 3,
+        "field": 4,
+        "xyz_um": [
+          0.0,
+          0,
+          -8.0
+        ],
+        "normal": [
+          0.0,
+          0,
+          -1.0
+        ],
+        "phi_deg": 180.0
+      },
+      "P2": {
+        "net": 5,
+        "field": 6,
+        "xyz_um": [
+          0.0,
+          0,
+          8.0
+        ],
+        "normal": [
+          0.0,
+          0,
+          1.0
+        ],
+        "phi_deg": 0.0
+      },
+      "P3": {
+        "net": 7,
+        "field": 8,
+        "xyz_um": [
+          8.0,
+          0,
+          0.0
+        ],
+        "normal": [
+          1.0,
+          0,
+          0.0
+        ],
+        "phi_deg": 90.0
+      },
+      "P4": {
+        "net": 9,
+        "field": 10,
+        "xyz_um": [
+          -8.0,
+          0,
+          0.0
+        ],
+        "normal": [
+          -1.0,
+          0,
+          0.0
+        ],
+        "phi_deg": -90.0
+      }
+    },
+    "material": {
+      "wavelength_um": 1.31,
+      "core_um": [
+        7,
+        7
+      ],
+      "n_core": 1.5065,
+      "n_clad": 1.5,
+      "modeled_alpha": 0,
+      "nominal_routing_alpha_db_cm": 0.05
+    }
+  },
+  "orth_P1_noncrossing": {
+    "source": "P1",
+    "geometry": "noncrossing",
+    "angle_deg": 90.0,
+    "grid_um": 0.32,
+    "stop_ct_um": 145,
+    "dt_ct_um": 0.09,
+    "pml_um": 2,
+    "aperture_um": 14,
+    "xz_half_um": 15,
+    "y_bounds_um": [
+      -11,
+      11
+    ],
+    "monitor_step_ct_um": 0.131,
+    "source_xyz_um": [
+      0.0,
+      0,
+      -12.0
+    ],
+    "fdtd_launch_direction": 3,
+    "launch_angle_deg": 0.0,
+    "launch_power_requested": 1,
+    "requested_mode": 0,
+    "launch_tilt": 1,
+    "monitors": {
+      "P1": {
+        "net": 4,
+        "field": 5,
+        "xyz_um": [
+          0.0,
+          0,
+          -8.0
+        ],
+        "normal": [
+          0.0,
+          0,
+          -1.0
+        ],
+        "phi_deg": 180.0
+      },
+      "P2": {
+        "net": 6,
+        "field": 7,
+        "xyz_um": [
+          0.0,
+          0,
+          8.0
+        ],
+        "normal": [
+          0.0,
+          0,
+          1.0
+        ],
+        "phi_deg": 0.0
+      },
+      "P3": {
+        "net": 8,
+        "field": 9,
+        "xyz_um": [
+          8.0,
+          0,
+          0.0
+        ],
+        "normal": [
+          1.0,
+          0,
+          0.0
+        ],
+        "phi_deg": 90.0
+      },
+      "P4": {
+        "net": 10,
+        "field": 11,
+        "xyz_um": [
+          -8.0,
+          0,
+          0.0
+        ],
+        "normal": [
+          -1.0,
+          0,
+          0.0
+        ],
+        "phi_deg": -90.0
+      }
+    },
+    "material": {
+      "wavelength_um": 1.31,
+      "core_um": [
+        7,
+        7
+      ],
+      "n_core": 1.5065,
+      "n_clad": 1.5,
+      "modeled_alpha": 0,
+      "nominal_routing_alpha_db_cm": 0.05
+    }
+  },
+  "orth_P1_mode2": {
+    "source": "P1",
+    "geometry": "crossing",
+    "angle_deg": 90.0,
+    "grid_um": 0.32,
+    "stop_ct_um": 145,
+    "dt_ct_um": 0.09,
+    "pml_um": 2,
+    "aperture_um": 14,
+    "xz_half_um": 15,
+    "y_bounds_um": [
+      -11,
+      11
+    ],
+    "monitor_step_ct_um": 0.131,
+    "source_xyz_um": [
+      0.0,
+      0,
+      -12.0
+    ],
+    "fdtd_launch_direction": 3,
+    "launch_angle_deg": 0.0,
+    "launch_power_requested": 1,
+    "requested_mode": 2,
+    "launch_tilt": 1,
+    "monitors": {
+      "P1": {
+        "net": 3,
+        "field": 4,
+        "xyz_um": [
+          0.0,
+          0,
+          -8.0
+        ],
+        "normal": [
+          0.0,
+          0,
+          -1.0
+        ],
+        "phi_deg": 180.0
+      },
+      "P2": {
+        "net": 5,
+        "field": 6,
+        "xyz_um": [
+          0.0,
+          0,
+          8.0
+        ],
+        "normal": [
+          0.0,
+          0,
+          1.0
+        ],
+        "phi_deg": 0.0
+      },
+      "P3": {
+        "net": 7,
+        "field": 8,
+        "xyz_um": [
+          8.0,
+          0,
+          0.0
+        ],
+        "normal": [
+          1.0,
+          0,
+          0.0
+        ],
+        "phi_deg": 90.0
+      },
+      "P4": {
+        "net": 9,
+        "field": 10,
+        "xyz_um": [
+          -8.0,
+          0,
+          0.0
+        ],
+        "normal": [
+          -1.0,
+          0,
+          0.0
+        ],
+        "phi_deg": -90.0
+      }
+    },
+    "material": {
+      "wavelength_um": 1.31,
+      "core_um": [
+        7,
+        7
+      ],
+      "n_core": 1.5065,
+      "n_clad": 1.5,
+      "modeled_alpha": 0,
+      "nominal_routing_alpha_db_cm": 0.05
+    }
+  }
+}

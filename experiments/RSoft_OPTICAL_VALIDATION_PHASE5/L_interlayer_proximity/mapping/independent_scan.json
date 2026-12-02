@@ -1,0 +1,59 @@
+{
+  "screen_um": 105.0,
+  "route_primitive_counts": {
+    "G4": {
+      "line": 4267,
+      "transition": 1950,
+      "route": 1024,
+      "arc": 1848
+    },
+    "variable_radius": {
+      "line": 4195,
+      "transition": 1950,
+      "route": 1024,
+      "arc": 1800
+    },
+    "G5": {
+      "line": 4272,
+      "transition": 1954,
+      "route": 1024,
+      "arc": 1844
+    },
+    "G6": {
+      "line": 4318,
+      "transition": 1954,
+      "route": 1024,
+      "arc": 1860
+    },
+    "G7": {
+      "line": 4319,
+      "transition": 1954,
+      "route": 1024,
+      "arc": 1966
+    },
+    "512_E4": {
+      "line": 3590,
+      "transition": 1784,
+      "arc": 1298,
+      "route": 512
+    }
+  },
+  "interval_counts": {
+    "G4": 91,
+    "variable_radius": 87,
+    "G5": 82,
+    "G6": 80,
+    "G7": 76,
+    "512_E4": 11
+  },
+  "hashes": {
+    "RSoft_OPTICAL_VALIDATION_PHASE5\\00_audit\\REAL_GEOMETRY_REQUIREMENTS.csv": "1e953f6fdaa940b15e70693625e14a47572b0fea1c4c0510b8218fb59a28813b",
+    "RSoft_FINAL\\optical_database\\parallel_coupling.csv": "a485a1dfed85fee7eff50b4d4448ca0c6b3f41e7a428ca2bb821544266ae4da0",
+    "RSoft_FINAL\\api\\optical_model.py": "a40e9453566d9d8b83182a0e670e2d05027bafc41e23c16a6ac1e8f0d1c98e3e",
+    "RSoft_OPTICAL_VALIDATION_PHASE5\\L_interlayer_proximity\\fem\\scalar\\scalar_additional.csv": "62a0d142f8a302f7c4204c1566c0d9f4285c355cc954920ec4fb6f50aa27cd8b",
+    "RSoft_OPTICAL_VALIDATION_PHASE5\\L_interlayer_proximity\\fem\\scalar\\scalar_summary.csv": "a7b726c3af84e6804c7f92a9f5bed8e356e25fea5dd6ab03261b87ce7b1b1c27",
+    "RSoft_OPTICAL_VALIDATION_PHASE5\\L_interlayer_proximity\\fem\\scalar\\board_displacement_models.csv": "2485bd5a4b7ee3cb745f9b61c77cebd598892b0f00acc224331e1ef516d8e21f",
+    "RSoft_OPTICAL_VALIDATION_PHASE5\\L_interlayer_proximity\\parallel_coupling_v2.csv": "97d197ed2ef329a87fbf24aed7cd597a9a1c117971f04a51c9d2c913cfff9a42"
+  },
+  "frozen_source": "FINAL v1 axial scalar 10-100 um, log interpolation; L1 direct 2D Green integral for thirteen oblique offsets. Distances over 100 um are separate D extrapolations."
+}

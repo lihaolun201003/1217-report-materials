@@ -1,0 +1,73 @@
+{
+  "from_stage": "I",
+  "target_stage": "J",
+  "target_stage_started": false,
+  "scope": "use independently qualified P2 loss for its demonstrated geometry; unresolved directional XT stays nullable",
+  "eligible_new_directional_rows": 0,
+  "conditional_background_is_strict_upper_bound": false,
+  "data": {
+    "table": "crossing_crosstalk_final_v2.csv",
+    "fullwave_relative": "fullwave_relative_diagnostics.csv",
+    "sensitivity": "fullwave_convergence_diagnostics.csv",
+    "board_port_mapping": "board_port_mapping.csv",
+    "coverage": "g4_coverage_vs_frozen.json",
+    "scalar_forward": "beamprop_forward_diagnostics.csv"
+  },
+  "current_calibration": {
+    "geometric_direction_sign": "orthogonal four straight controls passed",
+    "absolute_fund_and_guided": "failed",
+    "verified_higher_fullwave_mode": false,
+    "relative_mode2_probe_identified": true,
+    "reciprocity_admitted_pairs": 0
+  },
+  "board_priority": [
+    {
+      "event_id": 138,
+      "angle": 64.32071138054314,
+      "frequency": 242,
+      "structure": "line_arc"
+    },
+    {
+      "event_id": 857,
+      "angle": 48.721308679441734,
+      "frequency": 164,
+      "structure": "arc_arc"
+    },
+    {
+      "event_id": 610,
+      "angle": 90,
+      "frequency": 136,
+      "structure": "line_line",
+      "priority": "four-port alignment"
+    },
+    {
+      "event_id": 535,
+      "angle": 10.475313843229419,
+      "frequency": 35,
+      "structure": "line_arc",
+      "frozen_branch": "P4"
+    },
+    {
+      "event_id": 662,
+      "angle": 10.475313843229419,
+      "frequency": 35,
+      "structure": "line_arc",
+      "frozen_branch": "P3"
+    },
+    {
+      "event_id": 581,
+      "angle": 5.153763467155517,
+      "frequency": 1,
+      "structure": "arc_arc",
+      "priority": "inherited actual comparator"
+    }
+  ],
+  "rerun": [
+    "Use downstream/upstream launch monitors with explicit global source coordinates and export staggered tangential E/H time series on common planes. Demonstrate zero-loss matched-line power within 0.005 dB and outgoing projection leakage within the target floor for each of 4 launch ports.",
+    "Use the original FemSIM six unit-power fields and validate independent mode injection on all reference planes. Save two-port modal coefficients, decay/steady windows, and compare complex reciprocal swaps on the same de-embedded planes before pooling.",
+    "At each configuration record same-source same-plane air, no-crossing, and weak-background controls. Separate PML, domain, aperture, grid, time step, window and source-to-port distance refinement. For -80 dB require uncertainty <=2e-9 and blank/closure each <=1e-9.",
+    "Prioritize true geometry only after source and detector gates. Propagate the signed chainage mapping and keep both branch directions distinct. Do not admit a tangent surrogate as actual-event coverage."
+  ],
+  "upstream_H_handoff_hash": "d86411663fbe18d76831ce259e234699572d8b466f9c6cc48cc8a1b93bbc084d",
+  "has_commit": false
+}

@@ -1,0 +1,91 @@
+{
+  "layouts": {
+    "G4": {
+      "input_key": "972b2a11d5ebb87f468be697f0ddc4a72016bb596c856258bc9dd9d2f32ab5ea",
+      "attempts": 1,
+      "status": "completed",
+      "sha256": "2805bb7f35240480cbec09598119bc1beee3e8b2967dd177ecdd886fe831aa2b"
+    },
+    "variable_radius": {
+      "input_key": "972b2a11d5ebb87f468be697f0ddc4a72016bb596c856258bc9dd9d2f32ab5ea",
+      "attempts": 1,
+      "status": "completed",
+      "sha256": "df47f07d6aaf503e8c7ecc305f14164d7ac2176b1a3a310b6cde35812ae905df"
+    },
+    "G5": {
+      "input_key": "972b2a11d5ebb87f468be697f0ddc4a72016bb596c856258bc9dd9d2f32ab5ea",
+      "attempts": 1,
+      "status": "completed",
+      "sha256": "c302c570855837402d594cdb78e19e68cfd6d3d19bae90f024e3dbd91e5b374f"
+    },
+    "G6": {
+      "input_key": "972b2a11d5ebb87f468be697f0ddc4a72016bb596c856258bc9dd9d2f32ab5ea",
+      "attempts": 1,
+      "status": "completed",
+      "sha256": "26c345821337b95ae235e5cd2336e2628433f2d5e559f3c0a33e2aac1fc4fd53"
+    },
+    "G7": {
+      "input_key": "972b2a11d5ebb87f468be697f0ddc4a72016bb596c856258bc9dd9d2f32ab5ea",
+      "attempts": 1,
+      "status": "completed",
+      "sha256": "f1f50bfea3792adee8d15e6fc67750c9762c902de19c6e5b49b7511b4f6be27e"
+    },
+    "512_E1": {
+      "input_key": "972b2a11d5ebb87f468be697f0ddc4a72016bb596c856258bc9dd9d2f32ab5ea",
+      "attempts": 1,
+      "status": "completed",
+      "sha256": "e164782db9d7c2e395cc45596c5e117e469dd852265bb33111f253ab796af6d9"
+    },
+    "512_E2": {
+      "input_key": "972b2a11d5ebb87f468be697f0ddc4a72016bb596c856258bc9dd9d2f32ab5ea",
+      "attempts": 1,
+      "status": "completed",
+      "sha256": "ac4adba905d3c638ae3575122c6bd1f2df08019c74ab8c2b12ac591207219717"
+    },
+    "512_E3": {
+      "input_key": "972b2a11d5ebb87f468be697f0ddc4a72016bb596c856258bc9dd9d2f32ab5ea",
+      "attempts": 1,
+      "status": "completed",
+      "sha256": "fd315e3d4bacad7ba8ad4dae931f5149e24955ee50156651f4088ab195d05218"
+    },
+    "512_E4": {
+      "input_key": "972b2a11d5ebb87f468be697f0ddc4a72016bb596c856258bc9dd9d2f32ab5ea",
+      "attempts": 1,
+      "status": "completed",
+      "sha256": "ed076ff6198ed0468ad73e94e6656e8a82e0fda429fa7c9290963a08ed3a1fec"
+    }
+  },
+  "stage": "M",
+  "status": "verified_scoped_partial_budget",
+  "input_key": "972b2a11d5ebb87f468be697f0ddc4a72016bb596c856258bc9dd9d2f32ab5ea",
+  "native_launches": 0,
+  "N_started": false,
+  "artifacts": {
+    "route_component_intervals.csv": "289e0da6f36ac55477cf3afeb995dc1b3272928674bd72125ad3e67500bdcc85",
+    "board_per_route_loss_v2.csv": "aae7df075c073b51fdc88b02e2e70e614b4d06b83418698ff64004b58dc3e2a8",
+    "loss_uncertainty_budget.csv": "e3cf87fe4262f2ccba8678f3b73270ac19366d7480002c740c95bd488e34fb43",
+    "loss_component_coverage.csv": "345ba0962486a7f37e3cdbbb7baf829a3ff0c25919c7d404945ee31c9d17e6a1",
+    "engineering_diagnostics.csv": "77a11451ccb544b778f66808f78dd27f433bc1c8f971043ae9480f44369b0ef6",
+    "source_manifest.json": "5a7f1456f55f94c167a04329f2cf3cf873cc9eb591a97aa98fbbcf553c90c90d",
+    "resource_summary.json": "d64ebed52789bdf29ffc10221934b7c482d6637b8211595ea9f393dd135e242b"
+  },
+  "updated_utc": "2026-12-02T15:34:04+00:00",
+  "queue_status": "foreground_batch_closed",
+  "remaining": [],
+  "solver_pids": [],
+  "v2_admitted_new_rows": 0,
+  "complete_budget_rows": 0,
+  "routes": 7168,
+  "scenarios": 5,
+  "report": "M_single_channel_budget/SINGLE_CHANNEL_LOSS_MODEL_REPORT.md",
+  "verification": "M_single_channel_budget/M_verification.json",
+  "handoff": "M_single_channel_budget/N_HANDOFF.json",
+  "output_sha256": {
+    "board_per_route_loss_v2.csv": "aae7df075c073b51fdc88b02e2e70e614b4d06b83418698ff64004b58dc3e2a8",
+    "loss_component_coverage.csv": "345ba0962486a7f37e3cdbbb7baf829a3ff0c25919c7d404945ee31c9d17e6a1",
+    "loss_uncertainty_budget.csv": "e3cf87fe4262f2ccba8678f3b73270ac19366d7480002c740c95bd488e34fb43",
+    "SINGLE_CHANNEL_LOSS_MODEL_REPORT.md": "46b225cb7681779fdf7580a9731e5ab77592028ce69bed98b51c0624202c0992",
+    "M_verification.json": "b5f9648f4479fe2ab36ca8f5dd467ea030a726f92d0e019ec534d977ffb05899",
+    "N_HANDOFF.json": "e84738f1428bdc0dba1fde24e8dcdc9740f37b4a4bff56a1f6776dfe019a483c"
+  }
+}

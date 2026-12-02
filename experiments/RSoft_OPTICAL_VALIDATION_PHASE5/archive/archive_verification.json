@@ -1,0 +1,66 @@
+{
+  "q_board_validation": {
+    "physical_geometry_schemes": 19,
+    "physical_routes": 12288,
+    "same_layer_crossing_events": 53907,
+    "scalar_H_A_event_count": 0,
+    "scalar_H_B_event_count": 6981,
+    "complete_budget_numeric_routes": 0,
+    "absolute_directional_event_operators": 0,
+    "complete_board_xt_numeric_routes": 0,
+    "added_native_runs": 0
+  },
+  "counting_basis": "Stage, full input key, and attempt ID. Cache, derived, and historical locators excluded from native starts.",
+  "count_fields": {
+    "native_starts_proven": 584,
+    "native_final_usable_outputs": 579,
+    "native_requalified_outputs_in_usable": 6,
+    "native_superseded_or_rejected_outputs": 3,
+    "native_failed_outputs": 1,
+    "native_process_interrupted": 0,
+    "accounting_interrupted_after_native_completed": 1,
+    "native_indeterminate": 0,
+    "prelaunch_failure": 17,
+    "geometry_withheld_before_launch": 1,
+    "distinct_logged_native_cache_requests": 199,
+    "distinct_native_cache_input_keys_in_stage": 163,
+    "catalogued_historical_case_locators": 262,
+    "distinct_derived_cache_requests": 31,
+    "distinct_derived_execution_records_selected": 117,
+    "catalogued_derived_output_files": 131,
+    "catalogued_derived_series_files": 80
+  },
+  "native_attempt_state_counts": {
+    "usable": 573,
+    "superseded_or_failed_scientific_gate": 3,
+    "interrupted_receipt_after_native_completion": 1,
+    "usable_requalified": 6,
+    "failed": 1
+  },
+  "native_starts_by_solver": {
+    "BeamPROP": 321,
+    "FemSIM": 169,
+    "FullWAVE": 94
+  },
+  "native_files": 32690,
+  "native_bytes": 12755541265,
+  "native_hash_methods": {
+    "observed_sha256": 21223,
+    "recorded_native_sha256": 11467
+  },
+  "historical_locator_states": {
+    "local_deck_read": 64,
+    "catalog_reference": 198
+  },
+  "historical_root_scanned": true,
+  "historical_count_scope": "Only indexed locators in the named A–P catalogs; their count does not imply total earlier native launches.",
+  "usable_count_scope": "Stage accepted output, which can be a diagnostic, not a physical grade or v2 database admission.",
+  "outputs_sha256": {
+    "archive/native_attempt_index.csv": "70c40db85eeee594173a2f82cfdb0d91e9cd1881d97a9f5df4a14f2caa2f5b4b",
+    "archive/native_file_index.csv": "e6ba549d1e244f1ae7394155bdce700355f5b1d49b3d27c47974833cf399a298",
+    "archive/historical_case_index.csv": "824d3418d953a20554bb7f21d33af94483340922296e2d4cc6c6174dc710c9b1",
+    "archive/reuse_and_derived_index.csv": "e89ed7488f91d1ca4f6ef97a8fe29070a8315a501896f5b61f6cf217cafa5742",
+    "OPTICAL_EVIDENCE_LEDGER.csv": "d1caff2662f96732e8a2bf3a420ba890387d6eb211ec55b2945abc22b23e42be",
+    "EXPERIMENT_STATUS.csv": "d2553a27499510aacf7813a1a81f4c442d8fbf917dac8c0938044273f97ea463"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "frozen_commit": "922eb87d3aa174afe2ff72b4132c88d77dbf3cf3",
+  "native_originals_required_for_derived_replay": false,
+  "scientific_output_sha256": {
+    "Q_scheme_inventory.csv": "628e947bb2145918597beeb8503f96ed970d96b5e3de9a734a864f5876fc76f3",
+    "Q_board_summary.csv": "b0c6bcc545a5c729a203f5016f3926399c3607bf4f3bf0a4b8264009beb16009",
+    "Q_route_loss.csv": "3f8426464026a1741cec1477dad283a0416904f6c0ced8452e5c2335af8fe297",
+    "Q_loss_component_coverage.csv": "ec611501c1cd17f5fd7d62dfe1b5c1861fe6c9be244d2fccff6ca221f0be1a9a",
+    "Q_crossing_coverage.csv": "bc4d5bf7d1ae8a564aae56f8624827df3201625253327f66538bc54dd5482062",
+    "Q_crosstalk_coverage.csv": "f1461cd55177f7197b1afd1bea4ed96b6b853eda369d1a17e79ca7e79feafeb4",
+    "Q_sensitivity.csv": "3c35e088be0a63684df63349c5466de0dfc1e648ce68a5c942aac9a2609108f1",
+    "Q_crosstalk_route_mask.csv": "f64f7993b30f6418213814c71fe7e85012d29d2b325815080409de22e15c9239",
+    "Q_engineering_diagnostics.csv": "fa3b2de3cbcfacfdfd65372f86a1ceca38707791e9df975a403166ef2ef59d47",
+    "Q_BOARD_COMPARISON_REPORT.md": "f31d530cfec78ab3b0e49a77be5522cbc95b6e9b12feb4613765ca62af603872"
+  },
+  "portable_input_count": 4,
+  "publication_manifest_sha256_at_test": "8367fe38b05eb6248c42656c246862fc09643513a7eeb2e3b3b32ff7dd6f63ae",
+  "verified": [
+    "publication_hashes",
+    "replay_restore",
+    "formal_database_bytes",
+    "q_output_byte_equality",
+    "q_portable_provenance",
+    "api_tests",
+    "board_tests"
+  ]
+}

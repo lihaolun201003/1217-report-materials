@@ -1,0 +1,388 @@
+{
+  "task": "K",
+  "host": {
+    "physical_cores": 24,
+    "logical_processors": 32
+  },
+  "command_line_num_threads_requested": 2,
+  "historical_reused_thread_setting": [
+    "Phase 3",
+    "Phase 4",
+    "Phase 5 E",
+    "Phase 5 F",
+    "Phase 5 J"
+  ],
+  "initial_active_pair_observation": {
+    "measurement_time": {
+      "type": "PID-based provenance; original status probes did not print wall-clock stamps",
+      "overlap_start_utc": "2026-12-02T14:17:12+00:00",
+      "overlap_end_utc": "2026-12-02T14:17:53+00:00"
+    },
+    "status_queries": [
+      {
+        "elapsed_ms": 247.8,
+        "shared_queue_lock_available": false,
+        "bsimw32_pids": [
+          6648,
+          30536
+        ]
+      },
+      {
+        "elapsed_ms": 242.2,
+        "shared_queue_lock_available": false,
+        "bsimw32_pids": [
+          6648,
+          30536
+        ]
+      },
+      {
+        "elapsed_ms": 248.2,
+        "shared_queue_lock_available": false,
+        "bsimw32_pids": [
+          6648,
+          30536
+        ]
+      }
+    ],
+    "process_interval_seconds_requested": 0.75,
+    "process_interval_samples": [
+      {
+        "6648": {
+          "logical_core_equivalents": 0.98,
+          "os_threads": 4
+        },
+        "30536": {
+          "logical_core_equivalents": 0.98,
+          "os_threads": 5
+        }
+      },
+      {
+        "6648": {
+          "logical_core_equivalents": 0.97,
+          "os_threads": 4
+        },
+        "30536": {
+          "logical_core_equivalents": 0.99,
+          "os_threads": 5
+        }
+      },
+      {
+        "6648": {
+          "logical_core_equivalents": 1.0,
+          "os_threads": 5
+        },
+        "30536": {
+          "logical_core_equivalents": 1.0,
+          "os_threads": 5
+        }
+      },
+      {
+        "6648": {
+          "logical_core_equivalents": 0.99,
+          "os_threads": 5
+        },
+        "30536": {
+          "logical_core_equivalents": 0.99,
+          "os_threads": 5
+        }
+      }
+    ],
+    "source_process_stamps": {
+      "6648": {
+        "file": "native/pair417_ports_fwd_m0_AB/43f9642f7fcb3288/attempt-1796221031584012700/process.json",
+        "created_utc": "2026-12-02T14:17:11.590485+00:00",
+        "affinity_logical_cpu_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "startup_os_threads": 4,
+        "resource_provenance": {
+          "file": "native_resource_usage.csv",
+          "job": "pair417_ports_fwd_m0_AB",
+          "first_nonzero_rss_sample_utc": "2026-12-02T14:17:12+00:00",
+          "last_nonzero_rss_sample_utc": "2026-12-02T14:18:04+00:00"
+        }
+      },
+      "30536": {
+        "file": "native/pair417_ports_fwd_m0_B/30d758264929fb2b/attempt-1796221020169792500/process.json",
+        "created_utc": "2026-12-02T14:17:00.174981+00:00",
+        "affinity_logical_cpu_ids": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "startup_os_threads": 4,
+        "resource_provenance": {
+          "file": "native_resource_usage.csv",
+          "job": "pair417_ports_fwd_m0_B",
+          "first_nonzero_rss_sample_utc": "2026-12-02T14:17:01+00:00",
+          "last_nonzero_rss_sample_utc": "2026-12-02T14:17:53+00:00"
+        }
+      }
+    },
+    "desktop_process_query": [
+      {
+        "name": "dwm",
+        "pid": 11808,
+        "responding": true,
+        "main_window_handle": 0,
+        "working_set_bytes": 108847104
+      },
+      {
+        "name": "explorer",
+        "pid": 15492,
+        "responding": true,
+        "main_window_handle": 133574,
+        "working_set_bytes": 453513216
+      }
+    ],
+    "host_available_memory_bytes_at_check": 5310869504
+  },
+  "timestamped_repeat": {
+    "start_utc": "2026-12-02T14:18:50.172+00:00",
+    "status_queries": [
+      {
+        "sample_utc": "2026-12-02T14:18:50.457+00:00",
+        "elapsed_ms": 284.3,
+        "shared_queue_lock_available": false,
+        "solvers": [
+          {
+            "pid": 2164,
+            "name": "bsimw32.exe"
+          },
+          {
+            "pid": 17496,
+            "name": "bsimw32.exe"
+          }
+        ],
+        "signal": ""
+      },
+      {
+        "sample_utc": "2026-12-02T14:18:50.732+00:00",
+        "elapsed_ms": 275.9,
+        "shared_queue_lock_available": false,
+        "solvers": [
+          {
+            "name": "bsimw32.exe",
+            "pid": 2164
+          },
+          {
+            "name": "bsimw32.exe",
+            "pid": 17496
+          }
+        ],
+        "signal": ""
+      },
+      {
+        "sample_utc": "2026-12-02T14:18:51.030+00:00",
+        "elapsed_ms": 296.9,
+        "shared_queue_lock_available": false,
+        "solvers": [
+          {
+            "name": "bsimw32.exe",
+            "pid": 2164
+          },
+          {
+            "name": "bsimw32.exe",
+            "pid": 17496
+          }
+        ],
+        "signal": ""
+      }
+    ],
+    "solver_intervals": [
+      {
+        "start_utc": "2026-12-02T14:18:51.030+00:00",
+        "end_utc": "2026-12-02T14:18:51.818+00:00",
+        "interval_seconds": 0.7879568000207655,
+        "final_pids": [
+          "2164",
+          "17496"
+        ],
+        "live_for_entire_interval": {
+          "2164": {
+            "os_threads": 5,
+            "affinity_logical_cpu_ids": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "logical_core_equivalents": 0.991
+          },
+          "17496": {
+            "os_threads": 3,
+            "affinity_logical_cpu_ids": [
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "logical_core_equivalents": 0.972
+          }
+        }
+      },
+      {
+        "start_utc": "2026-12-02T14:18:51.818+00:00",
+        "end_utc": "2026-12-02T14:18:52.593+00:00",
+        "interval_seconds": 0.7754590999975335,
+        "final_pids": [
+          "2164",
+          "17496"
+        ],
+        "live_for_entire_interval": {
+          "2164": {
+            "os_threads": 5,
+            "affinity_logical_cpu_ids": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "logical_core_equivalents": 0.987
+          },
+          "17496": {
+            "os_threads": 3,
+            "affinity_logical_cpu_ids": [
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "logical_core_equivalents": 0.987
+          }
+        }
+      },
+      {
+        "start_utc": "2026-12-02T14:18:52.593+00:00",
+        "end_utc": "2026-12-02T14:18:53.380+00:00",
+        "interval_seconds": 0.7863286000210792,
+        "final_pids": [
+          "2164",
+          "17496"
+        ],
+        "live_for_entire_interval": {
+          "2164": {
+            "os_threads": 5,
+            "affinity_logical_cpu_ids": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "logical_core_equivalents": 0.994
+          },
+          "17496": {
+            "os_threads": 3,
+            "affinity_logical_cpu_ids": [
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "logical_core_equivalents": 0.974
+          }
+        }
+      }
+    ],
+    "desktop_process_query": {
+      "sample_utc": "2026-12-02T14:18:53.660+00:00",
+      "result": [
+        {
+          "ProcessName": "dwm",
+          "Id": 11808,
+          "Responding": true,
+          "MainWindowHandle": 0,
+          "WorkingSet": 108707840
+        },
+        {
+          "ProcessName": "explorer",
+          "Id": 15492,
+          "Responding": true,
+          "MainWindowHandle": 133574,
+          "WorkingSet": 453988352
+        }
+      ]
+    },
+    "host_available_memory_bytes_at_check": 5321371648,
+    "end_utc": "2026-12-02T14:18:53.661+00:00"
+  },
+  "method": {
+    "status": "Wall-clock elapsed time of a fresh process invoking K native_k.py status pilot, including startup, imports, lock and process queries.",
+    "solver": "Logical-core equivalents are the change in process user plus system CPU time divided by elapsed wall time over each interval. OS thread count is a point-in-time process count, including threads that may be idle.",
+    "desktop": "Get-Process sampled the Explorer and Desktop Window Manager Responding flags. Explorer held a detectable main window. DWM has no main window in this query."
+  },
+  "scope": [
+    "Short spot checks during the sampled pair runs; native_resource_usage.csv records broader resource coverage.",
+    "Desktop process flags and CLI latency are response proxies. No input-to-render latency, interactive stress test or continuous desktop responsiveness was measured.",
+    "Two concurrent solver processes worked with the active license at each observed status sample. This does not establish total license capacity.",
+    "No identical-case throughput experiment across thread counts was performed. The sampled solver used about one logical-core equivalent per process with the two-thread request; extra-thread speedup is unmeasured."
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "stage": "J",
+  "K_started": false,
+  "H_new_A_straight_rows": 6,
+  "I_absolute_directional_rows": 0,
+  "geometry_and_evidence_source_hashes": {
+    "minimum_angle_curvature_control.csv": "f6d3f945dfec0821561be4013ccc95ff0f6b3b6dbb111db6aa207474e3442989",
+    "crossing_loss_final_v2.csv": "6da23a04bc92ef82b5744bca8b8a617092836b2d78cd2f466a3d8bebceddff9f",
+    "J_HANDOFF.json": "48e54c92d9defc8721bb9efc2624515de122734e360339158f03c37cb350e218",
+    "EXPERIMENT_PRIORITY.json": "c92e57475a11f2b02730b73b04ac42b698ba76143c8a4413dc34ea1e648a1e8c",
+    "geometry_evidence.json": "a64dd9c1dbe769247669ff888341493f3b426163df8f799bfc1e0ff0923868b1",
+    "geometry_cases.json": "1c0e9db309a32130d38a9d87afbd4e0f02483661fa9032c827d387a3c3fc736d",
+    "solver_frames_j.json": "c4d39ad8a0a3fb6cb088a3998fa37c12b52649a2e96b6c29d09e49a4103f9d3c"
+  },
+  "group_count": 37,
+  "complete_groups": 31,
+  "paired_meter_rows": 186,
+  "formal_admitted_rows": 0,
+  "engineering_rows": 18,
+  "historical_delta_db": {
+    "fund": -0.4442201908383858,
+    "guided": -0.018321061096774893
+  },
+  "runner_status": "delivered",
+  "status_counts": {
+    "failed": 4,
+    "cache_hit": 28,
+    "completed": 92
+  },
+  "peak_dispatched": 2,
+  "resource_summary": {
+    "samples": 3836,
+    "individual_native_pids": 106,
+    "cpu_min_percent": 3.6,
+    "cpu_median_percent": 10.6,
+    "cpu_max_percent": 100.0,
+    "cpu_over_80_samples": 481,
+    "min_available_gib": 4.841011047363281,
+    "max_per_process_gib": 0.05042266845703125,
+    "min_free_disk_gib": 565.8339309692383,
+    "peak_simultaneously_sampled": 2,
+    "capped_samples": 3206,
+    "capped_cpu_median_percent": 10.1,
+    "capped_cpu_max_percent": 23.9,
+    "capped_cpu_over_80_samples": 0
+  },
+  "distinct_verified_trace_runs": 108,
+  "max_matched_launch_monitor_delta": 0.0,
+  "max_double_ratio_closure_db": 1.1102230246251565e-15,
+  "simultaneous_solvers": [],
+  "raw_artifact_hashes_verified": true,
+  "final": true,
+  "required_case_records": 124,
+  "unattempted_native_cases": [],
+  "unverified_or_failed_native_cases": [],
+  "pilot_readout_rechecks": 4,
+  "field_recalculation": {
+    "complex_scalar_quartets": 17,
+    "cases": 68,
+    "unavailable_cases": {},
+    "signed_filebacked_output_sha256": "f4329795205b0eaf0d1afa79c3beda4fdddecd3c1010ee3617af93ea6ba105fd"
+  },
+  "event581_historical_fund_reproduction_abs_error_db": 3.3306690738754696e-16,
+  "shared_queue_lock_acquired_and_released": true,
+  "beamprop_alive_after_final_lock_release": []
+}

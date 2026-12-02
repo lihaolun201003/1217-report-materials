@@ -1,0 +1,1711 @@
+{
+  "source_neff_sha256": "8c6bada1840adbb548de7fd7c9bd323988ec23b13a63537f42ffb4ef521b0a68",
+  "method": "least-squares guided-mode fit in one native axial slice",
+  "scope": "oblique guided-mode consistency diagnostic; does not validate launch/reflection or Maxwell flux",
+  "pairs": [
+    {
+      "pair": "native_pair_02_base.json",
+      "angle_deg": 2,
+      "level": "base",
+      "monitor_db": [
+        0.041927716808620646,
+        0.006867989040296248
+      ],
+      "straight": {
+        "field_sha256": "c02102a94813006fd653f435021df4334f0c1cfb2a220186ff903f345690073c",
+        "field_z_um": 1123.598776,
+        "assumed_center_x_um": 0.0,
+        "field_window_native_units": 24.362919838883233,
+        "monitor_window_linear": 0.9967256,
+        "field_to_monitor_window_ratio": 24.44295585353003,
+        "measured_axial_phase_gradient_rad_um": -1.8228250683658116e-05,
+        "expected_magnitude_phase_gradient_rad_um": 0.0,
+        "fits": {
+          "order_1": {
+            "mode_amplitudes_re_im": [
+              [
+                -2.14176042172038,
+                4.446891049154569
+              ],
+              [
+                -5.560221754216472e-06,
+                1.1663199731297534e-05
+              ],
+              [
+                -1.8973538018496328e-19,
+                -5.251604272976662e-20
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.361977707098887,
+              1.66946293928201e-10,
+              3.8757449237927234e-38
+            ],
+            "projected_energy_fraction_axial": 0.9999562495772306,
+            "gram_condition": 1.00004022985378
+          },
+          "order_3": {
+            "mode_amplitudes_re_im": [
+              [
+                -2.141760421720379,
+                4.446891049154569
+              ],
+              [
+                -5.560221754225602e-06,
+                1.1663199731316396e-05
+              ],
+              [
+                -1.2841019480375193e-17,
+                2.6508743117270583e-17
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.361977707098877,
+              1.6694629392874252e-10,
+              8.676052429528156e-34
+            ],
+            "projected_energy_fraction_axial": 0.9999562495772303,
+            "gram_condition": 1.00004022985378
+          }
+        }
+      },
+      "arc": {
+        "field_sha256": "df4dcb08c69bf659f815f871f6a65ca80cd0c6aec4b2171af6ae7c5843e6126b",
+        "field_z_um": 1121.310927,
+        "assumed_center_x_um": 19.53764508049352,
+        "field_window_native_units": 24.360406961877267,
+        "monitor_window_linear": 0.9966195,
+        "field_to_monitor_window_ratio": 24.44303664726334,
+        "measured_axial_phase_gradient_rad_um": 0.21743417463356537,
+        "expected_magnitude_phase_gradient_rad_um": 0.2517107416183025,
+        "fits": {
+          "order_1": {
+            "mode_amplitudes_re_im": [
+              [
+                -2.5367777637988964,
+                -4.205871262436121
+              ],
+              [
+                0.44692561945536585,
+                -0.027796262620360945
+              ],
+              [
+                -1.6802312743207961e-18,
+                1.490527743307042e-19
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.124594499090538,
+              0.20051514154122257,
+              2.845393864741366e-36
+            ],
+            "projected_energy_fraction_axial": 0.998479316461933,
+            "gram_condition": 1.002329185323482
+          },
+          "order_3": {
+            "mode_amplitudes_re_im": [
+              [
+                -2.5361555413945087,
+                -4.204838407957283
+              ],
+              [
+                0.4466553567421,
+                -0.027796803549173077
+              ],
+              [
+                -1.1732694897848235e-17,
+                -2.2950560227363918e-17
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.11275096717881,
+              0.20027366999396398,
+              6.643843443158527e-34
+            ],
+            "projected_energy_fraction_axial": 0.9984807501602528,
+            "gram_condition": 1.0022394499513159
+          }
+        }
+      },
+      "order_1_contrast_db": [
+        0.042525192587286535,
+        0.006577350106678445
+      ],
+      "order_3_contrast_db": [
+        0.04465780606721323,
+        0.008735512833087808
+      ],
+      "axial_normal_cos_offset_db": 0.002646410784149058,
+      "cubic_minus_monitor_db": [
+        0.002730089258592583,
+        0.00186752379279156
+      ],
+      "remaining_after_cos_offset_db": [
+        8.367847444352506e-05,
+        -0.0007788869913574977
+      ]
+    },
+    {
+      "pair": "native_pair_02_boundary.json",
+      "angle_deg": 2,
+      "level": "boundary",
+      "monitor_db": [
+        0.041927716808620646,
+        0.006867989040296248
+      ],
+      "straight": {
+        "field_sha256": "c02102a94813006fd653f435021df4334f0c1cfb2a220186ff903f345690073c",
+        "field_z_um": 1123.598776,
+        "assumed_center_x_um": 0.0,
+        "field_window_native_units": 24.362919838883233,
+        "monitor_window_linear": 0.9967256,
+        "field_to_monitor_window_ratio": 24.44295585353003,
+        "measured_axial_phase_gradient_rad_um": -1.8228250683658116e-05,
+        "expected_magnitude_phase_gradient_rad_um": 0.0,
+        "fits": {
+          "order_1": {
+            "mode_amplitudes_re_im": [
+              [
+                -2.14176042172038,
+                4.446891049154569
+              ],
+              [
+                -5.560221754216472e-06,
+                1.1663199731297534e-05
+              ],
+              [
+                -1.8973538018496328e-19,
+                -5.251604272976662e-20
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.361977707098887,
+              1.66946293928201e-10,
+              3.8757449237927234e-38
+            ],
+            "projected_energy_fraction_axial": 0.9999562495772306,
+            "gram_condition": 1.00004022985378
+          },
+          "order_3": {
+            "mode_amplitudes_re_im": [
+              [
+                -2.141760421720379,
+                4.446891049154569
+              ],
+              [
+                -5.560221754225602e-06,
+                1.1663199731316396e-05
+              ],
+              [
+                -1.2841019480375193e-17,
+                2.6508743117270583e-17
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.361977707098877,
+              1.6694629392874252e-10,
+              8.676052429528156e-34
+            ],
+            "projected_energy_fraction_axial": 0.9999562495772303,
+            "gram_condition": 1.00004022985378
+          }
+        }
+      },
+      "arc": {
+        "field_sha256": "df4dcb08c69bf659f815f871f6a65ca80cd0c6aec4b2171af6ae7c5843e6126b",
+        "field_z_um": 1121.310927,
+        "assumed_center_x_um": 19.53764508049352,
+        "field_window_native_units": 24.360406961877267,
+        "monitor_window_linear": 0.9966195,
+        "field_to_monitor_window_ratio": 24.44303664726334,
+        "measured_axial_phase_gradient_rad_um": 0.21743417463356537,
+        "expected_magnitude_phase_gradient_rad_um": 0.2517107416183025,
+        "fits": {
+          "order_1": {
+            "mode_amplitudes_re_im": [
+              [
+                -2.5367777637988964,
+                -4.205871262436121
+              ],
+              [
+                0.44692561945536585,
+                -0.027796262620360945
+              ],
+              [
+                -1.6802312743207961e-18,
+                1.490527743307042e-19
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.124594499090538,
+              0.20051514154122257,
+              2.845393864741366e-36
+            ],
+            "projected_energy_fraction_axial": 0.998479316461933,
+            "gram_condition": 1.002329185323482
+          },
+          "order_3": {
+            "mode_amplitudes_re_im": [
+              [
+                -2.5361555413945087,
+                -4.204838407957283
+              ],
+              [
+                0.4466553567421,
+                -0.027796803549173077
+              ],
+              [
+                -1.1732694897848235e-17,
+                -2.2950560227363918e-17
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.11275096717881,
+              0.20027366999396398,
+              6.643843443158527e-34
+            ],
+            "projected_energy_fraction_axial": 0.9984807501602528,
+            "gram_condition": 1.0022394499513159
+          }
+        }
+      },
+      "order_1_contrast_db": [
+        0.042525192587286535,
+        0.006577350106678445
+      ],
+      "order_3_contrast_db": [
+        0.04465780606721323,
+        0.008735512833087808
+      ],
+      "axial_normal_cos_offset_db": 0.002646410784149058,
+      "cubic_minus_monitor_db": [
+        0.002730089258592583,
+        0.00186752379279156
+      ],
+      "remaining_after_cos_offset_db": [
+        8.367847444352506e-05,
+        -0.0007788869913574977
+      ]
+    },
+    {
+      "pair": "native_pair_02_grid.json",
+      "angle_deg": 2,
+      "level": "grid",
+      "monitor_db": [
+        0.043110156804136684,
+        0.0064865025086401455
+      ],
+      "straight": {
+        "field_sha256": "5e19b32fec8d56e69641b1df16d7050304b98cbb1010c03e32d69c719ffdd9a8",
+        "field_z_um": 1123.598776,
+        "assumed_center_x_um": 0.0,
+        "field_window_native_units": 24.358453790319626,
+        "monitor_window_linear": 0.9964901,
+        "field_to_monitor_window_ratio": 24.444250665731275,
+        "measured_axial_phase_gradient_rad_um": -4.874158664375521e-06,
+        "expected_magnitude_phase_gradient_rad_um": 0.0,
+        "fits": {
+          "order_1": {
+            "mode_amplitudes_re_im": [
+              [
+                -2.623479182163116,
+                4.183826966338707
+              ],
+              [
+                4.996014092738598e-05,
+                0.00010798722995475285
+              ],
+              [
+                -5.189978602567796e-06,
+                -0.0001595167688544107
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.387051103506185,
+              1.4157257514784942e-08,
+              2.5472535423646612e-08
+            ],
+            "projected_energy_fraction_axial": 0.9999575123611515,
+            "gram_condition": 1.0005964507902687
+          },
+          "order_3": {
+            "mode_amplitudes_re_im": [
+              [
+                -2.621890030169151,
+                4.181291885315445
+              ],
+              [
+                5.660756960712707e-05,
+                9.695421394822947e-05
+              ],
+              [
+                -4.3370264795353335e-05,
+                -9.86700132305325e-05
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.357509160505177,
+              1.2604536539144794e-08,
+              1.1616751379332521e-08
+            ],
+            "projected_energy_fraction_axial": 0.999961725038233,
+            "gram_condition": 1.0000567636463622
+          }
+        }
+      },
+      "arc": {
+        "field_sha256": "e496953de6d0e9103e20ad89f8db240ea7561ac95dc22a0e1f6e9ffeca12ac44",
+        "field_z_um": 1121.310927,
+        "assumed_center_x_um": 19.53764508049352,
+        "field_window_native_units": 24.35736263616747,
+        "monitor_window_linear": 0.9964432,
+        "field_to_monitor_window_ratio": 24.44430614426138,
+        "measured_axial_phase_gradient_rad_um": 0.2147559789795905,
+        "expected_magnitude_phase_gradient_rad_um": 0.2517107416183025,
+        "fits": {
+          "order_1": {
+            "mode_amplitudes_re_im": [
+              [
+                -2.2605260412286716,
+                -4.361429709342689
+              ],
+              [
+                0.4574635459433864,
+                -0.02082299877491267
+              ],
+              [
+                0.00017160084626712023,
+                9.064736120837497e-05
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.132047092610026,
+              0.20970649314507686,
+              3.7663794533633436e-08
+            ],
+            "projected_energy_fraction_axial": 0.9985154155575813,
+            "gram_condition": 1.0023331491928256
+          },
+          "order_3": {
+            "mode_amplitudes_re_im": [
+              [
+                -2.259105256246858,
+                -4.358700463514699
+              ],
+              [
+                0.456934785169497,
+                -0.020977815795275023
+              ],
+              [
+                0.00013863012935421163,
+                2.7272536326751625e-05
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.101826289445434,
+              0.20922946665343484,
+              1.9962104002459437e-08
+            ],
+            "projected_energy_fraction_axial": 0.9985200771510093,
+            "gram_condition": 1.0022396321440667
+          }
+        }
+      },
+      "order_1_contrast_db": [
+        0.04565124194158826,
+        0.008074266798776548
+      ],
+      "order_3_contrast_db": [
+        0.04582922544095167,
+        0.008290552717905856
+      ],
+      "axial_normal_cos_offset_db": 0.002646410784149058,
+      "cubic_minus_monitor_db": [
+        0.0027190686368149877,
+        0.0018040502092657104
+      ],
+      "remaining_after_cos_offset_db": [
+        7.265785266592989e-05,
+        -0.0008423605748833474
+      ]
+    },
+    {
+      "pair": "native_pair_02_step.json",
+      "angle_deg": 2,
+      "level": "step",
+      "monitor_db": [
+        0.04189863264612598,
+        0.006859750422551972
+      ],
+      "straight": {
+        "field_sha256": "0916c810fb4f4ebcf92c509ca5754d5894e0c596036a984d448591aa3baa211d",
+        "field_z_um": 1123.598776,
+        "assumed_center_x_um": 0.0,
+        "field_window_native_units": 24.36294039175834,
+        "monitor_window_linear": 0.9967266,
+        "field_to_monitor_window_ratio": 24.442951950673674,
+        "measured_axial_phase_gradient_rad_um": -1.8934560582921888e-05,
+        "expected_magnitude_phase_gradient_rad_um": 0.0,
+        "fits": {
+          "order_1": {
+            "mode_amplitudes_re_im": [
+              [
+                -2.1417689648431733,
+                4.446889463200219
+              ],
+              [
+                -3.969905305675325e-06,
+                1.3397764589675182e-05
+              ],
+              [
+                -6.835555884342204e-19,
+                -4.3198680309969317e-19
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.362000196686523,
+              1.9526024413638333e-10,
+              6.5386084053194635e-37
+            ],
+            "projected_energy_fraction_axial": 0.999956329104815,
+            "gram_condition": 1.00004022985378
+          },
+          "order_3": {
+            "mode_amplitudes_re_im": [
+              [
+                -2.1417689648431733,
+                4.446889463200217
+              ],
+              [
+                -3.969905305684524e-06,
+                1.3397764589694152e-05
+              ],
+              [
+                -1.2583521464409886e-17,
+                2.634441872550325e-17
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.362000196686516,
+              1.952602441369646e-10,
+              8.523734104299107e-34
+            ],
+            "projected_energy_fraction_axial": 0.9999563291048141,
+            "gram_condition": 1.00004022985378
+          }
+        }
+      },
+      "arc": {
+        "field_sha256": "971e8b6143f1141746420d37f994b43087bd1ce05eea10db2093c3ce9a78fef8",
+        "field_z_um": 1122.310313,
+        "assumed_center_x_um": 19.572544408632798,
+        "field_window_native_units": 24.360259134144,
+        "monitor_window_linear": 0.9966139,
+        "field_to_monitor_window_ratio": 24.44302566334264,
+        "measured_axial_phase_gradient_rad_um": 0.2167558416654284,
+        "expected_magnitude_phase_gradient_rad_um": 0.2517107416183025,
+        "fits": {
+          "order_1": {
+            "mode_amplitudes_re_im": [
+              [
+                -2.5104410707595384,
+                -4.222515651279602
+              ],
+              [
+                0.44663289165681636,
+                -0.03307522827296777
+              ],
+              [
+                4.715927095423366e-18,
+                -2.642545355034655e-19
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.131952795057508,
+              0.2005749106350384,
+              2.2309798828882416e-35
+            ],
+            "projected_energy_fraction_axial": 0.9984881627112494,
+            "gram_condition": 1.0024649526805516
+          },
+          "order_3": {
+            "mode_amplitudes_re_im": [
+              [
+                -2.509453629975843,
+                -4.220844478657918
+              ],
+              [
+                0.44619225150157815,
+                -0.033079176648939
+              ],
+              [
+                -3.3599322211064426e-18,
+                -1.7741255014313032e-17
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.11288563401597,
+              0.20018175722781925,
+              3.260412740133165e-34
+            ],
+            "projected_energy_fraction_axial": 0.9984905514041413,
+            "gram_condition": 1.0022394484806048
+          }
+        }
+      },
+      "order_1_contrast_db": [
+        0.041204752508414974,
+        0.005257158208830811
+      ],
+      "order_3_contrast_db": [
+        0.04463756046328562,
+        0.008731885001748145
+      ],
+      "axial_normal_cos_offset_db": 0.002646410784149058,
+      "cubic_minus_monitor_db": [
+        0.0027389278171596407,
+        0.001872134579196173
+      ],
+      "remaining_after_cos_offset_db": [
+        9.251703301058284e-05,
+        -0.0007742762049528849
+      ]
+    },
+    {
+      "pair": "native_pair_02_wide.json",
+      "angle_deg": 2,
+      "level": "wide",
+      "monitor_db": [
+        0.04342611613532764,
+        0.007869528975591194
+      ],
+      "straight": {
+        "field_sha256": "91bc527cf3b3dce8e467c460142fdfa9bcb7607c1a306e18cc3e68a7a526525e",
+        "field_z_um": 1123.598776,
+        "assumed_center_x_um": 0.0,
+        "field_window_native_units": 24.365882757511038,
+        "monitor_window_linear": 0.9968402,
+        "field_to_monitor_window_ratio": 24.443118122153418,
+        "measured_axial_phase_gradient_rad_um": -0.00022502484143938105,
+        "expected_magnitude_phase_gradient_rad_um": 0.0,
+        "fits": {
+          "order_1": {
+            "mode_amplitudes_re_im": [
+              [
+                -2.125234370853769,
+                4.454781402826008
+              ],
+              [
+                0.00035309672685360856,
+                -4.7827295104092734e-05
+              ],
+              [
+                1.6263032587282567e-18,
+                1.4162390878091902e-18
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.361698478022667,
+              1.2696474867170585e-07,
+              4.650595443188755e-36
+            ],
+            "projected_energy_fraction_axial": 0.9998231992013653,
+            "gram_condition": 1.00004022985378
+          },
+          "order_3": {
+            "mode_amplitudes_re_im": [
+              [
+                -2.125234370853769,
+                4.454781402826007
+              ],
+              [
+                0.0003530967268535984,
+                -4.78272951040733e-05
+              ],
+              [
+                -1.1655173354219173e-17,
+                2.9483522828027686e-17
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.361698478022657,
+              1.2696474867169677e-07,
+              1.0051211842677303e-33
+            ],
+            "projected_energy_fraction_axial": 0.9998231992013649,
+            "gram_condition": 1.00004022985378
+          }
+        }
+      },
+      "arc": {
+        "field_sha256": "2a7a978f033805ded7d6ba4b2ce921565ef2f27498f9c7e09ce1bbbc05bdc4c9",
+        "field_z_um": 1121.310927,
+        "assumed_center_x_um": 19.53764508049352,
+        "field_window_native_units": 24.35776483793856,
+        "monitor_window_linear": 0.9965085,
+        "field_to_monitor_window_ratio": 24.443107949343695,
+        "measured_axial_phase_gradient_rad_um": 0.2167098006977136,
+        "expected_magnitude_phase_gradient_rad_um": 0.2517107416183025,
+        "fits": {
+          "order_1": {
+            "mode_amplitudes_re_im": [
+              [
+                -2.564201513778951,
+                -4.188180315520971
+              ],
+              [
+                0.4493180323480932,
+                -0.03755806541676415
+              ],
+              [
+                -4.878090796417346e-18,
+                -1.8496094269776425e-18
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.115983758583603,
+              0.20329730247101205,
+              2.721682485045617e-35
+            ],
+            "projected_energy_fraction_axial": 0.998345687011335,
+            "gram_condition": 1.002329185323482
+          },
+          "order_3": {
+            "mode_amplitudes_re_im": [
+              [
+                -2.563571535473241,
+                -4.187152094445002
+              ],
+              [
+                0.4490453138416616,
+                -0.0375537364830012
+              ],
+              [
+                -2.4549241518316752e-17,
+                -2.2367989926453683e-17
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.104141679503805,
+              0.203051977006991,
+              1.1029922324745805e-33
+            ],
+            "projected_energy_fraction_axial": 0.9983469607725938,
+            "gram_condition": 1.0022394499513159
+          }
+        }
+      },
+      "order_1_contrast_db": [
+        0.044025809696824104,
+        0.007568339854446604
+      ],
+      "order_3_contrast_db": [
+        0.04615892306195234,
+        0.009727448953974196
+      ],
+      "axial_normal_cos_offset_db": 0.002646410784149058,
+      "cubic_minus_monitor_db": [
+        0.002732806926624698,
+        0.0018579199783830026
+      ],
+      "remaining_after_cos_offset_db": [
+        8.63961424756401e-05,
+        -0.0007884908057660552
+      ]
+    },
+    {
+      "pair": "native_pair_02_window.json",
+      "angle_deg": 2,
+      "level": "window",
+      "monitor_db": [
+        0.04192464127046994,
+        0.006893743463433416
+      ],
+      "straight": {
+        "field_sha256": "b106523a685b1e2eaa394d167ae0aac4deb1d7910208a72cd7e6936229f8ab7f",
+        "field_z_um": 1123.598776,
+        "assumed_center_x_um": 0.0,
+        "field_window_native_units": 24.36441719839447,
+        "monitor_window_linear": 0.9967845,
+        "field_to_monitor_window_ratio": 24.443013708975684,
+        "measured_axial_phase_gradient_rad_um": 6.460859859802109e-06,
+        "expected_magnitude_phase_gradient_rad_um": 0.0,
+        "fits": {
+          "order_1": {
+            "mode_amplitudes_re_im": [
+              [
+                -2.141764919152809,
+                4.446888315298554
+              ],
+              [
+                7.476722658005645e-06,
+                1.2117507335076627e-06
+              ],
+              [
+                6.2341624917916505e-19,
+                1.0299920638612292e-18
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.36197265765245,
+              5.736972154489136e-11,
+              1.4495314713577335e-36
+            ],
+            "projected_energy_fraction_axial": 0.9998945881995235,
+            "gram_condition": 1.00004022985378
+          },
+          "order_3": {
+            "mode_amplitudes_re_im": [
+              [
+                -2.14176491915281,
+                4.446888315298555
+              ],
+              [
+                7.4767226579964295e-06,
+                1.2117507335267453e-06
+              ],
+              [
+                -1.2333646744969867e-17,
+                2.7375469580548546e-17
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.361972657652462,
+              5.7369721544799813e-11,
+              9.015351767852446e-34
+            ],
+            "projected_energy_fraction_axial": 0.9998945881995237,
+            "gram_condition": 1.0000402298537803
+          }
+        }
+      },
+      "arc": {
+        "field_sha256": "9c4f94362bbef18ac81b687136c41c642924731b0801fa857c86e4121b8bd478",
+        "field_z_um": 1121.310927,
+        "assumed_center_x_um": 19.53764508049352,
+        "field_window_native_units": 24.363116240461498,
+        "monitor_window_linear": 0.9967322,
+        "field_to_monitor_window_ratio": 24.44299104660359,
+        "measured_axial_phase_gradient_rad_um": 0.2173968871973762,
+        "expected_magnitude_phase_gradient_rad_um": 0.2517107416183025,
+        "fits": {
+          "order_1": {
+            "mode_amplitudes_re_im": [
+              [
+                -2.536768251165841,
+                -4.205878664615672
+              ],
+              [
+                0.4467419919243607,
+                -0.02784021386884855
+              ],
+              [
+                -9.756181592919494e-19,
+                -8.401156371639479e-19
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.12460850159231,
+              0.2003534848568088,
+              1.6576250765475976e-36
+            ],
+            "projected_energy_fraction_axial": 0.9983622853597705,
+            "gram_condition": 1.0023291853234821
+          },
+          "order_3": {
+            "mode_amplitudes_re_im": [
+              [
+                -2.536146023585666,
+                -4.204845863933105
+              ],
+              [
+                0.44647204453142064,
+                -0.027841032266895827
+              ],
+              [
+                -2.2869271348206327e-17,
+                -1.804613118230634e-17
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.112765392384734,
+              0.20011240962575322,
+              8.486664226469e-34
+            ],
+            "projected_energy_fraction_axial": 0.9983637446157054,
+            "gram_condition": 1.0022394499513159
+          }
+        }
+      },
+      "order_1_contrast_db": [
+        0.04252177168570216,
+        0.006602811827717573
+      ],
+      "order_3_contrast_db": [
+        0.04465430779435619,
+        0.008760841358146951
+      ],
+      "axial_normal_cos_offset_db": 0.002646410784149058,
+      "cubic_minus_monitor_db": [
+        0.0027296665238862525,
+        0.0018670978947135358
+      ],
+      "remaining_after_cos_offset_db": [
+        8.325573973719464e-05,
+        -0.0007793128894355221
+      ]
+    },
+    {
+      "pair": "native_pair_05_base.json",
+      "angle_deg": 5,
+      "level": "base",
+      "monitor_db": [
+        0.027041506915608107,
+        0.016522429118876438
+      ],
+      "straight": {
+        "field_sha256": "a859d8b584ff13f057b6727057ae709cc656a78ecf0ea9d5852c19cf01b8c9a2",
+        "field_z_um": 1908.996939,
+        "assumed_center_x_um": 0.0,
+        "field_window_native_units": 24.36303920844605,
+        "monitor_window_linear": 0.9967312,
+        "field_to_monitor_window_ratio": 24.442938285112426,
+        "measured_axial_phase_gradient_rad_um": 1.4906806315942247e-05,
+        "expected_magnitude_phase_gradient_rad_um": 0.0,
+        "fits": {
+          "order_1": {
+            "mode_amplitudes_re_im": [
+              [
+                -4.729986039663582,
+                -1.410380500798128
+              ],
+              [
+                4.298893846135551e-06,
+                1.067802126403238e-05
+              ],
+              [
+                2.964615315390051e-19,
+                6.2511031507367365e-19
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.361941092443953,
+              1.3250062641546978e-10,
+              4.786523456939601e-37
+            ],
+            "projected_energy_fraction_axial": 0.9999498473035897,
+            "gram_condition": 1.0000402298537803
+          },
+          "order_3": {
+            "mode_amplitudes_re_im": [
+              [
+                -4.729986039663579,
+                -1.4103805007981276
+              ],
+              [
+                4.298893846115318e-06,
+                1.067802126402637e-05
+              ],
+              [
+                -2.805373121306243e-17,
+                -7.455584001732352e-18
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.361941092443928,
+              1.3250062641516748e-10,
+              8.425975677816405e-34
+            ],
+            "projected_energy_fraction_axial": 0.9999498473035887,
+            "gram_condition": 1.0000402298537805
+          }
+        }
+      },
+      "arc": {
+        "field_sha256": "c88649849889476e3d779acb4327d4939daa73f2d38ba7d46a1193245fd5b683",
+        "field_z_um": 1906.194551,
+        "assumed_center_x_um": 83.22625147940056,
+        "field_window_native_units": 24.34516277696485,
+        "monitor_window_linear": 0.9959797,
+        "field_to_monitor_window_ratio": 24.4434327094868,
+        "measured_axial_phase_gradient_rad_um": 0.6138581254308335,
+        "expected_magnitude_phase_gradient_rad_um": 0.6286061037016303,
+        "fits": {
+          "order_1": {
+            "mode_amplitudes_re_im": [
+              [
+                2.6929905211844685,
+                -4.107767904577818
+              ],
+              [
+                0.0650456408998758,
+                0.24437824459177646
+              ],
+              [
+                2.7055417670275357e-19,
+                -4.714406528914816e-18
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.125955105069036,
+              0.06395166182983372,
+              2.229882848240595e-35
+            ],
+            "projected_energy_fraction_axial": 0.9968898794848405,
+            "gram_condition": 1.0056393098093521
+          },
+          "order_3": {
+            "mode_amplitudes_re_im": [
+              [
+                2.692526807925608,
+                -4.107111502018258
+              ],
+              [
+                0.06512598191516658,
+                0.24409382496437587
+              ],
+              [
+                1.4608353553105204e-18,
+                -1.3323359490694216e-18
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.118065501408733,
+              0.06382318890615396,
+              3.90915901650793e-36
+            ],
+            "projected_energy_fraction_axial": 0.9968943582943528,
+            "gram_condition": 1.0056200299903746
+          }
+        }
+      },
+      "order_1_contrast_db": [
+        0.042273734012235754,
+        0.03077694230546587
+      ],
+      "order_3_contrast_db": [
+        0.04369418418265457,
+        0.03221670959748793
+      ],
+      "axial_normal_cos_offset_db": 0.016557739825009406,
+      "cubic_minus_monitor_db": [
+        0.016652677267046462,
+        0.015694280478611492
+      ],
+      "remaining_after_cos_offset_db": [
+        9.493744203705606e-05,
+        -0.0008634593463979143
+      ]
+    },
+    {
+      "pair": "native_pair_05_boundary.json",
+      "angle_deg": 5,
+      "level": "boundary",
+      "monitor_db": [
+        0.027041506915608107,
+        0.016522429118876438
+      ],
+      "straight": {
+        "field_sha256": "a859d8b584ff13f057b6727057ae709cc656a78ecf0ea9d5852c19cf01b8c9a2",
+        "field_z_um": 1908.996939,
+        "assumed_center_x_um": 0.0,
+        "field_window_native_units": 24.36303920844605,
+        "monitor_window_linear": 0.9967312,
+        "field_to_monitor_window_ratio": 24.442938285112426,
+        "measured_axial_phase_gradient_rad_um": 1.4906806315942247e-05,
+        "expected_magnitude_phase_gradient_rad_um": 0.0,
+        "fits": {
+          "order_1": {
+            "mode_amplitudes_re_im": [
+              [
+                -4.729986039663582,
+                -1.410380500798128
+              ],
+              [
+                4.298893846135551e-06,
+                1.067802126403238e-05
+              ],
+              [
+                2.964615315390051e-19,
+                6.2511031507367365e-19
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.361941092443953,
+              1.3250062641546978e-10,
+              4.786523456939601e-37
+            ],
+            "projected_energy_fraction_axial": 0.9999498473035897,
+            "gram_condition": 1.0000402298537803
+          },
+          "order_3": {
+            "mode_amplitudes_re_im": [
+              [
+                -4.729986039663579,
+                -1.4103805007981276
+              ],
+              [
+                4.298893846115318e-06,
+                1.067802126402637e-05
+              ],
+              [
+                -2.805373121306243e-17,
+                -7.455584001732352e-18
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.361941092443928,
+              1.3250062641516748e-10,
+              8.425975677816405e-34
+            ],
+            "projected_energy_fraction_axial": 0.9999498473035887,
+            "gram_condition": 1.0000402298537805
+          }
+        }
+      },
+      "arc": {
+        "field_sha256": "c88649849889476e3d779acb4327d4939daa73f2d38ba7d46a1193245fd5b683",
+        "field_z_um": 1906.194551,
+        "assumed_center_x_um": 83.22625147940056,
+        "field_window_native_units": 24.34516277696485,
+        "monitor_window_linear": 0.9959797,
+        "field_to_monitor_window_ratio": 24.4434327094868,
+        "measured_axial_phase_gradient_rad_um": 0.6138581254308335,
+        "expected_magnitude_phase_gradient_rad_um": 0.6286061037016303,
+        "fits": {
+          "order_1": {
+            "mode_amplitudes_re_im": [
+              [
+                2.6929905211844685,
+                -4.107767904577818
+              ],
+              [
+                0.0650456408998758,
+                0.24437824459177646
+              ],
+              [
+                2.7055417670275357e-19,
+                -4.714406528914816e-18
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.125955105069036,
+              0.06395166182983372,
+              2.229882848240595e-35
+            ],
+            "projected_energy_fraction_axial": 0.9968898794848405,
+            "gram_condition": 1.0056393098093521
+          },
+          "order_3": {
+            "mode_amplitudes_re_im": [
+              [
+                2.692526807925608,
+                -4.107111502018258
+              ],
+              [
+                0.06512598191516658,
+                0.24409382496437587
+              ],
+              [
+                1.4608353553105204e-18,
+                -1.3323359490694216e-18
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.118065501408733,
+              0.06382318890615396,
+              3.90915901650793e-36
+            ],
+            "projected_energy_fraction_axial": 0.9968943582943528,
+            "gram_condition": 1.0056200299903746
+          }
+        }
+      },
+      "order_1_contrast_db": [
+        0.042273734012235754,
+        0.03077694230546587
+      ],
+      "order_3_contrast_db": [
+        0.04369418418265457,
+        0.03221670959748793
+      ],
+      "axial_normal_cos_offset_db": 0.016557739825009406,
+      "cubic_minus_monitor_db": [
+        0.016652677267046462,
+        0.015694280478611492
+      ],
+      "remaining_after_cos_offset_db": [
+        9.493744203705606e-05,
+        -0.0008634593463979143
+      ]
+    },
+    {
+      "pair": "native_pair_05_grid.json",
+      "angle_deg": 5,
+      "level": "grid",
+      "monitor_db": [
+        0.029781061465137603,
+        0.013520571517586687
+      ],
+      "straight": {
+        "field_sha256": "89f619d7de36136aefee5a5213d0f12044e02c2f7c26f01497bedfed22dad99e",
+        "field_z_um": 1908.996939,
+        "assumed_center_x_um": 0.0,
+        "field_window_native_units": 24.358608091001216,
+        "monitor_window_linear": 0.9964967,
+        "field_to_monitor_window_ratio": 24.444243609638864,
+        "measured_axial_phase_gradient_rad_um": 2.912215167018998e-05,
+        "expected_magnitude_phase_gradient_rad_um": 0.0,
+        "fits": {
+          "order_1": {
+            "mode_amplitudes_re_im": [
+              [
+                -4.383083104371987,
+                -2.2749884242387837
+              ],
+              [
+                -8.05202946641825e-05,
+                6.850577565001134e-05
+              ],
+              [
+                0.0001535302179895178,
+                -2.6066656857677358e-05
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.38698983025164,
+              1.1176559150216464e-08,
+              2.4250998435644757e-08
+            ],
+            "projected_energy_fraction_axial": 0.9999486655995791,
+            "gram_condition": 1.0005964507902685
+          },
+          "order_3": {
+            "mode_amplitudes_re_im": [
+              [
+                -4.380428588331299,
+                -2.273610894913005
+              ],
+              [
+                -6.936189445828968e-05,
+                7.440343553792518e-05
+              ],
+              [
+                8.974319848120628e-05,
+                -5.911994574651845e-05
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.357461118937252,
+              1.0346943622689104e-08,
+              1.1549009658708472e-08
+            ],
+            "projected_energy_fraction_axial": 0.9999534183190831,
+            "gram_condition": 1.000056763646361
+          }
+        }
+      },
+      "arc": {
+        "field_sha256": "3f1900eccefe97498beaeed57b8d6d581c14ace734dc1f2ce8699ad27ab80b06",
+        "field_z_um": 1906.194551,
+        "assumed_center_x_um": 83.22625147940056,
+        "field_window_native_units": 24.346220558854306,
+        "monitor_window_linear": 0.9959763,
+        "field_to_monitor_window_ratio": 24.444578208190602,
+        "measured_axial_phase_gradient_rad_um": 0.604358531560414,
+        "expected_magnitude_phase_gradient_rad_um": 0.6286061037016303,
+        "fits": {
+          "order_1": {
+            "mode_amplitudes_re_im": [
+              [
+                2.540032646899254,
+                -4.204450748943831
+              ],
+              [
+                0.17372177301132216,
+                0.26264543923380884
+              ],
+              [
+                -2.5557158738124912e-05,
+                0.00018686121414825596
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.129171947608373,
+              0.0991618811685177,
+              3.5570281715726086e-08
+            ],
+            "projected_energy_fraction_axial": 0.9973563729922232,
+            "gram_condition": 1.0056620640885356
+          },
+          "order_3": {
+            "mode_amplitudes_re_im": [
+              [
+                2.538421796968749,
+                -4.201782242091887
+              ],
+              [
+                0.1736183032354742,
+                0.2622346528891862
+              ],
+              [
+                1.123131864358713e-05,
+                0.00012573001482449927
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.098559229284774,
+              0.09891032839427706,
+              1.59341791462426e-08
+            ],
+            "projected_energy_fraction_axial": 0.9973644070083554,
+            "gram_condition": 1.0056201224823942
+          }
+        }
+      },
+      "order_1_contrast_db": [
+        0.046157788932697334,
+        0.028346482232760692
+      ],
+      "order_3_contrast_db": [
+        0.046409396072851876,
+        0.028620659218244127
+      ],
+      "axial_normal_cos_offset_db": 0.016557739825009406,
+      "cubic_minus_monitor_db": [
+        0.016628334607714273,
+        0.01510008770065744
+      ],
+      "remaining_after_cos_offset_db": [
+        7.059478270486641e-05,
+        -0.0014576521243519665
+      ]
+    },
+    {
+      "pair": "native_pair_05_step.json",
+      "angle_deg": 5,
+      "level": "step",
+      "monitor_db": [
+        0.025543075188658556,
+        0.014945898969451952
+      ],
+      "straight": {
+        "field_sha256": "a91541cf2b1327fa374e21d1cd7bb00acef448ce09f02998497ca0841065f489",
+        "field_z_um": 1908.996939,
+        "assumed_center_x_um": 0.0,
+        "field_window_native_units": 24.36306859660819,
+        "monitor_window_linear": 0.9967322,
+        "field_to_monitor_window_ratio": 24.442943246549266,
+        "measured_axial_phase_gradient_rad_um": 1.391741121127391e-05,
+        "expected_magnitude_phase_gradient_rad_um": 0.0,
+        "fits": {
+          "order_1": {
+            "mode_amplitudes_re_im": [
+              [
+                -4.729986991436521,
+                -1.4103884429972837
+              ],
+              [
+                4.0444332157299e-06,
+                1.0908027148301471e-05
+              ],
+              [
+                2.5741331267058187e-18,
+                4.2690460541616737e-19
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.36197249929901,
+              1.3534249630458125e-10,
+              6.80840889612981e-36
+            ],
+            "projected_energy_fraction_axial": 0.9999499302163849,
+            "gram_condition": 1.0000402298537803
+          },
+          "order_3": {
+            "mode_amplitudes_re_im": [
+              [
+                -4.729986991436518,
+                -1.4103884429972833
+              ],
+              [
+                4.044433215709856e-06,
+                1.0908027148295422e-05
+              ],
+              [
+                -2.602169917259936e-17,
+                -8.079000250911517e-18
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.361972499298982,
+              1.3534249630428714e-10,
+              7.423990728834866e-34
+            ],
+            "projected_energy_fraction_axial": 0.9999499302163837,
+            "gram_condition": 1.0000402298537805
+          }
+        }
+      },
+      "arc": {
+        "field_sha256": "47a5916ec882548f81dd7e4479fec6ec1f46b09d6542f0c0080ecf2911578fad",
+        "field_z_um": 1906.194551,
+        "assumed_center_x_um": 83.22625147940056,
+        "field_window_native_units": 24.344271137389764,
+        "monitor_window_linear": 0.9959439,
+        "field_to_monitor_window_ratio": 24.443416077341066,
+        "measured_axial_phase_gradient_rad_um": 0.6141669232927215,
+        "expected_magnitude_phase_gradient_rad_um": 0.6286061037016303,
+        "fits": {
+          "order_1": {
+            "mode_amplitudes_re_im": [
+              [
+                2.6868745200495683,
+                -4.112784008684292
+              ],
+              [
+                0.0698660958224109,
+                0.24421599255770132
+              ],
+              [
+                -2.840818855196883e-19,
+                3.0572621966380112e-18
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.134286988580833,
+              0.06452272236640953,
+              9.427554656672297e-36
+            ],
+            "projected_energy_fraction_axial": 0.9972890868861753,
+            "gram_condition": 1.0056393098093521
+          },
+          "order_3": {
+            "mode_amplitudes_re_im": [
+              [
+                2.686410503276514,
+                -4.112126726358048
+              ],
+              [
+                0.0699439683817264,
+                0.24393075298847516
+              ],
+              [
+                3.868508440929301e-18,
+                1.0821002631955784e-18
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.12638760574254,
+              0.06439437096650844,
+              1.613629853714919e-35
+            ],
+            "projected_energy_fraction_axial": 0.9972933789746731,
+            "gram_condition": 1.0056200299903746
+          }
+        }
+      },
+      "order_1_contrast_db": [
+        0.04077975847898707,
+        0.02918444148819059
+      ],
+      "order_3_contrast_db": [
+        0.04220147851774569,
+        0.03062541281785555
+      ],
+      "axial_normal_cos_offset_db": 0.016557739825009406,
+      "cubic_minus_monitor_db": [
+        0.01665840332908713,
+        0.015679513848403596
+      ],
+      "remaining_after_cos_offset_db": [
+        0.00010066350407772484,
+        -0.00087822597660581
+      ]
+    },
+    {
+      "pair": "native_pair_05_wide.json",
+      "angle_deg": 5,
+      "level": "wide",
+      "monitor_db": [
+        0.03524692778860979,
+        0.023841082129342488
+      ],
+      "straight": {
+        "field_sha256": "d2a75f9f73b6d33aba8a9caef1734ac4b899208dea642d4b6053d5182ed0eb80",
+        "field_z_um": 1908.996939,
+        "assumed_center_x_um": 0.0,
+        "field_window_native_units": 24.365204900987578,
+        "monitor_window_linear": 0.9968175,
+        "field_to_monitor_window_ratio": 24.44299473172128,
+        "measured_axial_phase_gradient_rad_um": -0.00023750409376532302,
+        "expected_magnitude_phase_gradient_rad_um": 0.0,
+        "fits": {
+          "order_1": {
+            "mode_amplitudes_re_im": [
+              [
+                -4.7387657537137775,
+                -1.3805469756251534
+              ],
+              [
+                0.00022215967728471462,
+                0.00012628440003232977
+              ],
+              [
+                -1.0842021724855044e-19,
+                1.8973538018496328e-19
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.36181082047826,
+              6.530267190277403e-08,
+              4.775445800215542e-38
+            ],
+            "projected_energy_fraction_axial": 0.999855623180728,
+            "gram_condition": 1.0000402298537803
+          },
+          "order_3": {
+            "mode_amplitudes_re_im": [
+              [
+                -4.738765753713776,
+                -1.380546975625153
+              ],
+              [
+                0.00022215967728469465,
+                0.00012628440003232375
+              ],
+              [
+                -2.7538735181131813e-17,
+                -7.670730370334944e-18
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.361810820478244,
+              6.530267190276366e-08,
+              8.172220397908857e-34
+            ],
+            "projected_energy_fraction_axial": 0.9998556231807273,
+            "gram_condition": 1.0000402298537805
+          }
+        }
+      },
+      "arc": {
+        "field_sha256": "f42355032f97d833db98aedaec2f548974f45a1d693922f28805377f0ecf14eb",
+        "field_z_um": 1906.194551,
+        "assumed_center_x_um": 83.22625147940056,
+        "field_window_native_units": 24.303066735336408,
+        "monitor_window_linear": 0.9942517,
+        "field_to_monitor_window_ratio": 24.443575741772843,
+        "measured_axial_phase_gradient_rad_um": 0.6119420351093171,
+        "expected_magnitude_phase_gradient_rad_um": 0.6286061037016303,
+        "fits": {
+          "order_1": {
+            "mode_amplitudes_re_im": [
+              [
+                2.4922175561857216,
+                -4.227177101089187
+              ],
+              [
+                0.10473878176755094,
+                0.24200151949900853
+              ],
+              [
+                -5.411083533826302e-19,
+                2.3538213372314806e-18
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.08017459133312,
+              0.06953494784597967,
+              5.833273137706657e-36
+            ],
+            "projected_energy_fraction_axial": 0.9969284178906843,
+            "gram_condition": 1.0056393098093521
+          },
+          "order_3": {
+            "mode_amplitudes_re_im": [
+              [
+                2.491782290104178,
+                -4.226498751737071
+              ],
+              [
+                0.10479550369340973,
+                0.24171328536018644
+              ],
+              [
+                9.17079973056531e-18,
+                2.4888306053260857e-18
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.072270679711846,
+              0.06940740991397039,
+              9.029784548014458e-35
+            ],
+            "projected_energy_fraction_axial": 0.9969323071823006,
+            "gram_condition": 1.0056200299903746
+          }
+        }
+      },
+      "order_1_contrast_db": [
+        0.05049934981923749,
+        0.03797655921172897
+      ],
+      "order_3_contrast_db": [
+        0.05192508228788732,
+        0.0394211291137734
+      ],
+      "axial_normal_cos_offset_db": 0.016557739825009406,
+      "cubic_minus_monitor_db": [
+        0.01667815449927753,
+        0.015580046984430912
+      ],
+      "remaining_after_cos_offset_db": [
+        0.00012041467426812322,
+        -0.0009776928405784945
+      ]
+    },
+    {
+      "pair": "native_pair_05_window.json",
+      "angle_deg": 5,
+      "level": "window",
+      "monitor_db": [
+        0.027015191138485765,
+        0.016514192238477887
+      ],
+      "straight": {
+        "field_sha256": "02de8306257de8ce4c03a1c81acc80f1bc79a79c2c578aa5aedeacb1471b0b3a",
+        "field_z_um": 1908.996939,
+        "assumed_center_x_um": 0.0,
+        "field_window_native_units": 24.36389585893345,
+        "monitor_window_linear": 0.9967654,
+        "field_to_monitor_window_ratio": 24.44295905429046,
+        "measured_axial_phase_gradient_rad_um": -7.306774045006626e-06,
+        "expected_magnitude_phase_gradient_rad_um": 0.0,
+        "fits": {
+          "order_1": {
+            "mode_amplitudes_re_im": [
+              [
+                -4.729987117253893,
+                -1.4103798653683455
+              ],
+              [
+                -3.7648309900853626e-06,
+                -1.1693709838988426e-06
+              ],
+              [
+                -2.019326546254252e-18,
+                1.2218450264143282e-19
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.36194949402423,
+              1.554138088189168e-11,
+              4.092608753092861e-36
+            ],
+            "projected_energy_fraction_axial": 0.9999150332447736,
+            "gram_condition": 1.00004022985378
+          },
+          "order_3": {
+            "mode_amplitudes_re_im": [
+              [
+                -4.7299871172538905,
+                -1.4103798653683453
+              ],
+              [
+                -3.7648309901056122e-06,
+                -1.169370983904833e-06
+              ],
+              [
+                -2.7009339589097875e-17,
+                -8.131516293641283e-18
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.361949494024195,
+              1.554138088205816e-11,
+              7.956259822729633e-34
+            ],
+            "projected_energy_fraction_axial": 0.9999150332447725,
+            "gram_condition": 1.00004022985378
+          }
+        }
+      },
+      "arc": {
+        "field_sha256": "47b3c575d39d362ee56a4f5f8017752dbee837955eb7ee243996e0150b8ded14",
+        "field_z_um": 1906.194551,
+        "assumed_center_x_um": 83.22625147940056,
+        "field_window_native_units": 24.353383119870536,
+        "monitor_window_linear": 0.9963278,
+        "field_to_monitor_window_ratio": 24.44314323044136,
+        "measured_axial_phase_gradient_rad_um": 0.6139132504012953,
+        "expected_magnitude_phase_gradient_rad_um": 0.6286061037016303,
+        "fits": {
+          "order_1": {
+            "mode_amplitudes_re_im": [
+              [
+                2.693004003651902,
+                -4.107777785407923
+              ],
+              [
+                0.06511635568815766,
+                0.24414967590335487
+              ],
+              [
+                4.041403014235652e-19,
+                2.4138505452086627e-18
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.126108897975996,
+              0.06384920402181989,
+              5.990003837838887e-36
+            ],
+            "projected_energy_fraction_axial": 0.996555569263506,
+            "gram_condition": 1.0056393098093523
+          },
+          "order_3": {
+            "mode_amplitudes_re_im": [
+              [
+                2.69254026780168,
+                -4.107121359316448
+              ],
+              [
+                0.06519665417737686,
+                0.24386557871657688
+              ],
+              [
+                1.0073677137656773e-17,
+                -2.5361724919675586e-19
+              ]
+            ],
+            "mode_powers_native_field_units": [
+              24.118218953886924,
+              0.06372102419869544,
+              1.0154329278283884e-34
+            ],
+            "projected_energy_fraction_axial": 0.9965600504574833,
+            "gram_condition": 1.0056200299903746
+          }
+        }
+      },
+      "order_1_contrast_db": [
+        0.04224754736690785,
+        0.030769223555690832
+      ],
+      "order_3_contrast_db": [
+        0.04366804978180857,
+        0.03220899629166913
+      ],
+      "axial_normal_cos_offset_db": 0.016557739825009406,
+      "cubic_minus_monitor_db": [
+        0.016652858643322804,
+        0.015694804053191243
+      ],
+      "remaining_after_cos_offset_db": [
+        9.511881831339788e-05,
+        -0.0008629357718181636
+      ]
+    }
+  ]
+}

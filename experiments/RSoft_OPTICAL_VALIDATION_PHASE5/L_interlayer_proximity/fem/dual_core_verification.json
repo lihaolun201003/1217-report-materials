@@ -1,0 +1,24 @@
+{
+  "solver": "FemSIM 2020.03",
+  "wavelength_um": 1.31,
+  "indices": [
+    1.5065,
+    1.5
+  ],
+  "square_core_um": 7,
+  "mode": "Isolated fundamental doublet; same-polarization scalar Green model. Top four native vector modes projected against translated even/odd isolated fundamental fields.",
+  "observable": "No launch, propagation, PML, port power or time step for this transverse Dirichlet-boundary eigenproblem. Output ordered real and imaginary effective indices and Ex/Ey fields.",
+  "calibration": "Historical native x-axis data retained separately from y or oblique displacements. Top doublet labels are raw ordering in unresolved cases.",
+  "rule": "split > 2*max(1.2e-7, within-doublet spreads); signed inversion overlap >0.8 for each ordered even/odd group; squared fundamental-template projection >0.8 and projected polarization subspace singular-value ratio >0.2.",
+  "uncertainty": "Within-grid and window observed spreads are sensitivities. Printed-index floor is an empirical resolution criterion; neither supplies a physical bound. B grades are conditional engineering results. No v2.0 promotion.",
+  "matched_scalar": "Squared amplitude overlap, unit reconstructed scalar L2 norm. Identical co-propagating straight guides only. Kappa from local perturbation; sin^2(kappa*L) is isolated two-port matched prediction.",
+  "provenance": "Historical directories relative to the designated native RSoft_OPTICAL_VALIDATION_1024; new directories relative to L.",
+  "n_historical": 20,
+  "n_L": 21,
+  "rows": 18,
+  "sha256": {
+    "dual_core_native_audit.csv": "55b9ae0be3f5d322e6ff349184721bd6d85f7f0da48ff2b25dac4b2cee1f659d",
+    "parallel_coupling_v2.csv": "97d197ed2ef329a87fbf24aed7cd597a9a1c117971f04a51c9d2c913cfff9a42",
+    "reduce_parallel.py": "743596055739459684c98150f7c78e089ff37acb0dcbe94060646a048007bc3c"
+  }
+}

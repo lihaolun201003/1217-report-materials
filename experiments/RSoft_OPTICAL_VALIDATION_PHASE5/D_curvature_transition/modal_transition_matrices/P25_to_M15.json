@@ -1,0 +1,88 @@
+{
+  "from": "P25",
+  "to": "M15",
+  "category": "opposite_sign_large_to_small",
+  "geometry_use": "research_control",
+  "matrix_semantics": "Hermitian symmetrized longitudinal Poynting flux, anti-linear in test mode",
+  "units": "dimensionless modal amplitude",
+  "reference_plane": "s = 0 at common normal interface, core centers aligned",
+  "destination_order": [
+    "F_x",
+    "F_y"
+  ],
+  "source_order": [
+    "F_x",
+    "F_y"
+  ],
+  "forward_projection": {
+    "real": [
+      [
+        0.9953807181481108,
+        -4.826764132833556e-10
+      ],
+      [
+        -4.806789471065134e-10,
+        0.9953342647372473
+      ]
+    ],
+    "imag": [
+      [
+        8.66034993153014e-12,
+        2.3497031494798315e-11
+      ],
+      [
+        -2.240569421166836e-11,
+        -2.4977783504537545e-11
+      ]
+    ]
+  },
+  "flux_cross_gram": {
+    "real": [
+      [
+        0.9953807181481124,
+        -4.826764512402694e-10
+      ],
+      [
+        -4.806789850598802e-10,
+        0.9953342647372468
+      ]
+    ],
+    "imag": [
+      [
+        8.660349931530101e-12,
+        2.3497170750698205e-11
+      ],
+      [
+        -2.2405833474067515e-11,
+        -2.497778350453749e-11
+      ]
+    ]
+  },
+  "fundamental_block": {
+    "real": [
+      [
+        0.9953807181481108,
+        -4.826764132833556e-10
+      ],
+      [
+        -4.806789471065134e-10,
+        0.9953342647372473
+      ]
+    ],
+    "imag": [
+      [
+        8.66034993153014e-12,
+        2.3497031494798315e-11
+      ],
+      [
+        -2.240569421166836e-11,
+        -2.4977783504537545e-11
+      ]
+    ]
+  },
+  "fundamental_controls_grade": "D",
+  "fundamental_span_db": 0.00010653760338848878,
+  "reflection": null,
+  "radiation": null,
+  "bent_higher_states": null
+}

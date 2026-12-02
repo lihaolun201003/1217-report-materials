@@ -1,0 +1,46 @@
+{
+  "status": "batch_exited_with_failures",
+  "utc": "2026-12-02T15:08:43+00:00",
+  "scheduler_pid": null,
+  "peak_dispatched": 2,
+  "completed": {
+    "(0, 10, 0.5, 17, 10)": {
+      "status": "cache_hit",
+      "path": "fem/runs/d26a31296b08493e/attempt-1796223875519984400",
+      "input_key": "d26a31296b08493e99e53905cbe11b578cc7b26edb708c4b39780c62e97ddc7d"
+    },
+    "(0, 10, 0.35, 17, 10)": {
+      "status": "cache_hit",
+      "path": "fem/runs/e5b36a67380531e6/attempt-1796223881310169600",
+      "input_key": "e5b36a67380531e61863bf34851b790e3b0ad61f1b98a0973350f4b0925e09b9"
+    },
+    "(0, 10, 0.35, 23, 10)": {
+      "status": "cache_hit",
+      "path": "fem/runs/4dda70590ad2547c/attempt-1796223881734316700",
+      "input_key": "4dda70590ad2547cf2fdb6b21bd8791fcbbd97d64e206a5ac548f3208f622706"
+    },
+    "(0, 20, 0.35, 17, 20)": {
+      "status": "cache_hit",
+      "path": "fem/runs/5635f8f8b70a62b6/attempt-1796223888643281600",
+      "input_key": "5635f8f8b70a62b67e1019b017f7b253325c6d1a19411665288fbbdced6d920a"
+    },
+    "(0, 100, 0.5, 17, 50)": {
+      "status": "failed",
+      "issue": "ValueError: invalid eigenpair table",
+      "input_key": "bb197f7dcee68d6f825e161d6ea7a4a0315e05bf7b056d437f21a5b834492b2b",
+      "path": "fem/runs/bb197f7dcee68d6f/attempt-1796224091740684600"
+    },
+    "(0, 100, 0.35, 23, 50)": {
+      "status": "failed",
+      "issue": "ValueError: invalid eigenpair table",
+      "input_key": "4d3bd8b28ad0b8d0e621b4582983afa6655c3d0676a64cf4d225dc0727617d52",
+      "path": "fem/runs/4d3bd8b28ad0b8d0/attempt-1796224092165969600"
+    }
+  },
+  "running": [],
+  "pending": [],
+  "issue": "",
+  "solvers": [],
+  "target_host_cpu_pct": 80,
+  "logical_cpus": 32
+}

@@ -1,0 +1,58 @@
+{
+  "schema": "phase5_N_to_O/1.0",
+  "from_stage": "N",
+  "target_stage": "O",
+  "target_stage_started": false,
+  "scientific_status": "verified_scoped_partial_network",
+  "input_key": "45bb80c0d6438137706024a60a5fb67beb7e04ac85091b705a4c710684b9c861",
+  "mode_and_material_contract": "../M_single_channel_budget/N_HANDOFF.json",
+  "inputs": {
+    "incoherent_algorithm": "multimode_power_transfer.py",
+    "ordered_station_topology": "board_power_transfer_matrix.npz",
+    "coverage": "network_validity_mask.npz",
+    "array_schema": "NETWORK_ARRAYS.md",
+    "local_K_common_reference": "network_validation_cases/K_common_reference.csv",
+    "local_L_isolated_engineering": "network_validation_cases/L_isolated_conditional_pairs.csv",
+    "independent_checks": "N_verification.json"
+  },
+  "evidence_coverage": {
+    "typed_routes": 7168,
+    "published_physical_directional_mode_scenarios": 71680,
+    "same_layer_events": 47492,
+    "near_intervals": 328404,
+    "exact_board_power_coefficients": 0,
+    "new_v2_admissions": 0,
+    "near_geometry_missing": [
+      "512_E0",
+      "512_E1",
+      "512_E2",
+      "512_E3"
+    ],
+    "full_layout_alias": {
+      "512_best": "512_E4"
+    }
+  },
+  "minimum_O_inputs_needed": [
+    "Complex mode amplitudes with reference planes, phase convention and comparable E/H flux normalization",
+    "Directed input/output modal columns with local coordinates, polarization and reciprocal checks when applicable",
+    "Phase accumulation, de-embedding and lead lengths for the same centerline and mode basis",
+    "A validated joint scattering block must replace its constituent event supports",
+    "Missing complex amplitudes remain unknown; power-only squareroot cannot supply a scattering phase"
+  ],
+  "Q_usage": {
+    "available": [
+      "ordered geometric support",
+      "direction and route coverage masks",
+      "nominal path attenuation and M scoped A metrics",
+      "separate K/L engineering diagnostics",
+      "stress fixtures as declared model sensitivities"
+    ],
+    "unavailable": [
+      "quantitative board crosstalk and its ranking",
+      "absolute receiver powers",
+      "reverse transfer inference",
+      "physical full-board loss budget",
+      "strict board bounds"
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "case": "real_512_E4_180_6-0_242_6-0_0",
+  "geometry": {
+    "id": "real_512_E4_180_6-0_242_6-0_0",
+    "kind": "actual_projected_crossing",
+    "height": -50.0,
+    "angle": 4.989166691134,
+    "offset": 0.0,
+    "length": 600.0,
+    "axis_a_tangent": [
+      -0.9999888752302066,
+      0.004716928643339791
+    ],
+    "launch_plane_offset_um": -300.0,
+    "output_plane_offset_um": 300.0,
+    "event_id": "512_E4.180.6:0.242.6:0.0",
+    "sources": [
+      "{\"kind\":\"line\",\"p0\":[81.95419252572833,43.09219720506732],\"p1\":[22.129028557391674,43.374391374729285],\"layer\":0}",
+      "{\"kind\":\"line\",\"p0\":[72.0380939006933,47.25550303425534],\"p1\":[24.331420925142755,43.31745219900942],\"layer\":0}"
+    ],
+    "source_path": [
+      "REAL512_TOPOLOGY_MIGRATION_20H_R15\\03_experiments\\E4_MULTIARC_OPTIMIZATION\\routes_l3d.json",
+      "REAL512_TOPOLOGY_MIGRATION_20H_R15\\03_experiments\\E4_MULTIARC_OPTIMIZATION\\routes_l3d.json"
+    ],
+    "source_z_mm": [
+      [
+        "-0.125",
+        "-0.125"
+      ],
+      [
+        "-0.175",
+        "-0.175"
+      ]
+    ]
+  },
+  "reverse_reciprocal": true,
+  "dx_um": 0.7,
+  "dz_um": 1.5,
+  "window_padding_um": 22.0,
+  "shape": [
+    140,
+    140
+  ],
+  "neff_scalar": 1.5037270833363607,
+  "window_um": [
+    -48.3,
+    49.0,
+    -72.1,
+    25.2
+  ],
+  "steps": 400,
+  "elapsed_seconds": 0.5105805000057444,
+  "min_center_um": 50.0,
+  "closest_ab_s_um": [
+    300.0,
+    300.0
+  ],
+  "endpoint_referenced": false,
+  "same_station_length_within_100um": 600.0,
+  "through_00_pair_control": [
+    0.9772582271550866,
+    0.9772583256900735
+  ],
+  "modal_amp_pair_control": [
+    [
+      [
+        2.5711431368115026e-10,
+        -6.023235114729581e-10
+      ],
+      [
+        4.972019904451391e-05,
+        1.0455294553282861e-05
+      ]
+    ],
+    [
+      [
+        2.230896614100721e-07,
+        -1.4614603663375637e-07
+      ],
+      [
+        -5.010384126141478e-06,
+        3.006591277732509e-05
+      ]
+    ],
+    [
+      [
+        -3.5699845367357524e-07,
+        -1.3915747107197302e-07
+      ],
+      [
+        1.9917605933496997e-05,
+        -8.467143754484988e-05
+      ]
+    ]
+  ],
+  "cross_00_pair_control": [
+    4.2890138277284356e-19,
+    2.5814113772219876e-09
+  ],
+  "cross_odd_x_pair_control": [
+    7.112766105181587e-14,
+    9.290630602252103e-10
+  ],
+  "cross_odd_y_pair_control": [
+    1.4681269768047086e-13,
+    7.565963362033488e-09
+  ],
+  "whole_window_pair_control": [
+    0.9978336319645418,
+    0.9978336137359982
+  ],
+  "rss_mib": 72.4375,
+  "free_gib": 5.075565338134766,
+  "disk_free_gib": 564.3706474304199,
+  "host_cpu_pct_at_finish": 13.8,
+  "input_sha256": "45cc1ccaa0afab12f63a9a20f7d01dc01c0e20b44a9eca1d7da0365294362afd",
+  "utc": "2026-12-02T15:07:44.581609+00:00",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3"
+}

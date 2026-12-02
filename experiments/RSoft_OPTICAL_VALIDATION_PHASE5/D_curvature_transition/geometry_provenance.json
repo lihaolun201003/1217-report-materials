@@ -1,0 +1,358 @@
+{
+  "actual_G4_samples": {
+    "G4_r2_2p1_2p2": {
+      "route_id": 2,
+      "scheme": "G4",
+      "pieces": [
+        {
+          "kind": "arc",
+          "p0": [
+            5.875,
+            27.038630627895927
+          ],
+          "p1": [
+            10.250000000000002,
+            16.45045916158503
+          ],
+          "center": [
+            20.875,
+            27.038630627895927
+          ],
+          "radius": 15.0,
+          "start_angle": 3.141592653589793,
+          "sweep": 0.7836620487977978,
+          "layer": 0,
+          "segment": "2:1",
+          "z_mm": -0.075,
+          "tangent_in": [
+            -1.2246467991473532e-16,
+            -1.0
+          ],
+          "tangent_out": [
+            0.7058780977540591,
+            -0.7083333333333333
+          ],
+          "length_mm": 11.754930731966967,
+          "kappa_mm_inv": 0.06666666666666667,
+          "endpoint_residual_mm": 1.0658141036401503e-14
+        },
+        {
+          "kind": "arc",
+          "p0": [
+            10.250000000000002,
+            16.45045916158503
+          ],
+          "p1": [
+            14.625000000000004,
+            5.862287695274148
+          ],
+          "center": [
+            -0.37499999999999645,
+            5.862287695274148
+          ],
+          "radius": 15.0,
+          "start_angle": 0.7836620487977977,
+          "sweep": -0.7836620487977978,
+          "layer": 0,
+          "segment": "2:2",
+          "z_mm": -0.075,
+          "tangent_in": [
+            0.705878097754059,
+            -0.7083333333333334
+          ],
+          "tangent_out": [
+            -1.1102230246251565e-16,
+            -1.0
+          ],
+          "length_mm": 11.754930731966967,
+          "kappa_mm_inv": -0.06666666666666667,
+          "endpoint_residual_mm": 1.7763568394002505e-15
+        }
+      ]
+    },
+    "G4_r156_0p1_0p4": {
+      "route_id": 156,
+      "scheme": "G4",
+      "pieces": [
+        {
+          "kind": "arc",
+          "p0": [
+            38.773112358,
+            90.375
+          ],
+          "p1": [
+            53.65546348273832,
+            103.5
+          ],
+          "center": [
+            38.773112358,
+            105.375
+          ],
+          "radius": 15.0,
+          "start_angle": -1.5707963267948966,
+          "sweep": 1.445468495626831,
+          "layer": 0,
+          "segment": "0:1",
+          "z_mm": 0.025,
+          "tangent_in": [
+            1.0,
+            6.123233995736766e-17
+          ],
+          "tangent_out": [
+            0.12500000000000006,
+            0.9921567416492215
+          ],
+          "length_mm": 21.682027434402467,
+          "kappa_mm_inv": 0.06666666666666667,
+          "endpoint_residual_mm": 0.0
+        },
+        {
+          "kind": "arc",
+          "p0": [
+            53.65546348273832,
+            103.5
+          ],
+          "p1": [
+            68.53781460747663,
+            116.625
+          ],
+          "center": [
+            68.53781460747663,
+            101.625
+          ],
+          "radius": 15.0,
+          "start_angle": 3.0162648224217277,
+          "sweep": -1.445468495626831,
+          "layer": 0,
+          "segment": "0:2",
+          "z_mm": 0.025,
+          "tangent_in": [
+            0.12500000000000017,
+            0.9921567416492214
+          ],
+          "tangent_out": [
+            1.0,
+            -6.123233995736766e-17
+          ],
+          "length_mm": 21.682027434402467,
+          "kappa_mm_inv": -0.06666666666666667,
+          "endpoint_residual_mm": 7.105427357601002e-15
+        },
+        {
+          "kind": "arc",
+          "p0": [
+            68.53781460747663,
+            116.625
+          ],
+          "p1": [
+            83.42016573221495,
+            129.75
+          ],
+          "center": [
+            68.53781460747663,
+            131.625
+          ],
+          "radius": 15.0,
+          "start_angle": -1.5707963267948966,
+          "sweep": 1.445468495626831,
+          "layer": 0,
+          "segment": "0:3",
+          "z_mm": 0.025,
+          "tangent_in": [
+            1.0,
+            6.123233995736766e-17
+          ],
+          "tangent_out": [
+            0.12500000000000006,
+            0.9921567416492215
+          ],
+          "length_mm": 21.682027434402467,
+          "kappa_mm_inv": 0.06666666666666667,
+          "endpoint_residual_mm": 0.0
+        },
+        {
+          "kind": "arc",
+          "p0": [
+            83.42016573221495,
+            129.75
+          ],
+          "p1": [
+            98.30251685695328,
+            142.875
+          ],
+          "center": [
+            98.30251685695328,
+            127.875
+          ],
+          "radius": 15.0,
+          "start_angle": 3.0162648224217277,
+          "sweep": -1.445468495626831,
+          "layer": 0,
+          "segment": "0:4",
+          "z_mm": 0.025,
+          "tangent_in": [
+            0.12500000000000017,
+            0.9921567416492214
+          ],
+          "tangent_out": [
+            1.0,
+            -6.123233995736766e-17
+          ],
+          "length_mm": 21.682027434402467,
+          "kappa_mm_inv": -0.06666666666666667,
+          "endpoint_residual_mm": 0.0
+        }
+      ]
+    }
+  },
+  "variable_radius_arcs": {
+    "22.5": {
+      "positive": 33,
+      "negative": 32,
+      "examples": [
+        {
+          "route_a": "2",
+          "segment_a": "2:1",
+          "signed_angle_deg": "36.33605751461395",
+          "source": "experiments\\variable_bend_radius_1024\\routes_l3d.json"
+        },
+        {
+          "route_a": "2",
+          "segment_a": "2:2",
+          "signed_angle_deg": "-36.33605751461395",
+          "source": "experiments\\variable_bend_radius_1024\\routes_l3d.json"
+        }
+      ]
+    },
+    "50": {
+      "positive": 31,
+      "negative": 28,
+      "examples": [
+        {
+          "route_a": "3",
+          "segment_a": "2:1",
+          "signed_angle_deg": "34.411508669769454",
+          "source": "experiments\\variable_bend_radius_1024\\routes_l3d.json"
+        },
+        {
+          "route_a": "3",
+          "segment_a": "2:2",
+          "signed_angle_deg": "-34.411508669769454",
+          "source": "experiments\\variable_bend_radius_1024\\routes_l3d.json"
+        }
+      ]
+    },
+    "20": {
+      "positive": 26,
+      "negative": 34,
+      "examples": [
+        {
+          "route_a": "4",
+          "segment_a": "2:0",
+          "signed_angle_deg": "33.28641633827223",
+          "source": "experiments\\variable_bend_radius_1024\\routes_l3d.json"
+        },
+        {
+          "route_a": "4",
+          "segment_a": "2:1",
+          "signed_angle_deg": "-33.28641633827223",
+          "source": "experiments\\variable_bend_radius_1024\\routes_l3d.json"
+        }
+      ]
+    },
+    "15": {
+      "positive": 602,
+      "negative": 609,
+      "examples": [
+        {
+          "route_a": "5",
+          "segment_a": "2:0",
+          "signed_angle_deg": "-33.557312066449335",
+          "source": "experiments\\variable_bend_radius_1024\\routes_l3d.json"
+        },
+        {
+          "route_a": "5",
+          "segment_a": "2:1",
+          "signed_angle_deg": "33.557312066449335",
+          "source": "experiments\\variable_bend_radius_1024\\routes_l3d.json"
+        }
+      ]
+    },
+    "17.5": {
+      "positive": 70,
+      "negative": 77,
+      "examples": [
+        {
+          "route_a": "8",
+          "segment_a": "2:1",
+          "signed_angle_deg": "90.0",
+          "source": "experiments\\variable_bend_radius_1024\\routes_l3d.json"
+        },
+        {
+          "route_a": "8",
+          "segment_a": "2:3",
+          "signed_angle_deg": "-90.0",
+          "source": "experiments\\variable_bend_radius_1024\\routes_l3d.json"
+        }
+      ]
+    },
+    "40": {
+      "positive": 7,
+      "negative": 10,
+      "examples": [
+        {
+          "route_a": "11",
+          "segment_a": "2:0",
+          "signed_angle_deg": "-38.624832873052966",
+          "source": "experiments\\variable_bend_radius_1024\\routes_l3d.json"
+        },
+        {
+          "route_a": "11",
+          "segment_a": "2:1",
+          "signed_angle_deg": "38.624832873052966",
+          "source": "experiments\\variable_bend_radius_1024\\routes_l3d.json"
+        }
+      ]
+    },
+    "25": {
+      "positive": 122,
+      "negative": 100,
+      "examples": [
+        {
+          "route_a": "16",
+          "segment_a": "2:1",
+          "signed_angle_deg": "-90.0",
+          "source": "experiments\\variable_bend_radius_1024\\routes_l3d.json"
+        },
+        {
+          "route_a": "16",
+          "segment_a": "2:3",
+          "signed_angle_deg": "90.0",
+          "source": "experiments\\variable_bend_radius_1024\\routes_l3d.json"
+        }
+      ]
+    },
+    "30": {
+      "positive": 9,
+      "negative": 10,
+      "examples": [
+        {
+          "route_a": "25",
+          "segment_a": "2:0",
+          "signed_angle_deg": "-31.33220670723317",
+          "source": "experiments\\variable_bend_radius_1024\\routes_l3d.json"
+        },
+        {
+          "route_a": "25",
+          "segment_a": "2:1",
+          "signed_angle_deg": "31.33220670723317",
+          "source": "experiments\\variable_bend_radius_1024\\routes_l3d.json"
+        }
+      ]
+    }
+  },
+  "unequal_compound_entries_by_scheme": {},
+  "source_sha256": "cfbf7ae7b8cea1b16f9fdbf1375479be24595fd88df804a3c728239703036b4b",
+  "audit_sha256": "1e953f6fdaa940b15e70693625e14a47572b0fea1c4c0510b8218fb59a28813b",
+  "same_plane_pairs": "G4 R15 sign switches extracted, unequal joins are research controls"
+}

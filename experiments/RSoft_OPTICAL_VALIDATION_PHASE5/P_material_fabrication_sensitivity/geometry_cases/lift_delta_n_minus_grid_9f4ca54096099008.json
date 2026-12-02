@@ -1,0 +1,124 @@
+{
+  "input_key": "9f4ca5409609900818ccdf56a2f3df7f87c89d52a0ed58ea6f3ec933d144884f",
+  "inputs": {
+    "kind": "lift",
+    "label": "delta_n_minus",
+    "parameters": {},
+    "material": {
+      "wavelength_um": 1.31,
+      "delta_n": 0.00585,
+      "width_um": 7.0,
+      "height_um": 7.0
+    },
+    "config": [
+      0.4,
+      1.5,
+      36.0,
+      12.0
+    ],
+    "tier": "grid",
+    "dependencies": {
+      "kernel_sha256": "467354de2907759d2ad90aa04cff8626788bfa52ad4e0812dd2a3dec4f5b8459",
+      "driver_sha256": "50706213d63eb59587b12e277e1d29cb9943460c371907b43ec8e6f60e7e0466",
+      "source_sha256": "58556a6895295af6d0e7fb86053f732eedb5145420213c67082b427cb470bfa3",
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "python": "3.10.11"
+    }
+  },
+  "anchor": {
+    "scheme": "G4",
+    "routes": "1024",
+    "radius_mm": "15.0",
+    "height_um": "50.0",
+    "up": "223",
+    "down": "223",
+    "zero": "0",
+    "example_route": "11",
+    "example_segment": "3:0",
+    "status": "covered_A_scalar_conditional",
+    "actual_planar_radii_mm": "15.0",
+    "geometry_max_record_check_error": "1.3642420526593924e-12",
+    "source": "experiments\\variable_bend_radius_1024\\00_baseline_frozen\\routes_l3d.json",
+    "source_status": "parsed",
+    "source_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753",
+    "source_frozen_hash_match": "True",
+    "alias_of": ""
+  },
+  "geometry": {
+    "radius_um": 15000.0,
+    "height_um": -50.0,
+    "two_arc_angle_rad": 0.05774304868122707,
+    "axial_span_um": 1731.3289693180984,
+    "lead_um": 100.0
+  },
+  "model": "Task B finite-difference forward scalar split-step",
+  "model_scope": "F lift family with source G4 route 11 segment 3:0; rotated scalar bend plane; symmetric tangent dual circular arcs, height OFAT at constant R, axial span changes",
+  "boundary": "outer quartic complex absorbing potential on periodic FFT domain, not an electromagnetic PML",
+  "normalization": "unit discrete scalar launch norm; each monitored endpoint evaluated against its equal arc/axial length straight counterpart",
+  "output_port": "normal plane of principal guide at end; no directional cross port calibration",
+  "alpha_db_cm": 0,
+  "length_um": 1932.2914604368123,
+  "neff_paraxial": [
+    1.5032015104217458,
+    1.5001278653842187,
+    1.5001278653842187
+  ],
+  "eigen_residual": 3.0496888157786513e-15,
+  "output": {
+    "modal_amplitudes_re_im": [
+      [
+        -0.060739411150420794,
+        -0.992395893183943
+      ],
+      [
+        0.01686111752933543,
+        0.004462711047667607
+      ],
+      [
+        0.009183293811047048,
+        0.0024305854385575833
+      ]
+    ],
+    "modal_power": [
+      0.9885388848752558,
+      0.0003042130742330371,
+      9.024063079414316e-05
+    ],
+    "fundamental_power": 0.9885388848752558,
+    "guided_power": 0.9889333385802829,
+    "domain_power": 0.9940778456173739
+  },
+  "straight": {
+    "modal_amplitudes_re_im": [
+      [
+        -0.17775726765618263,
+        -0.9840740534935025
+      ],
+      [
+        1.1873340483279726e-15,
+        2.2438748197170496e-15
+      ],
+      [
+        3.806846922699461e-15,
+        5.649800308206736e-15
+      ]
+    ],
+    "modal_power": [
+      0.9999993889637245,
+      6.444736348879113e-30,
+      4.6412327015479283e-29
+    ],
+    "fundamental_power": 0.9999993889637245,
+    "guided_power": 0.9999993889637245,
+    "domain_power": 0.9999996939091345
+  },
+  "contrast_db": {
+    "fundamental_db": 0.050059773643508006,
+    "guided_db": 0.048327167059206,
+    "domain_db": 0.025794720068262916
+  },
+  "directional_xt_db": null,
+  "elapsed_s": 2.9530000000086147,
+  "payload_sha256": "8d962b06dfed5dd5de429b27a7687ad00c67ee59619650946458d7b336dadcff"
+}

@@ -1,0 +1,1651 @@
+{
+  "sources": {
+    "G4": {
+      "path": "experiments/variable_bend_radius_1024/00_baseline_frozen/routes_l3d.json",
+      "sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753"
+    },
+    "variable_radius": {
+      "path": "experiments/variable_bend_radius_1024/routes_l3d.json",
+      "sha256": "1cc5ba38a8479a860252b2e3d14f54d366cb6c6feee177208f5d0297bb001510"
+    }
+  },
+  "scope": "all 1024 typed routes per archived snapshot; maximal consecutive groups and contiguous arc-line-arc triples; categories overlap",
+  "inventory": {
+    "G4": {
+      "routes": 1024,
+      "motifs": 1988,
+      "valid": 1988,
+      "invalid_examples": [],
+      "tags": {
+        "double_reverse": 130,
+        "S": 130,
+        "four": 58,
+        "complex": 58,
+        "arc_line_arc": 498,
+        "single": 1275,
+        "Z": 120,
+        "U": 368,
+        "three": 27
+      }
+    },
+    "variable_radius": {
+      "routes": 1024,
+      "motifs": 1966,
+      "valid": 1966,
+      "invalid_examples": [],
+      "tags": {
+        "double_reverse": 139,
+        "S": 139,
+        "four": 52,
+        "complex": 52,
+        "arc_line_arc": 487,
+        "single": 1275,
+        "Z": 114,
+        "U": 368,
+        "three": 13
+      }
+    }
+  },
+  "missing_tags": [
+    "double_same",
+    "five_plus",
+    "unequal"
+  ],
+  "category_definitions": {
+    "S": "opposite equal angles with no gap",
+    "Z": "opposite equal angles with nonzero straight gap",
+    "U": "net 180 degree reversal with nonzero offset",
+    "complex": "four or more arcs"
+  },
+  "samples": [
+    {
+      "id": "G4_r2_2p1_2p2",
+      "scheme": "G4",
+      "route_id": 2,
+      "scope": "consecutive",
+      "tags": [
+        "double_reverse",
+        "S"
+      ],
+      "pieces": [
+        {
+          "kind": "arc",
+          "p0": [
+            5.875,
+            27.038630627895927
+          ],
+          "p1": [
+            10.250000000000002,
+            16.45045916158503
+          ],
+          "center": [
+            20.875,
+            27.038630627895927
+          ],
+          "radius": 15.0,
+          "start_angle": 3.141592653589793,
+          "sweep": 0.7836620487977978,
+          "layer": 0,
+          "segment": "2:1",
+          "z_mm": -0.075,
+          "tangent_in": [
+            -1.2246467991473532e-16,
+            -1.0
+          ],
+          "tangent_out": [
+            0.7058780977540591,
+            -0.7083333333333333
+          ],
+          "length_mm": 11.754930731966967,
+          "kappa_mm_inv": 0.06666666666666667,
+          "endpoint_residual_mm": 1.0658141036401503e-14
+        },
+        {
+          "kind": "arc",
+          "p0": [
+            10.250000000000002,
+            16.45045916158503
+          ],
+          "p1": [
+            14.625000000000004,
+            5.862287695274148
+          ],
+          "center": [
+            -0.37499999999999645,
+            5.862287695274148
+          ],
+          "radius": 15.0,
+          "start_angle": 0.7836620487977977,
+          "sweep": -0.7836620487977978,
+          "layer": 0,
+          "segment": "2:2",
+          "z_mm": -0.075,
+          "tangent_in": [
+            0.705878097754059,
+            -0.7083333333333334
+          ],
+          "tangent_out": [
+            -1.1102230246251565e-16,
+            -1.0
+          ],
+          "length_mm": 11.754930731966967,
+          "kappa_mm_inv": -0.06666666666666667,
+          "endpoint_residual_mm": 1.7763568394002505e-15
+        }
+      ],
+      "lead_available_mm": [
+        120.263921722,
+        3.164840045170081
+      ],
+      "length_mm": 23.509861463933934,
+      "net_rad": 0.0,
+      "sum_absolute_rad": 1.5673240975955955,
+      "longitudinal_mm": 21.17634293262178,
+      "lateral_mm": 8.750000000000005,
+      "max_join_position_mm": 0.0,
+      "max_join_tangent_error": 1.5700924586837752e-16,
+      "source_valid": true,
+      "audit_s_mm": [
+        122.96409238941781,
+        146.47395385335176
+      ],
+      "selection_reason": "Task A priority; signed members reproduced from archive",
+      "lead_model_mm": [
+        0.3,
+        0.3
+      ],
+      "lead_extension_mm": [
+        0,
+        0
+      ],
+      "port_in_xy_mm": [
+        5.875,
+        27.338630627895927
+      ],
+      "port_out_xy_mm": [
+        14.625000000000004,
+        5.562287695274148
+      ]
+    },
+    {
+      "id": "G4_r156_0p1_0p4",
+      "scheme": "G4",
+      "route_id": 156,
+      "scope": "consecutive",
+      "tags": [
+        "four",
+        "complex"
+      ],
+      "pieces": [
+        {
+          "kind": "arc",
+          "p0": [
+            38.773112358,
+            90.375
+          ],
+          "p1": [
+            53.65546348273832,
+            103.5
+          ],
+          "center": [
+            38.773112358,
+            105.375
+          ],
+          "radius": 15.0,
+          "start_angle": -1.5707963267948966,
+          "sweep": 1.445468495626831,
+          "layer": 0,
+          "segment": "0:1",
+          "z_mm": 0.025,
+          "tangent_in": [
+            1.0,
+            6.123233995736766e-17
+          ],
+          "tangent_out": [
+            0.12500000000000006,
+            0.9921567416492215
+          ],
+          "length_mm": 21.682027434402467,
+          "kappa_mm_inv": 0.06666666666666667,
+          "endpoint_residual_mm": 0.0
+        },
+        {
+          "kind": "arc",
+          "p0": [
+            53.65546348273832,
+            103.5
+          ],
+          "p1": [
+            68.53781460747663,
+            116.625
+          ],
+          "center": [
+            68.53781460747663,
+            101.625
+          ],
+          "radius": 15.0,
+          "start_angle": 3.0162648224217277,
+          "sweep": -1.445468495626831,
+          "layer": 0,
+          "segment": "0:2",
+          "z_mm": 0.025,
+          "tangent_in": [
+            0.12500000000000017,
+            0.9921567416492214
+          ],
+          "tangent_out": [
+            1.0,
+            -6.123233995736766e-17
+          ],
+          "length_mm": 21.682027434402467,
+          "kappa_mm_inv": -0.06666666666666667,
+          "endpoint_residual_mm": 7.105427357601002e-15
+        },
+        {
+          "kind": "arc",
+          "p0": [
+            68.53781460747663,
+            116.625
+          ],
+          "p1": [
+            83.42016573221495,
+            129.75
+          ],
+          "center": [
+            68.53781460747663,
+            131.625
+          ],
+          "radius": 15.0,
+          "start_angle": -1.5707963267948966,
+          "sweep": 1.445468495626831,
+          "layer": 0,
+          "segment": "0:3",
+          "z_mm": 0.025,
+          "tangent_in": [
+            1.0,
+            6.123233995736766e-17
+          ],
+          "tangent_out": [
+            0.12500000000000006,
+            0.9921567416492215
+          ],
+          "length_mm": 21.682027434402467,
+          "kappa_mm_inv": 0.06666666666666667,
+          "endpoint_residual_mm": 0.0
+        },
+        {
+          "kind": "arc",
+          "p0": [
+            83.42016573221495,
+            129.75
+          ],
+          "p1": [
+            98.30251685695328,
+            142.875
+          ],
+          "center": [
+            98.30251685695328,
+            127.875
+          ],
+          "radius": 15.0,
+          "start_angle": 3.0162648224217277,
+          "sweep": -1.445468495626831,
+          "layer": 0,
+          "segment": "0:4",
+          "z_mm": 0.025,
+          "tangent_in": [
+            0.12500000000000017,
+            0.9921567416492214
+          ],
+          "tangent_out": [
+            1.0,
+            -6.123233995736766e-17
+          ],
+          "length_mm": 21.682027434402467,
+          "kappa_mm_inv": -0.06666666666666667,
+          "endpoint_residual_mm": 0.0
+        }
+      ],
+      "lead_available_mm": [
+        38.773112358,
+        51.697483143046725
+      ],
+      "length_mm": 86.72810973760987,
+      "net_rad": 0.0,
+      "sum_absolute_rad": 5.781873982507324,
+      "longitudinal_mm": 59.52940449895328,
+      "lateral_mm": 52.49999999999999,
+      "max_join_position_mm": 0.0,
+      "max_join_tangent_error": 1.5700924586837752e-16,
+      "source_valid": true,
+      "audit_s_mm": [
+        38.773112358,
+        125.50122209560988
+      ],
+      "selection_reason": "Task A priority; signed members reproduced from archive",
+      "lead_model_mm": [
+        0.3,
+        0.3
+      ],
+      "lead_extension_mm": [
+        0,
+        0
+      ],
+      "port_in_xy_mm": [
+        38.473112358,
+        90.375
+      ],
+      "port_out_xy_mm": [
+        98.60251685695327,
+        142.875
+      ]
+    },
+    {
+      "id": "G4_r1000_2p1_2p1",
+      "scheme": "G4",
+      "route_id": 1000,
+      "scope": "consecutive",
+      "tags": [
+        "single"
+      ],
+      "pieces": [
+        {
+          "kind": "arc",
+          "p0": [
+            25.14765715615813,
+            8.875
+          ],
+          "p1": [
+            40.14765715615813,
+            23.875
+          ],
+          "center": [
+            25.14765715615813,
+            23.875
+          ],
+          "radius": 15.0,
+          "start_angle": -1.5707963267948966,
+          "sweep": 1.5707963267948966,
+          "layer": 0,
+          "segment": "2:1",
+          "z_mm": 0.325,
+          "tangent_in": [
+            1.0,
+            6.123233995736766e-17
+          ],
+          "tangent_out": [
+            -0.0,
+            1.0
+          ],
+          "length_mm": 23.561944901923447,
+          "kappa_mm_inv": 0.06666666666666667,
+          "endpoint_residual_mm": 0.0
+        }
+      ],
+      "lead_available_mm": [
+        21.439333863,
+        102.25
+      ],
+      "length_mm": 23.561944901923447,
+      "net_rad": 1.5707963267948966,
+      "sum_absolute_rad": 1.5707963267948966,
+      "longitudinal_mm": 15.000000000000005,
+      "lateral_mm": 14.999999999999998,
+      "max_join_position_mm": 0,
+      "max_join_tangent_error": 0,
+      "source_valid": true,
+      "selection_reason": "Shortest verified single motif, preferring two real 0.3 mm leads",
+      "lead_model_mm": [
+        0.3,
+        0.3
+      ],
+      "lead_extension_mm": [
+        0,
+        0
+      ],
+      "port_in_xy_mm": [
+        24.847657156158128,
+        8.875
+      ],
+      "port_out_xy_mm": [
+        40.14765715615813,
+        24.175
+      ]
+    },
+    {
+      "id": "G4_r330_2p1_2p3",
+      "scheme": "G4",
+      "route_id": 330,
+      "scope": "arc_line_arc",
+      "tags": [
+        "U",
+        "arc_line_arc"
+      ],
+      "pieces": [
+        {
+          "kind": "arc",
+          "p0": [
+            5.7522959721581275,
+            61.875
+          ],
+          "p1": [
+            20.752295972158127,
+            46.875
+          ],
+          "center": [
+            5.7522959721581275,
+            46.875
+          ],
+          "radius": 15.0,
+          "start_angle": 1.5707963267948966,
+          "sweep": -1.5707963267948966,
+          "layer": 0,
+          "segment": "2:1",
+          "z_mm": -0.175,
+          "tangent_in": [
+            1.0,
+            -6.123233995736766e-17
+          ],
+          "tangent_out": [
+            0.0,
+            -1.0
+          ],
+          "length_mm": 23.561944901923447,
+          "kappa_mm_inv": -0.06666666666666667,
+          "endpoint_residual_mm": 8.881784197001252e-16
+        },
+        {
+          "kind": "line",
+          "p0": [
+            20.752295972158127,
+            46.875
+          ],
+          "p1": [
+            20.752295972158127,
+            42.125
+          ],
+          "layer": 0,
+          "segment": "2:2",
+          "z_mm": -0.175,
+          "tangent_in": [
+            0.0,
+            -1.0
+          ],
+          "tangent_out": [
+            0.0,
+            -1.0
+          ],
+          "length_mm": 4.75,
+          "kappa_mm_inv": 0.0,
+          "endpoint_residual_mm": 0.0
+        },
+        {
+          "kind": "arc",
+          "p0": [
+            20.752295972158127,
+            42.125
+          ],
+          "p1": [
+            5.752295972158127,
+            27.125
+          ],
+          "center": [
+            5.752295972158127,
+            42.125
+          ],
+          "radius": 15.0,
+          "start_angle": -6.123233995736766e-17,
+          "sweep": -1.5707963267948966,
+          "layer": 0,
+          "segment": "2:3",
+          "z_mm": -0.175,
+          "tangent_in": [
+            -6.123233995736766e-17,
+            -1.0
+          ],
+          "tangent_out": [
+            -1.0,
+            -6.123233995736766e-17
+          ],
+          "length_mm": 23.561944901923447,
+          "kappa_mm_inv": -0.06666666666666667,
+          "endpoint_residual_mm": 8.881784197001252e-16
+        }
+      ],
+      "lead_available_mm": [
+        2.043972679,
+        2.0439726789999995
+      ],
+      "length_mm": 51.87388980384689,
+      "net_rad": -3.141592653589793,
+      "sum_absolute_rad": 3.141592653589793,
+      "longitudinal_mm": 1.2396453938184011e-15,
+      "lateral_mm": -34.75,
+      "max_join_position_mm": 0.0,
+      "max_join_tangent_error": 6.123233995736766e-17,
+      "source_valid": true,
+      "selection_reason": "Shortest verified U motif, preferring two real 0.3 mm leads",
+      "lead_model_mm": [
+        0.3,
+        0.3
+      ],
+      "lead_extension_mm": [
+        0,
+        0
+      ],
+      "port_in_xy_mm": [
+        5.452295972158128,
+        61.875
+      ],
+      "port_out_xy_mm": [
+        5.452295972158127,
+        27.125
+      ]
+    },
+    {
+      "id": "G4_r744_2p1_2p3",
+      "scheme": "G4",
+      "route_id": 744,
+      "scope": "arc_line_arc",
+      "tags": [
+        "Z",
+        "arc_line_arc"
+      ],
+      "pieces": [
+        {
+          "kind": "arc",
+          "p0": [
+            81.125,
+            7.400352715158128
+          ],
+          "p1": [
+            66.125,
+            22.400352715158128
+          ],
+          "center": [
+            66.125,
+            7.400352715158128
+          ],
+          "radius": 15.0,
+          "start_angle": 1.2246467991473532e-16,
+          "sweep": 1.5707963267948966,
+          "layer": 0,
+          "segment": "2:1",
+          "z_mm": 0.325,
+          "tangent_in": [
+            -1.2246467991473532e-16,
+            1.0
+          ],
+          "tangent_out": [
+            -1.0,
+            -1.6081226496766366e-16
+          ],
+          "length_mm": 23.561944901923447,
+          "kappa_mm_inv": 0.06666666666666667,
+          "endpoint_residual_mm": 1.7763568394002505e-15
+        },
+        {
+          "kind": "line",
+          "p0": [
+            66.125,
+            22.400352715158128
+          ],
+          "p1": [
+            62.523147033,
+            22.400352715158128
+          ],
+          "layer": 0,
+          "segment": "2:2",
+          "z_mm": 0.325,
+          "tangent_in": [
+            -1.0,
+            0.0
+          ],
+          "tangent_out": [
+            -1.0,
+            0.0
+          ],
+          "length_mm": 3.6018529669999992,
+          "kappa_mm_inv": 0.0,
+          "endpoint_residual_mm": 0.0
+        },
+        {
+          "kind": "arc",
+          "p0": [
+            62.523147033,
+            22.400352715158128
+          ],
+          "p1": [
+            47.523147033,
+            37.400352715158135
+          ],
+          "center": [
+            62.523147033,
+            37.400352715158135
+          ],
+          "radius": 15.0,
+          "start_angle": -1.5707963267948968,
+          "sweep": -1.5707963267948966,
+          "layer": 0,
+          "segment": "2:3",
+          "z_mm": 0.325,
+          "tangent_in": [
+            -1.0,
+            1.6081226496766366e-16
+          ],
+          "tangent_out": [
+            -1.2246467991473532e-16,
+            1.0
+          ],
+          "length_mm": 23.561944901923447,
+          "kappa_mm_inv": -0.06666666666666667,
+          "endpoint_residual_mm": 7.105427357601002e-15
+        }
+      ],
+      "lead_available_mm": [
+        3.6920294220000005,
+        81.22464728484188
+      ],
+      "length_mm": 50.72574277084689,
+      "net_rad": 0.0,
+      "sum_absolute_rad": 3.141592653589793,
+      "longitudinal_mm": 30.00000000000001,
+      "lateral_mm": 33.60185296699999,
+      "max_join_position_mm": 0.0,
+      "max_join_tangent_error": 1.6081226496766366e-16,
+      "source_valid": true,
+      "selection_reason": "Shortest verified Z motif, preferring two real 0.3 mm leads",
+      "lead_model_mm": [
+        0.3,
+        0.3
+      ],
+      "lead_extension_mm": [
+        0,
+        0
+      ],
+      "port_in_xy_mm": [
+        81.125,
+        7.100352715158128
+      ],
+      "port_out_xy_mm": [
+        47.523147033,
+        37.70035271515813
+      ]
+    },
+    {
+      "id": "G4_r972_2p1_2p3",
+      "scheme": "G4",
+      "route_id": 972,
+      "scope": "consecutive",
+      "tags": [
+        "three"
+      ],
+      "pieces": [
+        {
+          "kind": "arc",
+          "p0": [
+            70.875,
+            20.838602369261096
+          ],
+          "p1": [
+            55.875,
+            35.838602369261096
+          ],
+          "center": [
+            55.875,
+            20.838602369261096
+          ],
+          "radius": 15.0,
+          "start_angle": 1.2246467991473532e-16,
+          "sweep": 1.5707963267948966,
+          "layer": 0,
+          "segment": "2:1",
+          "z_mm": 0.175,
+          "tangent_in": [
+            -1.2246467991473532e-16,
+            1.0
+          ],
+          "tangent_out": [
+            -1.0,
+            -1.6081226496766366e-16
+          ],
+          "length_mm": 23.561944901923447,
+          "kappa_mm_inv": 0.06666666666666667,
+          "endpoint_residual_mm": 3.552713678800501e-15
+        },
+        {
+          "kind": "arc",
+          "p0": [
+            55.875,
+            35.838602369261096
+          ],
+          "p1": [
+            55.13633007086878,
+            35.85680118463055
+          ],
+          "center": [
+            55.875,
+            50.838602369261096
+          ],
+          "radius": 15.0,
+          "start_angle": -1.5707963267948968,
+          "sweep": -0.049264587045673235,
+          "layer": 0,
+          "segment": "2:2",
+          "z_mm": 0.175,
+          "tangent_in": [
+            -1.0,
+            1.6081226496766366e-16
+          ],
+          "tangent_out": [
+            -0.9987867456420365,
+            0.04924466194208129
+          ],
+          "length_mm": 0.7389688056850985,
+          "kappa_mm_inv": -0.06666666666666667,
+          "endpoint_residual_mm": 0.0
+        },
+        {
+          "kind": "arc",
+          "p0": [
+            55.13633007086878,
+            35.85680118463055
+          ],
+          "p1": [
+            54.39766014173757,
+            35.875
+          ],
+          "center": [
+            54.39766014173756,
+            20.874999999999996
+          ],
+          "radius": 15.0,
+          "start_angle": 1.5215317397492234,
+          "sweep": 0.049264587045673235,
+          "layer": 0,
+          "segment": "2:3",
+          "z_mm": 0.175,
+          "tangent_in": [
+            -0.9987867456420365,
+            0.049244661942081186
+          ],
+          "tangent_out": [
+            -1.0,
+            6.123233995736766e-17
+          ],
+          "length_mm": 0.7389688056850985,
+          "kappa_mm_inv": 0.06666666666666667,
+          "endpoint_residual_mm": 7.105427357601002e-15
+        }
+      ],
+      "lead_available_mm": [
+        16.019412069,
+        49.578469841476455
+      ],
+      "length_mm": 25.03988251329364,
+      "net_rad": 1.5707963267948966,
+      "sum_absolute_rad": 1.6693255008862429,
+      "longitudinal_mm": 15.036397630738906,
+      "lateral_mm": 16.47733985826243,
+      "max_join_position_mm": 0.0,
+      "max_join_tangent_error": 3.216245299353273e-16,
+      "source_valid": true,
+      "selection_reason": "Shortest verified three motif, preferring two real 0.3 mm leads",
+      "lead_model_mm": [
+        0.3,
+        0.3
+      ],
+      "lead_extension_mm": [
+        0,
+        0
+      ],
+      "port_in_xy_mm": [
+        70.875,
+        20.538602369261096
+      ],
+      "port_out_xy_mm": [
+        54.09766014173757,
+        35.875
+      ]
+    }
+  ],
+  "additional_real_samples": [
+    {
+      "id": "G6_r157_2p3_2p4",
+      "scheme": "G6",
+      "route_id": 157,
+      "scope": "consecutive",
+      "tags": [
+        "double_same",
+        "U"
+      ],
+      "pieces": [
+        {
+          "kind": "arc",
+          "p0": [
+            46.606396766261106,
+            97.47115384599999
+          ],
+          "p1": [
+            61.606396766261106,
+            112.47115384599999
+          ],
+          "center": [
+            61.606396766261106,
+            97.47115384599999
+          ],
+          "radius": 15.0,
+          "start_angle": -3.141592653589793,
+          "sweep": -1.5707963267948966,
+          "layer": 0,
+          "segment": "2:3",
+          "z_mm": -0.325,
+          "tangent_in": [
+            -1.2246467991473532e-16,
+            1.0
+          ],
+          "tangent_out": [
+            1.0,
+            1.8369701987210297e-16
+          ],
+          "length_mm": 23.561944901923447,
+          "kappa_mm_inv": -0.06666666666666667,
+          "endpoint_residual_mm": 0.0
+        },
+        {
+          "kind": "arc",
+          "p0": [
+            61.606396766261106,
+            112.47115384599999
+          ],
+          "p1": [
+            76.60639676626111,
+            97.47115384599999
+          ],
+          "center": [
+            61.606396766261106,
+            97.47115384599999
+          ],
+          "radius": 15.0,
+          "start_angle": 1.5707963267948966,
+          "sweep": -1.5707963267948966,
+          "layer": 0,
+          "segment": "2:4",
+          "z_mm": -0.325,
+          "tangent_in": [
+            1.0,
+            -6.123233995736766e-17
+          ],
+          "tangent_out": [
+            0.0,
+            -1.0
+          ],
+          "length_mm": 23.561944901923447,
+          "kappa_mm_inv": -0.06666666666666667,
+          "endpoint_residual_mm": 1.4210854715202004e-14
+        }
+      ],
+      "lead_available_mm": [
+        75.09615384599999,
+        13.846153845999993
+      ],
+      "length_mm": 47.12388980384689,
+      "net_rad": -3.141592653589793,
+      "sum_absolute_rad": 3.141592653589793,
+      "longitudinal_mm": -3.673940397442061e-15,
+      "lateral_mm": -30.000000000000007,
+      "max_join_position_mm": 0.0,
+      "max_join_tangent_error": 2.4492935982947064e-16,
+      "source_valid": true,
+      "selection_reason": "Shortest A-index G6 double of the same sign; shared circle, no curvature discontinuity",
+      "source": "00_audit/REAL_GEOMETRY_REQUIREMENTS.csv, G6 route 157, components 2:2 to 2:5",
+      "lead_model_mm": [
+        0.3,
+        0.3
+      ],
+      "lead_extension_mm": [
+        0,
+        0
+      ],
+      "port_in_xy_mm": [
+        46.606396766261106,
+        97.171153846
+      ],
+      "port_out_xy_mm": [
+        76.60639676626111,
+        97.171153846
+      ]
+    },
+    {
+      "id": "G4_r951_2p1_2p6",
+      "scheme": "G4",
+      "route_id": 951,
+      "scope": "flat_5plus_with_lines",
+      "tags": [
+        "complex",
+        "five_plus_with_lines"
+      ],
+      "pieces": [
+        {
+          "kind": "arc",
+          "p0": [
+            26.625,
+            143.17364920473892
+          ],
+          "p1": [
+            24.92354757506527,
+            136.23472764633192
+          ],
+          "center": [
+            11.625,
+            143.17364920473892
+          ],
+          "radius": 15.0,
+          "start_angle": -1.2246467991473532e-16,
+          "sweep": -0.48091972391352494,
+          "layer": 0,
+          "segment": "2:1",
+          "z_mm": 0.175,
+          "tangent_in": [
+            -1.2246467991473532e-16,
+            -1.0
+          ],
+          "tangent_out": [
+            -0.4625947705604673,
+            -0.8865698383376849
+          ],
+          "length_mm": 7.213795858702874,
+          "kappa_mm_inv": -0.06666666666666667,
+          "endpoint_residual_mm": 0.0
+        },
+        {
+          "kind": "arc",
+          "p0": [
+            24.92354757506527,
+            136.23472764633192
+          ],
+          "p1": [
+            23.222095150130546,
+            129.2958060879249
+          ],
+          "center": [
+            38.22209515013054,
+            129.29580608792492
+          ],
+          "radius": 15.0,
+          "start_angle": 2.6606729296762683,
+          "sweep": 0.48091972391352494,
+          "layer": 0,
+          "segment": "2:2",
+          "z_mm": 0.175,
+          "tangent_in": [
+            -0.46259477056046716,
+            -0.8865698383376849
+          ],
+          "tangent_out": [
+            -1.2246467991473532e-16,
+            -1.0
+          ],
+          "length_mm": 7.213795858702874,
+          "kappa_mm_inv": 0.06666666666666667,
+          "endpoint_residual_mm": 2.864289338439558e-14
+        },
+        {
+          "kind": "arc",
+          "p0": [
+            23.222095150130546,
+            129.2958060879249
+          ],
+          "p1": [
+            21.52064272519582,
+            122.35688452951788
+          ],
+          "center": [
+            8.222095150130546,
+            129.2958060879249
+          ],
+          "radius": 15.0,
+          "start_angle": -1.2246467991473532e-16,
+          "sweep": -0.48091972391352494,
+          "layer": 0,
+          "segment": "2:3",
+          "z_mm": 0.175,
+          "tangent_in": [
+            -1.2246467991473532e-16,
+            -1.0
+          ],
+          "tangent_out": [
+            -0.4625947705604673,
+            -0.8865698383376849
+          ],
+          "length_mm": 7.213795858702874,
+          "kappa_mm_inv": -0.06666666666666667,
+          "endpoint_residual_mm": 0.0
+        },
+        {
+          "kind": "arc",
+          "p0": [
+            21.52064272519582,
+            122.35688452951788
+          ],
+          "p1": [
+            19.81919030026109,
+            115.41796297111088
+          ],
+          "center": [
+            34.81919030026109,
+            115.41796297111088
+          ],
+          "radius": 15.0,
+          "start_angle": 2.6606729296762683,
+          "sweep": 0.48091972391352494,
+          "layer": 0,
+          "segment": "2:4",
+          "z_mm": 0.175,
+          "tangent_in": [
+            -0.46259477056046716,
+            -0.8865698383376849
+          ],
+          "tangent_out": [
+            -1.2246467991473532e-16,
+            -1.0
+          ],
+          "length_mm": 7.213795858702874,
+          "kappa_mm_inv": 0.06666666666666667,
+          "endpoint_residual_mm": 0.0
+        },
+        {
+          "kind": "line",
+          "p0": [
+            19.81919030026109,
+            115.41796297111088
+          ],
+          "p1": [
+            19.81919030026109,
+            103.375
+          ],
+          "layer": 0,
+          "segment": "2:5",
+          "z_mm": 0.175,
+          "tangent_in": [
+            0.0,
+            -1.0
+          ],
+          "tangent_out": [
+            0.0,
+            -1.0
+          ],
+          "length_mm": 12.042962971110882,
+          "kappa_mm_inv": 0.0,
+          "endpoint_residual_mm": 0.0
+        },
+        {
+          "kind": "arc",
+          "p0": [
+            19.81919030026109,
+            103.375
+          ],
+          "p1": [
+            4.819190300261091,
+            88.375
+          ],
+          "center": [
+            4.819190300261091,
+            103.375
+          ],
+          "radius": 15.0,
+          "start_angle": -1.2246467991473532e-16,
+          "sweep": -1.5707963267948966,
+          "layer": 0,
+          "segment": "2:6",
+          "z_mm": 0.175,
+          "tangent_in": [
+            -1.2246467991473532e-16,
+            -1.0
+          ],
+          "tangent_out": [
+            -1.0,
+            1.6081226496766366e-16
+          ],
+          "length_mm": 23.561944901923447,
+          "kappa_mm_inv": -0.06666666666666667,
+          "endpoint_residual_mm": 2.6645352591003757e-15
+        }
+      ],
+      "lead_available_mm": [
+        2.0071604949999937,
+        0.0
+      ],
+      "length_mm": 64.46009130784583,
+      "net_rad": -1.5707963267948966,
+      "sum_absolute_rad": 3.4944752224489966,
+      "longitudinal_mm": 54.79864920473892,
+      "lateral_mm": -21.8058096997389,
+      "max_join_position_mm": 0.0,
+      "max_join_tangent_error": 1.6653345369377348e-16,
+      "source_valid": true,
+      "selection_reason": "Shortest verified five-plus-arc chain among candidates requiring the least synthetic lead; internal straight gaps kept",
+      "lead_model_mm": [
+        0.3,
+        0.3
+      ],
+      "lead_extension_mm": [
+        0,
+        0.3
+      ],
+      "port_in_xy_mm": [
+        26.625,
+        143.47364920473893
+      ],
+      "port_out_xy_mm": [
+        4.519190300261092,
+        88.375
+      ]
+    }
+  ],
+  "paired_controls": {
+    "traditional_U": {
+      "actual": "G4_r330_2p1_2p3",
+      "sequence_um_um_inv": [
+        [
+          54585.17235612265,
+          -5.755395683453237e-05
+        ]
+      ],
+      "match": "matched endpoints and tangents, same accumulated angle",
+      "relative_endpoint_x_y_mm_tangent_rad": [
+        9.843873834663366e-15,
+        -34.75,
+        -3.1415926535897927
+      ],
+      "body_length_mm": 54.585172356122655
+    },
+    "traditional_four": {
+      "actual": "G4_r156_0p1_0p4",
+      "sequence_um_um_inv": [
+        [
+          43364.05486880493,
+          3.3333333333333335e-05
+        ],
+        [
+          43364.05486880493,
+          -3.3333333333333335e-05
+        ]
+      ],
+      "match": "matched endpoints and tangents and length",
+      "relative_endpoint_x_y_mm_tangent_rad": [
+        59.529404498953284,
+        52.49999999999999,
+        0.0
+      ],
+      "body_length_mm": 86.72810973760986
+    },
+    "unequal_four": {
+      "actual": "G4_r156_0p1_0p4",
+      "sequence_um_um_inv": [
+        [
+          21682.02743440247,
+          6.666666666666667e-05
+        ],
+        [
+          65046.0823032074,
+          -2.2222222222222227e-05
+        ]
+      ],
+      "match": "matched endpoints, tangents, length, lateral offset; R15/R45",
+      "relative_endpoint_x_y_mm_tangent_rad": [
+        59.52940449895328,
+        52.5,
+        0.0
+      ],
+      "body_length_mm": 86.72810973760986
+    },
+    "same_turn_four": {
+      "actual": "G4_r156_0p1_0p4",
+      "sequence_um_um_inv": [
+        [
+          21682.027434402466,
+          6.666666666666667e-05
+        ],
+        [
+          21682.027434402466,
+          6.666666666666667e-05
+        ],
+        [
+          21682.027434402466,
+          -6.666666666666667e-05
+        ],
+        [
+          21682.027434402466,
+          -6.666666666666667e-05
+        ]
+      ],
+      "match": "permutation of measured signed arcs; same length and cumulative turning, changed endpoints",
+      "relative_endpoint_x_y_mm_tangent_rad": [
+        7.441175562369171,
+        59.0625,
+        0.0
+      ],
+      "body_length_mm": 86.72810973760986
+    },
+    "other_real_Z": {
+      "actual": "G4_r744_2p1_2p3",
+      "sequence_um_um_inv": [
+        [
+          23561.944901923445,
+          6.666666666666667e-05
+        ],
+        [
+          4584.454866000002,
+          0.0
+        ],
+        [
+          23561.944901923445,
+          -6.666666666666667e-05
+        ]
+      ],
+      "match": "other real G4 gap with same signed angles and radii: G4_r706_2p1_2p3",
+      "relative_endpoint_x_y_mm_tangent_rad": [
+        30.0,
+        34.58445486599999,
+        0.0
+      ],
+      "body_length_mm": 51.70834466984689,
+      "real_geometry": {
+        "id": "G4_r706_2p1_2p3",
+        "scheme": "G4",
+        "route_id": 706,
+        "scope": "arc_line_arc",
+        "tags": [
+          "Z",
+          "arc_line_arc"
+        ],
+        "pieces": [
+          {
+            "kind": "arc",
+            "p0": [
+              125.50246470656494,
+              90.375
+            ],
+            "p1": [
+              110.50246470656494,
+              75.375
+            ],
+            "center": [
+              125.50246470656494,
+              75.375
+            ],
+            "radius": 15.0,
+            "start_angle": 1.5707963267948968,
+            "sweep": 1.5707963267948966,
+            "layer": 0,
+            "segment": "2:1",
+            "z_mm": 0.275,
+            "tangent_in": [
+              -1.0,
+              -1.6081226496766366e-16
+            ],
+            "tangent_out": [
+              -1.2246467991473532e-16,
+              -1.0
+            ],
+            "length_mm": 23.561944901923447,
+            "kappa_mm_inv": 0.06666666666666667,
+            "endpoint_residual_mm": 0.0
+          },
+          {
+            "kind": "line",
+            "p0": [
+              110.50246470656494,
+              75.375
+            ],
+            "p1": [
+              110.50246470656494,
+              70.790545134
+            ],
+            "layer": 0,
+            "segment": "2:2",
+            "z_mm": 0.275,
+            "tangent_in": [
+              0.0,
+              -1.0
+            ],
+            "tangent_out": [
+              0.0,
+              -1.0
+            ],
+            "length_mm": 4.5844548660000015,
+            "kappa_mm_inv": 0.0,
+            "endpoint_residual_mm": 0.0
+          },
+          {
+            "kind": "arc",
+            "p0": [
+              110.50246470656494,
+              70.790545134
+            ],
+            "p1": [
+              95.50246470656494,
+              55.790545134
+            ],
+            "center": [
+              95.50246470656494,
+              70.790545134
+            ],
+            "radius": 15.0,
+            "start_angle": -6.123233995736766e-17,
+            "sweep": -1.5707963267948966,
+            "layer": 0,
+            "segment": "2:3",
+            "z_mm": 0.275,
+            "tangent_in": [
+              -6.123233995736766e-17,
+              -1.0
+            ],
+            "tangent_out": [
+              -1.0,
+              -6.123233995736766e-17
+            ],
+            "length_mm": 23.561944901923447,
+            "kappa_mm_inv": -0.06666666666666667,
+            "endpoint_residual_mm": 0.0
+          }
+        ],
+        "lead_available_mm": [
+          20.382629085000005,
+          73.37746470656494
+        ],
+        "length_mm": 51.708344669846895,
+        "net_rad": 0.0,
+        "sum_absolute_rad": 3.141592653589793,
+        "longitudinal_mm": 30.000000000000007,
+        "lateral_mm": 34.584454865999994,
+        "max_join_position_mm": 0.0,
+        "max_join_tangent_error": 1.2246467991473532e-16,
+        "source_valid": true,
+        "lead_model_mm": [
+          0.3,
+          0.3
+        ],
+        "lead_extension_mm": [
+          0,
+          0
+        ],
+        "port_in_xy_mm": [
+          125.80246470656493,
+          90.375
+        ],
+        "port_out_xy_mm": [
+          95.20246470656494,
+          55.790545134
+        ]
+      }
+    },
+    "same_circle_180": {
+      "actual": "G6_r157_2p3_2p4",
+      "sequence_um_um_inv": [
+        [
+          47123.8898038469,
+          -6.666666666666667e-05
+        ]
+      ],
+      "match": "Identical centerline, endpoints, tangents, radius and length; remove artificial seam",
+      "relative_endpoint_x_y_mm_tangent_rad": [
+        -4.82436794902991e-15,
+        -30.0,
+        -3.1415926535897936
+      ],
+      "body_length_mm": 47.1238898038469
+    }
+  },
+  "task_A_compound_counts": {
+    "G4": {
+      "five_plus_consecutive": 0,
+      "consecutive_unequal": 0,
+      "consecutive_same_direction_double": 0
+    },
+    "variable_radius": {
+      "five_plus_consecutive": 0,
+      "consecutive_unequal": 0,
+      "consecutive_same_direction_double": 0
+    },
+    "G5": {
+      "five_plus_consecutive": 0,
+      "consecutive_unequal": 0,
+      "consecutive_same_direction_double": 0
+    },
+    "G6": {
+      "five_plus_consecutive": 0,
+      "consecutive_unequal": 0,
+      "consecutive_same_direction_double": 2
+    },
+    "G7": {
+      "five_plus_consecutive": 0,
+      "consecutive_unequal": 0,
+      "consecutive_same_direction_double": 2
+    }
+  },
+  "five_arc_span_counts": {
+    "G4": 5,
+    "variable_radius": 3
+  },
+  "history_h50": {
+    "files": {
+      "bent_design.ind": {
+        "path": "05_s_bend_loss/h50_arc_a0_g0.25_z0.5_p24.0_projection_m8_t2/d19dbd2cd0f1b08b/attempt-1796044361561860300/design.ind",
+        "sha256": "150498781b91fab4d29c5494218891b8dce71df4a754f1e2b3bd9a0267b06fc1"
+      },
+      "bent_basis0.dat": {
+        "path": "05_s_bend_loss/h50_arc_a0_g0.25_z0.5_p24.0_projection_m8_t2/d19dbd2cd0f1b08b/attempt-1796044361561860300/basis0.dat",
+        "sha256": "9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a"
+      },
+      "bent_basis1.dat": {
+        "path": "05_s_bend_loss/h50_arc_a0_g0.25_z0.5_p24.0_projection_m8_t2/d19dbd2cd0f1b08b/attempt-1796044361561860300/basis1.dat",
+        "sha256": "db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83"
+      },
+      "bent_basis2.dat": {
+        "path": "05_s_bend_loss/h50_arc_a0_g0.25_z0.5_p24.0_projection_m8_t2/d19dbd2cd0f1b08b/attempt-1796044361561860300/basis2.dat",
+        "sha256": "7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d"
+      },
+      "bent_out.mon": {
+        "path": "05_s_bend_loss/h50_arc_a0_g0.25_z0.5_p24.0_projection_m8_t2/d19dbd2cd0f1b08b/attempt-1796044361561860300/out.mon",
+        "sha256": "248aa754d135842cc77d8b747a0739849a406f55c80660707336a07d84383607"
+      },
+      "straight_design.ind": {
+        "path": "05_s_bend_loss/h50_straight_a0_g0.25_z0.5_p24.0_projection_m8_t2/73fcc8fcb6b1a49f/attempt-1796044385779749900/design.ind",
+        "sha256": "fa4643e71a675b363c06609c3304eee6aa29ca2260c9318f5b3aa9a579510e1a"
+      },
+      "straight_basis0.dat": {
+        "path": "05_s_bend_loss/h50_straight_a0_g0.25_z0.5_p24.0_projection_m8_t2/73fcc8fcb6b1a49f/attempt-1796044385779749900/basis0.dat",
+        "sha256": "9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a"
+      },
+      "straight_basis1.dat": {
+        "path": "05_s_bend_loss/h50_straight_a0_g0.25_z0.5_p24.0_projection_m8_t2/73fcc8fcb6b1a49f/attempt-1796044385779749900/basis1.dat",
+        "sha256": "db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83"
+      },
+      "straight_basis2.dat": {
+        "path": "05_s_bend_loss/h50_straight_a0_g0.25_z0.5_p24.0_projection_m8_t2/73fcc8fcb6b1a49f/attempt-1796044385779749900/basis2.dat",
+        "sha256": "7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d"
+      },
+      "straight_out.mon": {
+        "path": "05_s_bend_loss/h50_straight_a0_g0.25_z0.5_p24.0_projection_m8_t2/73fcc8fcb6b1a49f/attempt-1796044385779749900/out.mon",
+        "sha256": "7a581a3dd686313fe696b6247e251242d62bfb75c466f62eaecbd7f4440400c4"
+      }
+    },
+    "table_sha256": "1f0ebf8d2c908d1b61fe41fe351d54dbd9be5e857c65e35099db1d41d212f2e9",
+    "reported": {
+      "case": "h50_arc_a0_g0.25_z0.5_p24.0_projection_m8_t2",
+      "rise_um": "50",
+      "geometry": "arc",
+      "config": "g0.25_z0.5_p24.0_projection_m8_t2",
+      "alpha_enabled": "0",
+      "projected_basis": "True",
+      "physical_length_um": "1932.2914604368123",
+      "sampled_final_z_um": "1928.0",
+      "t00": "0.9831299",
+      "t_odd_x": "0.003627103",
+      "t_odd_y": "9.223798e-32",
+      "t_guided": "0.986757003",
+      "t_window": "0.9918614",
+      "p_nonmodal_in_window": "0.005104396999999983",
+      "p_missing_from_window": "0.008138599999999996",
+      "l00_raw_db": "0.07389095467950685",
+      "lguided_raw_db": "0.05789782739931738",
+      "l00_vs_lossless_control_db": "0.05863827159721831",
+      "lguided_vs_lossless_control_db": "0.0426451443170288",
+      "nominal_alpha_db": "0.00966145730218406",
+      "l00_extra_db": "0.05863827159721831",
+      "lguided_extra_db": "0.0426451443170288",
+      "l00_total_model_db": "0.06829972889940236",
+      "lguided_total_model_db": "0.05230660161921286",
+      "historic_l00_db": "0.0888",
+      "historic_lguided_db": "0.0055",
+      "path": "05_s_bend_loss/h50_arc_a0_g0.25_z0.5_p24.0_projection_m8_t2/d19dbd2cd0f1b08b/attempt-1796044361561860300",
+      "run_configurations": "7",
+      "abs_finest_delta_from_baseline_db": "0.0015540932101808444",
+      "validation_scope": "convergence compared"
+    },
+    "vector_flag": 0,
+    "raw_monitors": {
+      "bent": {
+        "sample_end_z_um": 1928.0,
+        "launch_mode_powers": [
+          0.9963838,
+          9.701488e-35,
+          1.707502e-35
+        ],
+        "launch_window": 1.0,
+        "output_mode_powers": [
+          0.9831299,
+          0.003627103,
+          9.223798e-32
+        ],
+        "output_window": 0.9918614,
+        "output_mode_phases_deg": [
+          249.7548,
+          63.3599,
+          317.7316
+        ],
+        "monitor_step_z_um": 8.0,
+        "native_solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082"
+      },
+      "straight": {
+        "sample_end_z_um": 1928.0,
+        "launch_mode_powers": [
+          0.9963838,
+          9.701488e-35,
+          1.707502e-35
+        ],
+        "launch_window": 1.0,
+        "output_mode_powers": [
+          0.9964941,
+          1.332228e-30,
+          1.654642e-30
+        ],
+        "output_window": 0.996503,
+        "output_mode_phases_deg": [
+          204.3904,
+          90.96178,
+          280.1929
+        ],
+        "monitor_step_z_um": 8.0,
+        "native_solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082"
+      }
+    },
+    "recomputed_extra_db": {
+      "fundamental": 0.05863827159721831,
+      "guided": 0.0426451443170288,
+      "window": 0.020276212235968896
+    },
+    "solver": "BeamPROP 2020.03, fixed axial scalar",
+    "solver_coordinates": "offset +x, constant y",
+    "x_bounds_bent_um": [
+      -24,
+      74
+    ],
+    "x_bounds_straight_um": [
+      -24,
+      24
+    ],
+    "y_bounds_um": [
+      -24,
+      24
+    ],
+    "hx_um": 0.25,
+    "hy_um": 0.25,
+    "dz_um": 0.5,
+    "lead_um_each": 100,
+    "bc": "BC_STBC",
+    "end_global_z_um": 1931.328969318098,
+    "rotation_reuse_eligible": false
+  },
+  "coverage_caveat": "No verified real unequal-radius consecutive group or five consecutive arcs in A's five 1024-scheme compound index. Five-arc flat spans with gaps are separately counted for G4 and variable_radius.",
+  "structure_coverage": {
+    "single": {
+      "exact_real_examples": [
+        "G4_r1000_2p1_2p1"
+      ]
+    },
+    "double_same": {
+      "exact_real_examples": [
+        "G6_r157_2p3_2p4"
+      ]
+    },
+    "double_reverse": {
+      "exact_real_examples": [
+        "G4_r2_2p1_2p2"
+      ]
+    },
+    "S": {
+      "exact_real_examples": [
+        "G4_r2_2p1_2p2"
+      ]
+    },
+    "U": {
+      "exact_real_examples": [
+        "G4_r330_2p1_2p3",
+        "G6_r157_2p3_2p4"
+      ]
+    },
+    "Z": {
+      "exact_real_examples": [
+        "G4_r744_2p1_2p3",
+        "G4_r706_2p1_2p3"
+      ]
+    },
+    "three": {
+      "exact_real_examples": [
+        "G4_r972_2p1_2p3"
+      ]
+    },
+    "four": {
+      "exact_real_examples": [
+        "G4_r156_0p1_0p4"
+      ]
+    },
+    "many": {
+      "exact_real_examples": [
+        "G4_r951_2p1_2p6"
+      ],
+      "qualifier": "Includes internal straight segments; no five consecutive arcs identified"
+    },
+    "arc_line_arc": {
+      "exact_real_examples": [
+        "G4_r330_2p1_2p3",
+        "G4_r744_2p1_2p3",
+        "G4_r706_2p1_2p3"
+      ]
+    },
+    "unequal": {
+      "exact_real_examples": [],
+      "derived_control": "unequal_four",
+      "qualifier": "Endpoint/length-constrained analysis geometry; real successive unequal arcs not found"
+    },
+    "complex": {
+      "exact_real_examples": [
+        "G4_r156_0p1_0p4",
+        "G4_r951_2p1_2p6"
+      ]
+    }
+  }
+}

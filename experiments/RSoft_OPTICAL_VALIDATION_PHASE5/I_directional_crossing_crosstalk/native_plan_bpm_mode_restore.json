@@ -1,0 +1,102 @@
+{
+  "bpm_m1g_base_blank": {
+    "solver": "BeamPROP",
+    "geometry": "blank",
+    "angle_deg": 10.47531384,
+    "requested_mode": 1,
+    "source": "P1",
+    "grid_um": 0.175,
+    "z_step_um": 0.35,
+    "pad_um": 24,
+    "pade_order": 2,
+    "boundary": "BC_STBC",
+    "configuration": "base",
+    "physical_scope": "straight coplanar tangent surrogate; scalar one-polarization",
+    "route_event_ids": [
+      "535",
+      "662"
+    ],
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "bpm_m1g_base_crossing": {
+    "solver": "BeamPROP",
+    "geometry": "crossing",
+    "angle_deg": 10.47531384,
+    "requested_mode": 1,
+    "source": "P1",
+    "grid_um": 0.175,
+    "z_step_um": 0.35,
+    "pad_um": 24,
+    "pade_order": 2,
+    "boundary": "BC_STBC",
+    "configuration": "base",
+    "physical_scope": "straight coplanar tangent surrogate; scalar one-polarization",
+    "route_event_ids": [
+      "535",
+      "662"
+    ],
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "bpm_m1g_fine_blank": {
+    "solver": "BeamPROP",
+    "geometry": "blank",
+    "angle_deg": 10.47531384,
+    "requested_mode": 1,
+    "source": "P1",
+    "grid_um": 0.125,
+    "z_step_um": 0.35,
+    "pad_um": 24,
+    "pade_order": 2,
+    "boundary": "BC_STBC",
+    "configuration": "fine",
+    "physical_scope": "straight coplanar tangent surrogate; scalar one-polarization",
+    "route_event_ids": [
+      "535",
+      "662"
+    ],
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "bpm_m1g_fine_crossing": {
+    "solver": "BeamPROP",
+    "geometry": "crossing",
+    "angle_deg": 10.47531384,
+    "requested_mode": 1,
+    "source": "P1",
+    "grid_um": 0.125,
+    "z_step_um": 0.35,
+    "pad_um": 24,
+    "pade_order": 2,
+    "boundary": "BC_STBC",
+    "configuration": "fine",
+    "physical_scope": "straight coplanar tangent surrogate; scalar one-polarization",
+    "route_event_ids": [
+      "535",
+      "662"
+    ],
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  }
+}

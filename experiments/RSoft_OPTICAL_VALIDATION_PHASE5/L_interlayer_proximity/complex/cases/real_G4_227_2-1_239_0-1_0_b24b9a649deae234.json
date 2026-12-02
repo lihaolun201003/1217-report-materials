@@ -1,0 +1,120 @@
+{
+  "case": "real_G4_227_2-1_239_0-1_0",
+  "geometry": {
+    "id": "real_G4_227_2-1_239_0-1_0",
+    "kind": "actual_projected_crossing",
+    "height": -50.0,
+    "angle": 4.98337798684,
+    "offset": 0.0,
+    "length": 600.0,
+    "axis_a_tangent": [
+      -0.7707942030939522,
+      -0.6370842145876472
+    ],
+    "launch_plane_offset_um": -300.0,
+    "output_plane_offset_um": 300.0,
+    "event_id": "G4.227.2:1.239.0:1.0",
+    "sources": [
+      "{\"kind\":\"arc\",\"p0\":[137.43049956437102,121.25],\"p1\":[126.84232809806014,116.875],\"center\":[126.84232809806014,131.875],\"radius\":15.0,\"start_angle\":-0.7871342779970986,\"sweep\":-0.7836620487977978,\"layer\":0}",
+      "{\"kind\":\"arc\",\"p0\":[146.923076923,124.625],\"p1\":[131.923076923,109.625],\"center\":[146.923076923,109.625],\"radius\":15.0,\"start_angle\":1.5707963267948966,\"sweep\":1.5707963267948966,\"layer\":0}"
+    ],
+    "source_path": [
+      "experiments\\variable_bend_radius_1024\\00_baseline_frozen\\routes_l3d.json",
+      "experiments\\variable_bend_radius_1024\\00_baseline_frozen\\routes_l3d.json"
+    ],
+    "source_z_mm": [
+      [
+        "0.075",
+        "0.075"
+      ],
+      [
+        "0.025",
+        "0.025"
+      ]
+    ]
+  },
+  "reverse_reciprocal": true,
+  "dx_um": 0.7,
+  "dz_um": 1.5,
+  "window_padding_um": 22.0,
+  "shape": [
+    140,
+    140
+  ],
+  "neff_scalar": 1.5037270833363607,
+  "window_um": [
+    -45.5,
+    51.8,
+    -72.1,
+    25.2
+  ],
+  "steps": 400,
+  "elapsed_seconds": 0.5545806000009179,
+  "min_center_um": 50.0,
+  "closest_ab_s_um": [
+    300.0,
+    300.0
+  ],
+  "endpoint_referenced": false,
+  "same_station_length_within_100um": 600.0400070554838,
+  "through_00_pair_control": [
+    0.960407968038097,
+    0.9604080495391889
+  ],
+  "modal_amp_pair_control": [
+    [
+      [
+        -2.7745045220611328e-08,
+        -5.2666431939379445e-09
+      ],
+      [
+        -2.671209343178472e-05,
+        2.7218196863733203e-05
+      ]
+    ],
+    [
+      [
+        -6.197375443100598e-07,
+        4.302978143360132e-07
+      ],
+      [
+        -8.958458530037483e-06,
+        -9.540898007927065e-06
+      ]
+    ],
+    [
+      [
+        -2.315616406594944e-07,
+        9.115095705906619e-07
+      ],
+      [
+        5.1055885509393443e-05,
+        5.227381779176299e-05
+      ]
+    ]
+  ],
+  "cross_00_pair_control": [
+    7.975250648260202e-16,
+    1.4543661760213326e-09
+  ],
+  "cross_odd_x_pair_control": [
+    5.692308328498133e-13,
+    1.7128271403206796e-10
+  ],
+  "cross_odd_y_pair_control": [
+    8.844704907032896e-13,
+    5.339255471674728e-09
+  ],
+  "whole_window_pair_control": [
+    0.9968011654615792,
+    0.9968011425919285
+  ],
+  "rss_mib": 71.625,
+  "free_gib": 5.132560729980469,
+  "disk_free_gib": 564.3709182739258,
+  "host_cpu_pct_at_finish": 10.7,
+  "input_sha256": "b24b9a649deae2341e0feb2ebdf8e51e856a12fc1e264e8753e940659dfc8d5f",
+  "utc": "2026-12-02T15:07:33.988910+00:00",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3"
+}

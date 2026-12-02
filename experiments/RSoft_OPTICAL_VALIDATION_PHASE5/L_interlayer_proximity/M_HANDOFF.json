@@ -1,0 +1,73 @@
+{
+  "from_stage": "L",
+  "target_stage": "M",
+  "target_stage_started": false,
+  "source_commit": "922eb87d3aa174afe2ff72b4132c88d77dbf3cf3",
+  "v2_admitted_rows": 0,
+  "status": "L_results_with_conditional_engineering_models_and_unresolved_absolute_directional_ports",
+  "nominal_model": "../00_audit/EXPERIMENT_PRIORITY.json and source_audit.json; 7x7 um, 1310 nm, 1.5065/1.5000",
+  "geometry": {
+    "event_table": "board_proximity_events.csv",
+    "primary_schemes": [
+      "G4",
+      "variable_radius",
+      "G5",
+      "G6",
+      "G7",
+      "512_E4"
+    ],
+    "physical_z_missing": "512_E0; no metric event denominator",
+    "alias": "512_best = 512_E4",
+    "scope_radius_um": 105,
+    "routes": 5632,
+    "primitives": 47123,
+    "geometry_intervals": 328404
+  },
+  "optical": {
+    "engineering_lookup": "mapping/board_parallel_mapping.csv",
+    "coverage_by_board": "mapping/board_optical_coverage.csv",
+    "conditional_B_rows": 417,
+    "conditional_B_with_additional_neighbour": 404,
+    "diagnostic_only_D_extrapolation_rows": 10,
+    "extrapolation_lookup": "mapping/board_parallel_extrapolations.csv",
+    "absolute_directional_board_rows": 0,
+    "absolute_directional_board_power": null,
+    "uniform_spacing_rule_um": null,
+    "formula": "P_B = sin^2(kappa_per_um * overlap_mm * 1000) for identical, co-propagating, phase-matched guides with a single local fundamental input",
+    "crossing_and_transition": "Use the two type-specific CSVs and their matched controls. Actual sampled pair and three-core port powers were below resolution. Preserve missing quantities as null.",
+    "multi_neighbour": "multi_neighbour_coupling.csv and multi/board_chains.csv; local single-input alternatives, selected 17 chain intervals. Do not sum pair/triple/four-core scenarios for the same section."
+  },
+  "engineering_example": {
+    "event_id": "G4.610.2:0.612.0:2.0",
+    "center_um": 50,
+    "core_edge_um": 43,
+    "common_length_mm": 108.75,
+    "model_power": 2.21407985e-15,
+    "observed_reintegration_power_range": [
+      2.21226353e-15,
+      2.23384885e-15
+    ],
+    "matching_native_status": "D; no resolved splitting"
+  },
+  "join": "Use scheme, event_id and oriented station ranges. Keep neighbour transfer separate from direct attenuation. A directional receiving-port term requires compatible power normalization and a path model. Overlapping primitive or multi-neighbour scenarios require joint treatment.",
+  "verification": "L_verification.json",
+  "native_integrity": "fem/native_verification.json",
+  "resource_summary": {
+    "attempts": 38,
+    "verified_readbacks": 37,
+    "peak_concurrent_native": 2,
+    "mean_cpu_over_observed_seconds_pct": 45.574119496855346,
+    "seconds_at_or_above_80": 44,
+    "observed_seconds": 265,
+    "final_solver_pids": [],
+    "shared_lock_available": true
+  },
+  "output_sha256": {
+    "INTERLAYER_AND_PROXIMITY_REPORT.md": "29b11794ad70cbb688cdf232e875f3071a931fcb994c2ab33d9a8f881d6b0bcc",
+    "parallel_coupling_v2.csv": "97d197ed2ef329a87fbf24aed7cd597a9a1c117971f04a51c9d2c913cfff9a42",
+    "vertical_crossing_coupling.csv": "f8df921bd7a82fd30227168dcfd8b0fac2a3c56180fc59f6e99320b0a52ca8ea",
+    "transition_neighbour_coupling.csv": "c77ce12ecf1e58ffcd43b513ab32f0676c7907cd53b0e5de0e56b0a1adb4b0cb",
+    "multi_neighbour_coupling.csv": "69c7f02b42d99dcb4c6737b9e8955c22addb1d0d1d88fd5063618993ae9578aa",
+    "board_proximity_events.csv": "a3f43b6f1077fcd23438922f625b424cd595d2425667b889527812ba2359e0a6"
+  }
+}

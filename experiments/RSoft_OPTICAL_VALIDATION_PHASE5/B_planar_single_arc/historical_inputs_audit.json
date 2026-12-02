@@ -1,0 +1,110 @@
+{
+  "historical_table_sha256": "b9e5dbaf5446aee4171959ecfef139de1b9cc62d6d91af4406a2f23dcbfe6cf1",
+  "envelope_table_sha256": "6f30e46efc906585371ec8cc193be3b55c3f167424ed51629ac46e63385f0a96",
+  "historical_FemSIM_R15_90_radiation_envelope_D": {
+    "radius_mm": "15.0",
+    "angle_deg": "90",
+    "arc_um": "23561.94490192345",
+    "max_abs_imag_observed": "7.411670236e-12",
+    "max_abs_computed_db_per_cm": "3.087727515258558e-06",
+    "max_abs_computed_arc_db": "7.275286558667515e-06",
+    "contributing_eigenpairs": "16",
+    "status": "observed PML envelope, convergence pending"
+  },
+  "pairs": [
+    {
+      "candidate": "prop_r15000_a10_arc",
+      "angle_deg": 10.0,
+      "lead_um_each": 100,
+      "arc": {
+        "source": "03_bending_loss/prop_r15000_a10_arc/bcdf8fd04951f552/attempt-1796044505461568400",
+        "monitor_sha256": "72085f74651757f9e5e6c06aa0f8e96a26b9eb64b4b0176544074b33be34b749",
+        "design_sha256": "a941077cf11ed90495829482db343cf08c38ddb954188fbdc3544c14829583dc",
+        "first_z_fund_win_oddx_oddy": [
+          0.0,
+          0.9963828,
+          1.0,
+          1.122651e-33,
+          1.351294e-38
+        ],
+        "last_z_fund_win_oddx_oddy": [
+          2800.0,
+          0.8826597,
+          0.9931197,
+          0.07951339,
+          2.965976e-30
+        ]
+      },
+      "straight": {
+        "source": "03_bending_loss/prop_r15000_a10_control/c8e1fe72c06ea0d0/attempt-1796044526010600400",
+        "monitor_sha256": "f27b62849ca772f22f27f6763a13c021ce7f2dab0f1b62a57124708845bf114d",
+        "design_sha256": "9f3ae48a413485c85c59649faf2d04759ca7b7cf8e4469082e76326af6371ecb",
+        "first_z_fund_win_oddx_oddy": [
+          0.0,
+          0.9963828,
+          1.0,
+          1.122651e-33,
+          1.351294e-38
+        ],
+        "last_z_fund_win_oddx_oddy": [
+          2816.0,
+          0.996684,
+          0.9966983,
+          9.657908e-31,
+          1.306076e-30
+        ]
+      },
+      "historical_fundamental_db": 0.5276418822957304,
+      "historical_guided_db": 0.15304280072555906,
+      "evidence": "B historical pilot",
+      "limits": "unmatched windows, output projection checks and convergence pending; lead length differs from Phase 5"
+    },
+    {
+      "candidate": "prop_r15000_a5_arc",
+      "angle_deg": 5.0,
+      "lead_um_each": 100,
+      "arc": {
+        "source": "03_bending_loss/prop_r15000_a5_arc/cb0dd984c926adc2/attempt-1796044497855186600",
+        "monitor_sha256": "f4b85e495c79ed2338afd50d0be184ad81d5429d3e0d08a523f7fedb0c163d41",
+        "design_sha256": "e25103074af21f22b48730bca9a97b4096dfe4ae984a9bda32b42f7d262d2c63",
+        "first_z_fund_win_oddx_oddy": [
+          0.0,
+          0.9963828,
+          1.0,
+          1.122651e-33,
+          1.351294e-38
+        ],
+        "last_z_fund_win_oddx_oddy": [
+          1504.0,
+          0.9810113,
+          0.9959354,
+          0.01150641,
+          1.860567e-30
+        ]
+      },
+      "straight": {
+        "source": "03_bending_loss/prop_r15000_a5_control/6abbd263d4e243c5/attempt-1796044502914459800",
+        "monitor_sha256": "8d73441fcdbeead2cc720886403d13b86312ee171be608779382855efe8d3062",
+        "design_sha256": "b6eb394106da3c8f1f2863e704fa2e99aca29638b720b4e87f72f472694f450d",
+        "first_z_fund_win_oddx_oddy": [
+          0.0,
+          0.9963828,
+          1.0,
+          1.122651e-33,
+          1.351294e-38
+        ],
+        "last_z_fund_win_oddx_oddy": [
+          1504.0,
+          0.9966838,
+          0.996702,
+          9.913794e-31,
+          1.263803e-30
+        ]
+      },
+      "historical_fundamental_db": 0.06883389410976365,
+      "historical_guided_db": 0.018191344963536162,
+      "evidence": "B historical pilot",
+      "limits": "unmatched windows, output projection checks and convergence pending; lead length differs from Phase 5"
+    }
+  ]
+}

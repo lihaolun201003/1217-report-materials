@@ -1,0 +1,23 @@
+﻿gap_id,task_if_known,priority,topic,existing_evidence,missing_work,acceptance_focus,source_or_next_input
+A-DATA,A,P0,raw_archive_availability,历史文件 SHA-256 已登记，当前检查的本地可用性见复算证据,重新评估证据时恢复缺少的原始设计、场、监视器和对照记录，并逐文件校验,逐路径保留可用、哈希冲突、当前未见三种状态,archive/phase_file_sha256.csv;archive/restore_chain.json
+A-BOARD,A,P1,substrate_thickness_metadata,v1.0 材料文件的板尺寸仅登记两个平面尺寸,确认全局 Z 原点、表面、波导中心和端面定义，将 1 mm 冻结名义厚度写入新版元数据,从已核验的板厚和层中心标定有效域,optical_database/material_parameters.json
+A-PORT,A,P0,port_geometry_mapping,P3/P4 是相对驱动和输出参考面的物理端口，路由切向符号只提供几何对应,为实际几何逐一记录互易映射、端口法向、端口距离和交叉落在接头时的单边曲率,验证旋转、反向驱动、交换波导和 90° 的端口映射,REAL_GEOMETRY_REQUIREMENTS.csv
+A-OVERLAP,A,P1,coincident_flat_primitives,解析求交发现正长度的同层或跨层投影重合候选,按层高、端口区段及占用宽度区分几何重复和物理重合，单列同层正长度重合,对照原路由约束及中心线，再决定光学模型,geometry_evidence.json;REAL_GEOMETRY_REQUIREMENTS.csv
+A-LEGACY512,A,P2,unresolved_original_layer_mapping,512 工程 E0 路径索引声明实体 Z 未知,获得 E0 层映射与可核验的三维实体路径,在同一坐标系恢复每条路径及层间约束,../REAL512_TOPOLOGY_MIGRATION_20H_R15/03_experiments/E0_ORIGINAL_ENGINEERING_BASELINE
+B-SINGLE,B,P0,complete_single_arc,FemSIM 平面弧为 D 类泄漏包络，局部失配为孤立接头诊断,真实 R15 单弧及必要代表角，保留两端过渡，匹配等长直波导，对比基模及全导模,网格、轴向步长、窗口、边界、功率和模式投影收敛,REAL_GEOMETRY_REQUIREMENTS.csv;optical_database/planar_bending_loss.csv
+C-COMPOUND,C,P0,complete_compound_arc,平面连续反向弧缺少端到端接收功率,G4 双弧与四弧完整结构，比较逐段模型和接头后模式再耦合,继承单弧对照协议，独立验证组合的基模及全导模,REAL_GEOMETRY_REQUIREMENTS.csv;geometry_evidence.json
+VAR-K,,P1,variable_radius_and_junctions,可变半径解析几何齐备，完整不同曲率接头的光学矩阵缺失,由真实连续组合、正负号及半径变化选取代表，分解入口和出口,检查输入输出传播模态及曲率变化的边界条件,REAL_GEOMETRY_REQUIREMENTS.csv
+MULTIMODE,,P1,mode_conversion,局部重叠和少数基模发射的导模合计,逐模逐偏振发射及投影，提取转移矩阵、辐射与再耦合,基底对准、功率闭合和窗口扰动,optical_database/mode_properties.csv;optical_database/local_mode_mismatch.csv
+LIFT,,P2,elevation_domain,R15 十指定高度在已测控制条件内,不同半径、高度及邻近升降组合的实际样本扩域,按真实升降间距验证功率及端口基底,REAL_GEOMETRY_REQUIREMENTS.csv;optical_database/s_bend_loss_final.csv
+FW-ABS,,P0,fullwave_absolute_power,全导模绝对标定未通过，配对比值可作工程情景,入射和端口绝对通量闭合、孔径、网格、PML、时间尾部、逐模及偏振复场,在标准直波导与四端口共同通过通量和模态校准,01_power_normalization/assessment.json
+CROSS-IL,,P1,crossing_il_convergence,21 目标角共 42 行插损 A12 B30,按角度、端口距离与几何核验相对损耗收敛及求解器重叠区,可重复的误差估计，验证后再插值,crossing_database_final.csv;REAL_GEOMETRY_REQUIREMENTS.csv
+CROSS-P4,,P0,reverse_port_xt,P4 基模 12 D 9 E，全导模 21 E,优先真实反向浅角、近 45° 和正交基准，逐方向加空白和时间尾差,先完成 FullWAVE 绝对功率控制，再按信号与背景验收,optical_database/crossing_crosstalk_final.csv
+CROSS-P3,,P1,forward_port_and_guided_xt,P3 基模 16 A/B，P3 全导模 11 A/B,补充分辨不足角度及全导模，验证角度间变化,分开比较入射归一化、正负端口、窗口和噪声门槛,optical_database/crossing_crosstalk_final.csv
+REAL-CROSS,,P0,curved_actual_crossing,G4 个别事件有局部对照，581 已见明显浅角几何差异,581 先复用已有相同配置，再试弧–弧、线–弧、不同半径和两次反向发射,实形与同角直线对照使用相同端口及曲率接头,optical_database/real_curvature_crossing.csv;REAL_GEOMETRY_REQUIREMENTS.csv
+MULTI-CROSS,,P1,joint_crossing_effect,板级采用局部元件与线性功率累计,以同路相邻交叉最小距、典型距及远距对照检验独立事件近似,保留传播距离、几何排列、相位/非相干上下文,REAL_GEOMETRY_REQUIREMENTS.csv
+NEAR,,P1,parallel_and_3d_proximity,同层短距离超模有分辨，50 µm 直接数值未分辨,同层弧、跨层投影交叉、共线长近邻及含升降的三维近邻,按真实中心距、有效共行段与正反向验证，保留严格上界和分辨线区别,REAL_GEOMETRY_REQUIREMENTS.csv;optical_database/interlayer_coupling.csv
+BUDGET,,P1,absolute_route_budget,v1.0 给出工程路线和压力情景,加入完整局部损耗、端口发射接收、相邻元件及端面条件,用代表整路或截短级联验证及控制传播损耗重复计量,board_results/board_per_route_final.csv
+POWER-NET,,P1,incoherent_multimode_network,现有基/全导模标量累计范围有限,逐模功率路径、缺失掩码和状态传播，显式输入模态分布,无源功率闭合及独立多级模型交叉验证,api/optical_model.py;board_results/board_crosstalk_validity_mask.npz
+COHERENT,,P2,complex_scattering_and_network,缺少全相干复散射矩阵及一致的参考面,定义相位、偏振、相干长度和复传输系数，建立多级网络,检验无源性、互易性、参考面重定位和相位灵敏度,api/optical_model.py
+FAB,,P2,fabrication_and_measurement,当前材料和尺寸为名义输入,材料、尺寸、层高、曲率偏差以及实测对照方案,固定基线后开展敏感度及独立测量比对,optical_database/material_parameters.json
+COMPARE,,P1,comparison_and_optimizer_interface,五方案为工程情景，存在覆盖和结构差异,共同参考、共同覆盖与缺失惩罚，增加回归集与证据感知优化接口,逐方案匹配真实几何；可比较性达标再出排序,board_results/scheme_comparison.csv;api/optical_model.py

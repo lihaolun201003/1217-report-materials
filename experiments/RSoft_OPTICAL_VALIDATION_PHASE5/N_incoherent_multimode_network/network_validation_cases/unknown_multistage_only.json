@@ -1,0 +1,71 @@
+{
+  "case": "unknown_multistage_only",
+  "edges": [
+    [
+      "As",
+      "Ct",
+      0.2
+    ],
+    [
+      "As",
+      "Ba",
+      null
+    ],
+    [
+      "Ba",
+      "Ct",
+      0.3
+    ]
+  ],
+  "input": "As",
+  "outputs": [
+    "Ct"
+  ],
+  "expected": [
+    [
+      0.0
+    ],
+    [
+      0.2
+    ],
+    [
+      null
+    ]
+  ],
+  "observed": [
+    [
+      0.0
+    ],
+    [
+      0.2
+    ],
+    [
+      null
+    ]
+  ],
+  "mask": [
+    [
+      true
+    ],
+    [
+      true
+    ],
+    [
+      false
+    ]
+  ],
+  "accepted_only": [
+    [
+      0.0
+    ],
+    [
+      0.2
+    ],
+    [
+      0.0
+    ]
+  ],
+  "coverage": "analytic_synthetic",
+  "iterations": 2,
+  "tail_bound": 0
+}

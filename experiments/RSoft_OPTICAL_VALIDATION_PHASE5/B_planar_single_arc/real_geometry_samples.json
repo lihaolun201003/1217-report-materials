@@ -1,0 +1,543 @@
+{
+  "priority_sample": {
+    "scheme": "G4",
+    "record_type": "single_arc",
+    "route_a": "5",
+    "segment_a": "2:3",
+    "segment_b": "2:3",
+    "s_a_mm": "69.28671074707324",
+    "s_a_end_mm": "92.8486556489967",
+    "z_a_mm": "0.225",
+    "length_mm": "23.561944901923454",
+    "radius_mm": "15.0",
+    "signed_angle_deg": "90.0",
+    "members": "[[\"2:3\",15.0,90.0]]",
+    "source": "experiments\\variable_bend_radius_1024\\00_baseline_frozen\\routes_l3d.json"
+  },
+  "audit_csv_sha256": "1e953f6fdaa940b15e70693625e14a47572b0fea1c4c0510b8218fb59a28813b",
+  "priority_sha256": "c92e57475a11f2b02730b73b04ac42b698ba76143c8a4413dc34ea1e648a1e8c",
+  "lead_um_each": 300,
+  "schemes": {
+    "G4": {
+      "physical_arcs": 1275,
+      "unique_exact_pairs": 1,
+      "radius_range_mm": [
+        15.0,
+        15.0
+      ],
+      "angle_range_deg": [
+        90.0,
+        90.0
+      ],
+      "R15_90_count": 1275,
+      "exact_pairs_in_candidate_plan": 1,
+      "physical_arcs_in_candidate_plan": 1275
+    },
+    "variable_radius": {
+      "physical_arcs": 1275,
+      "unique_exact_pairs": 8,
+      "radius_range_mm": [
+        15.0,
+        50.0
+      ],
+      "angle_range_deg": [
+        90.0,
+        90.0
+      ],
+      "R15_90_count": 937,
+      "exact_pairs_in_candidate_plan": 8,
+      "physical_arcs_in_candidate_plan": 1275
+    },
+    "G5": {
+      "physical_arcs": 1277,
+      "unique_exact_pairs": 1,
+      "radius_range_mm": [
+        15.0,
+        15.0
+      ],
+      "angle_range_deg": [
+        90.0,
+        90.0
+      ],
+      "R15_90_count": 1277,
+      "exact_pairs_in_candidate_plan": 1,
+      "physical_arcs_in_candidate_plan": 1277
+    },
+    "G6": {
+      "physical_arcs": 1312,
+      "unique_exact_pairs": 1,
+      "radius_range_mm": [
+        15.0,
+        15.0
+      ],
+      "angle_range_deg": [
+        90.0,
+        90.0
+      ],
+      "R15_90_count": 1312,
+      "exact_pairs_in_candidate_plan": 1,
+      "physical_arcs_in_candidate_plan": 1312
+    },
+    "G7": {
+      "physical_arcs": 1248,
+      "unique_exact_pairs": 1,
+      "radius_range_mm": [
+        15.0,
+        15.0
+      ],
+      "angle_range_deg": [
+        90.0,
+        90.0
+      ],
+      "R15_90_count": 1248,
+      "exact_pairs_in_candidate_plan": 1,
+      "physical_arcs_in_candidate_plan": 1248
+    },
+    "512_E1": {
+      "physical_arcs": 1050,
+      "unique_exact_pairs": 482,
+      "radius_range_mm": [
+        15.0,
+        22.0
+      ],
+      "angle_range_deg": [
+        0.11740921990905234,
+        90.0
+      ],
+      "R15_90_count": 17,
+      "exact_pairs_in_candidate_plan": 4,
+      "physical_arcs_in_candidate_plan": 27
+    },
+    "512_E2": {
+      "physical_arcs": 1024,
+      "unique_exact_pairs": 179,
+      "radius_range_mm": [
+        15.0,
+        15.0
+      ],
+      "angle_range_deg": [
+        0.13513130490079553,
+        48.54476645559488
+      ],
+      "R15_90_count": 0,
+      "exact_pairs_in_candidate_plan": 3,
+      "physical_arcs_in_candidate_plan": 12
+    },
+    "512_E3": {
+      "physical_arcs": 1024,
+      "unique_exact_pairs": 179,
+      "radius_range_mm": [
+        15.0,
+        15.0
+      ],
+      "angle_range_deg": [
+        0.13513130490079553,
+        48.54476645559488
+      ],
+      "R15_90_count": 0,
+      "exact_pairs_in_candidate_plan": 3,
+      "physical_arcs_in_candidate_plan": 12
+    },
+    "512_E4": {
+      "physical_arcs": 1292,
+      "unique_exact_pairs": 766,
+      "radius_range_mm": [
+        15.0,
+        57.780561944752556
+      ],
+      "angle_range_deg": [
+        0.13513130490079553,
+        48.54476645559492
+      ],
+      "R15_90_count": 0,
+      "exact_pairs_in_candidate_plan": 5,
+      "physical_arcs_in_candidate_plan": 12
+    }
+  },
+  "supplemental": [
+    {
+      "radius_mm": 15.0,
+      "angles_deg": [
+        1.8911547016853658,
+        24.58632951633619,
+        45.201981934784826
+      ]
+    },
+    {
+      "radius_mm": 17.5,
+      "angles_deg": [
+        90.0
+      ]
+    },
+    {
+      "radius_mm": 22.5,
+      "angles_deg": [
+        90.0
+      ]
+    },
+    {
+      "radius_mm": 57.77936166367732,
+      "angles_deg": [
+        15.300845572449994
+      ]
+    },
+    {
+      "radius_mm": 57.780561944752556,
+      "angles_deg": [
+        13.654064948090054
+      ]
+    }
+  ],
+  "criteria": "two most frequent nonstandard exact radii in variable_radius, and two largest exact R in 512_E4; three small-angle exact actual R15 samples",
+  "supplemental_samples": [
+    {
+      "scheme": "variable_radius",
+      "record_type": "single_arc",
+      "route_a": "8",
+      "route_b": "",
+      "id": "",
+      "segment_a": "2:1",
+      "segment_b": "2:1",
+      "s_a_mm": "27.61986691073283",
+      "s_a_end_mm": "55.10880262964352",
+      "s_b_mm": "",
+      "s_b_end_mm": "",
+      "x_mm": "",
+      "y_mm": "",
+      "z_a_mm": "-0.275",
+      "z_b_mm": "",
+      "length_mm": "27.48893571891069",
+      "radius_mm": "17.5",
+      "signed_angle_deg": "90.0",
+      "angle_deg": "",
+      "kappa_a_mm_inv": "",
+      "kappa_b_mm_inv": "",
+      "height_um": "",
+      "transition_count": "",
+      "spacing_mm": "",
+      "spacing_start_mm": "",
+      "previous_b_mm": "",
+      "min_separation_um": "",
+      "structure": "",
+      "direction": "",
+      "members": "[[\"2:1\",17.5,90.0]]",
+      "source": "experiments\\variable_bend_radius_1024\\routes_l3d.json",
+      "coverage": "",
+      "represented_physical_rows_in_scheme": 58
+    },
+    {
+      "scheme": "variable_radius",
+      "record_type": "single_arc",
+      "route_a": "130",
+      "route_b": "",
+      "id": "",
+      "segment_a": "2:0",
+      "segment_b": "2:0",
+      "s_a_mm": "3.251251408346202",
+      "s_a_end_mm": "38.59416876123137",
+      "s_b_mm": "",
+      "s_b_end_mm": "",
+      "x_mm": "",
+      "y_mm": "",
+      "z_a_mm": "-0.125",
+      "z_b_mm": "",
+      "length_mm": "35.34291735288517",
+      "radius_mm": "22.5",
+      "signed_angle_deg": "-90.0",
+      "angle_deg": "",
+      "kappa_a_mm_inv": "",
+      "kappa_b_mm_inv": "",
+      "height_um": "",
+      "transition_count": "",
+      "spacing_mm": "",
+      "spacing_start_mm": "",
+      "previous_b_mm": "",
+      "min_separation_um": "",
+      "structure": "",
+      "direction": "",
+      "members": "[[\"2:0\",22.5,-90.0]]",
+      "source": "experiments\\variable_bend_radius_1024\\routes_l3d.json",
+      "coverage": "",
+      "represented_physical_rows_in_scheme": 35
+    },
+    {
+      "scheme": "512_E4",
+      "record_type": "single_arc",
+      "route_a": "182",
+      "route_b": "",
+      "id": "",
+      "segment_a": "2:3",
+      "segment_b": "2:3",
+      "s_a_mm": "124.13059125613515",
+      "s_a_end_mm": "137.90018392483518",
+      "s_b_mm": "",
+      "s_b_end_mm": "",
+      "x_mm": "",
+      "y_mm": "",
+      "z_a_mm": "0.075",
+      "z_b_mm": "",
+      "length_mm": "13.769592668700028",
+      "radius_mm": "57.780561944752556",
+      "signed_angle_deg": "-13.654064948090054",
+      "angle_deg": "",
+      "kappa_a_mm_inv": "",
+      "kappa_b_mm_inv": "",
+      "height_um": "",
+      "transition_count": "",
+      "spacing_mm": "",
+      "spacing_start_mm": "",
+      "previous_b_mm": "",
+      "min_separation_um": "",
+      "structure": "",
+      "direction": "",
+      "members": "[[\"2:3\",57.780561944752556,-13.654064948090054]]",
+      "source": "REAL512_TOPOLOGY_MIGRATION_20H_R15\\03_experiments\\E4_MULTIARC_OPTIMIZATION\\routes_l3d.json",
+      "coverage": "",
+      "represented_physical_rows_in_scheme": 1
+    },
+    {
+      "scheme": "512_E4",
+      "record_type": "single_arc",
+      "route_a": "223",
+      "route_b": "",
+      "id": "",
+      "segment_a": "0:3",
+      "segment_b": "0:3",
+      "s_a_mm": "124.10104248560032",
+      "s_a_end_mm": "139.53102873596285",
+      "s_b_mm": "",
+      "s_b_end_mm": "",
+      "x_mm": "",
+      "y_mm": "",
+      "z_a_mm": "0.025",
+      "z_b_mm": "",
+      "length_mm": "15.429986250362532",
+      "radius_mm": "57.77936166367732",
+      "signed_angle_deg": "15.300845572449994",
+      "angle_deg": "",
+      "kappa_a_mm_inv": "",
+      "kappa_b_mm_inv": "",
+      "height_um": "",
+      "transition_count": "",
+      "spacing_mm": "",
+      "spacing_start_mm": "",
+      "previous_b_mm": "",
+      "min_separation_um": "",
+      "structure": "",
+      "direction": "",
+      "members": "[[\"0:3\",57.77936166367732,15.300845572449994]]",
+      "source": "REAL512_TOPOLOGY_MIGRATION_20H_R15\\03_experiments\\E4_MULTIARC_OPTIMIZATION\\routes_l3d.json",
+      "coverage": "",
+      "represented_physical_rows_in_scheme": 1
+    },
+    {
+      "scheme": "512_E2",
+      "record_type": "single_arc",
+      "route_a": "49",
+      "route_b": "",
+      "id": "",
+      "segment_a": "2:1",
+      "segment_b": "2:1",
+      "s_a_mm": "21.760131666684586",
+      "s_a_end_mm": "22.2552348098193",
+      "s_b_mm": "",
+      "s_b_end_mm": "",
+      "x_mm": "",
+      "y_mm": "",
+      "z_a_mm": "-0.175",
+      "z_b_mm": "",
+      "length_mm": "0.49510314313471326",
+      "radius_mm": "15.0",
+      "signed_angle_deg": "-1.8911547016853658",
+      "angle_deg": "",
+      "kappa_a_mm_inv": "",
+      "kappa_b_mm_inv": "",
+      "height_um": "",
+      "transition_count": "",
+      "spacing_mm": "",
+      "spacing_start_mm": "",
+      "previous_b_mm": "",
+      "min_separation_um": "",
+      "structure": "",
+      "direction": "",
+      "members": "[[\"2:1\",15.0,-1.8911547016853658]]",
+      "source": "REAL512_TOPOLOGY_MIGRATION_20H_R15\\03_experiments\\E2_NATIVE_3D_20_HEIGHT\\routes_l3d.json",
+      "coverage": "",
+      "represented_physical_rows_in_scheme": 4
+    },
+    {
+      "scheme": "512_E2",
+      "record_type": "single_arc",
+      "route_a": "45",
+      "route_b": "",
+      "id": "",
+      "segment_a": "2:1",
+      "segment_b": "2:1",
+      "s_a_mm": "18.732308067942682",
+      "s_a_end_mm": "25.168994083547652",
+      "s_b_mm": "",
+      "s_b_end_mm": "",
+      "x_mm": "",
+      "y_mm": "",
+      "z_a_mm": "-0.025",
+      "z_b_mm": "",
+      "length_mm": "6.43668601560497",
+      "radius_mm": "15.0",
+      "signed_angle_deg": "24.58632951633619",
+      "angle_deg": "",
+      "kappa_a_mm_inv": "",
+      "kappa_b_mm_inv": "",
+      "height_um": "",
+      "transition_count": "",
+      "spacing_mm": "",
+      "spacing_start_mm": "",
+      "previous_b_mm": "",
+      "min_separation_um": "",
+      "structure": "",
+      "direction": "",
+      "members": "[[\"2:1\",15.0,24.58632951633619]]",
+      "source": "REAL512_TOPOLOGY_MIGRATION_20H_R15\\03_experiments\\E2_NATIVE_3D_20_HEIGHT\\routes_l3d.json",
+      "coverage": "",
+      "represented_physical_rows_in_scheme": 4
+    },
+    {
+      "scheme": "512_E2",
+      "record_type": "single_arc",
+      "route_a": "220",
+      "route_b": "",
+      "id": "",
+      "segment_a": "2:1",
+      "segment_b": "2:1",
+      "s_a_mm": "15.758521264889591",
+      "s_a_end_mm": "27.59237246272447",
+      "s_b_mm": "",
+      "s_b_end_mm": "",
+      "x_mm": "",
+      "y_mm": "",
+      "z_a_mm": "0.125",
+      "z_b_mm": "",
+      "length_mm": "11.833851197834878",
+      "radius_mm": "15.0",
+      "signed_angle_deg": "-45.201981934784826",
+      "angle_deg": "",
+      "kappa_a_mm_inv": "",
+      "kappa_b_mm_inv": "",
+      "height_um": "",
+      "transition_count": "",
+      "spacing_mm": "",
+      "spacing_start_mm": "",
+      "previous_b_mm": "",
+      "min_separation_um": "",
+      "structure": "",
+      "direction": "",
+      "members": "[[\"2:1\",15.0,-45.201981934784826]]",
+      "source": "REAL512_TOPOLOGY_MIGRATION_20H_R15\\03_experiments\\E2_NATIVE_3D_20_HEIGHT\\routes_l3d.json",
+      "coverage": "",
+      "represented_physical_rows_in_scheme": 4
+    }
+  ],
+  "G4_route5_source_rows": {
+    "2:2": {
+      "scheme": "G4",
+      "record_type": "line",
+      "route_a": "5",
+      "route_b": "",
+      "id": "",
+      "segment_a": "2:2",
+      "segment_b": "",
+      "s_a_mm": "21.286596518890008",
+      "s_a_end_mm": "69.28671074707324",
+      "s_b_mm": "",
+      "s_b_end_mm": "",
+      "x_mm": "",
+      "y_mm": "",
+      "z_a_mm": "0.225",
+      "z_b_mm": "0.225",
+      "length_mm": "48.000114228183236",
+      "radius_mm": "",
+      "signed_angle_deg": "",
+      "angle_deg": "",
+      "kappa_a_mm_inv": "",
+      "kappa_b_mm_inv": "",
+      "height_um": "",
+      "transition_count": "",
+      "spacing_mm": "",
+      "spacing_start_mm": "",
+      "previous_b_mm": "",
+      "min_separation_um": "",
+      "structure": "body",
+      "direction": "",
+      "members": "{\"kind\":\"line\",\"p0\":[1.6249993330000017,129.7085517495246],\"p1\":[1.6249993330000017,81.70843752134135],\"layer\":0}",
+      "source": "experiments\\variable_bend_radius_1024\\00_baseline_frozen\\routes_l3d.json",
+      "coverage": ""
+    },
+    "2:4": {
+      "scheme": "G4",
+      "record_type": "line",
+      "route_a": "5",
+      "route_b": "",
+      "id": "",
+      "segment_a": "2:4",
+      "segment_b": "",
+      "s_a_mm": "92.8486556489967",
+      "s_a_end_mm": "102.84865631599669",
+      "s_b_mm": "",
+      "s_b_end_mm": "",
+      "x_mm": "",
+      "y_mm": "",
+      "z_a_mm": "0.225",
+      "z_b_mm": "0.225",
+      "length_mm": "10.000000667000002",
+      "radius_mm": "",
+      "signed_angle_deg": "",
+      "angle_deg": "",
+      "kappa_a_mm_inv": "",
+      "kappa_b_mm_inv": "",
+      "height_um": "",
+      "transition_count": "",
+      "spacing_mm": "",
+      "spacing_start_mm": "",
+      "previous_b_mm": "",
+      "min_separation_um": "",
+      "structure": "body",
+      "direction": "",
+      "members": "{\"kind\":\"line\",\"p0\":[16.624999332999998,66.70843752134135],\"p1\":[26.625,66.70843752134135],\"layer\":0}",
+      "source": "experiments\\variable_bend_radius_1024\\00_baseline_frozen\\routes_l3d.json",
+      "coverage": ""
+    },
+    "2:3": {
+      "scheme": "G4",
+      "record_type": "single_arc",
+      "route_a": "5",
+      "route_b": "",
+      "id": "",
+      "segment_a": "2:3",
+      "segment_b": "2:3",
+      "s_a_mm": "69.28671074707324",
+      "s_a_end_mm": "92.8486556489967",
+      "s_b_mm": "",
+      "s_b_end_mm": "",
+      "x_mm": "",
+      "y_mm": "",
+      "z_a_mm": "0.225",
+      "z_b_mm": "",
+      "length_mm": "23.561944901923454",
+      "radius_mm": "15.0",
+      "signed_angle_deg": "90.0",
+      "angle_deg": "",
+      "kappa_a_mm_inv": "",
+      "kappa_b_mm_inv": "",
+      "height_um": "",
+      "transition_count": "",
+      "spacing_mm": "",
+      "spacing_start_mm": "",
+      "previous_b_mm": "",
+      "min_separation_um": "",
+      "structure": "",
+      "direction": "",
+      "members": "[[\"2:3\",15.0,90.0]]",
+      "source": "experiments\\variable_bend_radius_1024\\00_baseline_frozen\\routes_l3d.json",
+      "coverage": ""
+    }
+  }
+}

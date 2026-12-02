@@ -1,0 +1,147 @@
+{
+  "schema": "phase5_M_to_N/1.0",
+  "from_stage": "M",
+  "target_stage": "N",
+  "target_stage_started": false,
+  "source_commit": "922eb87d3aa174afe2ff72b4132c88d77dbf3cf3",
+  "source_manifest": "source_manifest.json",
+  "input_key": "972b2a11d5ebb87f468be697f0ddc4a72016bb596c856258bc9dd9d2f32ab5ea",
+  "v2_admitted_new_rows": 0,
+  "nominal": {
+    "wavelength_nm": 1310,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5,
+    "radius_min_mm": 15,
+    "layer_pitch_um": 50,
+    "occupancy_width_um": 50,
+    "alpha_nominal_db_per_mm": 0.005,
+    "board_mm": [
+      150,
+      150,
+      1
+    ],
+    "rsoft_version": "2020.03",
+    "material_basis": "nominal simulation conditions"
+  },
+  "inputs": {
+    "per_route": "board_per_route_loss_v2.csv",
+    "local_owner_intervals": "route_component_intervals.csv",
+    "coverage": "loss_component_coverage.csv",
+    "uncertainty": "loss_uncertainty_budget.csv",
+    "local_engineering_advisories": "engineering_diagnostics.csv",
+    "one_to_two_route_near_intervals": "../L_interlayer_proximity/board_proximity_events.csv",
+    "near_single_input_local_B_counterfactual": "../L_interlayer_proximity/mapping/board_parallel_mapping.csv",
+    "J_oriented_port_geometry": "../J_real_geometry_crossing/geometry_inventory.csv",
+    "K_joint_controls": "../K_multiple_crossing/joint_comparison.csv",
+    "geometry_records": "../00_audit/REAL_GEOMETRY_REQUIREMENTS.csv",
+    "independent_acceptance": "M_verification.json"
+  },
+  "keys_and_units": {
+    "route_row_key": [
+      "scheme",
+      "route_id",
+      "scenario"
+    ],
+    "local_owner_key": [
+      "scheme",
+      "route_id",
+      "component_id"
+    ],
+    "crossing_pair_key": [
+      "scheme",
+      "pair_event_id"
+    ],
+    "L_pair_key": [
+      "scheme",
+      "event_id"
+    ],
+    "crosswalk": "A crossing IDs and L event IDs are separate namespaces. Join interaction representations with verified route-side and oriented station/primitive pairs before assigning a shared owner.",
+    "route_coordinates": "s in mm along the increasing actual 3-D centerline, [0,path_length_3d_mm]. Use reverse traversal only with oriented port data and explicit ordering.",
+    "geometry_scope": "Body station window, plus source-specific model leads where documented. Distinguish geometric proximity windows from calibrated input/output port planes.",
+    "layout_aliases": {
+      "512_best": "512_E4"
+    },
+    "unavailable_geometry": [
+      "512_E0"
+    ],
+    "L_denominator_unavailable": [
+      "512_E0",
+      "512_E1",
+      "512_E2",
+      "512_E3"
+    ],
+    "power": "linear, referenced to total power at the input modal port in an explicitly declared basis",
+    "insertion_loss": "dB via -10*log10 of positive matched-reference through power ratio"
+  },
+  "mode_contract": {
+    "candidate_scenarios": [
+      "M0_to_M0",
+      "M0_to_same_pol_guided3",
+      "M1_to_same_pol_guided3",
+      "M2_to_same_pol_guided3",
+      "vector_fund_to_guided6"
+    ],
+    "scalar_basis": [
+      "M0",
+      "M1",
+      "M2"
+    ],
+    "scalar_basis_detail": "Fixed polarization with a fundamental and two orthogonal odd spatial modes in declared local port frames. Track the bend-plane and orthogonal axes through rotations and mirrors.",
+    "vector_basis": "six_EH_flux_normalized_modes_PENDING_CALIBRATION",
+    "column_metadata": [
+      "layout",
+      "event_id",
+      "traversal",
+      "input_route",
+      "input_port",
+      "input_mode",
+      "output_route",
+      "output_port",
+      "output_mode",
+      "port_axes_and_polarization",
+      "reference_plane",
+      "raw_linear_power",
+      "reference_linear_power",
+      "normalization",
+      "accounting_owner",
+      "source_path_and_sha256",
+      "evidence_grade",
+      "numerical_and_model_uncertainty",
+      "qualification_state"
+    ],
+    "column_acceptance": "Use only calibrated, comparable ports and a declared common basis. Verify signal floor, reciprocity only where supported, passivity and column closure. A sum of three reported powers is not an input column with missing elements filled.",
+    "HOM_status": "No route-applicable full columns. E/K diagnostic power is local; an absent column propagates unknown.",
+    "crossing_and_near_absolute_status": "Directional receiving-port and six-vector absolute calibration missing."
+  },
+  "accounting": {
+    "propagation": "Per edge attenuation 10^(-alpha_nominal_db_per_mm * edge_3D_mm/10). All edge lengths add to complete 3D centerline length. Apply coefficient once.",
+    "structure": "Full arc group or full lift owns its internal segments/joints. Preserve structure IDs and ensure all numerically priced support intervals are mutually exclusive.",
+    "scalar_through": "M local de-embedded forward contrasts are selected reported observables. A and B have separate fields. They are not multi-mode matrices or absolute board powers.",
+    "explicit_transfer": "When a compatible explicit operator owns the event, its retained power already represents the removal to other outputs. Do not add an independent debit for the same event. An accepted complete joint operator replaces the component operators on its support.",
+    "unknown_overlap": "Retain the conflict and unavailable event ownership. When branch/re-entry physics is missing, preserve unknown increments or execute a separately labeled proxy.",
+    "reference": "Use matched straight reference for M isolated excess. J/K curved isolated-routing R0 comparisons retain their own counterfactual and may not be treated as straight-reference absolute route terms.",
+    "closure": "Separate fundamental receiver, same-polarization guided3, other ports/directions, known radiation/reflection and unresolved residual. Do not normalize an incomplete row to unit power or assign its residual to a named channel."
+  },
+  "missing_policy": {
+    "csv_blank": "unknown, unavailable or inapplicable as stated in scope_reason/unsupported_reason, never numeric zero",
+    "json_null": "same policy as CSV blank",
+    "zero": "legal only when supported value is actually zero, or as an explicit qualified count",
+    "zero_denominator": "ratio null because structurally not applicable",
+    "unknown_denominator": "denominator and ratio null because geometry or mapped scope is unavailable",
+    "valid_subtotals": "Keep nominal-only and covered local A scopes identifiable. Never report a full route or board result while required functions or propagating columns are missing.",
+    "engineering": "Maintain B diagnostics, D measurement floors and user-selected sensitivity scenarios independently. Do not promote samples or the pressure dB increment into strict bounds, nominal complete losses, or official v2."
+  },
+  "verified_counts": {
+    "routes": 7168,
+    "physical_mode_rows": 35840,
+    "near_pair_intervals": 328404,
+    "near_local_B_pairs": 417,
+    "near_absolute_qualified_pairs": 0,
+    "engineering_pressure_defined_routes": 5632,
+    "full_route_budget_rows": 0
+  }
+}

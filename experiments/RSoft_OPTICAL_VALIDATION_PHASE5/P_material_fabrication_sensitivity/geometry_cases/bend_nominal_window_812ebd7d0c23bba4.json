@@ -1,0 +1,118 @@
+{
+  "input_key": "812ebd7d0c23bba4d60cc0ab5d70b5234b7be66249e9ac4148a4025cc4d0606e",
+  "inputs": {
+    "kind": "bend",
+    "label": "nominal",
+    "parameters": {},
+    "material": {
+      "wavelength_um": 1.31,
+      "delta_n": 0.0065,
+      "width_um": 7.0,
+      "height_um": 7.0
+    },
+    "config": [
+      0.5,
+      1.5,
+      48.0,
+      16.0
+    ],
+    "tier": "window",
+    "dependencies": {
+      "kernel_sha256": "467354de2907759d2ad90aa04cff8626788bfa52ad4e0812dd2a3dec4f5b8459",
+      "driver_sha256": "50706213d63eb59587b12e277e1d29cb9943460c371907b43ec8e6f60e7e0466",
+      "source_sha256": "c92e57475a11f2b02730b73b04ac42b698ba76143c8a4413dc34ea1e648a1e8c",
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "python": "3.10.11"
+    }
+  },
+  "anchor": {
+    "scheme": "G4",
+    "record_type": "single_arc",
+    "route_a": "5",
+    "segment_a": "2:3",
+    "segment_b": "2:3",
+    "s_a_mm": "69.28671074707324",
+    "s_a_end_mm": "92.8486556489967",
+    "z_a_mm": "0.225",
+    "length_mm": "23.561944901923454",
+    "radius_mm": "15.0",
+    "signed_angle_deg": "90.0",
+    "members": "[[\"2:3\",15.0,90.0]]",
+    "source": "experiments\\variable_bend_radius_1024\\00_baseline_frozen\\routes_l3d.json"
+  },
+  "geometry": {
+    "radius_um": 15000.0,
+    "sweep_rad": 1.5707963267948966,
+    "lead_um": 300.0
+  },
+  "model": "Task B finite-difference forward scalar split-step",
+  "model_scope": "G4 5/2:3 nominal physical signed 90-degree planar arc with straight port leads; constant sweep and tangent frames under radius OFAT, endpoints move",
+  "boundary": "outer quartic complex absorbing potential on periodic FFT domain, not an electromagnetic PML",
+  "normalization": "unit discrete scalar launch norm; each monitored endpoint evaluated against its equal arc/axial length straight counterpart",
+  "output_port": "normal plane of principal guide at end; no directional cross port calibration",
+  "alpha_db_cm": 0,
+  "length_um": 24161.94490192345,
+  "neff_paraxial": [
+    1.5037774200356073,
+    1.5004232862003577,
+    1.5004232862003575
+  ],
+  "eigen_residual": 4.651036909319402e-15,
+  "output": {
+    "modal_amplitudes_re_im": [
+      [
+        0.7258790741913904,
+        -0.6824579167726218
+      ],
+      [
+        -0.045564556620555384,
+        -0.0385112098246268
+      ],
+      [
+        0.00010936675606459439,
+        9.243689400450432e-05
+      ]
+    ],
+    "modal_power": [
+      0.9926492385145768,
+      0.003559242102184229,
+      2.0505666705292463e-08
+    ],
+    "fundamental_power": 0.9926492385145768,
+    "guided_power": 0.9962085011224278,
+    "domain_power": 0.9963178226542833
+  },
+  "straight": {
+    "modal_amplitudes_re_im": [
+      [
+        -0.5562590988935541,
+        -0.8310083822552204
+      ],
+      [
+        -5.034736047756555e-16,
+        4.1734583603766322e-16
+      ],
+      [
+        6.707869267888665e-16,
+        7.258184292064035e-16
+      ]
+    ],
+    "modal_power": [
+      0.9999991164803075,
+      4.27663217563769e-31,
+      9.767674933265032e-31
+    ],
+    "fundamental_power": 0.9999991164803075,
+    "guided_power": 0.9999991164803075,
+    "domain_power": 0.9999995347091699
+  },
+  "contrast_db": {
+    "fundamental_db": 0.03203802528509933,
+    "guided_db": 0.016493728379114805,
+    "domain_db": 0.016018986523503857
+  },
+  "directional_xt_db": null,
+  "elapsed_s": 16.953000000008615,
+  "payload_sha256": "b2d9132ad99f1434dbd45b7cd31c3faad294091cd64d0ada1f5349eabc74e94c"
+}

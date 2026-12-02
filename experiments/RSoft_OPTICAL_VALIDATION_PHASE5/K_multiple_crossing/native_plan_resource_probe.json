@@ -1,0 +1,190 @@
+{
+  "pair417_thread_probe_fwd_m0_R0": {
+    "board": "G4",
+    "scheme": "G4",
+    "native_source": {
+      "route_path": "experiments/variable_bend_radius_1024/00_baseline_frozen/routes_l3d.json",
+      "route_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753",
+      "routes": 1024,
+      "expected_events": 1283
+    },
+    "main_route": 417,
+    "event_ids": [
+      341,
+      342
+    ],
+    "actual_local_crossings": [
+      {
+        "event_id": 341,
+        "routes": [
+          417,
+          432
+        ]
+      },
+      {
+        "event_id": 342,
+        "routes": [
+          417,
+          435
+        ]
+      }
+    ],
+    "policy": "local",
+    "main_stations_mm": [
+      20.767430712772494,
+      21.170140624357543
+    ],
+    "split_station_mm": null,
+    "following_arc_start_mm": null,
+    "following_arc_start_z_um": null,
+    "inter_event_arclength_um": [
+      402.709911585049
+    ],
+    "event_z_um": [
+      164.80119151251824,
+      567.3790352296514
+    ],
+    "main_pieces": [
+      {
+        "segment": "0:1",
+        "kind": "arc",
+        "radius_um": 15000.0,
+        "stations_mm": [
+          20.6026262055933,
+          21.279560833217605
+        ],
+        "endpoints": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -15.272090779205216,
+            676.7048740916268,
+            -2.5856998112755165
+          ]
+        ]
+      }
+    ],
+    "branches": [
+      {
+        "route": 432,
+        "orientation": 1,
+        "station_mm": 18.449164903962824,
+        "angle_deg": 10.475313843229488,
+        "clearance_um": [
+          25.818157229162473,
+          24.5797623533231
+        ],
+        "pieces": [
+          {
+            "segment": "0:0",
+            "kind": "line",
+            "radius_um": null,
+            "stations_mm": [
+              18.31056009121216,
+              18.58776971671349
+            ],
+            "endpoints": [
+              [
+                25.79057290155724,
+                28.79155119684087,
+                -11.10482069030293
+              ],
+              [
+                -27.601256392732996,
+                300.8108318281886,
+                -11.10482069030293
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "route": 435,
+        "orientation": -1,
+        "station_mm": 133.47794422135752,
+        "angle_deg": 17.874150579537787,
+        "clearance_um": [
+          25.189569405150834,
+          25.210213609968136
+        ],
+        "pieces": [
+          {
+            "segment": "0:2",
+            "kind": "arc",
+            "radius_um": 15000.0,
+            "stations_mm": [
+              133.56004836348305,
+              133.395840079232
+            ],
+            "endpoints": [
+              [
+                17.191969963547578,
+                490.17031103853776,
+                -19.728281258449535
+              ],
+              [
+                -39.083106483897495,
+                644.4337451404158,
+                -20.355510701694218
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "origin_mm": [
+      18.287275000849984,
+      42.09414693471086,
+      0.025
+    ],
+    "forward": [
+      0.9812764623140567,
+      0.1926045287847858,
+      -0.0
+    ],
+    "transverse": [
+      -0.1926045287847858,
+      0.9812764623140567,
+      0.0
+    ],
+    "traversal": 1,
+    "launch_mode": 0,
+    "launch_frame": "main input tangent",
+    "variant": "thread_probe",
+    "window_x_um": [
+      -64.0831064838975,
+      50.79057290155724
+    ],
+    "window_y_um": [
+      -23.0,
+      23.0
+    ],
+    "window_z_um": [
+      0,
+      676.7048740916268
+    ],
+    "solver": "3D scalar BeamPROP",
+    "pade_order": 2,
+    "grid_um": 0.25,
+    "step_um": 0.5,
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "wavelength_um": 1.31,
+    "n_core": 1.5065,
+    "n_clad": 1.5,
+    "core_um": [
+      7,
+      7
+    ],
+    "attenuation_modeled": 0,
+    "nominal_alpha_db_cm": 0.05,
+    "monitor_step_request_um": 2,
+    "window_cells_per_slice": 84640,
+    "family": "pair417",
+    "group": "pair417_thread_probe_fwd_m0",
+    "case": "R0"
+  }
+}

@@ -1,0 +1,6050 @@
+{
+  "G4_778_A_forward_aligned_real_cross": {
+    "event_id": 778,
+    "scheme": "G4",
+    "frame": {
+      "event_id": "778",
+      "route_a": "744",
+      "route_b": "980",
+      "z_mm": "0.325",
+      "x_mm": "47.607411",
+      "y_mm": "35.81264",
+      "angle_deg": "6.075998",
+      "s_a_mm": "56.5431087765791",
+      "s_b_mm": "69.36470207445058",
+      "curvature_a_mm_inv": "-0.06666666666666667",
+      "curvature_b_mm_inv": "0",
+      "primitive_a": "arc",
+      "primitive_b": "line",
+      "nearest_transition_a_mm": "52.82707976805199",
+      "nearest_transition_height_a_um": "-200.0",
+      "nearest_transition_b_mm": "65.64867306592346",
+      "nearest_transition_height_b_um": "-200.0",
+      "reconstructed_angle_deg": "6.075997496278604",
+      "deltapoint_a_um": "0.00043573364414873907",
+      "deltapoint_b_um": "0.0004571581300183425",
+      "delta_angle_deg": "-5.037213961500697e-07",
+      "structure": "line_arc",
+      "tangent_a_x": "-0.10584751126912073",
+      "tangent_a_y": "0.9943823733142766",
+      "tangent_b_x": "6.783224207733654e-17",
+      "tangent_b_y": "1.0",
+      "bpm_secondary_reversed": "False",
+      "theta_b_deg": "-6.0759974962786005",
+      "kappa_a_um_inv": "-6.666666666666667e-05",
+      "kappa_b_um_inv": "0.0",
+      "available_a_um": "1590.692424794902",
+      "available_b_um": "13187.640000000009",
+      "scheme": "G4",
+      "frames_source": "Phase 3 analytic local frames",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753"
+    },
+    "traversal": "A_forward",
+    "variant": "aligned",
+    "kind": "real_cross",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            1.9888396327509257,
+            0.0,
+            0.0
+          ],
+          [
+            -5.9681019311431776,
+            488.5129824250036,
+            -1.8663121567312044
+          ]
+        ],
+        "station_offsets_um": [
+          -244.26728705151973,
+          244.33209302281978
+        ],
+        "center_theta_deg": -0.9330323080775109,
+        "kappa_um_inv": -6.666666666666667e-05
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            30.030001905098963,
+            0.0,
+            -7.009029804356112
+          ],
+          [
+            -30.030001905098963,
+            488.5129824250036,
+            -7.009029804356112
+          ]
+        ],
+        "station_offsets_um": [
+          -246.09558003723515,
+          246.09558003723515
+        ],
+        "center_theta_deg": -7.009029804356112,
+        "kappa_um_inv": 0.0
+      }
+    },
+    "grid_um": 0.175,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      488.5129824250036
+    ],
+    "crossing_z_um": 244.2564912125018,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_778_A_forward_aligned_real_isolated": {
+    "event_id": 778,
+    "scheme": "G4",
+    "frame": {
+      "event_id": "778",
+      "route_a": "744",
+      "route_b": "980",
+      "z_mm": "0.325",
+      "x_mm": "47.607411",
+      "y_mm": "35.81264",
+      "angle_deg": "6.075998",
+      "s_a_mm": "56.5431087765791",
+      "s_b_mm": "69.36470207445058",
+      "curvature_a_mm_inv": "-0.06666666666666667",
+      "curvature_b_mm_inv": "0",
+      "primitive_a": "arc",
+      "primitive_b": "line",
+      "nearest_transition_a_mm": "52.82707976805199",
+      "nearest_transition_height_a_um": "-200.0",
+      "nearest_transition_b_mm": "65.64867306592346",
+      "nearest_transition_height_b_um": "-200.0",
+      "reconstructed_angle_deg": "6.075997496278604",
+      "deltapoint_a_um": "0.00043573364414873907",
+      "deltapoint_b_um": "0.0004571581300183425",
+      "delta_angle_deg": "-5.037213961500697e-07",
+      "structure": "line_arc",
+      "tangent_a_x": "-0.10584751126912073",
+      "tangent_a_y": "0.9943823733142766",
+      "tangent_b_x": "6.783224207733654e-17",
+      "tangent_b_y": "1.0",
+      "bpm_secondary_reversed": "False",
+      "theta_b_deg": "-6.0759974962786005",
+      "kappa_a_um_inv": "-6.666666666666667e-05",
+      "kappa_b_um_inv": "0.0",
+      "available_a_um": "1590.692424794902",
+      "available_b_um": "13187.640000000009",
+      "scheme": "G4",
+      "frames_source": "Phase 3 analytic local frames",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753"
+    },
+    "traversal": "A_forward",
+    "variant": "aligned",
+    "kind": "real_isolated",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            1.9888396327509257,
+            0.0,
+            0.0
+          ],
+          [
+            -5.9681019311431776,
+            488.5129824250036,
+            -1.8663121567312044
+          ]
+        ],
+        "station_offsets_um": [
+          -244.26728705151973,
+          244.33209302281978
+        ],
+        "center_theta_deg": -0.9330323080775109,
+        "kappa_um_inv": -6.666666666666667e-05
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            30.030001905098963,
+            0.0,
+            -7.009029804356112
+          ],
+          [
+            -30.030001905098963,
+            488.5129824250036,
+            -7.009029804356112
+          ]
+        ],
+        "station_offsets_um": [
+          -246.09558003723515,
+          246.09558003723515
+        ],
+        "center_theta_deg": -7.009029804356112,
+        "kappa_um_inv": 0.0
+      }
+    },
+    "grid_um": 0.175,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      488.5129824250036
+    ],
+    "crossing_z_um": 244.2564912125018,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_778_A_forward_aligned_straight_cross": {
+    "event_id": 778,
+    "scheme": "G4",
+    "frame": {
+      "event_id": "778",
+      "route_a": "744",
+      "route_b": "980",
+      "z_mm": "0.325",
+      "x_mm": "47.607411",
+      "y_mm": "35.81264",
+      "angle_deg": "6.075998",
+      "s_a_mm": "56.5431087765791",
+      "s_b_mm": "69.36470207445058",
+      "curvature_a_mm_inv": "-0.06666666666666667",
+      "curvature_b_mm_inv": "0",
+      "primitive_a": "arc",
+      "primitive_b": "line",
+      "nearest_transition_a_mm": "52.82707976805199",
+      "nearest_transition_height_a_um": "-200.0",
+      "nearest_transition_b_mm": "65.64867306592346",
+      "nearest_transition_height_b_um": "-200.0",
+      "reconstructed_angle_deg": "6.075997496278604",
+      "deltapoint_a_um": "0.00043573364414873907",
+      "deltapoint_b_um": "0.0004571581300183425",
+      "delta_angle_deg": "-5.037213961500697e-07",
+      "structure": "line_arc",
+      "tangent_a_x": "-0.10584751126912073",
+      "tangent_a_y": "0.9943823733142766",
+      "tangent_b_x": "6.783224207733654e-17",
+      "tangent_b_y": "1.0",
+      "bpm_secondary_reversed": "False",
+      "theta_b_deg": "-6.0759974962786005",
+      "kappa_a_um_inv": "-6.666666666666667e-05",
+      "kappa_b_um_inv": "0.0",
+      "available_a_um": "1590.692424794902",
+      "available_b_um": "13187.640000000009",
+      "scheme": "G4",
+      "frames_source": "Phase 3 analytic local frames",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753"
+    },
+    "traversal": "A_forward",
+    "variant": "aligned",
+    "kind": "straight_cross",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            488.5129824250036,
+            0.0
+          ]
+        ],
+        "station_offsets_um": [
+          -244.2564912125018,
+          244.2564912125018
+        ],
+        "center_theta_deg": 0.0,
+        "kappa_um_inv": 0.0
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            26.0,
+            0.0,
+            -6.0759974962786005
+          ],
+          [
+            -26.0,
+            488.5129824250036,
+            -6.0759974962786005
+          ]
+        ],
+        "station_offsets_um": [
+          -245.63638472230244,
+          245.63638472230244
+        ],
+        "center_theta_deg": -6.0759974962786005,
+        "kappa_um_inv": 0.0
+      }
+    },
+    "grid_um": 0.175,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      488.5129824250036
+    ],
+    "crossing_z_um": 244.2564912125018,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_778_A_forward_aligned_straight_isolated": {
+    "event_id": 778,
+    "scheme": "G4",
+    "frame": {
+      "event_id": "778",
+      "route_a": "744",
+      "route_b": "980",
+      "z_mm": "0.325",
+      "x_mm": "47.607411",
+      "y_mm": "35.81264",
+      "angle_deg": "6.075998",
+      "s_a_mm": "56.5431087765791",
+      "s_b_mm": "69.36470207445058",
+      "curvature_a_mm_inv": "-0.06666666666666667",
+      "curvature_b_mm_inv": "0",
+      "primitive_a": "arc",
+      "primitive_b": "line",
+      "nearest_transition_a_mm": "52.82707976805199",
+      "nearest_transition_height_a_um": "-200.0",
+      "nearest_transition_b_mm": "65.64867306592346",
+      "nearest_transition_height_b_um": "-200.0",
+      "reconstructed_angle_deg": "6.075997496278604",
+      "deltapoint_a_um": "0.00043573364414873907",
+      "deltapoint_b_um": "0.0004571581300183425",
+      "delta_angle_deg": "-5.037213961500697e-07",
+      "structure": "line_arc",
+      "tangent_a_x": "-0.10584751126912073",
+      "tangent_a_y": "0.9943823733142766",
+      "tangent_b_x": "6.783224207733654e-17",
+      "tangent_b_y": "1.0",
+      "bpm_secondary_reversed": "False",
+      "theta_b_deg": "-6.0759974962786005",
+      "kappa_a_um_inv": "-6.666666666666667e-05",
+      "kappa_b_um_inv": "0.0",
+      "available_a_um": "1590.692424794902",
+      "available_b_um": "13187.640000000009",
+      "scheme": "G4",
+      "frames_source": "Phase 3 analytic local frames",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753"
+    },
+    "traversal": "A_forward",
+    "variant": "aligned",
+    "kind": "straight_isolated",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            488.5129824250036,
+            0.0
+          ]
+        ],
+        "station_offsets_um": [
+          -244.2564912125018,
+          244.2564912125018
+        ],
+        "center_theta_deg": 0.0,
+        "kappa_um_inv": 0.0
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            26.0,
+            0.0,
+            -6.0759974962786005
+          ],
+          [
+            -26.0,
+            488.5129824250036,
+            -6.0759974962786005
+          ]
+        ],
+        "station_offsets_um": [
+          -245.63638472230244,
+          245.63638472230244
+        ],
+        "center_theta_deg": -6.0759974962786005,
+        "kappa_um_inv": 0.0
+      }
+    },
+    "grid_um": 0.175,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      488.5129824250036
+    ],
+    "crossing_z_um": 244.2564912125018,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_778_A_forward_aligned_fine_real_cross": {
+    "event_id": 778,
+    "scheme": "G4",
+    "frame": {
+      "event_id": "778",
+      "route_a": "744",
+      "route_b": "980",
+      "z_mm": "0.325",
+      "x_mm": "47.607411",
+      "y_mm": "35.81264",
+      "angle_deg": "6.075998",
+      "s_a_mm": "56.5431087765791",
+      "s_b_mm": "69.36470207445058",
+      "curvature_a_mm_inv": "-0.06666666666666667",
+      "curvature_b_mm_inv": "0",
+      "primitive_a": "arc",
+      "primitive_b": "line",
+      "nearest_transition_a_mm": "52.82707976805199",
+      "nearest_transition_height_a_um": "-200.0",
+      "nearest_transition_b_mm": "65.64867306592346",
+      "nearest_transition_height_b_um": "-200.0",
+      "reconstructed_angle_deg": "6.075997496278604",
+      "deltapoint_a_um": "0.00043573364414873907",
+      "deltapoint_b_um": "0.0004571581300183425",
+      "delta_angle_deg": "-5.037213961500697e-07",
+      "structure": "line_arc",
+      "tangent_a_x": "-0.10584751126912073",
+      "tangent_a_y": "0.9943823733142766",
+      "tangent_b_x": "6.783224207733654e-17",
+      "tangent_b_y": "1.0",
+      "bpm_secondary_reversed": "False",
+      "theta_b_deg": "-6.0759974962786005",
+      "kappa_a_um_inv": "-6.666666666666667e-05",
+      "kappa_b_um_inv": "0.0",
+      "available_a_um": "1590.692424794902",
+      "available_b_um": "13187.640000000009",
+      "scheme": "G4",
+      "frames_source": "Phase 3 analytic local frames",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753"
+    },
+    "traversal": "A_forward",
+    "variant": "aligned_fine",
+    "kind": "real_cross",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            1.9888396327509257,
+            0.0,
+            0.0
+          ],
+          [
+            -5.9681019311431776,
+            488.5129824250036,
+            -1.8663121567312044
+          ]
+        ],
+        "station_offsets_um": [
+          -244.26728705151973,
+          244.33209302281978
+        ],
+        "center_theta_deg": -0.9330323080775109,
+        "kappa_um_inv": -6.666666666666667e-05
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            30.030001905098963,
+            0.0,
+            -7.009029804356112
+          ],
+          [
+            -30.030001905098963,
+            488.5129824250036,
+            -7.009029804356112
+          ]
+        ],
+        "station_offsets_um": [
+          -246.09558003723515,
+          246.09558003723515
+        ],
+        "center_theta_deg": -7.009029804356112,
+        "kappa_um_inv": 0.0
+      }
+    },
+    "grid_um": 0.125,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      488.5129824250036
+    ],
+    "crossing_z_um": 244.2564912125018,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_778_A_forward_aligned_fine_real_isolated": {
+    "event_id": 778,
+    "scheme": "G4",
+    "frame": {
+      "event_id": "778",
+      "route_a": "744",
+      "route_b": "980",
+      "z_mm": "0.325",
+      "x_mm": "47.607411",
+      "y_mm": "35.81264",
+      "angle_deg": "6.075998",
+      "s_a_mm": "56.5431087765791",
+      "s_b_mm": "69.36470207445058",
+      "curvature_a_mm_inv": "-0.06666666666666667",
+      "curvature_b_mm_inv": "0",
+      "primitive_a": "arc",
+      "primitive_b": "line",
+      "nearest_transition_a_mm": "52.82707976805199",
+      "nearest_transition_height_a_um": "-200.0",
+      "nearest_transition_b_mm": "65.64867306592346",
+      "nearest_transition_height_b_um": "-200.0",
+      "reconstructed_angle_deg": "6.075997496278604",
+      "deltapoint_a_um": "0.00043573364414873907",
+      "deltapoint_b_um": "0.0004571581300183425",
+      "delta_angle_deg": "-5.037213961500697e-07",
+      "structure": "line_arc",
+      "tangent_a_x": "-0.10584751126912073",
+      "tangent_a_y": "0.9943823733142766",
+      "tangent_b_x": "6.783224207733654e-17",
+      "tangent_b_y": "1.0",
+      "bpm_secondary_reversed": "False",
+      "theta_b_deg": "-6.0759974962786005",
+      "kappa_a_um_inv": "-6.666666666666667e-05",
+      "kappa_b_um_inv": "0.0",
+      "available_a_um": "1590.692424794902",
+      "available_b_um": "13187.640000000009",
+      "scheme": "G4",
+      "frames_source": "Phase 3 analytic local frames",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753"
+    },
+    "traversal": "A_forward",
+    "variant": "aligned_fine",
+    "kind": "real_isolated",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            1.9888396327509257,
+            0.0,
+            0.0
+          ],
+          [
+            -5.9681019311431776,
+            488.5129824250036,
+            -1.8663121567312044
+          ]
+        ],
+        "station_offsets_um": [
+          -244.26728705151973,
+          244.33209302281978
+        ],
+        "center_theta_deg": -0.9330323080775109,
+        "kappa_um_inv": -6.666666666666667e-05
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            30.030001905098963,
+            0.0,
+            -7.009029804356112
+          ],
+          [
+            -30.030001905098963,
+            488.5129824250036,
+            -7.009029804356112
+          ]
+        ],
+        "station_offsets_um": [
+          -246.09558003723515,
+          246.09558003723515
+        ],
+        "center_theta_deg": -7.009029804356112,
+        "kappa_um_inv": 0.0
+      }
+    },
+    "grid_um": 0.125,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      488.5129824250036
+    ],
+    "crossing_z_um": 244.2564912125018,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_778_A_forward_aligned_fine_straight_cross": {
+    "event_id": 778,
+    "scheme": "G4",
+    "frame": {
+      "event_id": "778",
+      "route_a": "744",
+      "route_b": "980",
+      "z_mm": "0.325",
+      "x_mm": "47.607411",
+      "y_mm": "35.81264",
+      "angle_deg": "6.075998",
+      "s_a_mm": "56.5431087765791",
+      "s_b_mm": "69.36470207445058",
+      "curvature_a_mm_inv": "-0.06666666666666667",
+      "curvature_b_mm_inv": "0",
+      "primitive_a": "arc",
+      "primitive_b": "line",
+      "nearest_transition_a_mm": "52.82707976805199",
+      "nearest_transition_height_a_um": "-200.0",
+      "nearest_transition_b_mm": "65.64867306592346",
+      "nearest_transition_height_b_um": "-200.0",
+      "reconstructed_angle_deg": "6.075997496278604",
+      "deltapoint_a_um": "0.00043573364414873907",
+      "deltapoint_b_um": "0.0004571581300183425",
+      "delta_angle_deg": "-5.037213961500697e-07",
+      "structure": "line_arc",
+      "tangent_a_x": "-0.10584751126912073",
+      "tangent_a_y": "0.9943823733142766",
+      "tangent_b_x": "6.783224207733654e-17",
+      "tangent_b_y": "1.0",
+      "bpm_secondary_reversed": "False",
+      "theta_b_deg": "-6.0759974962786005",
+      "kappa_a_um_inv": "-6.666666666666667e-05",
+      "kappa_b_um_inv": "0.0",
+      "available_a_um": "1590.692424794902",
+      "available_b_um": "13187.640000000009",
+      "scheme": "G4",
+      "frames_source": "Phase 3 analytic local frames",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753"
+    },
+    "traversal": "A_forward",
+    "variant": "aligned_fine",
+    "kind": "straight_cross",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            488.5129824250036,
+            0.0
+          ]
+        ],
+        "station_offsets_um": [
+          -244.2564912125018,
+          244.2564912125018
+        ],
+        "center_theta_deg": 0.0,
+        "kappa_um_inv": 0.0
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            26.0,
+            0.0,
+            -6.0759974962786005
+          ],
+          [
+            -26.0,
+            488.5129824250036,
+            -6.0759974962786005
+          ]
+        ],
+        "station_offsets_um": [
+          -245.63638472230244,
+          245.63638472230244
+        ],
+        "center_theta_deg": -6.0759974962786005,
+        "kappa_um_inv": 0.0
+      }
+    },
+    "grid_um": 0.125,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      488.5129824250036
+    ],
+    "crossing_z_um": 244.2564912125018,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_778_A_forward_aligned_fine_straight_isolated": {
+    "event_id": 778,
+    "scheme": "G4",
+    "frame": {
+      "event_id": "778",
+      "route_a": "744",
+      "route_b": "980",
+      "z_mm": "0.325",
+      "x_mm": "47.607411",
+      "y_mm": "35.81264",
+      "angle_deg": "6.075998",
+      "s_a_mm": "56.5431087765791",
+      "s_b_mm": "69.36470207445058",
+      "curvature_a_mm_inv": "-0.06666666666666667",
+      "curvature_b_mm_inv": "0",
+      "primitive_a": "arc",
+      "primitive_b": "line",
+      "nearest_transition_a_mm": "52.82707976805199",
+      "nearest_transition_height_a_um": "-200.0",
+      "nearest_transition_b_mm": "65.64867306592346",
+      "nearest_transition_height_b_um": "-200.0",
+      "reconstructed_angle_deg": "6.075997496278604",
+      "deltapoint_a_um": "0.00043573364414873907",
+      "deltapoint_b_um": "0.0004571581300183425",
+      "delta_angle_deg": "-5.037213961500697e-07",
+      "structure": "line_arc",
+      "tangent_a_x": "-0.10584751126912073",
+      "tangent_a_y": "0.9943823733142766",
+      "tangent_b_x": "6.783224207733654e-17",
+      "tangent_b_y": "1.0",
+      "bpm_secondary_reversed": "False",
+      "theta_b_deg": "-6.0759974962786005",
+      "kappa_a_um_inv": "-6.666666666666667e-05",
+      "kappa_b_um_inv": "0.0",
+      "available_a_um": "1590.692424794902",
+      "available_b_um": "13187.640000000009",
+      "scheme": "G4",
+      "frames_source": "Phase 3 analytic local frames",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753"
+    },
+    "traversal": "A_forward",
+    "variant": "aligned_fine",
+    "kind": "straight_isolated",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            488.5129824250036,
+            0.0
+          ]
+        ],
+        "station_offsets_um": [
+          -244.2564912125018,
+          244.2564912125018
+        ],
+        "center_theta_deg": 0.0,
+        "kappa_um_inv": 0.0
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            26.0,
+            0.0,
+            -6.0759974962786005
+          ],
+          [
+            -26.0,
+            488.5129824250036,
+            -6.0759974962786005
+          ]
+        ],
+        "station_offsets_um": [
+          -245.63638472230244,
+          245.63638472230244
+        ],
+        "center_theta_deg": -6.0759974962786005,
+        "kappa_um_inv": 0.0
+      }
+    },
+    "grid_um": 0.125,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      488.5129824250036
+    ],
+    "crossing_z_um": 244.2564912125018,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_535_A_forward_aligned_real_cross": {
+    "event_id": 535,
+    "scheme": "G4",
+    "frame": {
+      "event_id": "535",
+      "route_a": "15",
+      "route_b": "699",
+      "z_mm": "0.175",
+      "x_mm": "142.875",
+      "y_mm": "47.18771",
+      "angle_deg": "10.475314",
+      "s_a_mm": "86.81660355887738",
+      "s_b_mm": "102.84539513178991",
+      "curvature_a_mm_inv": "0",
+      "curvature_b_mm_inv": "-0.06666666666666667",
+      "primitive_a": "line",
+      "primitive_b": "arc",
+      "nearest_transition_a_mm": "83.56535215053117",
+      "nearest_transition_height_a_um": "150.0",
+      "nearest_transition_b_mm": "98.00835241902341",
+      "nearest_transition_height_b_um": "-350.0",
+      "reconstructed_angle_deg": "10.475314568448796",
+      "deltapoint_a_um": "0.0",
+      "deltapoint_b_um": "3.510423119626512e-05",
+      "delta_angle_deg": "5.684487973667274e-07",
+      "structure": "line_arc",
+      "tangent_a_x": "0.0",
+      "tangent_a_y": "1.0",
+      "tangent_b_x": "-0.18181188102377044",
+      "tangent_b_y": "-0.9833333310320557",
+      "bpm_secondary_reversed": "True",
+      "theta_b_deg": "-10.475314568448836",
+      "kappa_a_um_inv": "0.0",
+      "kappa_b_um_inv": "6.666666666666667e-05",
+      "available_a_um": "8120.564669684285",
+      "available_b_um": "2742.4309410234146",
+      "scheme": "G4",
+      "frames_source": "Phase 3 analytic local frames",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753"
+    },
+    "traversal": "A_forward",
+    "variant": "aligned",
+    "kind": "real_cross",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            281.2430789766793,
+            0.0
+          ]
+        ],
+        "station_offsets_um": [
+          -140.62153948833966,
+          140.62153948833966
+        ],
+        "center_theta_deg": 0.0,
+        "kappa_um_inv": 0.0
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            26.694474996995982,
+            0.0,
+            -11.022043851859241
+          ],
+          [
+            -25.307969128229058,
+            281.2430789766793,
+            -9.929548215849715
+          ]
+        ],
+        "station_offsets_um": [
+          -143.13339168871178,
+          142.88129699182434
+        ],
+        "center_theta_deg": -10.475314568448836,
+        "kappa_um_inv": 6.666666666666667e-05
+      }
+    },
+    "grid_um": 0.175,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      281.2430789766793
+    ],
+    "crossing_z_um": 140.62153948833966,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_535_A_forward_aligned_real_isolated": {
+    "event_id": 535,
+    "scheme": "G4",
+    "frame": {
+      "event_id": "535",
+      "route_a": "15",
+      "route_b": "699",
+      "z_mm": "0.175",
+      "x_mm": "142.875",
+      "y_mm": "47.18771",
+      "angle_deg": "10.475314",
+      "s_a_mm": "86.81660355887738",
+      "s_b_mm": "102.84539513178991",
+      "curvature_a_mm_inv": "0",
+      "curvature_b_mm_inv": "-0.06666666666666667",
+      "primitive_a": "line",
+      "primitive_b": "arc",
+      "nearest_transition_a_mm": "83.56535215053117",
+      "nearest_transition_height_a_um": "150.0",
+      "nearest_transition_b_mm": "98.00835241902341",
+      "nearest_transition_height_b_um": "-350.0",
+      "reconstructed_angle_deg": "10.475314568448796",
+      "deltapoint_a_um": "0.0",
+      "deltapoint_b_um": "3.510423119626512e-05",
+      "delta_angle_deg": "5.684487973667274e-07",
+      "structure": "line_arc",
+      "tangent_a_x": "0.0",
+      "tangent_a_y": "1.0",
+      "tangent_b_x": "-0.18181188102377044",
+      "tangent_b_y": "-0.9833333310320557",
+      "bpm_secondary_reversed": "True",
+      "theta_b_deg": "-10.475314568448836",
+      "kappa_a_um_inv": "0.0",
+      "kappa_b_um_inv": "6.666666666666667e-05",
+      "available_a_um": "8120.564669684285",
+      "available_b_um": "2742.4309410234146",
+      "scheme": "G4",
+      "frames_source": "Phase 3 analytic local frames",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753"
+    },
+    "traversal": "A_forward",
+    "variant": "aligned",
+    "kind": "real_isolated",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            281.2430789766793,
+            0.0
+          ]
+        ],
+        "station_offsets_um": [
+          -140.62153948833966,
+          140.62153948833966
+        ],
+        "center_theta_deg": 0.0,
+        "kappa_um_inv": 0.0
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            26.694474996995982,
+            0.0,
+            -11.022043851859241
+          ],
+          [
+            -25.307969128229058,
+            281.2430789766793,
+            -9.929548215849715
+          ]
+        ],
+        "station_offsets_um": [
+          -143.13339168871178,
+          142.88129699182434
+        ],
+        "center_theta_deg": -10.475314568448836,
+        "kappa_um_inv": 6.666666666666667e-05
+      }
+    },
+    "grid_um": 0.175,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      281.2430789766793
+    ],
+    "crossing_z_um": 140.62153948833966,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_535_A_forward_aligned_straight_cross": {
+    "event_id": 535,
+    "scheme": "G4",
+    "frame": {
+      "event_id": "535",
+      "route_a": "15",
+      "route_b": "699",
+      "z_mm": "0.175",
+      "x_mm": "142.875",
+      "y_mm": "47.18771",
+      "angle_deg": "10.475314",
+      "s_a_mm": "86.81660355887738",
+      "s_b_mm": "102.84539513178991",
+      "curvature_a_mm_inv": "0",
+      "curvature_b_mm_inv": "-0.06666666666666667",
+      "primitive_a": "line",
+      "primitive_b": "arc",
+      "nearest_transition_a_mm": "83.56535215053117",
+      "nearest_transition_height_a_um": "150.0",
+      "nearest_transition_b_mm": "98.00835241902341",
+      "nearest_transition_height_b_um": "-350.0",
+      "reconstructed_angle_deg": "10.475314568448796",
+      "deltapoint_a_um": "0.0",
+      "deltapoint_b_um": "3.510423119626512e-05",
+      "delta_angle_deg": "5.684487973667274e-07",
+      "structure": "line_arc",
+      "tangent_a_x": "0.0",
+      "tangent_a_y": "1.0",
+      "tangent_b_x": "-0.18181188102377044",
+      "tangent_b_y": "-0.9833333310320557",
+      "bpm_secondary_reversed": "True",
+      "theta_b_deg": "-10.475314568448836",
+      "kappa_a_um_inv": "0.0",
+      "kappa_b_um_inv": "6.666666666666667e-05",
+      "available_a_um": "8120.564669684285",
+      "available_b_um": "2742.4309410234146",
+      "scheme": "G4",
+      "frames_source": "Phase 3 analytic local frames",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753"
+    },
+    "traversal": "A_forward",
+    "variant": "aligned",
+    "kind": "straight_cross",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            281.2430789766793,
+            0.0
+          ]
+        ],
+        "station_offsets_um": [
+          -140.62153948833966,
+          140.62153948833966
+        ],
+        "center_theta_deg": 0.0,
+        "kappa_um_inv": 0.0
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            26.0,
+            0.0,
+            -10.475314568448836
+          ],
+          [
+            -26.0,
+            281.2430789766793,
+            -10.475314568448836
+          ]
+        ],
+        "station_offsets_um": [
+          -143.00495574654283,
+          143.00495574654283
+        ],
+        "center_theta_deg": -10.475314568448836,
+        "kappa_um_inv": 0.0
+      }
+    },
+    "grid_um": 0.175,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      281.2430789766793
+    ],
+    "crossing_z_um": 140.62153948833966,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_535_A_forward_aligned_straight_isolated": {
+    "event_id": 535,
+    "scheme": "G4",
+    "frame": {
+      "event_id": "535",
+      "route_a": "15",
+      "route_b": "699",
+      "z_mm": "0.175",
+      "x_mm": "142.875",
+      "y_mm": "47.18771",
+      "angle_deg": "10.475314",
+      "s_a_mm": "86.81660355887738",
+      "s_b_mm": "102.84539513178991",
+      "curvature_a_mm_inv": "0",
+      "curvature_b_mm_inv": "-0.06666666666666667",
+      "primitive_a": "line",
+      "primitive_b": "arc",
+      "nearest_transition_a_mm": "83.56535215053117",
+      "nearest_transition_height_a_um": "150.0",
+      "nearest_transition_b_mm": "98.00835241902341",
+      "nearest_transition_height_b_um": "-350.0",
+      "reconstructed_angle_deg": "10.475314568448796",
+      "deltapoint_a_um": "0.0",
+      "deltapoint_b_um": "3.510423119626512e-05",
+      "delta_angle_deg": "5.684487973667274e-07",
+      "structure": "line_arc",
+      "tangent_a_x": "0.0",
+      "tangent_a_y": "1.0",
+      "tangent_b_x": "-0.18181188102377044",
+      "tangent_b_y": "-0.9833333310320557",
+      "bpm_secondary_reversed": "True",
+      "theta_b_deg": "-10.475314568448836",
+      "kappa_a_um_inv": "0.0",
+      "kappa_b_um_inv": "6.666666666666667e-05",
+      "available_a_um": "8120.564669684285",
+      "available_b_um": "2742.4309410234146",
+      "scheme": "G4",
+      "frames_source": "Phase 3 analytic local frames",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753"
+    },
+    "traversal": "A_forward",
+    "variant": "aligned",
+    "kind": "straight_isolated",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            281.2430789766793,
+            0.0
+          ]
+        ],
+        "station_offsets_um": [
+          -140.62153948833966,
+          140.62153948833966
+        ],
+        "center_theta_deg": 0.0,
+        "kappa_um_inv": 0.0
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            26.0,
+            0.0,
+            -10.475314568448836
+          ],
+          [
+            -26.0,
+            281.2430789766793,
+            -10.475314568448836
+          ]
+        ],
+        "station_offsets_um": [
+          -143.00495574654283,
+          143.00495574654283
+        ],
+        "center_theta_deg": -10.475314568448836,
+        "kappa_um_inv": 0.0
+      }
+    },
+    "grid_um": 0.175,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      281.2430789766793
+    ],
+    "crossing_z_um": 140.62153948833966,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_535_A_forward_aligned_fine_real_cross": {
+    "event_id": 535,
+    "scheme": "G4",
+    "frame": {
+      "event_id": "535",
+      "route_a": "15",
+      "route_b": "699",
+      "z_mm": "0.175",
+      "x_mm": "142.875",
+      "y_mm": "47.18771",
+      "angle_deg": "10.475314",
+      "s_a_mm": "86.81660355887738",
+      "s_b_mm": "102.84539513178991",
+      "curvature_a_mm_inv": "0",
+      "curvature_b_mm_inv": "-0.06666666666666667",
+      "primitive_a": "line",
+      "primitive_b": "arc",
+      "nearest_transition_a_mm": "83.56535215053117",
+      "nearest_transition_height_a_um": "150.0",
+      "nearest_transition_b_mm": "98.00835241902341",
+      "nearest_transition_height_b_um": "-350.0",
+      "reconstructed_angle_deg": "10.475314568448796",
+      "deltapoint_a_um": "0.0",
+      "deltapoint_b_um": "3.510423119626512e-05",
+      "delta_angle_deg": "5.684487973667274e-07",
+      "structure": "line_arc",
+      "tangent_a_x": "0.0",
+      "tangent_a_y": "1.0",
+      "tangent_b_x": "-0.18181188102377044",
+      "tangent_b_y": "-0.9833333310320557",
+      "bpm_secondary_reversed": "True",
+      "theta_b_deg": "-10.475314568448836",
+      "kappa_a_um_inv": "0.0",
+      "kappa_b_um_inv": "6.666666666666667e-05",
+      "available_a_um": "8120.564669684285",
+      "available_b_um": "2742.4309410234146",
+      "scheme": "G4",
+      "frames_source": "Phase 3 analytic local frames",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753"
+    },
+    "traversal": "A_forward",
+    "variant": "aligned_fine",
+    "kind": "real_cross",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            281.2430789766793,
+            0.0
+          ]
+        ],
+        "station_offsets_um": [
+          -140.62153948833966,
+          140.62153948833966
+        ],
+        "center_theta_deg": 0.0,
+        "kappa_um_inv": 0.0
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            26.694474996995982,
+            0.0,
+            -11.022043851859241
+          ],
+          [
+            -25.307969128229058,
+            281.2430789766793,
+            -9.929548215849715
+          ]
+        ],
+        "station_offsets_um": [
+          -143.13339168871178,
+          142.88129699182434
+        ],
+        "center_theta_deg": -10.475314568448836,
+        "kappa_um_inv": 6.666666666666667e-05
+      }
+    },
+    "grid_um": 0.125,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      281.2430789766793
+    ],
+    "crossing_z_um": 140.62153948833966,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_535_A_forward_aligned_fine_real_isolated": {
+    "event_id": 535,
+    "scheme": "G4",
+    "frame": {
+      "event_id": "535",
+      "route_a": "15",
+      "route_b": "699",
+      "z_mm": "0.175",
+      "x_mm": "142.875",
+      "y_mm": "47.18771",
+      "angle_deg": "10.475314",
+      "s_a_mm": "86.81660355887738",
+      "s_b_mm": "102.84539513178991",
+      "curvature_a_mm_inv": "0",
+      "curvature_b_mm_inv": "-0.06666666666666667",
+      "primitive_a": "line",
+      "primitive_b": "arc",
+      "nearest_transition_a_mm": "83.56535215053117",
+      "nearest_transition_height_a_um": "150.0",
+      "nearest_transition_b_mm": "98.00835241902341",
+      "nearest_transition_height_b_um": "-350.0",
+      "reconstructed_angle_deg": "10.475314568448796",
+      "deltapoint_a_um": "0.0",
+      "deltapoint_b_um": "3.510423119626512e-05",
+      "delta_angle_deg": "5.684487973667274e-07",
+      "structure": "line_arc",
+      "tangent_a_x": "0.0",
+      "tangent_a_y": "1.0",
+      "tangent_b_x": "-0.18181188102377044",
+      "tangent_b_y": "-0.9833333310320557",
+      "bpm_secondary_reversed": "True",
+      "theta_b_deg": "-10.475314568448836",
+      "kappa_a_um_inv": "0.0",
+      "kappa_b_um_inv": "6.666666666666667e-05",
+      "available_a_um": "8120.564669684285",
+      "available_b_um": "2742.4309410234146",
+      "scheme": "G4",
+      "frames_source": "Phase 3 analytic local frames",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753"
+    },
+    "traversal": "A_forward",
+    "variant": "aligned_fine",
+    "kind": "real_isolated",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            281.2430789766793,
+            0.0
+          ]
+        ],
+        "station_offsets_um": [
+          -140.62153948833966,
+          140.62153948833966
+        ],
+        "center_theta_deg": 0.0,
+        "kappa_um_inv": 0.0
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            26.694474996995982,
+            0.0,
+            -11.022043851859241
+          ],
+          [
+            -25.307969128229058,
+            281.2430789766793,
+            -9.929548215849715
+          ]
+        ],
+        "station_offsets_um": [
+          -143.13339168871178,
+          142.88129699182434
+        ],
+        "center_theta_deg": -10.475314568448836,
+        "kappa_um_inv": 6.666666666666667e-05
+      }
+    },
+    "grid_um": 0.125,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      281.2430789766793
+    ],
+    "crossing_z_um": 140.62153948833966,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_535_A_forward_aligned_fine_straight_cross": {
+    "event_id": 535,
+    "scheme": "G4",
+    "frame": {
+      "event_id": "535",
+      "route_a": "15",
+      "route_b": "699",
+      "z_mm": "0.175",
+      "x_mm": "142.875",
+      "y_mm": "47.18771",
+      "angle_deg": "10.475314",
+      "s_a_mm": "86.81660355887738",
+      "s_b_mm": "102.84539513178991",
+      "curvature_a_mm_inv": "0",
+      "curvature_b_mm_inv": "-0.06666666666666667",
+      "primitive_a": "line",
+      "primitive_b": "arc",
+      "nearest_transition_a_mm": "83.56535215053117",
+      "nearest_transition_height_a_um": "150.0",
+      "nearest_transition_b_mm": "98.00835241902341",
+      "nearest_transition_height_b_um": "-350.0",
+      "reconstructed_angle_deg": "10.475314568448796",
+      "deltapoint_a_um": "0.0",
+      "deltapoint_b_um": "3.510423119626512e-05",
+      "delta_angle_deg": "5.684487973667274e-07",
+      "structure": "line_arc",
+      "tangent_a_x": "0.0",
+      "tangent_a_y": "1.0",
+      "tangent_b_x": "-0.18181188102377044",
+      "tangent_b_y": "-0.9833333310320557",
+      "bpm_secondary_reversed": "True",
+      "theta_b_deg": "-10.475314568448836",
+      "kappa_a_um_inv": "0.0",
+      "kappa_b_um_inv": "6.666666666666667e-05",
+      "available_a_um": "8120.564669684285",
+      "available_b_um": "2742.4309410234146",
+      "scheme": "G4",
+      "frames_source": "Phase 3 analytic local frames",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753"
+    },
+    "traversal": "A_forward",
+    "variant": "aligned_fine",
+    "kind": "straight_cross",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            281.2430789766793,
+            0.0
+          ]
+        ],
+        "station_offsets_um": [
+          -140.62153948833966,
+          140.62153948833966
+        ],
+        "center_theta_deg": 0.0,
+        "kappa_um_inv": 0.0
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            26.0,
+            0.0,
+            -10.475314568448836
+          ],
+          [
+            -26.0,
+            281.2430789766793,
+            -10.475314568448836
+          ]
+        ],
+        "station_offsets_um": [
+          -143.00495574654283,
+          143.00495574654283
+        ],
+        "center_theta_deg": -10.475314568448836,
+        "kappa_um_inv": 0.0
+      }
+    },
+    "grid_um": 0.125,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      281.2430789766793
+    ],
+    "crossing_z_um": 140.62153948833966,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_535_A_forward_aligned_fine_straight_isolated": {
+    "event_id": 535,
+    "scheme": "G4",
+    "frame": {
+      "event_id": "535",
+      "route_a": "15",
+      "route_b": "699",
+      "z_mm": "0.175",
+      "x_mm": "142.875",
+      "y_mm": "47.18771",
+      "angle_deg": "10.475314",
+      "s_a_mm": "86.81660355887738",
+      "s_b_mm": "102.84539513178991",
+      "curvature_a_mm_inv": "0",
+      "curvature_b_mm_inv": "-0.06666666666666667",
+      "primitive_a": "line",
+      "primitive_b": "arc",
+      "nearest_transition_a_mm": "83.56535215053117",
+      "nearest_transition_height_a_um": "150.0",
+      "nearest_transition_b_mm": "98.00835241902341",
+      "nearest_transition_height_b_um": "-350.0",
+      "reconstructed_angle_deg": "10.475314568448796",
+      "deltapoint_a_um": "0.0",
+      "deltapoint_b_um": "3.510423119626512e-05",
+      "delta_angle_deg": "5.684487973667274e-07",
+      "structure": "line_arc",
+      "tangent_a_x": "0.0",
+      "tangent_a_y": "1.0",
+      "tangent_b_x": "-0.18181188102377044",
+      "tangent_b_y": "-0.9833333310320557",
+      "bpm_secondary_reversed": "True",
+      "theta_b_deg": "-10.475314568448836",
+      "kappa_a_um_inv": "0.0",
+      "kappa_b_um_inv": "6.666666666666667e-05",
+      "available_a_um": "8120.564669684285",
+      "available_b_um": "2742.4309410234146",
+      "scheme": "G4",
+      "frames_source": "Phase 3 analytic local frames",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753"
+    },
+    "traversal": "A_forward",
+    "variant": "aligned_fine",
+    "kind": "straight_isolated",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            281.2430789766793,
+            0.0
+          ]
+        ],
+        "station_offsets_um": [
+          -140.62153948833966,
+          140.62153948833966
+        ],
+        "center_theta_deg": 0.0,
+        "kappa_um_inv": 0.0
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            26.0,
+            0.0,
+            -10.475314568448836
+          ],
+          [
+            -26.0,
+            281.2430789766793,
+            -10.475314568448836
+          ]
+        ],
+        "station_offsets_um": [
+          -143.00495574654283,
+          143.00495574654283
+        ],
+        "center_theta_deg": -10.475314568448836,
+        "kappa_um_inv": 0.0
+      }
+    },
+    "grid_um": 0.125,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      281.2430789766793
+    ],
+    "crossing_z_um": 140.62153948833966,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_662_A_forward_aligned_real_cross": {
+    "event_id": 662,
+    "scheme": "G4",
+    "frame": {
+      "event_id": "662",
+      "route_a": "427",
+      "route_b": "535",
+      "z_mm": "0.225",
+      "x_mm": "80.625",
+      "y_mm": "139.523715",
+      "angle_deg": "10.475314",
+      "s_a_mm": "10.483990715368991",
+      "s_b_mm": "10.505701126244833",
+      "curvature_a_mm_inv": "0",
+      "curvature_b_mm_inv": "-0.06666666666666667",
+      "primitive_a": "line",
+      "primitive_b": "arc",
+      "nearest_transition_a_mm": "6.767961706841874",
+      "nearest_transition_height_a_um": "200.0",
+      "nearest_transition_b_mm": "6.009516926512015",
+      "nearest_transition_height_b_um": "-300.0",
+      "reconstructed_angle_deg": "10.47531431439401",
+      "deltapoint_a_um": "0.0",
+      "deltapoint_b_um": "2.2806715916839e-05",
+      "delta_angle_deg": "3.1439401126931443e-07",
+      "structure": "line_arc",
+      "tangent_a_x": "0.0",
+      "tangent_a_y": "-1.0000000000000002",
+      "tangent_b_x": "-0.18181187666357895",
+      "tangent_b_y": "-0.9833333318382265",
+      "bpm_secondary_reversed": "False",
+      "theta_b_deg": "-10.475314314394018",
+      "kappa_a_um_inv": "0.0",
+      "kappa_b_um_inv": "-6.666666666666667e-05",
+      "available_a_um": "5809.1515561581255",
+      "available_b_um": "2742.430874512019",
+      "scheme": "G4",
+      "frames_source": "Phase 3 analytic local frames",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753"
+    },
+    "traversal": "A_forward",
+    "variant": "aligned",
+    "kind": "real_cross",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            281.2430859519913,
+            0.0
+          ]
+        ],
+        "station_offsets_um": [
+          -140.62154297599565,
+          140.62154297599565
+        ],
+        "center_theta_deg": 0.0,
+        "kappa_um_inv": 0.0
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            25.307969095602253,
+            0.0,
+            -9.929547948705604
+          ],
+          [
+            -26.69447502973602,
+            281.2430859519913,
+            -11.022043610916025
+          ]
+        ],
+        "station_offsets_um": [
+          -142.8813004185933,
+          143.13339512132129
+        ],
+        "center_theta_deg": -10.475314314394018,
+        "kappa_um_inv": -6.666666666666667e-05
+      }
+    },
+    "grid_um": 0.175,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      281.2430859519913
+    ],
+    "crossing_z_um": 140.62154297599565,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_662_A_forward_aligned_real_isolated": {
+    "event_id": 662,
+    "scheme": "G4",
+    "frame": {
+      "event_id": "662",
+      "route_a": "427",
+      "route_b": "535",
+      "z_mm": "0.225",
+      "x_mm": "80.625",
+      "y_mm": "139.523715",
+      "angle_deg": "10.475314",
+      "s_a_mm": "10.483990715368991",
+      "s_b_mm": "10.505701126244833",
+      "curvature_a_mm_inv": "0",
+      "curvature_b_mm_inv": "-0.06666666666666667",
+      "primitive_a": "line",
+      "primitive_b": "arc",
+      "nearest_transition_a_mm": "6.767961706841874",
+      "nearest_transition_height_a_um": "200.0",
+      "nearest_transition_b_mm": "6.009516926512015",
+      "nearest_transition_height_b_um": "-300.0",
+      "reconstructed_angle_deg": "10.47531431439401",
+      "deltapoint_a_um": "0.0",
+      "deltapoint_b_um": "2.2806715916839e-05",
+      "delta_angle_deg": "3.1439401126931443e-07",
+      "structure": "line_arc",
+      "tangent_a_x": "0.0",
+      "tangent_a_y": "-1.0000000000000002",
+      "tangent_b_x": "-0.18181187666357895",
+      "tangent_b_y": "-0.9833333318382265",
+      "bpm_secondary_reversed": "False",
+      "theta_b_deg": "-10.475314314394018",
+      "kappa_a_um_inv": "0.0",
+      "kappa_b_um_inv": "-6.666666666666667e-05",
+      "available_a_um": "5809.1515561581255",
+      "available_b_um": "2742.430874512019",
+      "scheme": "G4",
+      "frames_source": "Phase 3 analytic local frames",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753"
+    },
+    "traversal": "A_forward",
+    "variant": "aligned",
+    "kind": "real_isolated",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            281.2430859519913,
+            0.0
+          ]
+        ],
+        "station_offsets_um": [
+          -140.62154297599565,
+          140.62154297599565
+        ],
+        "center_theta_deg": 0.0,
+        "kappa_um_inv": 0.0
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            25.307969095602253,
+            0.0,
+            -9.929547948705604
+          ],
+          [
+            -26.69447502973602,
+            281.2430859519913,
+            -11.022043610916025
+          ]
+        ],
+        "station_offsets_um": [
+          -142.8813004185933,
+          143.13339512132129
+        ],
+        "center_theta_deg": -10.475314314394018,
+        "kappa_um_inv": -6.666666666666667e-05
+      }
+    },
+    "grid_um": 0.175,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      281.2430859519913
+    ],
+    "crossing_z_um": 140.62154297599565,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_662_A_forward_aligned_straight_cross": {
+    "event_id": 662,
+    "scheme": "G4",
+    "frame": {
+      "event_id": "662",
+      "route_a": "427",
+      "route_b": "535",
+      "z_mm": "0.225",
+      "x_mm": "80.625",
+      "y_mm": "139.523715",
+      "angle_deg": "10.475314",
+      "s_a_mm": "10.483990715368991",
+      "s_b_mm": "10.505701126244833",
+      "curvature_a_mm_inv": "0",
+      "curvature_b_mm_inv": "-0.06666666666666667",
+      "primitive_a": "line",
+      "primitive_b": "arc",
+      "nearest_transition_a_mm": "6.767961706841874",
+      "nearest_transition_height_a_um": "200.0",
+      "nearest_transition_b_mm": "6.009516926512015",
+      "nearest_transition_height_b_um": "-300.0",
+      "reconstructed_angle_deg": "10.47531431439401",
+      "deltapoint_a_um": "0.0",
+      "deltapoint_b_um": "2.2806715916839e-05",
+      "delta_angle_deg": "3.1439401126931443e-07",
+      "structure": "line_arc",
+      "tangent_a_x": "0.0",
+      "tangent_a_y": "-1.0000000000000002",
+      "tangent_b_x": "-0.18181187666357895",
+      "tangent_b_y": "-0.9833333318382265",
+      "bpm_secondary_reversed": "False",
+      "theta_b_deg": "-10.475314314394018",
+      "kappa_a_um_inv": "0.0",
+      "kappa_b_um_inv": "-6.666666666666667e-05",
+      "available_a_um": "5809.1515561581255",
+      "available_b_um": "2742.430874512019",
+      "scheme": "G4",
+      "frames_source": "Phase 3 analytic local frames",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753"
+    },
+    "traversal": "A_forward",
+    "variant": "aligned",
+    "kind": "straight_cross",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            281.2430859519913,
+            0.0
+          ]
+        ],
+        "station_offsets_um": [
+          -140.62154297599565,
+          140.62154297599565
+        ],
+        "center_theta_deg": 0.0,
+        "kappa_um_inv": 0.0
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            26.0,
+            0.0,
+            -10.475314314394018
+          ],
+          [
+            -26.0,
+            281.2430859519913,
+            -10.475314314394018
+          ]
+        ],
+        "station_offsets_um": [
+          -143.0049591760712,
+          143.0049591760712
+        ],
+        "center_theta_deg": -10.475314314394018,
+        "kappa_um_inv": 0.0
+      }
+    },
+    "grid_um": 0.175,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      281.2430859519913
+    ],
+    "crossing_z_um": 140.62154297599565,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_662_A_forward_aligned_straight_isolated": {
+    "event_id": 662,
+    "scheme": "G4",
+    "frame": {
+      "event_id": "662",
+      "route_a": "427",
+      "route_b": "535",
+      "z_mm": "0.225",
+      "x_mm": "80.625",
+      "y_mm": "139.523715",
+      "angle_deg": "10.475314",
+      "s_a_mm": "10.483990715368991",
+      "s_b_mm": "10.505701126244833",
+      "curvature_a_mm_inv": "0",
+      "curvature_b_mm_inv": "-0.06666666666666667",
+      "primitive_a": "line",
+      "primitive_b": "arc",
+      "nearest_transition_a_mm": "6.767961706841874",
+      "nearest_transition_height_a_um": "200.0",
+      "nearest_transition_b_mm": "6.009516926512015",
+      "nearest_transition_height_b_um": "-300.0",
+      "reconstructed_angle_deg": "10.47531431439401",
+      "deltapoint_a_um": "0.0",
+      "deltapoint_b_um": "2.2806715916839e-05",
+      "delta_angle_deg": "3.1439401126931443e-07",
+      "structure": "line_arc",
+      "tangent_a_x": "0.0",
+      "tangent_a_y": "-1.0000000000000002",
+      "tangent_b_x": "-0.18181187666357895",
+      "tangent_b_y": "-0.9833333318382265",
+      "bpm_secondary_reversed": "False",
+      "theta_b_deg": "-10.475314314394018",
+      "kappa_a_um_inv": "0.0",
+      "kappa_b_um_inv": "-6.666666666666667e-05",
+      "available_a_um": "5809.1515561581255",
+      "available_b_um": "2742.430874512019",
+      "scheme": "G4",
+      "frames_source": "Phase 3 analytic local frames",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753"
+    },
+    "traversal": "A_forward",
+    "variant": "aligned",
+    "kind": "straight_isolated",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            281.2430859519913,
+            0.0
+          ]
+        ],
+        "station_offsets_um": [
+          -140.62154297599565,
+          140.62154297599565
+        ],
+        "center_theta_deg": 0.0,
+        "kappa_um_inv": 0.0
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            26.0,
+            0.0,
+            -10.475314314394018
+          ],
+          [
+            -26.0,
+            281.2430859519913,
+            -10.475314314394018
+          ]
+        ],
+        "station_offsets_um": [
+          -143.0049591760712,
+          143.0049591760712
+        ],
+        "center_theta_deg": -10.475314314394018,
+        "kappa_um_inv": 0.0
+      }
+    },
+    "grid_um": 0.175,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      281.2430859519913
+    ],
+    "crossing_z_um": 140.62154297599565,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_662_A_forward_aligned_fine_real_cross": {
+    "event_id": 662,
+    "scheme": "G4",
+    "frame": {
+      "event_id": "662",
+      "route_a": "427",
+      "route_b": "535",
+      "z_mm": "0.225",
+      "x_mm": "80.625",
+      "y_mm": "139.523715",
+      "angle_deg": "10.475314",
+      "s_a_mm": "10.483990715368991",
+      "s_b_mm": "10.505701126244833",
+      "curvature_a_mm_inv": "0",
+      "curvature_b_mm_inv": "-0.06666666666666667",
+      "primitive_a": "line",
+      "primitive_b": "arc",
+      "nearest_transition_a_mm": "6.767961706841874",
+      "nearest_transition_height_a_um": "200.0",
+      "nearest_transition_b_mm": "6.009516926512015",
+      "nearest_transition_height_b_um": "-300.0",
+      "reconstructed_angle_deg": "10.47531431439401",
+      "deltapoint_a_um": "0.0",
+      "deltapoint_b_um": "2.2806715916839e-05",
+      "delta_angle_deg": "3.1439401126931443e-07",
+      "structure": "line_arc",
+      "tangent_a_x": "0.0",
+      "tangent_a_y": "-1.0000000000000002",
+      "tangent_b_x": "-0.18181187666357895",
+      "tangent_b_y": "-0.9833333318382265",
+      "bpm_secondary_reversed": "False",
+      "theta_b_deg": "-10.475314314394018",
+      "kappa_a_um_inv": "0.0",
+      "kappa_b_um_inv": "-6.666666666666667e-05",
+      "available_a_um": "5809.1515561581255",
+      "available_b_um": "2742.430874512019",
+      "scheme": "G4",
+      "frames_source": "Phase 3 analytic local frames",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753"
+    },
+    "traversal": "A_forward",
+    "variant": "aligned_fine",
+    "kind": "real_cross",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            281.2430859519913,
+            0.0
+          ]
+        ],
+        "station_offsets_um": [
+          -140.62154297599565,
+          140.62154297599565
+        ],
+        "center_theta_deg": 0.0,
+        "kappa_um_inv": 0.0
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            25.307969095602253,
+            0.0,
+            -9.929547948705604
+          ],
+          [
+            -26.69447502973602,
+            281.2430859519913,
+            -11.022043610916025
+          ]
+        ],
+        "station_offsets_um": [
+          -142.8813004185933,
+          143.13339512132129
+        ],
+        "center_theta_deg": -10.475314314394018,
+        "kappa_um_inv": -6.666666666666667e-05
+      }
+    },
+    "grid_um": 0.125,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      281.2430859519913
+    ],
+    "crossing_z_um": 140.62154297599565,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_662_A_forward_aligned_fine_real_isolated": {
+    "event_id": 662,
+    "scheme": "G4",
+    "frame": {
+      "event_id": "662",
+      "route_a": "427",
+      "route_b": "535",
+      "z_mm": "0.225",
+      "x_mm": "80.625",
+      "y_mm": "139.523715",
+      "angle_deg": "10.475314",
+      "s_a_mm": "10.483990715368991",
+      "s_b_mm": "10.505701126244833",
+      "curvature_a_mm_inv": "0",
+      "curvature_b_mm_inv": "-0.06666666666666667",
+      "primitive_a": "line",
+      "primitive_b": "arc",
+      "nearest_transition_a_mm": "6.767961706841874",
+      "nearest_transition_height_a_um": "200.0",
+      "nearest_transition_b_mm": "6.009516926512015",
+      "nearest_transition_height_b_um": "-300.0",
+      "reconstructed_angle_deg": "10.47531431439401",
+      "deltapoint_a_um": "0.0",
+      "deltapoint_b_um": "2.2806715916839e-05",
+      "delta_angle_deg": "3.1439401126931443e-07",
+      "structure": "line_arc",
+      "tangent_a_x": "0.0",
+      "tangent_a_y": "-1.0000000000000002",
+      "tangent_b_x": "-0.18181187666357895",
+      "tangent_b_y": "-0.9833333318382265",
+      "bpm_secondary_reversed": "False",
+      "theta_b_deg": "-10.475314314394018",
+      "kappa_a_um_inv": "0.0",
+      "kappa_b_um_inv": "-6.666666666666667e-05",
+      "available_a_um": "5809.1515561581255",
+      "available_b_um": "2742.430874512019",
+      "scheme": "G4",
+      "frames_source": "Phase 3 analytic local frames",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753"
+    },
+    "traversal": "A_forward",
+    "variant": "aligned_fine",
+    "kind": "real_isolated",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            281.2430859519913,
+            0.0
+          ]
+        ],
+        "station_offsets_um": [
+          -140.62154297599565,
+          140.62154297599565
+        ],
+        "center_theta_deg": 0.0,
+        "kappa_um_inv": 0.0
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            25.307969095602253,
+            0.0,
+            -9.929547948705604
+          ],
+          [
+            -26.69447502973602,
+            281.2430859519913,
+            -11.022043610916025
+          ]
+        ],
+        "station_offsets_um": [
+          -142.8813004185933,
+          143.13339512132129
+        ],
+        "center_theta_deg": -10.475314314394018,
+        "kappa_um_inv": -6.666666666666667e-05
+      }
+    },
+    "grid_um": 0.125,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      281.2430859519913
+    ],
+    "crossing_z_um": 140.62154297599565,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_662_A_forward_aligned_fine_straight_cross": {
+    "event_id": 662,
+    "scheme": "G4",
+    "frame": {
+      "event_id": "662",
+      "route_a": "427",
+      "route_b": "535",
+      "z_mm": "0.225",
+      "x_mm": "80.625",
+      "y_mm": "139.523715",
+      "angle_deg": "10.475314",
+      "s_a_mm": "10.483990715368991",
+      "s_b_mm": "10.505701126244833",
+      "curvature_a_mm_inv": "0",
+      "curvature_b_mm_inv": "-0.06666666666666667",
+      "primitive_a": "line",
+      "primitive_b": "arc",
+      "nearest_transition_a_mm": "6.767961706841874",
+      "nearest_transition_height_a_um": "200.0",
+      "nearest_transition_b_mm": "6.009516926512015",
+      "nearest_transition_height_b_um": "-300.0",
+      "reconstructed_angle_deg": "10.47531431439401",
+      "deltapoint_a_um": "0.0",
+      "deltapoint_b_um": "2.2806715916839e-05",
+      "delta_angle_deg": "3.1439401126931443e-07",
+      "structure": "line_arc",
+      "tangent_a_x": "0.0",
+      "tangent_a_y": "-1.0000000000000002",
+      "tangent_b_x": "-0.18181187666357895",
+      "tangent_b_y": "-0.9833333318382265",
+      "bpm_secondary_reversed": "False",
+      "theta_b_deg": "-10.475314314394018",
+      "kappa_a_um_inv": "0.0",
+      "kappa_b_um_inv": "-6.666666666666667e-05",
+      "available_a_um": "5809.1515561581255",
+      "available_b_um": "2742.430874512019",
+      "scheme": "G4",
+      "frames_source": "Phase 3 analytic local frames",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753"
+    },
+    "traversal": "A_forward",
+    "variant": "aligned_fine",
+    "kind": "straight_cross",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            281.2430859519913,
+            0.0
+          ]
+        ],
+        "station_offsets_um": [
+          -140.62154297599565,
+          140.62154297599565
+        ],
+        "center_theta_deg": 0.0,
+        "kappa_um_inv": 0.0
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            26.0,
+            0.0,
+            -10.475314314394018
+          ],
+          [
+            -26.0,
+            281.2430859519913,
+            -10.475314314394018
+          ]
+        ],
+        "station_offsets_um": [
+          -143.0049591760712,
+          143.0049591760712
+        ],
+        "center_theta_deg": -10.475314314394018,
+        "kappa_um_inv": 0.0
+      }
+    },
+    "grid_um": 0.125,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      281.2430859519913
+    ],
+    "crossing_z_um": 140.62154297599565,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_662_A_forward_aligned_fine_straight_isolated": {
+    "event_id": 662,
+    "scheme": "G4",
+    "frame": {
+      "event_id": "662",
+      "route_a": "427",
+      "route_b": "535",
+      "z_mm": "0.225",
+      "x_mm": "80.625",
+      "y_mm": "139.523715",
+      "angle_deg": "10.475314",
+      "s_a_mm": "10.483990715368991",
+      "s_b_mm": "10.505701126244833",
+      "curvature_a_mm_inv": "0",
+      "curvature_b_mm_inv": "-0.06666666666666667",
+      "primitive_a": "line",
+      "primitive_b": "arc",
+      "nearest_transition_a_mm": "6.767961706841874",
+      "nearest_transition_height_a_um": "200.0",
+      "nearest_transition_b_mm": "6.009516926512015",
+      "nearest_transition_height_b_um": "-300.0",
+      "reconstructed_angle_deg": "10.47531431439401",
+      "deltapoint_a_um": "0.0",
+      "deltapoint_b_um": "2.2806715916839e-05",
+      "delta_angle_deg": "3.1439401126931443e-07",
+      "structure": "line_arc",
+      "tangent_a_x": "0.0",
+      "tangent_a_y": "-1.0000000000000002",
+      "tangent_b_x": "-0.18181187666357895",
+      "tangent_b_y": "-0.9833333318382265",
+      "bpm_secondary_reversed": "False",
+      "theta_b_deg": "-10.475314314394018",
+      "kappa_a_um_inv": "0.0",
+      "kappa_b_um_inv": "-6.666666666666667e-05",
+      "available_a_um": "5809.1515561581255",
+      "available_b_um": "2742.430874512019",
+      "scheme": "G4",
+      "frames_source": "Phase 3 analytic local frames",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753"
+    },
+    "traversal": "A_forward",
+    "variant": "aligned_fine",
+    "kind": "straight_isolated",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            281.2430859519913,
+            0.0
+          ]
+        ],
+        "station_offsets_um": [
+          -140.62154297599565,
+          140.62154297599565
+        ],
+        "center_theta_deg": 0.0,
+        "kappa_um_inv": 0.0
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            26.0,
+            0.0,
+            -10.475314314394018
+          ],
+          [
+            -26.0,
+            281.2430859519913,
+            -10.475314314394018
+          ]
+        ],
+        "station_offsets_um": [
+          -143.0049591760712,
+          143.0049591760712
+        ],
+        "center_theta_deg": -10.475314314394018,
+        "kappa_um_inv": 0.0
+      }
+    },
+    "grid_um": 0.125,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      281.2430859519913
+    ],
+    "crossing_z_um": 140.62154297599565,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_427_A_forward_aligned_real_cross": {
+    "event_id": 427,
+    "scheme": "G4",
+    "frame": {
+      "event_id": "427",
+      "route_a": "443",
+      "route_b": "461",
+      "z_mm": "0.075",
+      "x_mm": "39.782795",
+      "y_mm": "98.59929",
+      "angle_deg": "19.841294",
+      "s_a_mm": "39.79671551412149",
+      "s_b_mm": "110.23305049284502",
+      "curvature_a_mm_inv": "0.06666666666666667",
+      "curvature_b_mm_inv": "-0.06666666666666667",
+      "primitive_a": "arc",
+      "primitive_b": "arc",
+      "nearest_transition_a_mm": "37.814424053684675",
+      "nearest_transition_height_a_um": "50.0",
+      "nearest_transition_b_mm": "40.12202654250518",
+      "nearest_transition_height_b_um": "-50.0",
+      "reconstructed_angle_deg": "19.841293818611195",
+      "deltapoint_a_um": "0.00038962288407897014",
+      "deltapoint_b_um": "0.00043010964190351854",
+      "delta_angle_deg": "-1.8138880619744668e-07",
+      "structure": "arc_arc",
+      "tangent_a_x": "0.9850473077468683",
+      "tangent_a_y": "0.17228407210373928",
+      "tangent_b_x": "-0.9850473050881103",
+      "tangent_b_y": "0.17228408730539022",
+      "bpm_secondary_reversed": "True",
+      "theta_b_deg": "-19.84129381861121",
+      "kappa_a_um_inv": "6.666666666666667e-05",
+      "kappa_b_um_inv": "6.666666666666667e-05",
+      "available_a_um": "2597.219171684678",
+      "available_b_um": "2597.219403170783",
+      "scheme": "G4",
+      "frames_source": "Phase 3 analytic local frames",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753"
+    },
+    "traversal": "A_forward",
+    "variant": "aligned",
+    "kind": "real_cross",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.1730641201689895,
+            0.0,
+            0.0
+          ],
+          [
+            0.519204341535779,
+            144.10959237857827,
+            0.5504665636387394
+          ]
+        ],
+        "station_offsets_um": [
+          -72.05507330389928,
+          72.0567360606242
+        ],
+        "center_theta_deg": 0.2752301061879465,
+        "kappa_um_inv": 6.666666666666667e-05
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            25.81672667398159,
+            0.0,
+            -19.858425928406984
+          ],
+          [
+            -25.4029819845699,
+            144.10959237857827,
+            -19.274230765134547
+          ]
+        ],
+        "station_offsets_um": [
+          -76.54024916014117,
+          76.4016869398069
+        ],
+        "center_theta_deg": -19.56606371242326,
+        "kappa_um_inv": 6.666666666666667e-05
+      }
+    },
+    "grid_um": 0.175,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      144.10959237857827
+    ],
+    "crossing_z_um": 72.05479618928914,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_427_A_forward_aligned_real_isolated": {
+    "event_id": 427,
+    "scheme": "G4",
+    "frame": {
+      "event_id": "427",
+      "route_a": "443",
+      "route_b": "461",
+      "z_mm": "0.075",
+      "x_mm": "39.782795",
+      "y_mm": "98.59929",
+      "angle_deg": "19.841294",
+      "s_a_mm": "39.79671551412149",
+      "s_b_mm": "110.23305049284502",
+      "curvature_a_mm_inv": "0.06666666666666667",
+      "curvature_b_mm_inv": "-0.06666666666666667",
+      "primitive_a": "arc",
+      "primitive_b": "arc",
+      "nearest_transition_a_mm": "37.814424053684675",
+      "nearest_transition_height_a_um": "50.0",
+      "nearest_transition_b_mm": "40.12202654250518",
+      "nearest_transition_height_b_um": "-50.0",
+      "reconstructed_angle_deg": "19.841293818611195",
+      "deltapoint_a_um": "0.00038962288407897014",
+      "deltapoint_b_um": "0.00043010964190351854",
+      "delta_angle_deg": "-1.8138880619744668e-07",
+      "structure": "arc_arc",
+      "tangent_a_x": "0.9850473077468683",
+      "tangent_a_y": "0.17228407210373928",
+      "tangent_b_x": "-0.9850473050881103",
+      "tangent_b_y": "0.17228408730539022",
+      "bpm_secondary_reversed": "True",
+      "theta_b_deg": "-19.84129381861121",
+      "kappa_a_um_inv": "6.666666666666667e-05",
+      "kappa_b_um_inv": "6.666666666666667e-05",
+      "available_a_um": "2597.219171684678",
+      "available_b_um": "2597.219403170783",
+      "scheme": "G4",
+      "frames_source": "Phase 3 analytic local frames",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753"
+    },
+    "traversal": "A_forward",
+    "variant": "aligned",
+    "kind": "real_isolated",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.1730641201689895,
+            0.0,
+            0.0
+          ],
+          [
+            0.519204341535779,
+            144.10959237857827,
+            0.5504665636387394
+          ]
+        ],
+        "station_offsets_um": [
+          -72.05507330389928,
+          72.0567360606242
+        ],
+        "center_theta_deg": 0.2752301061879465,
+        "kappa_um_inv": 6.666666666666667e-05
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            25.81672667398159,
+            0.0,
+            -19.858425928406984
+          ],
+          [
+            -25.4029819845699,
+            144.10959237857827,
+            -19.274230765134547
+          ]
+        ],
+        "station_offsets_um": [
+          -76.54024916014117,
+          76.4016869398069
+        ],
+        "center_theta_deg": -19.56606371242326,
+        "kappa_um_inv": 6.666666666666667e-05
+      }
+    },
+    "grid_um": 0.175,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      144.10959237857827
+    ],
+    "crossing_z_um": 72.05479618928914,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_427_A_forward_aligned_straight_cross": {
+    "event_id": 427,
+    "scheme": "G4",
+    "frame": {
+      "event_id": "427",
+      "route_a": "443",
+      "route_b": "461",
+      "z_mm": "0.075",
+      "x_mm": "39.782795",
+      "y_mm": "98.59929",
+      "angle_deg": "19.841294",
+      "s_a_mm": "39.79671551412149",
+      "s_b_mm": "110.23305049284502",
+      "curvature_a_mm_inv": "0.06666666666666667",
+      "curvature_b_mm_inv": "-0.06666666666666667",
+      "primitive_a": "arc",
+      "primitive_b": "arc",
+      "nearest_transition_a_mm": "37.814424053684675",
+      "nearest_transition_height_a_um": "50.0",
+      "nearest_transition_b_mm": "40.12202654250518",
+      "nearest_transition_height_b_um": "-50.0",
+      "reconstructed_angle_deg": "19.841293818611195",
+      "deltapoint_a_um": "0.00038962288407897014",
+      "deltapoint_b_um": "0.00043010964190351854",
+      "delta_angle_deg": "-1.8138880619744668e-07",
+      "structure": "arc_arc",
+      "tangent_a_x": "0.9850473077468683",
+      "tangent_a_y": "0.17228407210373928",
+      "tangent_b_x": "-0.9850473050881103",
+      "tangent_b_y": "0.17228408730539022",
+      "bpm_secondary_reversed": "True",
+      "theta_b_deg": "-19.84129381861121",
+      "kappa_a_um_inv": "6.666666666666667e-05",
+      "kappa_b_um_inv": "6.666666666666667e-05",
+      "available_a_um": "2597.219171684678",
+      "available_b_um": "2597.219403170783",
+      "scheme": "G4",
+      "frames_source": "Phase 3 analytic local frames",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753"
+    },
+    "traversal": "A_forward",
+    "variant": "aligned",
+    "kind": "straight_cross",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            144.10959237857827,
+            0.0
+          ]
+        ],
+        "station_offsets_um": [
+          -72.05479618928914,
+          72.05479618928914
+        ],
+        "center_theta_deg": 0.0,
+        "kappa_um_inv": 0.0
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            26.0,
+            0.0,
+            -19.84129381861121
+          ],
+          [
+            -26.0,
+            144.10959237857827,
+            -19.84129381861121
+          ]
+        ],
+        "station_offsets_um": [
+          -76.60217786642882,
+          76.60217786642882
+        ],
+        "center_theta_deg": -19.84129381861121,
+        "kappa_um_inv": 0.0
+      }
+    },
+    "grid_um": 0.175,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      144.10959237857827
+    ],
+    "crossing_z_um": 72.05479618928914,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_427_A_forward_aligned_straight_isolated": {
+    "event_id": 427,
+    "scheme": "G4",
+    "frame": {
+      "event_id": "427",
+      "route_a": "443",
+      "route_b": "461",
+      "z_mm": "0.075",
+      "x_mm": "39.782795",
+      "y_mm": "98.59929",
+      "angle_deg": "19.841294",
+      "s_a_mm": "39.79671551412149",
+      "s_b_mm": "110.23305049284502",
+      "curvature_a_mm_inv": "0.06666666666666667",
+      "curvature_b_mm_inv": "-0.06666666666666667",
+      "primitive_a": "arc",
+      "primitive_b": "arc",
+      "nearest_transition_a_mm": "37.814424053684675",
+      "nearest_transition_height_a_um": "50.0",
+      "nearest_transition_b_mm": "40.12202654250518",
+      "nearest_transition_height_b_um": "-50.0",
+      "reconstructed_angle_deg": "19.841293818611195",
+      "deltapoint_a_um": "0.00038962288407897014",
+      "deltapoint_b_um": "0.00043010964190351854",
+      "delta_angle_deg": "-1.8138880619744668e-07",
+      "structure": "arc_arc",
+      "tangent_a_x": "0.9850473077468683",
+      "tangent_a_y": "0.17228407210373928",
+      "tangent_b_x": "-0.9850473050881103",
+      "tangent_b_y": "0.17228408730539022",
+      "bpm_secondary_reversed": "True",
+      "theta_b_deg": "-19.84129381861121",
+      "kappa_a_um_inv": "6.666666666666667e-05",
+      "kappa_b_um_inv": "6.666666666666667e-05",
+      "available_a_um": "2597.219171684678",
+      "available_b_um": "2597.219403170783",
+      "scheme": "G4",
+      "frames_source": "Phase 3 analytic local frames",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753"
+    },
+    "traversal": "A_forward",
+    "variant": "aligned",
+    "kind": "straight_isolated",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            144.10959237857827,
+            0.0
+          ]
+        ],
+        "station_offsets_um": [
+          -72.05479618928914,
+          72.05479618928914
+        ],
+        "center_theta_deg": 0.0,
+        "kappa_um_inv": 0.0
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            26.0,
+            0.0,
+            -19.84129381861121
+          ],
+          [
+            -26.0,
+            144.10959237857827,
+            -19.84129381861121
+          ]
+        ],
+        "station_offsets_um": [
+          -76.60217786642882,
+          76.60217786642882
+        ],
+        "center_theta_deg": -19.84129381861121,
+        "kappa_um_inv": 0.0
+      }
+    },
+    "grid_um": 0.175,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      144.10959237857827
+    ],
+    "crossing_z_um": 72.05479618928914,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_427_A_forward_aligned_fine_real_cross": {
+    "event_id": 427,
+    "scheme": "G4",
+    "frame": {
+      "event_id": "427",
+      "route_a": "443",
+      "route_b": "461",
+      "z_mm": "0.075",
+      "x_mm": "39.782795",
+      "y_mm": "98.59929",
+      "angle_deg": "19.841294",
+      "s_a_mm": "39.79671551412149",
+      "s_b_mm": "110.23305049284502",
+      "curvature_a_mm_inv": "0.06666666666666667",
+      "curvature_b_mm_inv": "-0.06666666666666667",
+      "primitive_a": "arc",
+      "primitive_b": "arc",
+      "nearest_transition_a_mm": "37.814424053684675",
+      "nearest_transition_height_a_um": "50.0",
+      "nearest_transition_b_mm": "40.12202654250518",
+      "nearest_transition_height_b_um": "-50.0",
+      "reconstructed_angle_deg": "19.841293818611195",
+      "deltapoint_a_um": "0.00038962288407897014",
+      "deltapoint_b_um": "0.00043010964190351854",
+      "delta_angle_deg": "-1.8138880619744668e-07",
+      "structure": "arc_arc",
+      "tangent_a_x": "0.9850473077468683",
+      "tangent_a_y": "0.17228407210373928",
+      "tangent_b_x": "-0.9850473050881103",
+      "tangent_b_y": "0.17228408730539022",
+      "bpm_secondary_reversed": "True",
+      "theta_b_deg": "-19.84129381861121",
+      "kappa_a_um_inv": "6.666666666666667e-05",
+      "kappa_b_um_inv": "6.666666666666667e-05",
+      "available_a_um": "2597.219171684678",
+      "available_b_um": "2597.219403170783",
+      "scheme": "G4",
+      "frames_source": "Phase 3 analytic local frames",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753"
+    },
+    "traversal": "A_forward",
+    "variant": "aligned_fine",
+    "kind": "real_cross",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.1730641201689895,
+            0.0,
+            0.0
+          ],
+          [
+            0.519204341535779,
+            144.10959237857827,
+            0.5504665636387394
+          ]
+        ],
+        "station_offsets_um": [
+          -72.05507330389928,
+          72.0567360606242
+        ],
+        "center_theta_deg": 0.2752301061879465,
+        "kappa_um_inv": 6.666666666666667e-05
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            25.81672667398159,
+            0.0,
+            -19.858425928406984
+          ],
+          [
+            -25.4029819845699,
+            144.10959237857827,
+            -19.274230765134547
+          ]
+        ],
+        "station_offsets_um": [
+          -76.54024916014117,
+          76.4016869398069
+        ],
+        "center_theta_deg": -19.56606371242326,
+        "kappa_um_inv": 6.666666666666667e-05
+      }
+    },
+    "grid_um": 0.125,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      144.10959237857827
+    ],
+    "crossing_z_um": 72.05479618928914,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_427_A_forward_aligned_fine_real_isolated": {
+    "event_id": 427,
+    "scheme": "G4",
+    "frame": {
+      "event_id": "427",
+      "route_a": "443",
+      "route_b": "461",
+      "z_mm": "0.075",
+      "x_mm": "39.782795",
+      "y_mm": "98.59929",
+      "angle_deg": "19.841294",
+      "s_a_mm": "39.79671551412149",
+      "s_b_mm": "110.23305049284502",
+      "curvature_a_mm_inv": "0.06666666666666667",
+      "curvature_b_mm_inv": "-0.06666666666666667",
+      "primitive_a": "arc",
+      "primitive_b": "arc",
+      "nearest_transition_a_mm": "37.814424053684675",
+      "nearest_transition_height_a_um": "50.0",
+      "nearest_transition_b_mm": "40.12202654250518",
+      "nearest_transition_height_b_um": "-50.0",
+      "reconstructed_angle_deg": "19.841293818611195",
+      "deltapoint_a_um": "0.00038962288407897014",
+      "deltapoint_b_um": "0.00043010964190351854",
+      "delta_angle_deg": "-1.8138880619744668e-07",
+      "structure": "arc_arc",
+      "tangent_a_x": "0.9850473077468683",
+      "tangent_a_y": "0.17228407210373928",
+      "tangent_b_x": "-0.9850473050881103",
+      "tangent_b_y": "0.17228408730539022",
+      "bpm_secondary_reversed": "True",
+      "theta_b_deg": "-19.84129381861121",
+      "kappa_a_um_inv": "6.666666666666667e-05",
+      "kappa_b_um_inv": "6.666666666666667e-05",
+      "available_a_um": "2597.219171684678",
+      "available_b_um": "2597.219403170783",
+      "scheme": "G4",
+      "frames_source": "Phase 3 analytic local frames",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753"
+    },
+    "traversal": "A_forward",
+    "variant": "aligned_fine",
+    "kind": "real_isolated",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.1730641201689895,
+            0.0,
+            0.0
+          ],
+          [
+            0.519204341535779,
+            144.10959237857827,
+            0.5504665636387394
+          ]
+        ],
+        "station_offsets_um": [
+          -72.05507330389928,
+          72.0567360606242
+        ],
+        "center_theta_deg": 0.2752301061879465,
+        "kappa_um_inv": 6.666666666666667e-05
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            25.81672667398159,
+            0.0,
+            -19.858425928406984
+          ],
+          [
+            -25.4029819845699,
+            144.10959237857827,
+            -19.274230765134547
+          ]
+        ],
+        "station_offsets_um": [
+          -76.54024916014117,
+          76.4016869398069
+        ],
+        "center_theta_deg": -19.56606371242326,
+        "kappa_um_inv": 6.666666666666667e-05
+      }
+    },
+    "grid_um": 0.125,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      144.10959237857827
+    ],
+    "crossing_z_um": 72.05479618928914,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_427_A_forward_aligned_fine_straight_cross": {
+    "event_id": 427,
+    "scheme": "G4",
+    "frame": {
+      "event_id": "427",
+      "route_a": "443",
+      "route_b": "461",
+      "z_mm": "0.075",
+      "x_mm": "39.782795",
+      "y_mm": "98.59929",
+      "angle_deg": "19.841294",
+      "s_a_mm": "39.79671551412149",
+      "s_b_mm": "110.23305049284502",
+      "curvature_a_mm_inv": "0.06666666666666667",
+      "curvature_b_mm_inv": "-0.06666666666666667",
+      "primitive_a": "arc",
+      "primitive_b": "arc",
+      "nearest_transition_a_mm": "37.814424053684675",
+      "nearest_transition_height_a_um": "50.0",
+      "nearest_transition_b_mm": "40.12202654250518",
+      "nearest_transition_height_b_um": "-50.0",
+      "reconstructed_angle_deg": "19.841293818611195",
+      "deltapoint_a_um": "0.00038962288407897014",
+      "deltapoint_b_um": "0.00043010964190351854",
+      "delta_angle_deg": "-1.8138880619744668e-07",
+      "structure": "arc_arc",
+      "tangent_a_x": "0.9850473077468683",
+      "tangent_a_y": "0.17228407210373928",
+      "tangent_b_x": "-0.9850473050881103",
+      "tangent_b_y": "0.17228408730539022",
+      "bpm_secondary_reversed": "True",
+      "theta_b_deg": "-19.84129381861121",
+      "kappa_a_um_inv": "6.666666666666667e-05",
+      "kappa_b_um_inv": "6.666666666666667e-05",
+      "available_a_um": "2597.219171684678",
+      "available_b_um": "2597.219403170783",
+      "scheme": "G4",
+      "frames_source": "Phase 3 analytic local frames",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753"
+    },
+    "traversal": "A_forward",
+    "variant": "aligned_fine",
+    "kind": "straight_cross",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            144.10959237857827,
+            0.0
+          ]
+        ],
+        "station_offsets_um": [
+          -72.05479618928914,
+          72.05479618928914
+        ],
+        "center_theta_deg": 0.0,
+        "kappa_um_inv": 0.0
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            26.0,
+            0.0,
+            -19.84129381861121
+          ],
+          [
+            -26.0,
+            144.10959237857827,
+            -19.84129381861121
+          ]
+        ],
+        "station_offsets_um": [
+          -76.60217786642882,
+          76.60217786642882
+        ],
+        "center_theta_deg": -19.84129381861121,
+        "kappa_um_inv": 0.0
+      }
+    },
+    "grid_um": 0.125,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      144.10959237857827
+    ],
+    "crossing_z_um": 72.05479618928914,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_427_A_forward_aligned_fine_straight_isolated": {
+    "event_id": 427,
+    "scheme": "G4",
+    "frame": {
+      "event_id": "427",
+      "route_a": "443",
+      "route_b": "461",
+      "z_mm": "0.075",
+      "x_mm": "39.782795",
+      "y_mm": "98.59929",
+      "angle_deg": "19.841294",
+      "s_a_mm": "39.79671551412149",
+      "s_b_mm": "110.23305049284502",
+      "curvature_a_mm_inv": "0.06666666666666667",
+      "curvature_b_mm_inv": "-0.06666666666666667",
+      "primitive_a": "arc",
+      "primitive_b": "arc",
+      "nearest_transition_a_mm": "37.814424053684675",
+      "nearest_transition_height_a_um": "50.0",
+      "nearest_transition_b_mm": "40.12202654250518",
+      "nearest_transition_height_b_um": "-50.0",
+      "reconstructed_angle_deg": "19.841293818611195",
+      "deltapoint_a_um": "0.00038962288407897014",
+      "deltapoint_b_um": "0.00043010964190351854",
+      "delta_angle_deg": "-1.8138880619744668e-07",
+      "structure": "arc_arc",
+      "tangent_a_x": "0.9850473077468683",
+      "tangent_a_y": "0.17228407210373928",
+      "tangent_b_x": "-0.9850473050881103",
+      "tangent_b_y": "0.17228408730539022",
+      "bpm_secondary_reversed": "True",
+      "theta_b_deg": "-19.84129381861121",
+      "kappa_a_um_inv": "6.666666666666667e-05",
+      "kappa_b_um_inv": "6.666666666666667e-05",
+      "available_a_um": "2597.219171684678",
+      "available_b_um": "2597.219403170783",
+      "scheme": "G4",
+      "frames_source": "Phase 3 analytic local frames",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753"
+    },
+    "traversal": "A_forward",
+    "variant": "aligned_fine",
+    "kind": "straight_isolated",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            144.10959237857827,
+            0.0
+          ]
+        ],
+        "station_offsets_um": [
+          -72.05479618928914,
+          72.05479618928914
+        ],
+        "center_theta_deg": 0.0,
+        "kappa_um_inv": 0.0
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            26.0,
+            0.0,
+            -19.84129381861121
+          ],
+          [
+            -26.0,
+            144.10959237857827,
+            -19.84129381861121
+          ]
+        ],
+        "station_offsets_um": [
+          -76.60217786642882,
+          76.60217786642882
+        ],
+        "center_theta_deg": -19.84129381861121,
+        "kappa_um_inv": 0.0
+      }
+    },
+    "grid_um": 0.125,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      144.10959237857827
+    ],
+    "crossing_z_um": 72.05479618928914,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_423_A_forward_aligned_real_cross": {
+    "event_id": 423,
+    "scheme": "G4",
+    "frame": {
+      "scheme": "G4",
+      "event_id": 423,
+      "theta_b_deg": -7.518621272471263,
+      "kappa_a_um_inv": -6.666666666666667e-05,
+      "kappa_b_um_inv": -6.666666666666667e-05,
+      "available_a_um": 984.1852231133181,
+      "available_b_um": 984.1852231133164,
+      "route_a": 419,
+      "route_b": 437,
+      "run_scalar": true,
+      "frames_source": "Task J exact geometry reconstruction",
+      "geometry_source": "experiments/variable_bend_radius_1024/00_baseline_frozen/routes_l3d.json",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753",
+      "bpm_secondary_reversed": true
+    },
+    "traversal": "A_forward",
+    "variant": "aligned",
+    "kind": "real_cross",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            1.2936214485188908,
+            0.0,
+            0.0
+          ],
+          [
+            -3.8815339591461795,
+            393.98969529222285,
+            -1.50510287680292
+          ]
+        ],
+        "station_offsets_um": [
+          -197.00051088058882,
+          197.03450084115426
+        ],
+        "center_theta_deg": -0.7524865223585862,
+        "kappa_um_inv": -6.666666666666667e-05
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            27.30472123609882,
+            0.0,
+            -7.511443662247689
+          ],
+          [
+            -29.97442203656704,
+            393.98969529222285,
+            -9.032239041260853
+          ]
+        ],
+        "station_offsets_um": [
+          -198.87960484298142,
+          199.26369435044046
+        ],
+        "center_theta_deg": -8.271107794829849,
+        "kappa_um_inv": -6.666666666666667e-05
+      }
+    },
+    "grid_um": 0.175,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      393.98969529222285
+    ],
+    "crossing_z_um": 196.99484764611142,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_423_A_forward_aligned_real_isolated": {
+    "event_id": 423,
+    "scheme": "G4",
+    "frame": {
+      "scheme": "G4",
+      "event_id": 423,
+      "theta_b_deg": -7.518621272471263,
+      "kappa_a_um_inv": -6.666666666666667e-05,
+      "kappa_b_um_inv": -6.666666666666667e-05,
+      "available_a_um": 984.1852231133181,
+      "available_b_um": 984.1852231133164,
+      "route_a": 419,
+      "route_b": 437,
+      "run_scalar": true,
+      "frames_source": "Task J exact geometry reconstruction",
+      "geometry_source": "experiments/variable_bend_radius_1024/00_baseline_frozen/routes_l3d.json",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753",
+      "bpm_secondary_reversed": true
+    },
+    "traversal": "A_forward",
+    "variant": "aligned",
+    "kind": "real_isolated",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            1.2936214485188908,
+            0.0,
+            0.0
+          ],
+          [
+            -3.8815339591461795,
+            393.98969529222285,
+            -1.50510287680292
+          ]
+        ],
+        "station_offsets_um": [
+          -197.00051088058882,
+          197.03450084115426
+        ],
+        "center_theta_deg": -0.7524865223585862,
+        "kappa_um_inv": -6.666666666666667e-05
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            27.30472123609882,
+            0.0,
+            -7.511443662247689
+          ],
+          [
+            -29.97442203656704,
+            393.98969529222285,
+            -9.032239041260853
+          ]
+        ],
+        "station_offsets_um": [
+          -198.87960484298142,
+          199.26369435044046
+        ],
+        "center_theta_deg": -8.271107794829849,
+        "kappa_um_inv": -6.666666666666667e-05
+      }
+    },
+    "grid_um": 0.175,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      393.98969529222285
+    ],
+    "crossing_z_um": 196.99484764611142,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_423_A_forward_aligned_straight_cross": {
+    "event_id": 423,
+    "scheme": "G4",
+    "frame": {
+      "scheme": "G4",
+      "event_id": 423,
+      "theta_b_deg": -7.518621272471263,
+      "kappa_a_um_inv": -6.666666666666667e-05,
+      "kappa_b_um_inv": -6.666666666666667e-05,
+      "available_a_um": 984.1852231133181,
+      "available_b_um": 984.1852231133164,
+      "route_a": 419,
+      "route_b": 437,
+      "run_scalar": true,
+      "frames_source": "Task J exact geometry reconstruction",
+      "geometry_source": "experiments/variable_bend_radius_1024/00_baseline_frozen/routes_l3d.json",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753",
+      "bpm_secondary_reversed": true
+    },
+    "traversal": "A_forward",
+    "variant": "aligned",
+    "kind": "straight_cross",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            393.98969529222285,
+            0.0
+          ]
+        ],
+        "station_offsets_um": [
+          -196.99484764611142,
+          196.99484764611142
+        ],
+        "center_theta_deg": 0.0,
+        "kappa_um_inv": 0.0
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            26.0,
+            0.0,
+            -7.518621272471263
+          ],
+          [
+            -26.0,
+            393.98969529222285,
+            -7.518621272471263
+          ]
+        ],
+        "station_offsets_um": [
+          -198.7032209077514,
+          198.7032209077514
+        ],
+        "center_theta_deg": -7.518621272471263,
+        "kappa_um_inv": 0.0
+      }
+    },
+    "grid_um": 0.175,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      393.98969529222285
+    ],
+    "crossing_z_um": 196.99484764611142,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_423_A_forward_aligned_straight_isolated": {
+    "event_id": 423,
+    "scheme": "G4",
+    "frame": {
+      "scheme": "G4",
+      "event_id": 423,
+      "theta_b_deg": -7.518621272471263,
+      "kappa_a_um_inv": -6.666666666666667e-05,
+      "kappa_b_um_inv": -6.666666666666667e-05,
+      "available_a_um": 984.1852231133181,
+      "available_b_um": 984.1852231133164,
+      "route_a": 419,
+      "route_b": 437,
+      "run_scalar": true,
+      "frames_source": "Task J exact geometry reconstruction",
+      "geometry_source": "experiments/variable_bend_radius_1024/00_baseline_frozen/routes_l3d.json",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753",
+      "bpm_secondary_reversed": true
+    },
+    "traversal": "A_forward",
+    "variant": "aligned",
+    "kind": "straight_isolated",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            393.98969529222285,
+            0.0
+          ]
+        ],
+        "station_offsets_um": [
+          -196.99484764611142,
+          196.99484764611142
+        ],
+        "center_theta_deg": 0.0,
+        "kappa_um_inv": 0.0
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            26.0,
+            0.0,
+            -7.518621272471263
+          ],
+          [
+            -26.0,
+            393.98969529222285,
+            -7.518621272471263
+          ]
+        ],
+        "station_offsets_um": [
+          -198.7032209077514,
+          198.7032209077514
+        ],
+        "center_theta_deg": -7.518621272471263,
+        "kappa_um_inv": 0.0
+      }
+    },
+    "grid_um": 0.175,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      393.98969529222285
+    ],
+    "crossing_z_um": 196.99484764611142,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_423_A_forward_aligned_fine_real_cross": {
+    "event_id": 423,
+    "scheme": "G4",
+    "frame": {
+      "scheme": "G4",
+      "event_id": 423,
+      "theta_b_deg": -7.518621272471263,
+      "kappa_a_um_inv": -6.666666666666667e-05,
+      "kappa_b_um_inv": -6.666666666666667e-05,
+      "available_a_um": 984.1852231133181,
+      "available_b_um": 984.1852231133164,
+      "route_a": 419,
+      "route_b": 437,
+      "run_scalar": true,
+      "frames_source": "Task J exact geometry reconstruction",
+      "geometry_source": "experiments/variable_bend_radius_1024/00_baseline_frozen/routes_l3d.json",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753",
+      "bpm_secondary_reversed": true
+    },
+    "traversal": "A_forward",
+    "variant": "aligned_fine",
+    "kind": "real_cross",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            1.2936214485188908,
+            0.0,
+            0.0
+          ],
+          [
+            -3.8815339591461795,
+            393.98969529222285,
+            -1.50510287680292
+          ]
+        ],
+        "station_offsets_um": [
+          -197.00051088058882,
+          197.03450084115426
+        ],
+        "center_theta_deg": -0.7524865223585862,
+        "kappa_um_inv": -6.666666666666667e-05
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            27.30472123609882,
+            0.0,
+            -7.511443662247689
+          ],
+          [
+            -29.97442203656704,
+            393.98969529222285,
+            -9.032239041260853
+          ]
+        ],
+        "station_offsets_um": [
+          -198.87960484298142,
+          199.26369435044046
+        ],
+        "center_theta_deg": -8.271107794829849,
+        "kappa_um_inv": -6.666666666666667e-05
+      }
+    },
+    "grid_um": 0.125,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      393.98969529222285
+    ],
+    "crossing_z_um": 196.99484764611142,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_423_A_forward_aligned_fine_real_isolated": {
+    "event_id": 423,
+    "scheme": "G4",
+    "frame": {
+      "scheme": "G4",
+      "event_id": 423,
+      "theta_b_deg": -7.518621272471263,
+      "kappa_a_um_inv": -6.666666666666667e-05,
+      "kappa_b_um_inv": -6.666666666666667e-05,
+      "available_a_um": 984.1852231133181,
+      "available_b_um": 984.1852231133164,
+      "route_a": 419,
+      "route_b": 437,
+      "run_scalar": true,
+      "frames_source": "Task J exact geometry reconstruction",
+      "geometry_source": "experiments/variable_bend_radius_1024/00_baseline_frozen/routes_l3d.json",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753",
+      "bpm_secondary_reversed": true
+    },
+    "traversal": "A_forward",
+    "variant": "aligned_fine",
+    "kind": "real_isolated",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            1.2936214485188908,
+            0.0,
+            0.0
+          ],
+          [
+            -3.8815339591461795,
+            393.98969529222285,
+            -1.50510287680292
+          ]
+        ],
+        "station_offsets_um": [
+          -197.00051088058882,
+          197.03450084115426
+        ],
+        "center_theta_deg": -0.7524865223585862,
+        "kappa_um_inv": -6.666666666666667e-05
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            27.30472123609882,
+            0.0,
+            -7.511443662247689
+          ],
+          [
+            -29.97442203656704,
+            393.98969529222285,
+            -9.032239041260853
+          ]
+        ],
+        "station_offsets_um": [
+          -198.87960484298142,
+          199.26369435044046
+        ],
+        "center_theta_deg": -8.271107794829849,
+        "kappa_um_inv": -6.666666666666667e-05
+      }
+    },
+    "grid_um": 0.125,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      393.98969529222285
+    ],
+    "crossing_z_um": 196.99484764611142,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_423_A_forward_aligned_fine_straight_cross": {
+    "event_id": 423,
+    "scheme": "G4",
+    "frame": {
+      "scheme": "G4",
+      "event_id": 423,
+      "theta_b_deg": -7.518621272471263,
+      "kappa_a_um_inv": -6.666666666666667e-05,
+      "kappa_b_um_inv": -6.666666666666667e-05,
+      "available_a_um": 984.1852231133181,
+      "available_b_um": 984.1852231133164,
+      "route_a": 419,
+      "route_b": 437,
+      "run_scalar": true,
+      "frames_source": "Task J exact geometry reconstruction",
+      "geometry_source": "experiments/variable_bend_radius_1024/00_baseline_frozen/routes_l3d.json",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753",
+      "bpm_secondary_reversed": true
+    },
+    "traversal": "A_forward",
+    "variant": "aligned_fine",
+    "kind": "straight_cross",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            393.98969529222285,
+            0.0
+          ]
+        ],
+        "station_offsets_um": [
+          -196.99484764611142,
+          196.99484764611142
+        ],
+        "center_theta_deg": 0.0,
+        "kappa_um_inv": 0.0
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            26.0,
+            0.0,
+            -7.518621272471263
+          ],
+          [
+            -26.0,
+            393.98969529222285,
+            -7.518621272471263
+          ]
+        ],
+        "station_offsets_um": [
+          -198.7032209077514,
+          198.7032209077514
+        ],
+        "center_theta_deg": -7.518621272471263,
+        "kappa_um_inv": 0.0
+      }
+    },
+    "grid_um": 0.125,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      393.98969529222285
+    ],
+    "crossing_z_um": 196.99484764611142,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "G4_423_A_forward_aligned_fine_straight_isolated": {
+    "event_id": 423,
+    "scheme": "G4",
+    "frame": {
+      "scheme": "G4",
+      "event_id": 423,
+      "theta_b_deg": -7.518621272471263,
+      "kappa_a_um_inv": -6.666666666666667e-05,
+      "kappa_b_um_inv": -6.666666666666667e-05,
+      "available_a_um": 984.1852231133181,
+      "available_b_um": 984.1852231133164,
+      "route_a": 419,
+      "route_b": 437,
+      "run_scalar": true,
+      "frames_source": "Task J exact geometry reconstruction",
+      "geometry_source": "experiments/variable_bend_radius_1024/00_baseline_frozen/routes_l3d.json",
+      "geometry_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753",
+      "bpm_secondary_reversed": true
+    },
+    "traversal": "A_forward",
+    "variant": "aligned_fine",
+    "kind": "straight_isolated",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            393.98969529222285,
+            0.0
+          ]
+        ],
+        "station_offsets_um": [
+          -196.99484764611142,
+          196.99484764611142
+        ],
+        "center_theta_deg": 0.0,
+        "kappa_um_inv": 0.0
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            26.0,
+            0.0,
+            -7.518621272471263
+          ],
+          [
+            -26.0,
+            393.98969529222285,
+            -7.518621272471263
+          ]
+        ],
+        "station_offsets_um": [
+          -198.7032209077514,
+          198.7032209077514
+        ],
+        "center_theta_deg": -7.518621272471263,
+        "kappa_um_inv": 0.0
+      }
+    },
+    "grid_um": 0.125,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      393.98969529222285
+    ],
+    "crossing_z_um": 196.99484764611142,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "variable_radius_101_A_forward_aligned_real_cross": {
+    "event_id": 101,
+    "scheme": "variable_radius",
+    "frame": {
+      "scheme": "variable_radius",
+      "event_id": 101,
+      "theta_b_deg": -5.731967965197748,
+      "kappa_a_um_inv": 2e-05,
+      "kappa_b_um_inv": -0.0,
+      "available_a_um": 5002.085680577029,
+      "available_b_um": 4993.746088859567,
+      "route_a": 28,
+      "route_b": 29,
+      "run_scalar": true,
+      "frames_source": "Task J exact geometry reconstruction",
+      "geometry_source": "experiments/variable_bend_radius_1024/routes_l3d.json",
+      "geometry_sha256": "1cc5ba38a8479a860252b2e3d14f54d366cb6c6feee177208f5d0297bb001510",
+      "bpm_secondary_reversed": true
+    },
+    "traversal": "A_forward",
+    "variant": "aligned",
+    "kind": "real_cross",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.6709387371768575,
+            0.0,
+            0.0
+          ],
+          [
+            2.0128702334849207,
+            518.047965188154,
+            0.5936498614692617
+          ]
+        ],
+        "station_offsets_um": [
+          -259.025141195121,
+          259.0320931372209
+        ],
+        "center_theta_deg": 0.29682094756521343,
+        "kappa_um_inv": 2e-05
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            24.64529779552467,
+            0.0,
+            -5.435147017632534
+          ],
+          [
+            -24.64529779552467,
+            518.047965188154,
+            -5.435147017632534
+          ]
+        ],
+        "station_offsets_um": [
+          -260.19380135262026,
+          260.19380135262026
+        ],
+        "center_theta_deg": -5.435147017632534,
+        "kappa_um_inv": -0.0
+      }
+    },
+    "grid_um": 0.175,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      518.047965188154
+    ],
+    "crossing_z_um": 259.023982594077,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "variable_radius_101_A_forward_aligned_real_isolated": {
+    "event_id": 101,
+    "scheme": "variable_radius",
+    "frame": {
+      "scheme": "variable_radius",
+      "event_id": 101,
+      "theta_b_deg": -5.731967965197748,
+      "kappa_a_um_inv": 2e-05,
+      "kappa_b_um_inv": -0.0,
+      "available_a_um": 5002.085680577029,
+      "available_b_um": 4993.746088859567,
+      "route_a": 28,
+      "route_b": 29,
+      "run_scalar": true,
+      "frames_source": "Task J exact geometry reconstruction",
+      "geometry_source": "experiments/variable_bend_radius_1024/routes_l3d.json",
+      "geometry_sha256": "1cc5ba38a8479a860252b2e3d14f54d366cb6c6feee177208f5d0297bb001510",
+      "bpm_secondary_reversed": true
+    },
+    "traversal": "A_forward",
+    "variant": "aligned",
+    "kind": "real_isolated",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.6709387371768575,
+            0.0,
+            0.0
+          ],
+          [
+            2.0128702334849207,
+            518.047965188154,
+            0.5936498614692617
+          ]
+        ],
+        "station_offsets_um": [
+          -259.025141195121,
+          259.0320931372209
+        ],
+        "center_theta_deg": 0.29682094756521343,
+        "kappa_um_inv": 2e-05
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            24.64529779552467,
+            0.0,
+            -5.435147017632534
+          ],
+          [
+            -24.64529779552467,
+            518.047965188154,
+            -5.435147017632534
+          ]
+        ],
+        "station_offsets_um": [
+          -260.19380135262026,
+          260.19380135262026
+        ],
+        "center_theta_deg": -5.435147017632534,
+        "kappa_um_inv": -0.0
+      }
+    },
+    "grid_um": 0.175,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      518.047965188154
+    ],
+    "crossing_z_um": 259.023982594077,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "variable_radius_101_A_forward_aligned_straight_cross": {
+    "event_id": 101,
+    "scheme": "variable_radius",
+    "frame": {
+      "scheme": "variable_radius",
+      "event_id": 101,
+      "theta_b_deg": -5.731967965197748,
+      "kappa_a_um_inv": 2e-05,
+      "kappa_b_um_inv": -0.0,
+      "available_a_um": 5002.085680577029,
+      "available_b_um": 4993.746088859567,
+      "route_a": 28,
+      "route_b": 29,
+      "run_scalar": true,
+      "frames_source": "Task J exact geometry reconstruction",
+      "geometry_source": "experiments/variable_bend_radius_1024/routes_l3d.json",
+      "geometry_sha256": "1cc5ba38a8479a860252b2e3d14f54d366cb6c6feee177208f5d0297bb001510",
+      "bpm_secondary_reversed": true
+    },
+    "traversal": "A_forward",
+    "variant": "aligned",
+    "kind": "straight_cross",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            518.047965188154,
+            0.0
+          ]
+        ],
+        "station_offsets_um": [
+          -259.023982594077,
+          259.023982594077
+        ],
+        "center_theta_deg": 0.0,
+        "kappa_um_inv": 0.0
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            26.000000000000004,
+            0.0,
+            -5.731967965197748
+          ],
+          [
+            -26.000000000000004,
+            518.047965188154,
+            -5.731967965197748
+          ]
+        ],
+        "station_offsets_um": [
+          -260.32561064731357,
+          260.32561064731357
+        ],
+        "center_theta_deg": -5.731967965197748,
+        "kappa_um_inv": 0.0
+      }
+    },
+    "grid_um": 0.175,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      518.047965188154
+    ],
+    "crossing_z_um": 259.023982594077,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "variable_radius_101_A_forward_aligned_straight_isolated": {
+    "event_id": 101,
+    "scheme": "variable_radius",
+    "frame": {
+      "scheme": "variable_radius",
+      "event_id": 101,
+      "theta_b_deg": -5.731967965197748,
+      "kappa_a_um_inv": 2e-05,
+      "kappa_b_um_inv": -0.0,
+      "available_a_um": 5002.085680577029,
+      "available_b_um": 4993.746088859567,
+      "route_a": 28,
+      "route_b": 29,
+      "run_scalar": true,
+      "frames_source": "Task J exact geometry reconstruction",
+      "geometry_source": "experiments/variable_bend_radius_1024/routes_l3d.json",
+      "geometry_sha256": "1cc5ba38a8479a860252b2e3d14f54d366cb6c6feee177208f5d0297bb001510",
+      "bpm_secondary_reversed": true
+    },
+    "traversal": "A_forward",
+    "variant": "aligned",
+    "kind": "straight_isolated",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            518.047965188154,
+            0.0
+          ]
+        ],
+        "station_offsets_um": [
+          -259.023982594077,
+          259.023982594077
+        ],
+        "center_theta_deg": 0.0,
+        "kappa_um_inv": 0.0
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            26.000000000000004,
+            0.0,
+            -5.731967965197748
+          ],
+          [
+            -26.000000000000004,
+            518.047965188154,
+            -5.731967965197748
+          ]
+        ],
+        "station_offsets_um": [
+          -260.32561064731357,
+          260.32561064731357
+        ],
+        "center_theta_deg": -5.731967965197748,
+        "kappa_um_inv": 0.0
+      }
+    },
+    "grid_um": 0.175,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      518.047965188154
+    ],
+    "crossing_z_um": 259.023982594077,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "variable_radius_101_A_forward_aligned_fine_real_cross": {
+    "event_id": 101,
+    "scheme": "variable_radius",
+    "frame": {
+      "scheme": "variable_radius",
+      "event_id": 101,
+      "theta_b_deg": -5.731967965197748,
+      "kappa_a_um_inv": 2e-05,
+      "kappa_b_um_inv": -0.0,
+      "available_a_um": 5002.085680577029,
+      "available_b_um": 4993.746088859567,
+      "route_a": 28,
+      "route_b": 29,
+      "run_scalar": true,
+      "frames_source": "Task J exact geometry reconstruction",
+      "geometry_source": "experiments/variable_bend_radius_1024/routes_l3d.json",
+      "geometry_sha256": "1cc5ba38a8479a860252b2e3d14f54d366cb6c6feee177208f5d0297bb001510",
+      "bpm_secondary_reversed": true
+    },
+    "traversal": "A_forward",
+    "variant": "aligned_fine",
+    "kind": "real_cross",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.6709387371768575,
+            0.0,
+            0.0
+          ],
+          [
+            2.0128702334849207,
+            518.047965188154,
+            0.5936498614692617
+          ]
+        ],
+        "station_offsets_um": [
+          -259.025141195121,
+          259.0320931372209
+        ],
+        "center_theta_deg": 0.29682094756521343,
+        "kappa_um_inv": 2e-05
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            24.64529779552467,
+            0.0,
+            -5.435147017632534
+          ],
+          [
+            -24.64529779552467,
+            518.047965188154,
+            -5.435147017632534
+          ]
+        ],
+        "station_offsets_um": [
+          -260.19380135262026,
+          260.19380135262026
+        ],
+        "center_theta_deg": -5.435147017632534,
+        "kappa_um_inv": -0.0
+      }
+    },
+    "grid_um": 0.125,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      518.047965188154
+    ],
+    "crossing_z_um": 259.023982594077,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "variable_radius_101_A_forward_aligned_fine_real_isolated": {
+    "event_id": 101,
+    "scheme": "variable_radius",
+    "frame": {
+      "scheme": "variable_radius",
+      "event_id": 101,
+      "theta_b_deg": -5.731967965197748,
+      "kappa_a_um_inv": 2e-05,
+      "kappa_b_um_inv": -0.0,
+      "available_a_um": 5002.085680577029,
+      "available_b_um": 4993.746088859567,
+      "route_a": 28,
+      "route_b": 29,
+      "run_scalar": true,
+      "frames_source": "Task J exact geometry reconstruction",
+      "geometry_source": "experiments/variable_bend_radius_1024/routes_l3d.json",
+      "geometry_sha256": "1cc5ba38a8479a860252b2e3d14f54d366cb6c6feee177208f5d0297bb001510",
+      "bpm_secondary_reversed": true
+    },
+    "traversal": "A_forward",
+    "variant": "aligned_fine",
+    "kind": "real_isolated",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.6709387371768575,
+            0.0,
+            0.0
+          ],
+          [
+            2.0128702334849207,
+            518.047965188154,
+            0.5936498614692617
+          ]
+        ],
+        "station_offsets_um": [
+          -259.025141195121,
+          259.0320931372209
+        ],
+        "center_theta_deg": 0.29682094756521343,
+        "kappa_um_inv": 2e-05
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            24.64529779552467,
+            0.0,
+            -5.435147017632534
+          ],
+          [
+            -24.64529779552467,
+            518.047965188154,
+            -5.435147017632534
+          ]
+        ],
+        "station_offsets_um": [
+          -260.19380135262026,
+          260.19380135262026
+        ],
+        "center_theta_deg": -5.435147017632534,
+        "kappa_um_inv": -0.0
+      }
+    },
+    "grid_um": 0.125,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      518.047965188154
+    ],
+    "crossing_z_um": 259.023982594077,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "variable_radius_101_A_forward_aligned_fine_straight_cross": {
+    "event_id": 101,
+    "scheme": "variable_radius",
+    "frame": {
+      "scheme": "variable_radius",
+      "event_id": 101,
+      "theta_b_deg": -5.731967965197748,
+      "kappa_a_um_inv": 2e-05,
+      "kappa_b_um_inv": -0.0,
+      "available_a_um": 5002.085680577029,
+      "available_b_um": 4993.746088859567,
+      "route_a": 28,
+      "route_b": 29,
+      "run_scalar": true,
+      "frames_source": "Task J exact geometry reconstruction",
+      "geometry_source": "experiments/variable_bend_radius_1024/routes_l3d.json",
+      "geometry_sha256": "1cc5ba38a8479a860252b2e3d14f54d366cb6c6feee177208f5d0297bb001510",
+      "bpm_secondary_reversed": true
+    },
+    "traversal": "A_forward",
+    "variant": "aligned_fine",
+    "kind": "straight_cross",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            518.047965188154,
+            0.0
+          ]
+        ],
+        "station_offsets_um": [
+          -259.023982594077,
+          259.023982594077
+        ],
+        "center_theta_deg": 0.0,
+        "kappa_um_inv": 0.0
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            26.000000000000004,
+            0.0,
+            -5.731967965197748
+          ],
+          [
+            -26.000000000000004,
+            518.047965188154,
+            -5.731967965197748
+          ]
+        ],
+        "station_offsets_um": [
+          -260.32561064731357,
+          260.32561064731357
+        ],
+        "center_theta_deg": -5.731967965197748,
+        "kappa_um_inv": 0.0
+      }
+    },
+    "grid_um": 0.125,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      518.047965188154
+    ],
+    "crossing_z_um": 259.023982594077,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "variable_radius_101_A_forward_aligned_fine_straight_isolated": {
+    "event_id": 101,
+    "scheme": "variable_radius",
+    "frame": {
+      "scheme": "variable_radius",
+      "event_id": 101,
+      "theta_b_deg": -5.731967965197748,
+      "kappa_a_um_inv": 2e-05,
+      "kappa_b_um_inv": -0.0,
+      "available_a_um": 5002.085680577029,
+      "available_b_um": 4993.746088859567,
+      "route_a": 28,
+      "route_b": 29,
+      "run_scalar": true,
+      "frames_source": "Task J exact geometry reconstruction",
+      "geometry_source": "experiments/variable_bend_radius_1024/routes_l3d.json",
+      "geometry_sha256": "1cc5ba38a8479a860252b2e3d14f54d366cb6c6feee177208f5d0297bb001510",
+      "bpm_secondary_reversed": true
+    },
+    "traversal": "A_forward",
+    "variant": "aligned_fine",
+    "kind": "straight_isolated",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            518.047965188154,
+            0.0
+          ]
+        ],
+        "station_offsets_um": [
+          -259.023982594077,
+          259.023982594077
+        ],
+        "center_theta_deg": 0.0,
+        "kappa_um_inv": 0.0
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            26.000000000000004,
+            0.0,
+            -5.731967965197748
+          ],
+          [
+            -26.000000000000004,
+            518.047965188154,
+            -5.731967965197748
+          ]
+        ],
+        "station_offsets_um": [
+          -260.32561064731357,
+          260.32561064731357
+        ],
+        "center_theta_deg": -5.731967965197748,
+        "kappa_um_inv": 0.0
+      }
+    },
+    "grid_um": 0.125,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      518.047965188154
+    ],
+    "crossing_z_um": 259.023982594077,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "variable_radius_417_A_forward_aligned_real_cross": {
+    "event_id": 417,
+    "scheme": "variable_radius",
+    "frame": {
+      "scheme": "variable_radius",
+      "event_id": 417,
+      "theta_b_deg": -10.611704982893519,
+      "kappa_a_um_inv": -5.714285714285714e-05,
+      "kappa_b_um_inv": -5e-05,
+      "available_a_um": 3032.9897784400187,
+      "available_b_um": 7170.457856538487,
+      "route_a": 795,
+      "route_b": 976,
+      "run_scalar": true,
+      "frames_source": "Task J exact geometry reconstruction",
+      "geometry_source": "experiments/variable_bend_radius_1024/routes_l3d.json",
+      "geometry_sha256": "1cc5ba38a8479a860252b2e3d14f54d366cb6c6feee177208f5d0297bb001510",
+      "bpm_secondary_reversed": true
+    },
+    "traversal": "A_forward",
+    "variant": "aligned",
+    "kind": "real_cross",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            0.5502354505088001,
+            0.0,
+            0.0
+          ],
+          [
+            -1.6508101676866684,
+            277.5459458090282,
+            -0.908735888255022
+          ]
+        ],
+        "station_offsets_um": [
+          -138.77442735726868,
+          138.7831550617259
+        ],
+        "center_theta_deg": -0.4543536566809329,
+        "kappa_um_inv": -5.714285714285714e-05
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            26.632175361068924,
+            0.0,
+            -10.661247699161866
+          ],
+          [
+            -27.650859188364205,
+            277.5459458090282,
+            -11.47142973704228
+          ]
+        ],
+        "station_offsets_um": [
+          -141.30567516588408,
+          141.501206864729
+        ],
+        "center_theta_deg": -11.066058639574452,
+        "kappa_um_inv": -5e-05
+      }
+    },
+    "grid_um": 0.175,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      277.5459458090282
+    ],
+    "crossing_z_um": 138.7729729045141,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "variable_radius_417_A_forward_aligned_real_isolated": {
+    "event_id": 417,
+    "scheme": "variable_radius",
+    "frame": {
+      "scheme": "variable_radius",
+      "event_id": 417,
+      "theta_b_deg": -10.611704982893519,
+      "kappa_a_um_inv": -5.714285714285714e-05,
+      "kappa_b_um_inv": -5e-05,
+      "available_a_um": 3032.9897784400187,
+      "available_b_um": 7170.457856538487,
+      "route_a": 795,
+      "route_b": 976,
+      "run_scalar": true,
+      "frames_source": "Task J exact geometry reconstruction",
+      "geometry_source": "experiments/variable_bend_radius_1024/routes_l3d.json",
+      "geometry_sha256": "1cc5ba38a8479a860252b2e3d14f54d366cb6c6feee177208f5d0297bb001510",
+      "bpm_secondary_reversed": true
+    },
+    "traversal": "A_forward",
+    "variant": "aligned",
+    "kind": "real_isolated",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            0.5502354505088001,
+            0.0,
+            0.0
+          ],
+          [
+            -1.6508101676866684,
+            277.5459458090282,
+            -0.908735888255022
+          ]
+        ],
+        "station_offsets_um": [
+          -138.77442735726868,
+          138.7831550617259
+        ],
+        "center_theta_deg": -0.4543536566809329,
+        "kappa_um_inv": -5.714285714285714e-05
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            26.632175361068924,
+            0.0,
+            -10.661247699161866
+          ],
+          [
+            -27.650859188364205,
+            277.5459458090282,
+            -11.47142973704228
+          ]
+        ],
+        "station_offsets_um": [
+          -141.30567516588408,
+          141.501206864729
+        ],
+        "center_theta_deg": -11.066058639574452,
+        "kappa_um_inv": -5e-05
+      }
+    },
+    "grid_um": 0.175,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      277.5459458090282
+    ],
+    "crossing_z_um": 138.7729729045141,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "variable_radius_417_A_forward_aligned_straight_cross": {
+    "event_id": 417,
+    "scheme": "variable_radius",
+    "frame": {
+      "scheme": "variable_radius",
+      "event_id": 417,
+      "theta_b_deg": -10.611704982893519,
+      "kappa_a_um_inv": -5.714285714285714e-05,
+      "kappa_b_um_inv": -5e-05,
+      "available_a_um": 3032.9897784400187,
+      "available_b_um": 7170.457856538487,
+      "route_a": 795,
+      "route_b": 976,
+      "run_scalar": true,
+      "frames_source": "Task J exact geometry reconstruction",
+      "geometry_source": "experiments/variable_bend_radius_1024/routes_l3d.json",
+      "geometry_sha256": "1cc5ba38a8479a860252b2e3d14f54d366cb6c6feee177208f5d0297bb001510",
+      "bpm_secondary_reversed": true
+    },
+    "traversal": "A_forward",
+    "variant": "aligned",
+    "kind": "straight_cross",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            277.5459458090282,
+            0.0
+          ]
+        ],
+        "station_offsets_um": [
+          -138.7729729045141,
+          138.7729729045141
+        ],
+        "center_theta_deg": 0.0,
+        "kappa_um_inv": 0.0
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            26.0,
+            0.0,
+            -10.611704982893519
+          ],
+          [
+            -26.0,
+            277.5459458090282,
+            -10.611704982893519
+          ]
+        ],
+        "station_offsets_um": [
+          -141.1875986365552,
+          141.1875986365552
+        ],
+        "center_theta_deg": -10.611704982893519,
+        "kappa_um_inv": 0.0
+      }
+    },
+    "grid_um": 0.175,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      277.5459458090282
+    ],
+    "crossing_z_um": 138.7729729045141,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "variable_radius_417_A_forward_aligned_straight_isolated": {
+    "event_id": 417,
+    "scheme": "variable_radius",
+    "frame": {
+      "scheme": "variable_radius",
+      "event_id": 417,
+      "theta_b_deg": -10.611704982893519,
+      "kappa_a_um_inv": -5.714285714285714e-05,
+      "kappa_b_um_inv": -5e-05,
+      "available_a_um": 3032.9897784400187,
+      "available_b_um": 7170.457856538487,
+      "route_a": 795,
+      "route_b": 976,
+      "run_scalar": true,
+      "frames_source": "Task J exact geometry reconstruction",
+      "geometry_source": "experiments/variable_bend_radius_1024/routes_l3d.json",
+      "geometry_sha256": "1cc5ba38a8479a860252b2e3d14f54d366cb6c6feee177208f5d0297bb001510",
+      "bpm_secondary_reversed": true
+    },
+    "traversal": "A_forward",
+    "variant": "aligned",
+    "kind": "straight_isolated",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            277.5459458090282,
+            0.0
+          ]
+        ],
+        "station_offsets_um": [
+          -138.7729729045141,
+          138.7729729045141
+        ],
+        "center_theta_deg": 0.0,
+        "kappa_um_inv": 0.0
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            26.0,
+            0.0,
+            -10.611704982893519
+          ],
+          [
+            -26.0,
+            277.5459458090282,
+            -10.611704982893519
+          ]
+        ],
+        "station_offsets_um": [
+          -141.1875986365552,
+          141.1875986365552
+        ],
+        "center_theta_deg": -10.611704982893519,
+        "kappa_um_inv": 0.0
+      }
+    },
+    "grid_um": 0.175,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      277.5459458090282
+    ],
+    "crossing_z_um": 138.7729729045141,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "variable_radius_417_A_forward_aligned_fine_real_cross": {
+    "event_id": 417,
+    "scheme": "variable_radius",
+    "frame": {
+      "scheme": "variable_radius",
+      "event_id": 417,
+      "theta_b_deg": -10.611704982893519,
+      "kappa_a_um_inv": -5.714285714285714e-05,
+      "kappa_b_um_inv": -5e-05,
+      "available_a_um": 3032.9897784400187,
+      "available_b_um": 7170.457856538487,
+      "route_a": 795,
+      "route_b": 976,
+      "run_scalar": true,
+      "frames_source": "Task J exact geometry reconstruction",
+      "geometry_source": "experiments/variable_bend_radius_1024/routes_l3d.json",
+      "geometry_sha256": "1cc5ba38a8479a860252b2e3d14f54d366cb6c6feee177208f5d0297bb001510",
+      "bpm_secondary_reversed": true
+    },
+    "traversal": "A_forward",
+    "variant": "aligned_fine",
+    "kind": "real_cross",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            0.5502354505088001,
+            0.0,
+            0.0
+          ],
+          [
+            -1.6508101676866684,
+            277.5459458090282,
+            -0.908735888255022
+          ]
+        ],
+        "station_offsets_um": [
+          -138.77442735726868,
+          138.7831550617259
+        ],
+        "center_theta_deg": -0.4543536566809329,
+        "kappa_um_inv": -5.714285714285714e-05
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            26.632175361068924,
+            0.0,
+            -10.661247699161866
+          ],
+          [
+            -27.650859188364205,
+            277.5459458090282,
+            -11.47142973704228
+          ]
+        ],
+        "station_offsets_um": [
+          -141.30567516588408,
+          141.501206864729
+        ],
+        "center_theta_deg": -11.066058639574452,
+        "kappa_um_inv": -5e-05
+      }
+    },
+    "grid_um": 0.125,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      277.5459458090282
+    ],
+    "crossing_z_um": 138.7729729045141,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "variable_radius_417_A_forward_aligned_fine_real_isolated": {
+    "event_id": 417,
+    "scheme": "variable_radius",
+    "frame": {
+      "scheme": "variable_radius",
+      "event_id": 417,
+      "theta_b_deg": -10.611704982893519,
+      "kappa_a_um_inv": -5.714285714285714e-05,
+      "kappa_b_um_inv": -5e-05,
+      "available_a_um": 3032.9897784400187,
+      "available_b_um": 7170.457856538487,
+      "route_a": 795,
+      "route_b": 976,
+      "run_scalar": true,
+      "frames_source": "Task J exact geometry reconstruction",
+      "geometry_source": "experiments/variable_bend_radius_1024/routes_l3d.json",
+      "geometry_sha256": "1cc5ba38a8479a860252b2e3d14f54d366cb6c6feee177208f5d0297bb001510",
+      "bpm_secondary_reversed": true
+    },
+    "traversal": "A_forward",
+    "variant": "aligned_fine",
+    "kind": "real_isolated",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            0.5502354505088001,
+            0.0,
+            0.0
+          ],
+          [
+            -1.6508101676866684,
+            277.5459458090282,
+            -0.908735888255022
+          ]
+        ],
+        "station_offsets_um": [
+          -138.77442735726868,
+          138.7831550617259
+        ],
+        "center_theta_deg": -0.4543536566809329,
+        "kappa_um_inv": -5.714285714285714e-05
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            26.632175361068924,
+            0.0,
+            -10.661247699161866
+          ],
+          [
+            -27.650859188364205,
+            277.5459458090282,
+            -11.47142973704228
+          ]
+        ],
+        "station_offsets_um": [
+          -141.30567516588408,
+          141.501206864729
+        ],
+        "center_theta_deg": -11.066058639574452,
+        "kappa_um_inv": -5e-05
+      }
+    },
+    "grid_um": 0.125,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      277.5459458090282
+    ],
+    "crossing_z_um": 138.7729729045141,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "variable_radius_417_A_forward_aligned_fine_straight_cross": {
+    "event_id": 417,
+    "scheme": "variable_radius",
+    "frame": {
+      "scheme": "variable_radius",
+      "event_id": 417,
+      "theta_b_deg": -10.611704982893519,
+      "kappa_a_um_inv": -5.714285714285714e-05,
+      "kappa_b_um_inv": -5e-05,
+      "available_a_um": 3032.9897784400187,
+      "available_b_um": 7170.457856538487,
+      "route_a": 795,
+      "route_b": 976,
+      "run_scalar": true,
+      "frames_source": "Task J exact geometry reconstruction",
+      "geometry_source": "experiments/variable_bend_radius_1024/routes_l3d.json",
+      "geometry_sha256": "1cc5ba38a8479a860252b2e3d14f54d366cb6c6feee177208f5d0297bb001510",
+      "bpm_secondary_reversed": true
+    },
+    "traversal": "A_forward",
+    "variant": "aligned_fine",
+    "kind": "straight_cross",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            277.5459458090282,
+            0.0
+          ]
+        ],
+        "station_offsets_um": [
+          -138.7729729045141,
+          138.7729729045141
+        ],
+        "center_theta_deg": 0.0,
+        "kappa_um_inv": 0.0
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            26.0,
+            0.0,
+            -10.611704982893519
+          ],
+          [
+            -26.0,
+            277.5459458090282,
+            -10.611704982893519
+          ]
+        ],
+        "station_offsets_um": [
+          -141.1875986365552,
+          141.1875986365552
+        ],
+        "center_theta_deg": -10.611704982893519,
+        "kappa_um_inv": 0.0
+      }
+    },
+    "grid_um": 0.125,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      277.5459458090282
+    ],
+    "crossing_z_um": 138.7729729045141,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  },
+  "variable_radius_417_A_forward_aligned_fine_straight_isolated": {
+    "event_id": 417,
+    "scheme": "variable_radius",
+    "frame": {
+      "scheme": "variable_radius",
+      "event_id": 417,
+      "theta_b_deg": -10.611704982893519,
+      "kappa_a_um_inv": -5.714285714285714e-05,
+      "kappa_b_um_inv": -5e-05,
+      "available_a_um": 3032.9897784400187,
+      "available_b_um": 7170.457856538487,
+      "route_a": 795,
+      "route_b": 976,
+      "run_scalar": true,
+      "frames_source": "Task J exact geometry reconstruction",
+      "geometry_source": "experiments/variable_bend_radius_1024/routes_l3d.json",
+      "geometry_sha256": "1cc5ba38a8479a860252b2e3d14f54d366cb6c6feee177208f5d0297bb001510",
+      "bpm_secondary_reversed": true
+    },
+    "traversal": "A_forward",
+    "variant": "aligned_fine",
+    "kind": "straight_isolated",
+    "shape": {
+      "1": {
+        "endpoint_xz_deg": [
+          [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            277.5459458090282,
+            0.0
+          ]
+        ],
+        "station_offsets_um": [
+          -138.7729729045141,
+          138.7729729045141
+        ],
+        "center_theta_deg": 0.0,
+        "kappa_um_inv": 0.0
+      },
+      "2": {
+        "endpoint_xz_deg": [
+          [
+            26.0,
+            0.0,
+            -10.611704982893519
+          ],
+          [
+            -26.0,
+            277.5459458090282,
+            -10.611704982893519
+          ]
+        ],
+        "station_offsets_um": [
+          -141.1875986365552,
+          141.1875986365552
+        ],
+        "center_theta_deg": -10.611704982893519,
+        "kappa_um_inv": 0.0
+      }
+    },
+    "grid_um": 0.125,
+    "step_um": 0.35,
+    "padding_um": 25,
+    "pade_order": 2,
+    "normal_width_adjusted": false,
+    "window_x_um": [
+      -51,
+      51
+    ],
+    "window_y_um": [
+      -25,
+      25
+    ],
+    "window_z_um": [
+      0,
+      277.5459458090282
+    ],
+    "crossing_z_um": 138.7729729045141,
+    "launch_mode": 0,
+    "launch_frame": "input_tangent",
+    "boundary": "BC_STBC",
+    "pml_um": null,
+    "alpha_modeled": 0,
+    "nominal_routing_alpha_db_cm": 0.05,
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5
+  }
+}

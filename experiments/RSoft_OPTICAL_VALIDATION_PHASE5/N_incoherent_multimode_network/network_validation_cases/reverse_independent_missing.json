@@ -1,0 +1,89 @@
+{
+  "case": "reverse_independent_missing",
+  "edges": [
+    [
+      "As",
+      "Ba-1",
+      0.1
+    ],
+    [
+      "As-1",
+      "At-1",
+      0.85
+    ],
+    [
+      "As-1",
+      "Ba",
+      null
+    ],
+    [
+      "Ba",
+      "Bt",
+      1
+    ]
+  ],
+  "input": "As-1",
+  "outputs": [
+    "At-1",
+    "Bt"
+  ],
+  "expected": [
+    [
+      0.85,
+      0.0
+    ],
+    [
+      0.0,
+      null
+    ],
+    [
+      0.0,
+      0.0
+    ]
+  ],
+  "observed": [
+    [
+      0.85,
+      0.0
+    ],
+    [
+      0.0,
+      null
+    ],
+    [
+      0.0,
+      0.0
+    ]
+  ],
+  "mask": [
+    [
+      true,
+      true
+    ],
+    [
+      true,
+      false
+    ],
+    [
+      true,
+      true
+    ]
+  ],
+  "accepted_only": [
+    [
+      0.85,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ]
+  ],
+  "coverage": "analytic_synthetic",
+  "iterations": 2,
+  "tail_bound": 0
+}

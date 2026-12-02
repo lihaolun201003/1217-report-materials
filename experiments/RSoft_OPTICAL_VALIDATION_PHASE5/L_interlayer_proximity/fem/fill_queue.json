@@ -1,0 +1,38 @@
+{
+  "status": "batch_exited",
+  "utc": "2026-12-02T15:12:01+00:00",
+  "scheduler_pid": null,
+  "peak_dispatched": 2,
+  "completed": {
+    "(0, 100, 0.5, 17)": {
+      "status": "verified_output_post_exit_exception",
+      "issue": null,
+      "input_key": "1e78b4af9a847c240a75bc8524b075a153941a143239deddc6a35b2a048c0841",
+      "path": "fem/runs/1e78b4af9a847c24/attempt-1796224290623042000"
+    },
+    "(0, 25, 0.35, 17)": {
+      "status": "verified_output_post_exit_exception",
+      "issue": null,
+      "input_key": "848f65e6c33e7582e3d2607d344419eb39afe9f743402c232740e331ab81911b",
+      "path": "fem/runs/848f65e6c33e7582/attempt-1796224298714093300"
+    },
+    "(0, 22, 0.35, 23)": {
+      "status": "verified_output_post_exit_exception",
+      "issue": null,
+      "input_key": "d9f5a777b647a1fe9afb5b4030b31f3e0c51765268a2fec9af546a80784cabf9",
+      "path": "fem/runs/d9f5a777b647a1fe/attempt-1796224299134335600"
+    },
+    "(0, 100, 0.35, 23)": {
+      "status": "verified_output_post_exit_exception",
+      "issue": null,
+      "input_key": "2fc2fc7e8760623bd010608a35ebc124b48d71dc2472cf5dc920de2ab5be9d0b",
+      "path": "fem/runs/2fc2fc7e8760623b/attempt-1796224305970847200"
+    }
+  },
+  "running": [],
+  "pending": [],
+  "issue": "",
+  "solvers": [],
+  "target_host_cpu_pct": 80,
+  "logical_cpus": 32
+}

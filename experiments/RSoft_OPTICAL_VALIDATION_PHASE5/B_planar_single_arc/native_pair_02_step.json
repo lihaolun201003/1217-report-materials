@@ -1,0 +1,79 @@
+{
+  "radius_mm": 15,
+  "angle_deg": 2,
+  "level": "step",
+  "planes": "native tilted file projection; window monitor is axial",
+  "members": {
+    "straight": {
+      "power": {
+        "input": {
+          "z_um": 0.0,
+          "window": 1.0,
+          "mode_powers": [
+            0.9963828,
+            1.803447e-34,
+            3.97068e-35
+          ],
+          "mode_phase_deg": [
+            0.0,
+            180.0,
+            0.0
+          ]
+        },
+        "output": {
+          "z_um": 1123.599,
+          "window": 0.9967266,
+          "mode_powers": [
+            0.9966849,
+            7.762331e-12,
+            1.553605e-30
+          ],
+          "mode_phase_deg": [
+            115.7171,
+            108.3333,
+            257.0862
+          ]
+        }
+      },
+      "path": "native\\deec02a61d06571ddffe\\attempt-1796205133846007600"
+    },
+    "arc": {
+      "power": {
+        "input": {
+          "z_um": 0.0,
+          "window": 1.0,
+          "mode_powers": [
+            0.9963828,
+            1.803447e-34,
+            3.97068e-35
+          ],
+          "mode_phase_deg": [
+            0.0,
+            180.0,
+            0.0
+          ]
+        },
+        "output": {
+          "z_um": 1122.31,
+          "window": 0.9966139,
+          "mode_powers": [
+            0.9871156,
+            0.007996263,
+            1.021437e-30
+          ],
+          "mode_phase_deg": [
+            239.2671,
+            356.1144,
+            125.1969
+          ]
+        }
+      },
+      "path": "native\\5457e925d02ea375ef28\\attempt-1796205137093197000"
+    }
+  },
+  "contrast_db": [
+    0.04189863264612598,
+    0.006859750422551972,
+    0.0004910850721454783
+  ]
+}

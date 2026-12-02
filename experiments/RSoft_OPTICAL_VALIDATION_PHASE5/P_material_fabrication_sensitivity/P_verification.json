@@ -1,0 +1,132 @@
+{
+  "stage": "P",
+  "status": "verified_scoped_sensitivity",
+  "utc": "2026-12-02T16:21:22.020857+00:00",
+  "planned_native_cases": 96,
+  "qualified_native_cases": 96,
+  "index_counts": {
+    "reused": 49,
+    "completed": 47
+  },
+  "native_remaining": [],
+  "native_extra_status": "passed_independent_raw_arithmetic_and_masks",
+  "independent_straight_verification": true,
+  "propagation_routes": 7168,
+  "propagation_status": "verified_analytic_conditional",
+  "native_solver_pids": [],
+  "derived_pids": [],
+  "executor_pid": null,
+  "global_queue_lock": "verified_free",
+  "v2_admitted_rows": 0,
+  "Q_started": false,
+  "output_hashes": {
+    "native_plan.json": {
+      "sha256": "85daa55b73e4469491e12e70aec547c27cb038f0dba656f9b4e2c75ca8668171",
+      "bytes": 34821
+    },
+    "execution_index.csv": {
+      "sha256": "6163a4275fc98bedc243cc09fc6e5bd47ad4fa079949bf7320de8e3526623407",
+      "bytes": 19200
+    },
+    "resource_usage.csv": {
+      "sha256": "6260de19473fb95749a87a5ccace9409cdcb6f3aed227672187fa35b67304a28",
+      "bytes": 168383
+    },
+    "modal_raw.csv": {
+      "sha256": "165f794dbfe4b1c17b8f54b32c391fed1f60cf31bdebe7ecebca4a5c8e0eaf37",
+      "bytes": 214704
+    },
+    "modal_sensitivity.csv": {
+      "sha256": "9c728c2dac5ffbfbfd9b384a85accbbc6c818f48c4dc68c147bd1a8e70d97c40",
+      "bytes": 15427
+    },
+    "independent_modes_verification.json": {
+      "sha256": "a5690d69c3f25e448c4e496db12d5837eeeada495c32fc6966a5f23d985607e7",
+      "bytes": 323920
+    },
+    "bend_layer_femsim_raw.csv": {
+      "sha256": "c6097c3726d878469b5a05fc7cebb9e6b5617a23977072a61e03894b60042c35",
+      "bytes": 7517
+    },
+    "bend_layer_femsim_summary.csv": {
+      "sha256": "4d189b5237473504f07c0f9c88314d2ed61fefec5d3d808af767075e41639fa3",
+      "bytes": 3008
+    },
+    "bend_layer_verification.json": {
+      "sha256": "da33459c3258f251649a6c37543ba940da004380cdc4dae431d82f2724088764",
+      "bytes": 445
+    },
+    "geometry_sensitivity.csv": {
+      "sha256": "bf0109368ff246553fecad79430f9fda1a1397c1634dab4279fe75cb2e040b73",
+      "bytes": 18944
+    },
+    "geometry_run_status.json": {
+      "sha256": "477767bb5dda304f1847ea3a6486c10d836feec246993ed71eec27a154c7b1ed",
+      "bytes": 233
+    },
+    "geometry_verification.json": {
+      "sha256": "37074b7f2b0b399f1d880c67236eac0b93b16843a3b5001484896c12be5cf7eb",
+      "bytes": 2645
+    },
+    "profile_raw_modes.csv": {
+      "sha256": "49e623d6bee53040797e8b6c4e9710fa0211ef44aa885c1129a4ac56019ba39a",
+      "bytes": 35878
+    },
+    "profile_summary.csv": {
+      "sha256": "21b78009a1c77f8b7c4e8827e353335be37cf3c6e8dc71ebf22f08c2da7efac9",
+      "bytes": 3341
+    },
+    "profile_verification.json": {
+      "sha256": "472844906eb5960f8f284395da4b99599d1ec1cc1e02ac2a777afe27038026fb",
+      "bytes": 3883
+    },
+    "layer_proxy_raw.csv": {
+      "sha256": "5ecb8e26fe4a686ad2ffdac295d728fad85411215817a2b9d3456aba1db7f747",
+      "bytes": 3642
+    },
+    "layer_proxy_summary.csv": {
+      "sha256": "85162766985f5221faac1a27b8127f99332814951e8d2c5d719e2c9b42338748",
+      "bytes": 1122
+    },
+    "layer_proxy_verification.json": {
+      "sha256": "7c9db6a076600c945cb8724093468a8a7941889630aba20bec81ee1789d5dfb8",
+      "bytes": 6704
+    },
+    "layer_decay_raw.csv": {
+      "sha256": "52dfc9d3a6347305f1f046408a62ee0253f2c55ba51ec5671ca379f118d098c3",
+      "bytes": 9125
+    },
+    "layer_decay_summary.csv": {
+      "sha256": "9c05a601feed4ee1dab55741a3c0d50345d43d4955b342e6a596097d0e484032",
+      "bytes": 2811
+    },
+    "layer_decay_verification.json": {
+      "sha256": "e7a5e84f72936108cb43ded5ef3d4a78cc1f7b30386f66c17b334388e4da529a",
+      "bytes": 574
+    },
+    "propagation_per_route.csv": {
+      "sha256": "d69a617b28339d5ceb32d8af6ff6fa76355d4b30b0550b13371647c145c680c8",
+      "bytes": 3431908
+    },
+    "propagation_summary.csv": {
+      "sha256": "c676e46c651c25019b615866cc218b597ba04ccf061f8a8e44b28e9856708fdb",
+      "bytes": 13285
+    },
+    "propagation_verification.json": {
+      "sha256": "ba8a4fcdf6aafb9e95aaf48ac1f8a319fd90bc03d5e9ce65b7573af861f4cad3",
+      "bytes": 1919
+    },
+    "FABRICATION_MEASUREMENT_VALIDATION_PLAN.md": {
+      "sha256": "9d3be5411dcdce91cb1449a05f324c27d190078e7806bdeee3168d4c697573d3",
+      "bytes": 4730
+    },
+    "pause_resume_verification.json": {
+      "sha256": "939565f2e84c5c0c27a9166b350282ed0b47d0569c491f64f59a20eeb8c81a91",
+      "bytes": 498
+    },
+    "MATERIAL_AND_FABRICATION_SENSITIVITY_REPORT.md": {
+      "sha256": "976e966713141c29c74ce8c1a06a3e7e233cd5f30ff3bd1790877ad69b456c21",
+      "bytes": 25280
+    }
+  }
+}

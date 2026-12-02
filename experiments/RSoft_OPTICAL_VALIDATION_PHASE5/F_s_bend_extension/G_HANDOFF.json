@@ -1,0 +1,31 @@
+{
+  "stage": "F",
+  "status": "finished",
+  "next_stage": "G",
+  "next_stage_started": false,
+  "report": "S_BEND_DATABASE_EXTENSION_REPORT.md",
+  "verification": "F_verification.json",
+  "v2_admitted_new_rows": 0,
+  "discrete_R15_heights_um": [
+    50,
+    100,
+    150,
+    200,
+    250,
+    300,
+    350,
+    400,
+    450,
+    700
+  ],
+  "query_rule": "Exact magnitude and R15 tangent equal-and-opposite dual arc with matched straight fundamental launch under scalar mirror-symmetric local conditions.",
+  "missing": "Nonmatching heights/radii/geometry and vector or arbitrary modal launch are unsupported. 512_E0 lacks physical Z. 512_best duplicates 512_E4.",
+  "carry_to_G": [
+    "Keep scalar S-bend matched-reference power, three-mode retained power, and window power distinct.",
+    "The F BeamPROP values do not calibrate FullWAVE absolute power. Preserve G independent E/H flux, forward/backward projection and matched-port calibration.",
+    "No new v2 elevation row. Keep nominal propagation on physical length once."
+  ],
+  "processes": [],
+  "queue_lock_state": "reacquired_for_final_check_then_released",
+  "native_queue_status": "finished"
+}

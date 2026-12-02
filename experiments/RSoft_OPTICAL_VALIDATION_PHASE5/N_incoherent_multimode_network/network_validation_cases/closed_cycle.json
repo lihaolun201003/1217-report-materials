@@ -1,0 +1,28 @@
+{
+  "case": "closed_cycle",
+  "coverage": "analytic_synthetic",
+  "edges": [
+    [
+      "As",
+      "Aa",
+      1
+    ],
+    [
+      "Aa",
+      "Ba",
+      1
+    ],
+    [
+      "Ba",
+      "Aa",
+      1
+    ]
+  ],
+  "input": "As",
+  "outputs": [
+    "At"
+  ],
+  "iterations": 32,
+  "unresolved_live_power": 1.0,
+  "observed_status": "blocked_or_unconverged"
+}

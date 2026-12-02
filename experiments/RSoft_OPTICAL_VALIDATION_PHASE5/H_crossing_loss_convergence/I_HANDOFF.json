@@ -1,0 +1,113 @@
+{
+  "from_stage": "H",
+  "target_stage": "I",
+  "target_stage_started": false,
+  "release_scope": "Only inherited_A and eligible_new_A for isolated coplanar P2 IL, within stated modal domain. Minimum 5 deg.",
+  "new_eligible_rows": [
+    {
+      "angle_deg": 7.5,
+      "mode_scope": "fund",
+      "excess_il_db": 0.40373560186362323,
+      "uncertainty_db": 0.0010137643769454474,
+      "pair_source": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_a7.5_g0.125_z0.35_p24_pa2_pair/049d0035e59a62bd/attempt-1796214404588069400",
+      "straight_reference": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_a7.5_g0.125_z0.35_p24_pa2_control/62709b04a0c3d58e/attempt-1796214391806059000"
+    },
+    {
+      "angle_deg": 7.5,
+      "mode_scope": "guided",
+      "excess_il_db": 0.29596141860884617,
+      "uncertainty_db": 0.0008871184538901677,
+      "pair_source": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_a7.5_g0.125_z0.35_p24_pa2_pair/049d0035e59a62bd/attempt-1796214404588069400",
+      "straight_reference": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_a7.5_g0.125_z0.35_p24_pa2_control/62709b04a0c3d58e/attempt-1796214391806059000"
+    },
+    {
+      "angle_deg": 12.5,
+      "mode_scope": "fund",
+      "excess_il_db": 0.19183305686900315,
+      "uncertainty_db": 0.0006399358996780902,
+      "pair_source": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_12.5_g125z350p24o2_pair/1885639ac529fa10/attempt-1796214606533202700",
+      "straight_reference": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_a12.5_g0.125_z0.35_p24_pa2_control/1875546c34236c78/attempt-1796214547810759700"
+    },
+    {
+      "angle_deg": 12.5,
+      "mode_scope": "guided",
+      "excess_il_db": 0.17776627667583828,
+      "uncertainty_db": 0.0005338767754673734,
+      "pair_source": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_12.5_g125z350p24o2_pair/1885639ac529fa10/attempt-1796214606533202700",
+      "straight_reference": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_a12.5_g0.125_z0.35_p24_pa2_control/1875546c34236c78/attempt-1796214547810759700"
+    },
+    {
+      "angle_deg": 25.0,
+      "mode_scope": "fund",
+      "excess_il_db": 0.07190466096317619,
+      "uncertainty_db": 0.0004099253882265119,
+      "pair_source": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_25_g125z350p24o2_pair/17b720cf29c52d7f/attempt-1796214677888821300",
+      "straight_reference": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_25_g125z350p24o2_control/00462dea07cc109f/attempt-1796214672326330800"
+    },
+    {
+      "angle_deg": 25.0,
+      "mode_scope": "guided",
+      "excess_il_db": 0.07124027678110523,
+      "uncertainty_db": 0.00040242159286672796,
+      "pair_source": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_25_g125z350p24o2_pair/17b720cf29c52d7f/attempt-1796214677888821300",
+      "straight_reference": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_25_g125z350p24o2_control/00462dea07cc109f/attempt-1796214672326330800"
+    }
+  ],
+  "fullwave_absolute_six_mode": "E_uncalibrated",
+  "independent_discrete_anchors": [
+    {
+      "angle_deg": 5.7021484596541,
+      "scope": "fund",
+      "solver": "BeamPROP",
+      "scheme": "variable_radius",
+      "event_id": "406",
+      "actual_event_structure": "line_arc",
+      "simulated_structure": "coplanar_line_line",
+      "left_angle_deg": 5.153763,
+      "right_angle_deg": 7.5,
+      "interpolation_db": 0.49188074875070714,
+      "measured_excess_db": "0.4715099137468812",
+      "interpolation_residual_db": -0.020370835003825916,
+      "numeric_gate": "True",
+      "uncertainty_db": "0.0006900099452786801",
+      "pair": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_5.7021485_g125z350p24o2_pair/80eef661d830e58d/attempt-1796214773758392800",
+      "control": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_5.7021485_g125z350p24o2_control/b1e07fd7d937d672/attempt-1796214752962519300",
+      "status": "confirmed_discrete_sample"
+    },
+    {
+      "angle_deg": 5.7021484596541,
+      "scope": "guided",
+      "solver": "BeamPROP",
+      "scheme": "variable_radius",
+      "event_id": "406",
+      "actual_event_structure": "line_arc",
+      "simulated_structure": "coplanar_line_line",
+      "left_angle_deg": 5.153763,
+      "right_angle_deg": 7.5,
+      "interpolation_db": 0.25367990071973295,
+      "measured_excess_db": "0.25197837379548926",
+      "interpolation_residual_db": -0.0017015269242436903,
+      "numeric_gate": "True",
+      "uncertainty_db": "0.00039543975775419016",
+      "pair": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_5.7021485_g125z350p24o2_pair/80eef661d830e58d/attempt-1796214773758392800",
+      "control": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_5.7021485_g125z350p24o2_control/b1e07fd7d937d672/attempt-1796214752962519300",
+      "status": "confirmed_discrete_sample"
+    }
+  ],
+  "interpolation_note": "Independent 5.702148-degree fundamental sample tests and exceeds the frozen neighbor interpolation tolerance.",
+  "directional_xt_and_reflection": "No H-derived directional power. G requires directional launch/ports, blank, reciprocity, and convergence.",
+  "example_minus80_db_gate": {
+    "target_linear": 1e-08,
+    "combined_absolute_uncertainty_max": 2e-09,
+    "blank_and_closure_each_max": 1e-09
+  },
+  "power_note": "Through P2 insertion loss does not measure P3, P4, P1, or radiated power.",
+  "source_hashes": {
+    "crossing_loss_final_v2.csv": "6da23a04bc92ef82b5744bca8b8a617092836b2d78cd2f466a3d8bebceddff9f",
+    "native_paired_power.csv": "211b9960abce3d3165373527288f59d7e8555d3ca046d2ce1916d677e201b298",
+    "raw_data_index.csv": "c4c5e49a01b815e33ce0e863f41045db14ff628400f0856012f63792ac0048db",
+    "H_verification.json": "d5873818b254addf73291dcffb2b126c93b077642def76d9859c8b559d3fe003",
+    "real_angle_priorities.csv": "05921daf33930109a2985486c77d2952066e9e2aad85780a874a7a680ce77221"
+  },
+  "database_rows_written": 0
+}

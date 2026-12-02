@@ -1,0 +1,103 @@
+{
+  "from_stage": "K",
+  "target_stage": "L",
+  "target_stage_started": false,
+  "utc": "2026-12-02T14:53:55+00:00",
+  "source_commit": "922eb87d3aa174afe2ff72b4132c88d77dbf3cf3",
+  "scientific_status": "scoped_engineering_results_and_missing_calibrations",
+  "candidate_release_rows": 0,
+  "nominal": {
+    "wavelength_um": 1.31,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5,
+    "minimum_radius_mm": 15,
+    "layer_spacing_um": 50,
+    "layout_width_um": 50,
+    "alpha_db_cm": 0.05
+  },
+  "engineering_result": {
+    "scope": "Localized frozen routing geometry; numerical same-polarization scalar model",
+    "real_geometry_anchor": {
+      "scheme": "G4",
+      "main_route": 417,
+      "ordered_events": [
+        341,
+        342
+      ],
+      "center_spacing_um": 402.709911585049
+    },
+    "base_m0_joint_minus_independent_db": 0.0355927095040518,
+    "sampled_m0_delta_range_db": [
+      0.029361622197707438,
+      0.04247672808847819
+    ],
+    "interval_recommendation_um": null,
+    "directional_absolute_xt_grade": "E",
+    "coherent_grade": "E",
+    "tracked_incoherent_status": "complete_tracked_through_screen"
+  },
+  "source_geometry": {
+    "k_coverage": "geometry_coverage.csv",
+    "j_handoff": "../J_real_geometry_crossing/K_HANDOFF.json",
+    "phase5_geometry_inventory": "../00_audit/REAL_GEOMETRY_REQUIREMENTS.csv",
+    "projected_crossing_and_3d_proximity_need_separate_matched_controls": true
+  },
+  "l_scope": "Interlayer geometry, projected crossing and neighboring coupling. Use a stage-L-only serial queue.",
+  "resource_summary": {
+    "samples": 5146,
+    "cpu_min": 3.4,
+    "cpu_median": 10.0,
+    "cpu_max": 28.9,
+    "samples_at_or_above_80": 0,
+    "minimum_memory_GiB": 4.725063323974609,
+    "minimum_disk_GiB": 565.0170021057129,
+    "peak_rss_MiB": 59.7890625,
+    "thread_comparison": {
+      "requests": [
+        "num_threads=2",
+        "num_threads=8"
+      ],
+      "wall_seconds": [
+        9.577999999979511,
+        9.625
+      ],
+      "same_monitor_sha256": true,
+      "paths": [
+        "native/pair417_pilot_fwd_m0_R0/02116880db33050d/attempt-1796220870398788800",
+        "native/pair417_thread_probe_fwd_m0_R0/33dd0206b7d5e5ae/attempt-1796221998306764800"
+      ]
+    }
+  },
+  "native_queue_final_status": "batch_exited",
+  "native_closure": [
+    {
+      "shared_lock_sentinel": ".phase5_queue.lock",
+      "shared_lock_available": true,
+      "lock_error": null,
+      "active_native_solver_processes": []
+    },
+    {
+      "shared_lock_sentinel": ".phase5_queue.lock",
+      "shared_lock_available": true,
+      "lock_error": null,
+      "active_native_solver_processes": []
+    }
+  ],
+  "artifact_sha256": {
+    "MULTIPLE_CROSSING_INTERACTION_REPORT.md": "3b9a68d0598b0c6015b01ac06a3ba031325b080cfe78d8c476c60b81dd4785ad",
+    "geometry_coverage.csv": "561a403196e703a77ba1be8d158eaf083eadf7d73013a0cfe372439c4f77c96c",
+    "geometry_selection.json": "a6023cd36e55b47e32f09b4756df2689eefca4d3bfecec3a7675c2490dbb6837",
+    "optical_coverage.csv": "9d45207270997a4d1a87ae0c7780bb2d81dc85757ed6419a51c8dcd0541227d0",
+    "joint_comparison.csv": "ab1b9e40f5d27649f417a7f719cef55113dbda52fd1b9b2d7611c94a4711e6b9",
+    "numerical_sensitivity.csv": "98715d448b14f211440abe8f9cfc493a6030d064d1abbd7cc578af1a6d752978",
+    "native_endpoints.csv": "c64c055e4ddf3cef5a9283a1d500a95e1f0466c756f5976327dc8a19edb72513",
+    "power_columns.csv": "2f1e9612595273b9f82424c72f70687f9ce389daa15d57ea098e716cacad0867",
+    "incoherent_screen.json": "817cd8eacc64fc92c432ddb843121fdb6580232597c332e985dffdfc5aa857c8",
+    "post_crossing_arc.csv": "766064c211fa6ff90812badbc70cbdfdeeb9f215dec7cf5a6a82fdee0c7094b1",
+    "K_verification.json": "aa24b57786540d770c796eb0df33b293ccf604f2e8db57454b98796f93f22777"
+  }
+}
