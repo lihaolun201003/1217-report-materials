@@ -199,7 +199,7 @@
     },
     {
       "case_id": "a60_g0.18",
-      "status": "running",
+      "status": "new_native",
       "variants": {
         "control": {
           "source": "new_native",
@@ -223,6 +223,29 @@
             1832
           ],
           "native_log_sha256": "8850736cc17a1422ec4abec2882a3bc5ee569f703e752612764313ba975f5474"
+        },
+        "pair": {
+          "source": "new_native",
+          "evidence_path": "a60_g0.18_pair/576670a7d652bddc/attempt-1796293113186431800",
+          "input_sha256": "dc2da37ad313cfe321da8b97873378ac1aace9ede83aa1a7f8609365a6913492",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "1695f489ccf8de98cdd3b318c4eeedf5d25fa7c23def534c79e9a4c168891fc5",
+            "out.tmn": "9c7e64683cbc158c9b9f54a749c7f046316c7d06c4d0dced29f5c2fe9d0dc69b",
+            "out.txt": "f1662656fd1a7fd37adb8dd01470371e0302d988aef006ec12dbab277fd05ec4"
+          },
+          "execution_seconds": 240.937,
+          "sampled_rank_rss_bytes": 982913024,
+          "job_peak_commit_bytes": 956203008,
+          "final_ct_um": 149.8313,
+          "time_step_ct_um": 0.081875,
+          "nx_ny_nz_nt": [
+            223,
+            68,
+            223,
+            1832
+          ],
+          "native_log_sha256": "0eaf7f0b47069d97ad9994da0d3cc97547c356fe345731c7b330e69dca2d0e21"
         }
       },
       "attempts": []

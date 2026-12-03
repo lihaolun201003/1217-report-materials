@@ -42,8 +42,16 @@ def summarize(root):
                 replay = -10 * math.log10(obs["pair_tail_ratio"] / obs["control_tail_ratio"])
                 if not math.isclose(replay, obs["excess_il_db"], abs_tol=1e-12):
                     raise ValueError(f"De-embedding replay disagrees in {key}")
+            value = dict(obs)
+            if value["port"] == "P2":
+                value.pop("observed_floor", None)
+            if value["scope"] == "guided_relative_only" and "control_tail_ratio" in value:
+                value["absolute_calibration_state"] = (
+                    "straight_power_over_unity"
+                    if value["control_tail_ratio"] > 10 ** (.005 / 10) else "relative_only"
+                )
             data.append(dict(case_id=key, angle_deg=angle, grid_um=grid,
-                             case_status=row["status"], **obs))
+                             case_status=row["status"], **value))
         variants = state.get("variants", {})
         if variants or state.get("attempt_history"):
             evidence.append(dict(case_id=key, status=row["status"], variants=variants,
@@ -51,14 +59,19 @@ def summarize(root):
     return matrix, data, evidence
 
 
-def comparisons(data):
+def comparisons(data, observed_only=False):
     rows = []
     eligible = {
         (row["angle_deg"], row["grid_um"], row["port"], row["scope"]): row
         for row in data if row["distance_um"] == 10 and row["case_status"] in COMPLETE
     }
     for angle in sorted(ANGLES):
-        for coarse, fine in zip(GRIDS, GRIDS[1:]):
+        grids = (
+            [g for g in GRIDS if "excess_il_db" in eligible.get((angle, g, "P2", "fund"), {})]
+            if observed_only else GRIDS
+        )
+        for coarse, fine in zip(grids, grids[1:]):
+            gaps = sum(coarse > x > fine for x in GRIDS)
             for port, scope, field, tolerance in (
                 ("P2", "fund", "excess_il_db", .005),
                 ("P2", "guided_relative_only", "excess_il_db", .005),
@@ -76,8 +89,8 @@ def comparisons(data):
                 else:
                     status = "missing_observation"
                 rows.append(dict(angle_deg=angle, coarse_grid_um=coarse, fine_grid_um=fine,
-                                 port=port, scope=scope, abs_change_db=delta,
-                                 threshold_db=tolerance, screen_status=status))
+                                 intervening_target_grids=gaps, port=port, scope=scope,
+                                 abs_change_db=delta, threshold_db=tolerance, screen_status=status))
     return rows
 
 
@@ -182,10 +195,11 @@ def main():
     write_csv(STUDY / "experiment_matrix.csv", matrix, list(matrix[0]))
     obs_fields = ("case_id angle_deg grid_um case_status port distance_um scope native_input_overlap_min "
                   "status pair_tail_ratio control_tail_ratio observed_floor excess_il_db tail_delta_db "
-                  "conditional_xt_threshold_db xt_candidate_db").split()
+                  "conditional_xt_threshold_db xt_candidate_db absolute_calibration_state").split()
     write_csv(OUT / "p0_native_observables.csv", data, obs_fields)
     checks = comparisons(data)
     write_csv(OUT / "p0_adjacent_mesh_checks.csv", checks, list(checks[0]))
+    write_csv(OUT / "p0_observed_mesh_changes.csv", comparisons(data, observed_only=True), list(checks[0]))
     write_json(STUDY / "simulation_manifest.json", manifest)
     plot(data)
     print({status: sum(row["status"] == status for row in matrix)
