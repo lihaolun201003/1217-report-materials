@@ -1,5 +1,7 @@
 """Check two independent coarse FullWAVE variants on disjoint CPU allocations."""
 import argparse
+import ctypes
+from ctypes import wintypes
 import msvcrt
 from pathlib import Path
 import subprocess
@@ -48,6 +50,20 @@ def worker(args):
     ))
 
 
+def commit_headroom_bytes():
+    class PerformanceInfo(ctypes.Structure):
+        _fields_ = [("size", wintypes.DWORD)] + [(name, ctypes.c_size_t) for name in (
+            "commit_total", "commit_limit", "commit_peak", "physical_total", "physical_available",
+            "system_cache", "kernel_total", "kernel_paged", "kernel_nonpaged", "page_size"
+        )] + [("handles", wintypes.DWORD), ("processes", wintypes.DWORD), ("threads", wintypes.DWORD)]
+
+    info = PerformanceInfo()
+    info.size = ctypes.sizeof(info)
+    if not ctypes.windll.psapi.GetPerformanceInfo(ctypes.byref(info), info.size):
+        return None
+    return (info.commit_limit - info.commit_total) * info.page_size
+
+
 def supervise(args):
     archive = args.native_root / "cpu_benchmark"
     case = f"a{args.angle:g}_g{args.grid:.2f}"
@@ -77,6 +93,10 @@ def supervise(args):
         reasons.append("insufficient_disjoint_physical_cores")
     if memory.available < 2 * estimated + .24 * memory.total:
         reasons.append("insufficient_memory_headroom")
+    commit_available = commit_headroom_bytes()
+    record["initial_system_commit_headroom_bytes"] = commit_available
+    if commit_available is not None and commit_available < 2 * estimated:
+        reasons.append("insufficient_system_commit_headroom")
     if record["disk_free_before_bytes"] < 2**30:
         reasons.append("insufficient_disk_headroom")
     if psutil.cpu_percent(interval=2) > 65:

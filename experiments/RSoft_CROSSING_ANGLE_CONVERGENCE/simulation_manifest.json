@@ -1914,6 +1914,62 @@
         }
       ],
       "dispatch_observations": []
+    },
+    {
+      "case_id": "a45_g0.08",
+      "status": "resource_deferred",
+      "variants": {},
+      "attempts": [
+        {
+          "role": "control",
+          "expected_input_sha256": "bf4ca3c0558440a6e06a8c28afb88fa8f7c407a71c64b122e91824c9d492fdd3",
+          "estimated_cells": 37500000,
+          "prelaunch_available_bytes": 4564615168,
+          "status": "resource_deferred",
+          "reason": "Dispatch headroom check",
+          "native_events": []
+        }
+      ],
+      "dispatch_observations": [
+        {
+          "evidence_path": "runs/a45_g0.08_control/52a02233cbd9e011/deferred.json",
+          "sha256": "b3a0ff059502605d988dddb91a301ee9e969ea7d560c8e17e4e0d7ecf400aaa0",
+          "estimated_job_bytes": 3824644000,
+          "last_available_bytes": 5015285760,
+          "last_memory_percent": 70.3,
+          "last_cpu_percent": 12.2,
+          "estimated_post_launch_memory_percent": 92.93742796880004,
+          "consecutive_high_cpu_samples": 0
+        }
+      ]
+    },
+    {
+      "case_id": "a90_g0.08",
+      "status": "resource_deferred",
+      "variants": {},
+      "attempts": [
+        {
+          "role": "control",
+          "expected_input_sha256": "8b5bd2c8ceca730a4df3bac92ce30f828af23eb1a2788ad976039c4c26a83ed3",
+          "estimated_cells": 37500000,
+          "prelaunch_available_bytes": 4950892544,
+          "status": "resource_deferred",
+          "reason": "Dispatch headroom check",
+          "native_events": []
+        }
+      ],
+      "dispatch_observations": [
+        {
+          "evidence_path": "runs/a90_g0.08_control/79272272770cf4b2/deferred.json",
+          "sha256": "bc6b94e5253f39690a543afa0f9c1b1ecda2e3704a65aa26d4dd8a7b437247f1",
+          "estimated_job_bytes": 3824644000,
+          "last_available_bytes": 4785180672,
+          "last_memory_percent": 71.6,
+          "last_cpu_percent": 7.6,
+          "estimated_post_launch_memory_percent": 94.30235049490528,
+          "consecutive_high_cpu_samples": 0
+        }
+      ]
     }
   ]
 }
