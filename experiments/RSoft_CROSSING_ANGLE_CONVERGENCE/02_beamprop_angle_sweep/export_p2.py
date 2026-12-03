@@ -118,6 +118,24 @@ def plot_convergence(baseline, control):
     save(fig, "beamprop_convergence")
 
 
+def plot_peak_resolution(triplets):
+    if not triplets:
+        return
+    fig, axes = plt.subplots(1, 2, figsize=(9.5, 4.2), layout="constrained")
+    for ax, scope, title in zip(axes, ("fund", "guided"), ("Fundamental", "Three guided modes")):
+        for r in triplets:
+            if r["scope"] != scope:
+                continue
+            coordinates = [7.25, 7.5, 7.75]
+            loss = [r[key] for key in ("loss_at_7p25_db", "loss_at_7p5_db", "loss_at_7p75_db")]
+            label = f"{r['grid_um']} / {r['step_um']} µm"
+            ax.plot(coordinates, loss, "o-", linewidth=1.1, markersize=4, label=label)
+        ax.set(xlabel="Crossing angle (°)", ylabel=f"{title} excess loss (dB)", xticks=coordinates)
+        ax.grid(alpha=.20)
+    axes[1].legend(title="Grid / step", fontsize=8, frameon=False)
+    save(fig, "beamprop_peak_resolution")
+
+
 def resource_rows():
     rows = []
     for path in sorted((ROOT / "native_local").glob("*/attempt-*/execution.json")):
@@ -262,6 +280,7 @@ def summarize():
     write_table("beamprop_acceptance.csv", acceptance)
     write_table("beamprop_peak_resolution.csv", resolution)
     if resolution:
+        plot_peak_resolution(resolution)
         summary["matched_peak_triplets"] = resolution
     write_table("beamprop_peaks_native.csv", peaks)
     path = ROOT / "p2_status.json"

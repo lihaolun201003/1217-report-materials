@@ -45,9 +45,9 @@ def cases():
             yield "peak_resolution", a, (grid, step, *BASE[2:])
     for a in SMALL_PEAK_NEIGHBORS:
         yield "small_peak_neighbor", a, BASE
-    for a in (.5, .75, 1, 1.75, 2, 2.25):
+    for a in (.5, .75, 1, 1.5, 1.75, 2, 2.25):
         yield "small_peak_grid", a, (.2, *BASE[1:])
-    for a in (.75, 2):
+    for a in (.75, 1.75, 2):
         yield "small_peak_step", a, (BASE[0], .175, *BASE[2:])
     for a in FIXTURES:
         for axis, values in (

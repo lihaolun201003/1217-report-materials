@@ -7,7 +7,7 @@ import time
 
 import numpy as np
 
-from run_p2 import (BASE, FIXTURES, OPTIONS, PHASE3, ROOT, cases, digest, monitor_data,
+from run_p2 import (BASE, OPTIONS, ROOT, cases, digest, monitor_data,
                     non_fullwave_affinity, resources, run_member, write_json)
 
 REPOSITORY = ROOT.parents[2]
@@ -189,7 +189,7 @@ def process_queue(exe, inputs, hashes, solver_hash, inventory):
         classification = priority((row["stage"], a, None))[0]
         groups.setdefault(classification, []).append(row)
     setting = ROOT / "worker_limit.local"
-    desired = int(setting.read_text().strip()) if setting.is_file() else 1
+    desired = 2 if setting.is_file() and setting.read_text().strip() == "2" else 1
     with ThreadPoolExecutor(max_workers=2 if desired == 2 else 1) as pool:
         for group, plan in groups.items():
             if group > 0 and any(r["stage"] == "baseline" and r["state"] != "paired_native" for r in rows):
@@ -209,6 +209,14 @@ def process_queue(exe, inputs, hashes, solver_hash, inventory):
                 blocked = [future.result() for future in futures]
                 export(rows)
                 if any(blocked):
+                    states = {row[role + "_status"] for row in selected for role in ("control", "pair")}
+                    if len(selected) == 2 and not (ROOT / "PAUSED").exists() and states & {
+                        "resource_deferred", "P0 host resource reserve", "license unavailable"
+                    }:
+                        print("P2 reduces to one worker after resource or license pressure.", flush=True)
+                        desired = 1
+                        pending[:0] = [row for row in selected if row["state"] == "incomplete"]
+                        continue
                     print("P2 dispatch paused; matched native progress saved.", flush=True)
                     return 1
     return int(any(row["state"] != "paired_native"
@@ -219,7 +227,7 @@ def dual_headroom():
     gib = 2**30
     sample = resources()
     available_cpus = non_fullwave_affinity()
-    return (sample["available_bytes"] >= 3*gib and sample["commit_available_bytes"] >= 4*gib
+    return (not (ROOT / "external_worker.local").exists() and sample["available_bytes"] >= 3*gib and sample["commit_available_bytes"] >= 4*gib
             and sample["cpu_percent"] < 65 and len(available_cpus) >= 4
             and (not sample["fullwave_processes"] or len(available_cpus) <= 16))
 

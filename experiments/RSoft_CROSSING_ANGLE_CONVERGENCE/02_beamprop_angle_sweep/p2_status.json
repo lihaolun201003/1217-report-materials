@@ -5,14 +5,14 @@
   "baseline_new_pairs": 29,
   "baseline_mixed_pairs": 0,
   "baseline_angles_unavailable": [],
-  "control_pairs_done": 19,
-  "control_unique_configs_done": 18,
-  "control_pairs_new_native": 9,
+  "control_pairs_done": 66,
+  "control_unique_configs_done": 65,
+  "control_pairs_new_native": 56,
   "control_pairs_reused": 10,
   "peak_followup_pairs_done": 8,
-  "control_pairs_planned": 176,
+  "control_pairs_planned": 178,
   "peak_followup_pairs_planned": 10,
-  "new_native_successes": 92,
+  "new_native_successes": 187,
   "failed_attempts": [
     {
       "case": "a40_g0.3_z0.35_p24_pa2_control",
@@ -21,23 +21,23 @@
     }
   ],
   "nonbaseline_by_stage": {
-    "control_0": 11,
-    "control_1": 0,
-    "control_2": 0,
-    "control_3": 0,
-    "control_4": 0,
-    "control_5": 0,
-    "fine_grid_and_step": 0,
+    "control_0": 24,
+    "control_1": 10,
+    "control_2": 4,
+    "control_3": 4,
+    "control_4": 2,
+    "control_5": 6,
+    "fine_grid_and_step": 3,
     "peak_neighbor": 4,
-    "peak_resolution": 8,
-    "small_peak_grid": 0,
+    "peak_resolution": 9,
+    "small_peak_grid": 3,
     "small_peak_neighbor": 4,
-    "small_peak_step": 0
+    "small_peak_step": 1
   },
-  "sum_new_wall_s": 2051.928,
-  "sum_new_cpu_s": 8542.406,
-  "max_new_peak_working_set_bytes": 65417216,
-  "max_new_peak_commit_bytes": 60370944,
+  "sum_new_wall_s": 3415.536,
+  "sum_new_cpu_s": 9856.922,
+  "max_new_peak_working_set_bytes": 75972608,
+  "max_new_peak_commit_bytes": 73293824,
   "min_observed_host_available_bytes": 3009617920,
   "min_observed_host_commit_available_bytes": 4456992768,
   "local_peaks_5_to_15_deg": [
@@ -143,6 +143,24 @@
       "loss_at_7p5_db": 0.2959058943264292,
       "loss_at_7p75_db": 0.29599634981423106,
       "center_above_higher_flank_db": -9.045548780184376e-05
+    },
+    {
+      "scope": "fund",
+      "grid_um": "0.1",
+      "step_um": "0.125",
+      "loss_at_7p25_db": 0.4134463146991924,
+      "loss_at_7p5_db": 0.40367405937970696,
+      "loss_at_7p75_db": 0.3930064829413038,
+      "center_above_higher_flank_db": -0.009772255319485446
+    },
+    {
+      "scope": "guided",
+      "grid_um": "0.1",
+      "step_um": "0.125",
+      "loss_at_7p25_db": 0.2939216636134235,
+      "loss_at_7p5_db": 0.2958292788877585,
+      "loss_at_7p75_db": 0.2959454723481935,
+      "center_above_higher_flank_db": -0.00011619346043501011
     }
   ]
 }
