@@ -207,7 +207,7 @@ def main():
         phase="P0", frozen_main="922eb87d3aa174afe2ff72b4132c88d77dbf3cf3",
         phase5_comparison="27a1c011858c0da46501a6cb1b1f9445b00f1a91",
         branch="codex/rsoft-crossing-angle-convergence",
-        solver="RSoft FullWAVE 2020.03", mpi_ranks=4, simultaneous_cases=1,
+        solver="RSoft FullWAVE 2020.03", baseline_mpi_ranks=4, simultaneous_cases=1,
         model=dict(wavelength_um=1.31, core_index=1.5065, cladding_index=1.5,
                    width_normal_um=7, height_um=7, pml_width_um=2,
                    domain_xyz_um=[[-18, 18], [0, 10], [-18, 18]],
@@ -216,6 +216,7 @@ def main():
                    aperture_um=16, maximum_ct_um=150,
                    time_step="FullWAVE automatic; realized cdt is in native evidence"),
         evidence_roots=dict(new_native="native-root/runs",
+                            cpu_benchmark="native-root/cpu_benchmark",
                             strict_history="phase3-history/02_fullwave_convergence"),
         input_fingerprint=read_json(root / "fingerprint.json"), cases=evidence,
     )
@@ -230,6 +231,12 @@ def main():
     attempts = native_attempts(root)
     if attempts:
         write_csv(OUT / "p0_native_attempts.csv", attempts, list(attempts[0]))
+    bench_results = [read_json(path) for path in sorted((root / "cpu_benchmark").glob("a*.json"))]
+    if bench_results:
+        write_json(OUT / "p0_cpu_benchmarks.json", dict(
+            documentation="FullWAVE 2020.03 manual, sections 7.A.2 and 7.D",
+            native_evidence_root="native-root/cpu_benchmark", benchmarks=bench_results,
+        ))
     write_json(STUDY / "simulation_manifest.json", manifest)
     plot(data)
     print({status: sum(row["status"] == status for row in matrix)

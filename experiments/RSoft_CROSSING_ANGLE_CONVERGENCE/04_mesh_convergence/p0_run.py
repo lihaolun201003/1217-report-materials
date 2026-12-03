@@ -78,6 +78,7 @@ def native_state(root, name, action, expected):
             continue
         return path, dict(source=action, evidence_path=path.relative_to(root).as_posix(),
                           input_sha256=expected["input_sha256"], output_sha256=hashes,
+                          mpi_ranks=expected["mpi"], logical_cpu_affinity=meta.get("logical_cpu_affinity"),
                           execution_seconds=meta.get("time_s"),
                           sampled_rank_rss_bytes=meta.get("sampled_mpi_rank_aggregate_rss_bytes"),
                           job_peak_commit_bytes=(meta.get("final_job_sample") or {}).get("peak_job_commit_bytes"))
@@ -97,10 +98,13 @@ def validate_trace(path):
     native_log = (path / "log.txt").read_text(errors="replace")
     step = re.search(r"FDTD Auto Time Step = ([\d.]+)", native_log)
     cells = re.search(r"FDTD grid info: NX=(\d+) NY=(\d+) NZ=(\d+), NT=(\d+)", native_log)
-    if not step or not cells:
-        raise ValueError("FullWAVE native log lacks time-step or grid evidence")
+    if not step:
+        raise ValueError("FullWAVE native log lacks realized time-step evidence")
+    rank_x = re.findall(r"Rank (\d+): NX=(\d+)", native_log)
     return native_tmn(path), dict(final_ct_um=last, time_step_ct_um=float(step[1]),
-                                  nx_ny_nz_nt=[int(x) for x in cells.groups()],
+                                  nx_ny_nz_nt=[int(x) for x in cells.groups()] if cells else None,
+                                  native_grid_line_status="present" if cells else "missing_global_grid_line",
+                                  reported_rank_nx={rank: int(nx) for rank, nx in rank_x},
                                   native_log_sha256=rs.digest(path / "log.txt"))
 
 
@@ -151,6 +155,22 @@ def optical_results(pair, control):
     return result
 
 
+def select_native(args, fingerprint, angle, grid, role, profiles):
+    cid = case_name(angle, grid)
+    deck = design_for(angle, grid, role == "pair")
+    expected = dict(fingerprint, input_sha256=signature(deck))
+    path, evidence = native_state(args.native_root / "runs", f"{cid}_{role}", "new_native", expected)
+    if path is not None:
+        return path, evidence
+    for label in profiles:
+        name = f"a{angle:g}_g{grid:.2f}_{label}_{role}"
+        path, evidence = native_state(args.native_root / "cpu_benchmark", name, "new_native", expected)
+        if path is not None:
+            return path, dict(evidence, evidence_root="cpu_benchmark", cpu_profile=label)
+    return native_state(args.history / "02_fullwave_convergence",
+                        legacy_name(angle, grid, role), "strict_history", expected)
+
+
 def process_case(args, inputs, fingerprint, angle, grid, historical_only):
     cid = case_name(angle, grid)
     row = dict(case_id=cid, angle_deg=angle, grid_um=grid, status="not_run", variants={})
@@ -159,15 +179,27 @@ def process_case(args, inputs, fingerprint, angle, grid, historical_only):
     attempts = old.get("attempt_history", [])
     row["attempt_history"] = attempts
     traces = {}
-    for role in ("control", "pair"):
+    roles = ("control", "pair")
+    profiles = list(dict.fromkeys((args.cpu_profile, "legacy4")))
+    preferred = dict(fingerprint, mpi=args.selected_ranks)
+    legacy = {role: select_native(args, fingerprint, angle, grid, role, profiles) for role in roles}
+    selected = legacy if preferred == fingerprint else {
+        role: select_native(args, preferred, angle, grid, role, profiles) for role in roles
+    }
+    # Keep an already completed matched pair, or finish an existing reference
+    # with the same MPI decomposition before applying the measured new profile.
+    if any(path is not None for path, _ in legacy.values()) and not all(
+            path is not None for path, _ in selected.values()):
+        preferred, selected = fingerprint, legacy
+    for role in roles:
         deck = design_for(angle, grid, role == "pair")
-        expected = dict(fingerprint, input_sha256=signature(deck))
+        expected = dict(preferred, input_sha256=signature(deck))
         name = f"{cid}_{role}"
-        path, evidence = native_state(args.native_root / "runs", name, "new_native", expected)
-        if path is None:
-            path, evidence = native_state(args.history / "02_fullwave_convergence",
-                                          legacy_name(angle, grid, role), "strict_history", expected)
+        path, evidence = selected[role]
         if path is None and historical_only:
+            if row["variants"]:
+                row.update(status="native_reference_only", reason="Crossing variant remains to be run.")
+                rs.write_json(state, row)
             return
         if path is None:
             # This estimate follows the frozen Phase 3 runner. The separate reserve
@@ -184,9 +216,19 @@ def process_case(args, inputs, fingerprint, angle, grid, historical_only):
             row.update(status="running", active_variant=role)
             rs.write_json(state, row)
             try:
-                rs.run(args.install, "runs", name, "fullwave", deck, ("out.tmn",), args.retries,
-                       timeout=args.timeout, inputs=inputs, mpi=MPI,
-                       estimated_bytes=95 * cells + 250 * 2**20)
+                ranks = preferred["mpi"]
+                previous_launch = rs.budget.launch
+                if args.use_physical_placement and (ranks == args.selected_ranks or args.verified_performance4):
+                    from p0_cpu_bench import instrumented_launch, physical_cpu_ids
+                    rs.budget.launch = instrumented_launch(previous_launch, physical_cpu_ids()[:ranks], {})
+                try:
+                    estimate = 95 * cells + 250 * 2**20
+                    if args.use_physical_placement:
+                        estimate = max(estimate, 130 * cells + (420 + 32 * max(ranks - 4, 0)) * 2**20)
+                    rs.run(args.install, "runs", name, "fullwave", deck, ("out.tmn",), args.retries,
+                           timeout=args.timeout, inputs=inputs, mpi=ranks, estimated_bytes=estimate)
+                finally:
+                    rs.budget.launch = previous_launch
             except Exception as error:
                 row.update(status="failed_dispatch", reason=type(error).__name__)
                 attempts.append(dict(params, status=row["status"], reason=row["reason"]))
@@ -240,6 +282,8 @@ def main():
     ap.add_argument("--install", type=Path, required=True)
     ap.add_argument("--cases", nargs="+", metavar="CASE")
     ap.add_argument("--audit-history", action="store_true")
+    ap.add_argument("--measured-cpu-profile", action="store_true",
+                    help="Use the validated winning profile from the 45 degree P0 throughput benchmark.")
     ap.add_argument("--retries", type=int, choices=(0, 1), default=1)
     ap.add_argument("--timeout", type=float, default=10800)
     args = ap.parse_args()
@@ -257,6 +301,18 @@ def main():
     if len(inputs) != 36:
         raise ValueError("Expected 36 frozen orthogonal reference fields")
     fingerprint = parameters(args.install, inputs)
+    args.cpu_profile = "legacy4"
+    args.selected_ranks = MPI
+    args.use_physical_placement = False
+    args.verified_performance4 = False
+    if args.measured_cpu_profile:
+        trial_set = read_json(args.native_root / "cpu_benchmark/a45_g0.24.json")
+        profiles = {trial["label"]: trial for trial in trial_set["trials"]}
+        winner = profiles[trial_set["best_trial"]]
+        args.cpu_profile, args.selected_ranks = winner["label"], winner["mpi_ranks"]
+        args.use_physical_placement = winner["label"] != "legacy4"
+        args.verified_performance4 = profiles.get("performance4", {}).get("decision") in (
+            "improved_throughput", "no_meaningful_speedup")
     requested = set(args.cases or [case_name(a, g) for a, g in MATRIX])
     if requested - {case_name(a, g) for a, g in MATRIX}:
         ap.error("Unknown P0 case")

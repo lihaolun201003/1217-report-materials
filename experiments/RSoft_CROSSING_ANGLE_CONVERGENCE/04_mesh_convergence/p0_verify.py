@@ -78,7 +78,8 @@ def main():
     assert [row["case_id"] for row in matrix] == [case_name(a, g) for a, g in MATRIX]
     assert len(matrix) == len({r["case_id"] for r in matrix}) == 40
     assert len(comparisons) == 4 * 9 * 4
-    roots = {"new_native": args.native_root / "runs", "strict_history": args.history / "02_fullwave_convergence"}
+    roots = {"new_native": args.native_root / "runs", "cpu_benchmark": args.native_root / "cpu_benchmark",
+             "strict_history": args.history / "02_fullwave_convergence"}
     cases = {row["case_id"]: row for row in matrix}
     replayed = 0
     checked_variants = 0
@@ -89,13 +90,14 @@ def main():
         for role, item in record["variants"].items():
             relative = Path(item["evidence_path"])
             assert not relative.is_absolute() and ".." not in relative.parts
-            path = roots[item["source"]] / relative
+            path = roots[item.get("evidence_root", item["source"])] / relative
             expected = design_for(float(case["angle_deg"]), float(case["grid_um"]), role == "pair")
             assert digest(path / "design.ind") == item["input_sha256"] == signature(expected)
             assert all(digest(path / name) == checksum for name, checksum in item["output_sha256"].items())
             assert digest(path / "log.txt") == item["native_log_sha256"]
             meta = read_json(path / "execution.json")
-            reference = dict(manifest["input_fingerprint"], input_sha256=item["input_sha256"])
+            reference = dict(manifest["input_fingerprint"], input_sha256=item["input_sha256"],
+                             mpi=item.get("mpi_ranks", 4))
             assert meta["success"] and meta["parameters"] == reference
             native[role] = windows(path / "out.tmn")
             checked_variants += 1
