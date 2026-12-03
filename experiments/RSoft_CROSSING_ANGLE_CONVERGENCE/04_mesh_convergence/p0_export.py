@@ -10,7 +10,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 from p0_run import ANGLES, GRIDS, MATRIX, STUDY, case_name, read_json
-from run_rsoft import write_json
+from run_rsoft import digest, write_json
 
 OUT = STUDY / "04_mesh_convergence"
 FIG = STUDY / "figures"
@@ -25,6 +25,33 @@ def write_csv(path, rows, fields):
         writer.writeheader()
         writer.writerows(rows)
     tmp.replace(path)
+
+
+def native_attempts(root):
+    rows = []
+    for path in sorted((root / "runs").glob("*/*/attempt-*/execution.json")):
+        job = read_json(path)
+        traces = path.with_name("resource_trace.json")
+        samples = read_json(traces) if traces.is_file() else []
+        min_memory = min((s["available_bytes"] for s in samples), default=None)
+        max_cpu = max((s["cpu_percent"] for s in samples), default=None)
+        case_role = path.parent.parent.parent.name
+        case, role = case_role.rsplit("_", 1)
+        rows.append(dict(
+            case_id=case, variant=role, attempt_path=path.parent.relative_to(root).as_posix(),
+            input_sha256=job["parameters"]["input_sha256"],
+            dispatch_estimated_bytes=job.get("estimated_job_bytes"),
+            dispatch_available_bytes=job.get("dispatch_headroom", {}).get("available_bytes"),
+            sampled_min_available_bytes=min_memory, sampled_peak_host_cpu_percent=max_cpu,
+            peak_job_commit_bytes=(job.get("final_job_sample") or {}).get("peak_job_commit_bytes"),
+            sampled_rank_rss_bytes=job.get("sampled_mpi_rank_aggregate_rss_bytes"),
+            elapsed_s=job.get("time_s"), return_code=job.get("return_code"),
+            status="success" if job.get("success") else "failed" if "return_code" in job else "running_at_snapshot",
+            timed_out=job.get("timed_out", False), cancelled=job.get("cancelled", False),
+            solver_error_count=len(job.get("solver_errors", [])),
+            resource_trace_sha256=digest(traces) if samples and "return_code" in job else None,
+        ))
+    return rows
 
 
 def summarize(root):
@@ -200,6 +227,9 @@ def main():
     checks = comparisons(data)
     write_csv(OUT / "p0_adjacent_mesh_checks.csv", checks, list(checks[0]))
     write_csv(OUT / "p0_observed_mesh_changes.csv", comparisons(data, observed_only=True), list(checks[0]))
+    attempts = native_attempts(root)
+    if attempts:
+        write_csv(OUT / "p0_native_attempts.csv", attempts, list(attempts[0]))
     write_json(STUDY / "simulation_manifest.json", manifest)
     plot(data)
     print({status: sum(row["status"] == status for row in matrix)

@@ -6,7 +6,7 @@
 - [历史配置与复用核查](01_geometry_audit/HISTORICAL_REUSE.md)
 - [进度检查点](P0_CHECKPOINT.md)
 - [去嵌结果及串扰分辨线](04_mesh_convergence/p0_native_observables.csv)
-- [相邻网格筛选](04_mesh_convergence/p0_adjacent_mesh_checks.csv)
+- [相邻网格筛选](04_mesh_convergence/p0_adjacent_mesh_checks.csv)、[已观测间距变化](04_mesh_convergence/p0_observed_mesh_changes.csv)、[新原生尝试与资源](04_mesh_convergence/p0_native_attempts.csv)
 - [网格响应](figures/p0_mesh_response.pdf)、[同网格角度响应](figures/p0_matched_angle_response.pdf)、[角度–网格观测图](figures/p0_angle_mesh_matrix.pdf)
 
 ## 本机复现
@@ -18,6 +18,7 @@ $p0 = 'experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/04_mesh_convergence'
 python -B "$p0/p0_run.py" --native-root $p0Native --history $phase3History --install $rsoftInstall --audit-history
 python -B "$p0/p0_run.py" --native-root $p0Native --history $phase3History --install $rsoftInstall --cases a60_g0.18 a75_g0.18
 python -B "$p0/p0_export.py" --native-root $p0Native
+python -B "$p0/p0_verify.py" --native-root $p0Native --history $phase3History
 ```
 
 省略 `--cases` 执行完整 P0 矩阵。原生结果和每例状态随完成写盘。重跑时按原生输出与输入指纹校验，有效结果直接复用。Windows 原生进程使用受限作业和低于正常的优先级。四个 MPI rank 共同计算一个算例，交叉和参考先后执行。默认每个失败的原生算例重试一次。历史归档目录只读。
