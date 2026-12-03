@@ -71,6 +71,28 @@ def verify_crosstalk(pair, control, row):
         assert not row["xt_candidate_db"]
 
 
+def verify_quality_repeats(root, case):
+    checked = 0
+    for attempt in case["attempts"]:
+        if attempt["status"] != "native_quality_repeat":
+            continue
+        for role, info in attempt["variants"].items():
+            relative = Path(info["evidence_path"])
+            assert not relative.is_absolute() and ".." not in relative.parts
+            native = root / relative
+            original = case["variants"][role]
+            assert digest(native / "design.ind") == info["input_sha256"] == original["input_sha256"]
+            assert all(digest(native / name) == sha for name, sha in info["output_sha256"].items())
+            assert (info["output_sha256"]["out.tmn"] == original["output_sha256"]["out.tmn"]) == info[
+                "monitor_sha_matches_original"]
+            meta = read_json(native / "execution.json")
+            assert meta["success"] and meta["parameters"]["mpi"] == info["mpi_ranks"] == original["mpi_ranks"]
+            for window, expected in zip(windows(native / "out.tmn"), info["center_incident_tail_early"], strict=True):
+                assert math.isclose(window[19], expected, rel_tol=1e-12)
+            checked += 1
+    return checked
+
+
 def verify_decks():
     for angle, grid in MATRIX:
         pair = design_for(angle, grid, True).decode("ascii")
@@ -112,10 +134,12 @@ def main():
     cases = {row["case_id"]: row for row in matrix}
     replayed = 0
     crosstalk_replayed = 0
+    checked_repeats = 0
     checked_variants = 0
     for record in manifest["cases"]:
         case = cases[record["case_id"]]
         assert case["status"] == record["status"]
+        checked_repeats += verify_quality_repeats(args.native_root, record)
         native = {}
         for role, item in record["variants"].items():
             relative = Path(item["evidence_path"])
@@ -151,8 +175,9 @@ def main():
                 assert math.isclose(full, float(row["excess_il_db"]), abs_tol=1e-12)
                 assert math.isclose(abs(full - early), float(row["tail_delta_db"]), abs_tol=1e-12)
                 replayed += 1
-    print(f"80 decks, 40 conditions, 144 grid comparisons, {checked_variants} native variants, "
-          f"{replayed} IL and {crosstalk_replayed} crosstalk replays verified.")
+    print(f"80 decks, 40 conditions, 144 grid comparisons, {checked_variants} main native variants, "
+          f"{checked_repeats} repeat variants, {replayed} IL and "
+          f"{crosstalk_replayed} crosstalk replays verified.")
 
 
 if __name__ == "__main__":

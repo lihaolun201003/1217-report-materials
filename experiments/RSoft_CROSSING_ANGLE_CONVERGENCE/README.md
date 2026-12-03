@@ -1,7 +1,8 @@
 # RSoft 交叉角度与网格灵敏度
 
-当前工作在 P0。根目录 `experiment_matrix.csv` 记录全部 40 对交叉／直参考的状态。`simulation_manifest.json` 记录物理配置、执行参数及相对证据索引。原生场、原始运行日志和临时文件留在 Windows 的独立原生输出目录。
+P0 已完成计算窗口，状态为 `READY_FOR_P1`。根目录 `experiment_matrix.csv` 记录全部 40 对交叉／直参考的状态。`simulation_manifest.json` 记录物理配置、执行参数及相对证据索引。原生场、原始运行日志和临时文件留在 Windows 的独立原生输出目录。
 
+- [P0 交接与研究结果](P0_HANDOFF.md)
 - [P0 任务规格](SPEC.md)
 - [历史配置与复用核查](01_geometry_audit/HISTORICAL_REUSE.md)
 - [原生 CPU 吞吐实测](04_mesh_convergence/P0_CPU_TUNING.md)
