@@ -89,6 +89,15 @@ def supervise(args):
     record.update(initial_available_phys_bytes=memory.available, estimated_bytes_per_job=estimated,
                   disk_free_before_bytes=psutil.disk_usage(str(args.native_root)).free)
     reasons = []
+    if args.production:
+        failures = [
+            item.name for item in sorted(archive.glob("a*_concurrency.json"))
+            if item != result_path and read_json(item).get("trial") == "coarse_production"
+            and read_json(item).get("decision") == "native_or_resource_failure"
+        ]
+        if failures:
+            reasons.append("prior_production_cohort_failed")
+            record["prior_failed_cohorts"] = failures
     if len(ids) < 2 * ranks:
         reasons.append("insufficient_disjoint_physical_cores")
     if memory.available < 2 * estimated + .24 * memory.total:
