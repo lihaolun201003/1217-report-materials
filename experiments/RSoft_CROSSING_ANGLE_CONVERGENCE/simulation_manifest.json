@@ -143,7 +143,8 @@
           "native_log_sha256": "2ce0c3e8843d12f8de79f3cc053587c23984c7e28abee9e624edd30581d0ca3f"
         }
       },
-      "attempts": []
+      "attempts": [],
+      "dispatch_observations": []
     },
     {
       "case_id": "a75_g0.24",
@@ -196,7 +197,8 @@
           "native_log_sha256": "a88823a5f66c61cdeafd5a4428f56a213e83d0600942255d5b86754e4c280a31"
         }
       },
-      "attempts": []
+      "attempts": [],
+      "dispatch_observations": []
     },
     {
       "case_id": "a60_g0.18",
@@ -249,7 +251,8 @@
           "native_log_sha256": "0eaf7f0b47069d97ad9994da0d3cc97547c356fe345731c7b330e69dca2d0e21"
         }
       },
-      "attempts": []
+      "attempts": [],
+      "dispatch_observations": []
     },
     {
       "case_id": "a75_g0.18",
@@ -302,7 +305,8 @@
           "native_log_sha256": "c00a25d9e6e8384c66d706712419850b0b75213440165571bcc31d4416a63dd8"
         }
       },
-      "attempts": []
+      "attempts": [],
+      "dispatch_observations": []
     },
     {
       "case_id": "a60_g0.15",
@@ -355,7 +359,8 @@
           "native_log_sha256": "04428e768f9fe0a3f0e2c88e78b218f159063fb0b6cf7007b98a90304a474760"
         }
       },
-      "attempts": []
+      "attempts": [],
+      "dispatch_observations": []
     },
     {
       "case_id": "a75_g0.15",
@@ -408,7 +413,8 @@
           "native_log_sha256": "b49a73c9a26ff2a3f45f69ecce791c9af3863640abcf28794760b05bc9b39f46"
         }
       },
-      "attempts": []
+      "attempts": [],
+      "dispatch_observations": []
     },
     {
       "case_id": "a60_g0.12",
@@ -514,7 +520,8 @@
           "status": "extractor_repaired",
           "reason": "The MPI log lacked the optional global grid summary; valid time-step, trace, and rank slices retained."
         }
-      ]
+      ],
+      "dispatch_observations": []
     },
     {
       "case_id": "a75_g0.12",
@@ -619,7 +626,8 @@
           "native_log_sha256": "b327a82f7f96d6af33d6cf8bd5eea0671a6dfcd7eedacea830d611b9d63797af"
         }
       },
-      "attempts": []
+      "attempts": [],
+      "dispatch_observations": []
     },
     {
       "case_id": "a60_g0.10",
@@ -724,7 +732,8 @@
           "native_log_sha256": "779f17ccccb8d874669f64fe5192c284dddf572e056731e7fade0c673ec78b2f"
         }
       },
-      "attempts": []
+      "attempts": [],
+      "dispatch_observations": []
     },
     {
       "case_id": "a75_g0.10",
@@ -829,7 +838,64 @@
           "native_log_sha256": "e1c2cb309d22eb4e839bb054ede30da8db2a89dd5e3372ed1201eb39a9c84c76"
         }
       },
-      "attempts": []
+      "attempts": [],
+      "dispatch_observations": []
+    },
+    {
+      "case_id": "a60_g0.08",
+      "status": "resource_deferred",
+      "variants": {},
+      "attempts": [
+        {
+          "role": "control",
+          "expected_input_sha256": "daee2b212bee08448d1515f97e961dda02d3d7f9f31dc09babfbbc709b442381",
+          "estimated_cells": 37500000,
+          "prelaunch_available_bytes": 6200922112,
+          "status": "resource_deferred",
+          "reason": "Dispatch headroom check",
+          "native_events": []
+        }
+      ],
+      "dispatch_observations": [
+        {
+          "evidence_path": "runs/a60_g0.08_control/42b67854ef30c85b/deferred.json",
+          "sha256": "f7fc350ba319973f0f9226ca51b5a4da58d62f6d0f615e4432000007e833cde4",
+          "estimated_job_bytes": 3824644000,
+          "last_available_bytes": 6082330624,
+          "last_memory_percent": 63.9,
+          "last_cpu_percent": 6.0,
+          "estimated_post_launch_memory_percent": 86.60800003699126,
+          "consecutive_high_cpu_samples": 0
+        }
+      ]
+    },
+    {
+      "case_id": "a75_g0.08",
+      "status": "resource_deferred",
+      "variants": {},
+      "attempts": [
+        {
+          "role": "control",
+          "expected_input_sha256": "1e9a782182c2089f2c79edbd790be26adde155434683ebed39054f4f0bdbbe18",
+          "estimated_cells": 37500000,
+          "prelaunch_available_bytes": 6080942080,
+          "status": "resource_deferred",
+          "reason": "Dispatch headroom check",
+          "native_events": []
+        }
+      ],
+      "dispatch_observations": [
+        {
+          "evidence_path": "runs/a75_g0.08_control/10f7105635bccaef/deferred.json",
+          "sha256": "d3638979fb014436534cd28e51b113b66e9efef7f23bbf537e2fda5d840facbb",
+          "estimated_job_bytes": 3824644000,
+          "last_available_bytes": 5332746240,
+          "last_memory_percent": 68.4,
+          "last_cpu_percent": 17.9,
+          "estimated_post_launch_memory_percent": 91.05433636023818,
+          "consecutive_high_cpu_samples": 0
+        }
+      ]
     },
     {
       "case_id": "a45_g0.24",
@@ -938,7 +1004,8 @@
           "cpu_profile": "legacy4"
         }
       },
-      "attempts": []
+      "attempts": [],
+      "dispatch_observations": []
     },
     {
       "case_id": "a90_g0.24",
@@ -1023,7 +1090,8 @@
           "cpu_profile": "validated_coarse_concurrency"
         }
       },
-      "attempts": []
+      "attempts": [],
+      "dispatch_observations": []
     }
   ]
 }

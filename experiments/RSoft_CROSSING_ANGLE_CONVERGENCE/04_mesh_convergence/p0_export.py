@@ -1,9 +1,11 @@
 """Build shareable P0 CSVs, evidence index and plots from the native case ledger."""
 import argparse
+import ast
 import csv
 import json
 import math
 from pathlib import Path
+import re
 
 import matplotlib
 matplotlib.use("Agg")
@@ -16,6 +18,11 @@ OUT = STUDY / "04_mesh_convergence"
 FIG = STUDY / "figures"
 COMPLETE = {"new_native", "strict_history", "mixed_native_strict_history"}
 SCOPE = ("fund", "guided_relative_only")
+MESH_COLORS = dict(zip(GRIDS, ("#6E7480", "#955D7D", "#685937", "#305C9B", "#558EAD",
+                               "#A7432B", "#137A65", "#7D4294", "#9C5C17", "#2D3036")))
+SOURCE_MARKERS = {"new_native": "o", "strict_history": "s", "mixed_native_strict_history": "D"}
+SOURCE_NAMES = {"new_native": "New native", "strict_history": "Strict historical",
+                "mixed_native_strict_history": "Mixed matched pair"}
 
 
 def write_csv(path, rows, fields):
@@ -79,6 +86,37 @@ def shared_resource_summary(root):
     ]
 
 
+def dispatch_evidence(root, key):
+    entries = []
+    for record in sorted((root / "runs").glob(f"{key}_*/*/deferred.json")):
+        data = read_json(record)
+        raw = re.search(r"Native dispatch deferred: (\{.*\}), estimated job bytes (\d+), "
+                        r"consecutive high CPU samples (\d+)$", data["reason"])
+        entry = dict(evidence_path=record.relative_to(root).as_posix(), sha256=digest(record),
+                     estimated_job_bytes=data["estimated_bytes"])
+        if raw:
+            sample = ast.literal_eval(raw[1])
+            entry.update(last_available_bytes=sample["available_bytes"],
+                         last_memory_percent=sample["memory_percent"], last_cpu_percent=sample["cpu_percent"],
+                         estimated_post_launch_memory_percent=sample["estimated_post_launch_memory_percent"],
+                         consecutive_high_cpu_samples=int(raw[3]))
+        entries.append(entry)
+    return entries
+
+
+def snapshot_status(root, key, state):
+    status = state.get("status", "not_run")
+    role = state.get("active_variant")
+    if status != "running" or not role:
+        return status
+    entries = sorted((root / "runs" / f"{key}_{role}").glob("*/*/execution.json"))
+    if entries:
+        latest = read_json(entries[-1])
+        if "logical_cpu_affinity" in latest and "return_code" not in latest:
+            return "running"
+    return "dispatch_check"
+
+
 def summarize(root):
     matrix, data, evidence = [], [], []
     for priority, (angle, grid) in enumerate(MATRIX, 1):
@@ -86,7 +124,7 @@ def summarize(root):
         path = root / "state" / (key + ".json")
         state = read_json(path) if path.is_file() else {}
         row = dict(case_id=key, phase="P0", angle_deg=angle, grid_um=grid,
-                   queue_priority=priority, status=state.get("status", "not_run"),
+                   queue_priority=priority, status=snapshot_status(root, key, state),
                    reason=state.get("reason", ""), active_variant=state.get("active_variant", ""))
         matrix.append(row)
         for obs in state.get("observables", []):
@@ -105,9 +143,10 @@ def summarize(root):
             data.append(dict(case_id=key, angle_deg=angle, grid_um=grid,
                              case_status=row["status"], **value))
         variants = state.get("variants", {})
-        if variants or state.get("attempt_history"):
+        resource = dispatch_evidence(root, key)
+        if variants or state.get("attempt_history") or resource:
             evidence.append(dict(case_id=key, status=row["status"], variants=variants,
-                                 attempts=state.get("attempt_history", [])))
+                                 attempts=state.get("attempt_history", []), dispatch_observations=resource))
     return matrix, data, evidence
 
 
@@ -168,11 +207,8 @@ def plot(data):
     plt.rcParams.update({"figure.facecolor": "white", "font.size": 10, "svg.fonttype": "none",
                          "pdf.fonttype": 42, "svg.hashsalt": "rsoft-p0", "axes.spines.top": False, "axes.spines.right": False})
     colors = dict(zip(sorted(ANGLES), ("#216869", "#B94530", "#826322", "#425E91")))
-    mesh_colors = dict(zip(GRIDS, ("#6E7480", "#955D7D", "#685937", "#305C9B", "#558EAD",
-                                   "#A7432B", "#137A65", "#7D4294", "#9C5C17", "#2D3036")))
-    markers = {"new_native": "o", "strict_history": "s", "mixed_native_strict_history": "D"}
-    source_name = {"new_native": "New native", "strict_history": "Strict historical",
-                   "mixed_native_strict_history": "Mixed matched pair"}
+    markers = SOURCE_MARKERS
+    source_name = SOURCE_NAMES
     for xkey, grouping, name in (("grid_um", "angle_deg", "p0_mesh_response"),
                                  ("angle_deg", "grid_um", "p0_matched_angle_response")):
         fig, axes = plt.subplots(1, 2, figsize=(10.2, 4.0), sharey=True, layout="constrained")
@@ -181,7 +217,7 @@ def plot(data):
             groups = sorted({r[grouping] for r in rows})
             for group in groups:
                 values = sorted((r for r in rows if r[grouping] == group), key=lambda r: r[xkey])
-                color = colors[group] if grouping == "angle_deg" else mesh_colors[group]
+                color = colors[group] if grouping == "angle_deg" else MESH_COLORS[group]
                 label = f"{group:g}°" if grouping == "angle_deg" else f"{group:g} µm"
                 ax.plot([r[xkey] for r in values], [r["excess_il_db"] for r in values],
                         linewidth=1.0, alpha=.72, color=color, label=label)
@@ -221,6 +257,73 @@ def plot(data):
     axes[0].set_ylabel("Mesh spacing (µm)")
     fig.supxlabel("Grey squares indicate no usable observation", fontsize=9)
     save(fig, "p0_angle_mesh_matrix")
+
+
+def mode_differences(data):
+    guided = {r["case_id"]: r["excess_il_db"] for r in core_rows(data, "guided_relative_only")}
+    return [
+        dict(case_id=r["case_id"], angle_deg=r["angle_deg"], grid_um=r["grid_um"],
+             case_status=r["case_status"], fundamental_excess_il_db=r["excess_il_db"],
+             six_mode_relative_excess_il_db=guided[r["case_id"]],
+             fundamental_minus_six_mode_db=r["excess_il_db"] - guided[r["case_id"]])
+        for r in core_rows(data, "fund") if r["case_id"] in guided
+    ]
+
+
+def mesh_legend(grids):
+    return [plt.Line2D([], [], color=MESH_COLORS[g], linewidth=1.7, label=f"{g:g} µm")
+            for g in sorted(grids)]
+
+
+def source_legend(rows):
+    return [plt.Line2D([], [], marker=marker, color="#202931", linewidth=0, label=SOURCE_NAMES[state])
+            for state, marker in SOURCE_MARKERS.items() if any(row["case_status"] == state for row in rows)]
+
+
+def plot_port_diagnostics(data, difference):
+    if difference:
+        fig, ax = plt.subplots(figsize=(6.6, 4.2), layout="constrained")
+        grids = {r["grid_um"] for r in difference}
+        for grid in sorted(grids):
+            points = sorted((r for r in difference if r["grid_um"] == grid), key=lambda r: r["angle_deg"])
+            ax.plot([r["angle_deg"] for r in points], [r["fundamental_minus_six_mode_db"] for r in points],
+                    linewidth=1.1, color=MESH_COLORS[grid], alpha=.75)
+            for r in points:
+                ax.scatter(r["angle_deg"], r["fundamental_minus_six_mode_db"], s=40,
+                           color=MESH_COLORS[grid], marker=SOURCE_MARKERS[r["case_status"]], zorder=3)
+        ax.set(xlabel="Crossing angle (°)", ylabel="Fundamental − six-mode relative excess IL (dB)",
+               xticks=sorted(ANGLES))
+        ax.grid(axis="y", alpha=.2)
+        ax.legend(handles=mesh_legend(grids), frameon=False, fontsize=8, ncols=2)
+        sources = source_legend(difference)
+        fig.legend(handles=sources, frameon=False, loc="outside lower center", ncols=len(sources))
+        save(fig, "p0_modal_excess_difference")
+
+    rows = [r for r in data if r["distance_um"] == 10 and r["scope"] == "fund"
+            and r["port"] in ("P3", "P4") and r["case_status"] in COMPLETE
+            and "conditional_xt_threshold_db" in r]
+    if rows:
+        fig, axes = plt.subplots(1, 2, figsize=(9.5, 4.2), sharey=True, layout="constrained")
+        for ax, port in zip(axes, ("P3", "P4")):
+            for r in rows:
+                if r["port"] != port:
+                    continue
+                color = MESH_COLORS[r["grid_um"]]
+                ax.scatter(r["angle_deg"], r["conditional_xt_threshold_db"], marker="v", s=41,
+                           facecolors="none", edgecolors=color, linewidths=1.1)
+                if "xt_candidate_db" in r:
+                    ax.scatter(r["angle_deg"], r["xt_candidate_db"], marker=SOURCE_MARKERS[r["case_status"]],
+                               color=color, s=31, zorder=3)
+            ax.set(title=port, xlabel="Crossing angle (°)", xticks=sorted(ANGLES))
+            ax.grid(axis="y", alpha=.2)
+        axes[0].set_ylabel("Fundamental crosstalk (dB)")
+        grids = {r["grid_um"] for r in rows}
+        handles = mesh_legend(grids)
+        handles.append(plt.Line2D([], [], marker="v", markerfacecolor="none", color="#202931",
+                                  linewidth=0, label="Conditional resolution line"))
+        handles.extend(source_legend([r for r in rows if "xt_candidate_db" in r]))
+        fig.legend(handles=handles, frameon=False, loc="outside lower center", ncols=min(len(handles), 4))
+        save(fig, "p0_directional_resolution")
 
 
 def main():
@@ -269,6 +372,10 @@ def main():
         ))
     write_json(STUDY / "simulation_manifest.json", manifest)
     plot(data)
+    difference = mode_differences(data)
+    if difference:
+        write_csv(OUT / "p0_modal_excess_difference.csv", difference, list(difference[0]))
+    plot_port_diagnostics(data, difference)
     print({status: sum(row["status"] == status for row in matrix)
            for status in sorted({row["status"] for row in matrix})})
 

@@ -9,6 +9,7 @@
 - [去嵌结果及串扰分辨线](04_mesh_convergence/p0_native_observables.csv)
 - [相邻网格筛选](04_mesh_convergence/p0_adjacent_mesh_checks.csv)、[已观测间距变化](04_mesh_convergence/p0_observed_mesh_changes.csv)、[新原生尝试与资源](04_mesh_convergence/p0_native_attempts.csv)
 - [网格响应](figures/p0_mesh_response.pdf)、[同网格角度响应](figures/p0_matched_angle_response.pdf)、[角度–网格观测图](figures/p0_angle_mesh_matrix.pdf)
+- [基模与六模差值图](figures/p0_modal_excess_difference.pdf)、[P3/P4 候选与条件分辨线](figures/p0_directional_resolution.pdf)、[共享主机采样](04_mesh_convergence/p0_shared_resources.csv)
 
 ## 本机复现
 
