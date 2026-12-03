@@ -1,11 +1,14 @@
 """Validate matched monitor evidence and export independently solved P2 nodes."""
 import csv
+from concurrent.futures import ThreadPoolExecutor
 import math
+import os
+import time
 
 import numpy as np
 
 from run_p2 import (BASE, FIXTURES, OPTIONS, PHASE3, ROOT, cases, digest, monitor_data,
-                    run_member, tag, write_json)
+                    non_fullwave_affinity, resources, run_member, write_json)
 
 REPOSITORY = ROOT.parents[2]
 ANCHOR = 26.0
@@ -91,7 +94,7 @@ def write_table(filename, rows):
     if not rows:
         return
     path = ROOT / filename
-    temporary = path.with_suffix(".tmp")
+    temporary = path.with_suffix(f".{os.getpid()}.{time.time_ns()}.tmp")
     fields = list(dict.fromkeys(k for row in rows for k in row))
     with temporary.open("w", newline="", encoding="utf-8") as stream:
         writer = csv.DictWriter(stream, fieldnames=fields)
@@ -107,11 +110,12 @@ def export(rows):
                       key=lambda row: row["angle_deg"])
     write_table("beamprop_baseline_native.csv", baseline)
     write_table("beamprop_peak_neighbors_native.csv",
-                [row for row in complete if row["stage"] == "peak_neighbor"])
-    by_angle = {row["angle_deg"]: row for row in baseline}
+                [row for row in complete if row["stage"] in ("peak_neighbor", "small_peak_neighbor")])
+    by_angle = {row["angle_deg"]: row for row in complete
+                if row["stage"] in ("baseline", "peak_neighbor", "small_peak_neighbor")}
     comparisons = []
     for row in complete:
-        if row["stage"] in ("baseline", "peak_neighbor") or row["angle_deg"] not in by_angle:
+        if row["stage"] in ("baseline", "peak_neighbor", "small_peak_neighbor") or row["angle_deg"] not in by_angle:
             continue
         base = by_angle[row["angle_deg"]]
         changes = {}
@@ -125,12 +129,38 @@ def export(rows):
     write_table("beamprop_convergence_native.csv", comparisons)
 
 
+def inspect_case(row, exe, inputs, hashes, solver_hash, allow):
+    a = row["angle_deg"]
+    config = tuple(row[key] for key in ("grid_um", "step_um", "pad_um", "pade_order",
+                                        "boundary", "grid_shift_fraction_xy"))
+    finished, blocked = [], False
+    for pair in (False, True):
+        role = "pair" if pair else "control"
+        state, attempt = run_member(exe, inputs, hashes, solver_hash, a, config, pair, allow)
+        row[role + "_status"] = state
+        for suffix, value in zip(("evidence", "design_sha256", "monitor_sha256", "log_sha256"),
+                                 evidence(attempt)):
+            row[role + "_" + suffix] = value
+        finished.append(attempt)
+        if state in ("resource_deferred", "P0 host resource reserve", "paused", "operator pause",
+                     "license unavailable"):
+            allow = False
+            blocked = True
+    row["state"] = "incomplete"
+    if all(finished):
+        try:
+            row.update(reduce_pair(a, config, *finished))
+            row["state"] = "paired_native"
+        except ValueError as error:
+            row.update(state="invalid_native_pair", reason=str(error))
+    return blocked
+
+
 def process_queue(exe, inputs, hashes, solver_hash, inventory):
     from os import environ
     phase = environ.get("P2_QUEUE_PHASE", "all")
-    work = list(cases())
-    # Run cheap missing baselines before the very long 0.25–0.75 degree cases.
     angle_order = {a: i for i, a in enumerate((7.5, 10, 40, 5, 20, 30, 1))}
+    small_stages = ("small_peak_neighbor", "small_peak_grid", "small_peak_step")
     def priority(item):
         stage, a, _ = item
         if stage == "baseline":
@@ -139,52 +169,59 @@ def process_queue(exe, inputs, hashes, solver_hash, inventory):
             return (1, abs(a-7.5), a)
         if stage == "peak_resolution":
             return (2, abs(a-7.5), a)
-        return (3, angle_order[a], stage)
-    work.sort(key=priority)
+        if stage in small_stages:
+            return (4, small_stages.index(stage), -a)
+        return (3 if a == 7.5 else 5, angle_order[a], stage)
     rows = []
-    by_key = {}
-    stop_dispatch = inventory
-    completed_baselines = 0
-    limits = {"baseline": ("baseline",), "peak": ("peak_neighbor", "peak_resolution")}
-    for stage, a, config in work:
+    for stage, a, config in sorted(cases(), key=priority):
         g, z, pad, order, bc, shift = config
         row = dict(stage=stage, angle_deg=a, grid_um=g, step_um=z, pad_um=pad, pade_order=order,
                    boundary=bc, grid_shift_fraction_xy=shift, **geometry(a, config))
-        row["state"] = "pending"
+        inspect_case(row, exe, inputs, hashes, solver_hash, False)
         rows.append(row)
-        by_key[(stage, a, config)] = row
-    if not (ROOT / "p2_queue.csv").exists():
-        export(rows)
-    for stage, a, config in work:
-        row = by_key[(stage, a, config)]
-        allow = not stop_dispatch and (phase == "all" or stage in limits.get(phase, ()))
-        if stage != "baseline" and completed_baselines != sum(s == "baseline" for s, _, _ in work):
-            allow = False
-        outputs = []
-        for pair in (False, True):
-            role = "pair" if pair else "control"
-            state, attempt = run_member(exe, inputs, hashes, solver_hash, a, config, pair, allow)
-            row[role + "_status"] = state
-            for suffix, value in zip(("evidence", "design_sha256", "monitor_sha256", "log_sha256"),
-                                     evidence(attempt)):
-                row[role + "_" + suffix] = value
-            outputs.append(attempt)
-            if state in ("resource_deferred", "P0 host resource reserve", "paused", "operator pause",
-                         "license unavailable"):
-                allow = False
-                stop_dispatch = True
-        if all(outputs):
-            try:
-                row.update(reduce_pair(a, config, *outputs))
-                row["state"] = "paired_native"
-                if stage == "baseline":
-                    completed_baselines += 1
-            except ValueError as error:
-                row.update(state="invalid_native_pair", reason=str(error))
-        else:
-            row["state"] = "incomplete"
-        export(rows)
-    return 0
+    export(rows)
+    if inventory:
+        return 0
+    limits = {"baseline": ("baseline",), "peak": ("peak_neighbor", "peak_resolution"), "small": small_stages}
+    groups = {}
+    for row in rows:
+        a = row["angle_deg"]
+        classification = priority((row["stage"], a, None))[0]
+        groups.setdefault(classification, []).append(row)
+    setting = ROOT / "worker_limit.local"
+    desired = int(setting.read_text().strip()) if setting.is_file() else 1
+    with ThreadPoolExecutor(max_workers=2 if desired == 2 else 1) as pool:
+        for group, plan in groups.items():
+            if group > 0 and any(r["stage"] == "baseline" and r["state"] != "paired_native" for r in rows):
+                break
+            pending = [row for row in plan if row["state"] == "incomplete"
+                       and (phase == "all" or row["stage"] in limits.get(phase, ()))]
+            while pending:
+                selected = [pending.pop(0)]
+                if desired == 2 and pending and dual_headroom():
+                    first, next_row = selected[0], pending[0]
+                    fields = ("angle_deg", "grid_um", "step_um", "pad_um",
+                              "pade_order", "boundary", "grid_shift_fraction_xy")
+                    if any(first[key] != next_row[key] for key in fields):
+                        selected.append(pending.pop(0))
+                futures = [pool.submit(inspect_case, row, exe, inputs, hashes, solver_hash, True)
+                           for row in selected]
+                blocked = [future.result() for future in futures]
+                export(rows)
+                if any(blocked):
+                    print("P2 dispatch paused; matched native progress saved.", flush=True)
+                    return 1
+    return int(any(row["state"] != "paired_native"
+                   and (phase == "all" or row["stage"] in limits.get(phase, ())) for row in rows))
+
+
+def dual_headroom():
+    gib = 2**30
+    sample = resources()
+    available_cpus = non_fullwave_affinity()
+    return (sample["available_bytes"] >= 3*gib and sample["commit_available_bytes"] >= 4*gib
+            and sample["cpu_percent"] < 65 and len(available_cpus) >= 4
+            and (not sample["fullwave_processes"] or len(available_cpus) <= 16))
 
 
 def stats():

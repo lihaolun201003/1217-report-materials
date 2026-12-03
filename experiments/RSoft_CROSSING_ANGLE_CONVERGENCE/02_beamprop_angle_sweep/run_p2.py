@@ -32,6 +32,7 @@ ANGLES = sorted({*range(1, 41), .25, .5, .75, 5.153763, 5.5, 6.5, 7.5, 8.5,
 BASE = (.25, .35, 24, 2, "BC_STBC", 0)
 OPTIONS = {"monitor_step_size": 4, "num_threads": 2}
 FIXTURES = (1, 5, 7.5, 10, 20, 30, 40)
+SMALL_PEAK_NEIGHBORS = (.625, .875, 1.5, 1.75, 2.25, 2.5)
 
 
 def cases():
@@ -42,6 +43,12 @@ def cases():
     for a in (7.25, 7.5, 7.75):
         for grid, step in ((.175, .35), (.125, .175), (.10, .125)):
             yield "peak_resolution", a, (grid, step, *BASE[2:])
+    for a in SMALL_PEAK_NEIGHBORS:
+        yield "small_peak_neighbor", a, BASE
+    for a in (.5, .75, 1, 1.75, 2, 2.25):
+        yield "small_peak_grid", a, (.2, *BASE[1:])
+    for a in (.75, 2):
+        yield "small_peak_step", a, (BASE[0], .175, *BASE[2:])
     for a in FIXTURES:
         for axis, values in (
             (0, (.30, .20, .175, .15, .125, .10, .0875)),
@@ -229,6 +236,29 @@ def launch(exe, attempt, initial, timeout):
 
 
 def run_member(exe, source_inputs, input_hashes, solver_hash, a, config, pair, allow_launch):
+    if not allow_launch:
+        return _run_member(exe, source_inputs, input_hashes, solver_hash, a, config, pair, False)
+    lock_dir = ROOT / "native_local" / "case_locks"
+    lock_dir.mkdir(parents=True, exist_ok=True)
+    name = tag(a, config) + ("_pair" if pair else "_control")
+    with (lock_dir / f"{name}.lock").open("a+b") as lock:
+        if lock.tell() == 0:
+            lock.write(b"0")
+            lock.flush()
+        lock.seek(0)
+        try:
+            msvcrt.locking(lock.fileno(), msvcrt.LK_NBLCK, 1)
+        except OSError:
+            print(f"DEFER {name}: another P2 worker holds the case lock", flush=True)
+            return "already_running", None
+        try:
+            return _run_member(exe, source_inputs, input_hashes, solver_hash, a, config, pair, True)
+        finally:
+            lock.seek(0)
+            msvcrt.locking(lock.fileno(), msvcrt.LK_UNLCK, 1)
+
+
+def _run_member(exe, source_inputs, input_hashes, solver_hash, a, config, pair, allow_launch):
     name = tag(a, config) + ("_pair" if pair else "_control")
     design = design_for(a, config, pair)
     parameters = {"input_sha256": hashlib.sha256(design).hexdigest(), "solver_sha256": solver_hash,
@@ -256,6 +286,8 @@ def run_member(exe, source_inputs, input_hashes, solver_hash, a, config, pair, a
         write_json(ROOT / "dispatch_status.json", {"status": "resource_deferred", "resources": initial,
                                                    "case": name, "utc": time.time()})
         return "resource_deferred", None
+    if (ROOT / "PAUSED").exists():
+        return "paused", None
     attempt = destination / f"attempt-{time.time_ns()}"
     attempt.mkdir(parents=True)
     (attempt / "design.ind").write_bytes(design)

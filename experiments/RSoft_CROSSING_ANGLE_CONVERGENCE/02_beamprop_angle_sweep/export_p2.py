@@ -55,7 +55,7 @@ def plot_baseline(baseline, neighbors):
     for ax in axes:
         ax.set(xlim=(0, 40.5), xlabel="Crossing angle (°)")
         ax.grid(alpha=.20)
-    axes[0].annotate("0°: no independent crossing", xy=(.02, .93), xycoords="axes fraction", va="top")
+    axes[0].annotate("0°: no independent crossing", xy=(.16, .93), xycoords="axes fraction", va="top")
     for ax in (axes[0], axes[2]):
         ax.legend(fontsize=8, frameon=False)
     save(fig, "beamprop_baseline")
@@ -73,17 +73,39 @@ def plot_baseline(baseline, neighbors):
     ax.legend(fontsize=8, frameon=False)
     save(fig, "beamprop_peak_neighborhood")
 
+    fig, axs = plt.subplots(2, 1, figsize=(7.6, 6.5), sharex=True, layout="constrained")
+    for scope, label, color in (("fund", "Fundamental", "#1c547c"), ("guided", "Guided modes", "#a74724")):
+        for source, marker, entry in ((baseline, "o", "baseline"), (neighbors, "D", "extra angle")):
+            selected = [r for r in source if float(r["angle_deg"]) <= 3.25]
+            if not selected:
+                continue
+            axs[0].scatter([float(r["angle_deg"]) for r in selected],
+                           [float(r[f"{scope}_extra_il_db"]) for r in selected],
+                           color=color, marker=marker, label=f"{label}, {entry}", s=23)
+            resolved = [r for r in selected if r[f"{scope}_p3_status"] == "candidate_above_background"]
+            axs[1].scatter([float(r["angle_deg"]) for r in resolved],
+                           [float(r[f"{scope}_p3_candidate_db"]) for r in resolved],
+                           color=color, marker=marker, s=23)
+    axs[0].set_ylabel("Excess loss (dB)")
+    axs[1].set(xlim=(.15, 3.25), xlabel="Crossing angle (°)", ylabel="Forward P3 candidate (dB)")
+    axs[0].legend(fontsize=8, frameon=False)
+    for ax in axs:
+        ax.grid(alpha=.2)
+    save(fig, "beamprop_small_angle_peaks")
+
 
 def plot_convergence(baseline, control):
-    if not control:
+    if not any(row["stage"] in ("control_0", "control_1", "peak_resolution") for row in control):
         return
     fig, axes = plt.subplots(2, 2, figsize=(9, 6.7), layout="constrained")
     starts = {r["angle_deg"]: r for r in baseline}
     for column, stage, key, title in ((0, "control_0", "grid_um", "Transverse grid (µm)"),
                                       (1, "control_1", "step_um", "Propagation step (µm)")):
-        angles = sorted({r["angle_deg"] for r in control if r["stage"] == stage}, key=float)
+        selected = [r for r in control if r["stage"] == stage or (
+            stage == "control_0" and r["stage"] == "peak_resolution" and r["step_um"] == "0.35")]
+        angles = sorted({r["angle_deg"] for r in selected}, key=float)
         for a in angles:
-            rows = [r for r in control if r["stage"] == stage and r["angle_deg"] == a]
+            rows = [r for r in selected if r["angle_deg"] == a]
             for axis, scope in zip(axes[:, column], ("fund", "guided")):
                 comparable = sorted([starts[a], *rows], key=lambda row: float(row[key]))
                 axis.plot([float(r[key]) for r in comparable],
@@ -123,7 +145,7 @@ def resource_rows():
 def assess(baseline, neighbors, control, queue):
     settings = ("grid_um", "step_um", "pad_um", "pade_order", "boundary", "grid_shift_fraction_xy")
     indexed = {tuple(row[key] for key in ("angle_deg", *settings)): row
-               for row in [*baseline, *neighbors, *control]}
+               for row in queue if row["state"] == "paired_native"}
     triplets = []
     for grid, step in (("0.25", "0.35"), ("0.175", "0.35"), ("0.125", "0.175"), ("0.1", "0.125")):
         rows = [indexed.get((angle, grid, step, "24", "2", "BC_STBC", "0"))
@@ -138,7 +160,7 @@ def assess(baseline, neighbors, control, queue):
     acceptance = []
     for angle in FIXTURES:
         target = [row for row in queue if row["angle_deg"] == str(angle)
-                  and row["stage"] not in ("baseline", "peak_neighbor")]
+                  and row["stage"] not in ("baseline", "peak_neighbor", "small_peak_neighbor")]
         observed = [row for row in control if row["angle_deg"] == str(angle)]
         for scope in ("fund", "guided"):
             spans = {}
@@ -174,7 +196,7 @@ def summarize():
     resources = resource_rows()
     write_table("beamprop_runtime_resources.csv", resources)
     plot_baseline(baseline, neighbors)
-    plot_convergence(baseline, control)
+    plot_convergence([*baseline, *neighbors], control)
     summary = {
         "baseline_pairs_done": len(baseline),
         "baseline_pairs_planned": sum(r["stage"] == "baseline" for r in queue),
@@ -183,9 +205,15 @@ def summarize():
         "baseline_mixed_pairs": sum(r["pair_status"] != r["control_status"] for r in baseline),
         "baseline_angles_unavailable": [r["angle_deg"] for r in queue
                                         if r["stage"] == "baseline" and r["state"] != "paired_native"],
-        "control_pairs_done": len(control), "peak_followup_pairs_done": len(neighbors),
-        "control_pairs_planned": sum(r["stage"] not in ("baseline", "peak_neighbor") for r in queue),
-        "peak_followup_pairs_planned": sum(r["stage"] == "peak_neighbor" for r in queue),
+        "control_pairs_done": len(control),
+        "control_unique_configs_done": len({tuple(r[key] for key in
+            ("angle_deg", "grid_um", "step_um", "pad_um", "pade_order", "boundary", "grid_shift_fraction_xy"))
+            for r in control}),
+        "control_pairs_new_native": sum(r["pair_status"] == r["control_status"] == "new_native" for r in control),
+        "control_pairs_reused": sum(r["pair_status"] == r["control_status"] == "phase3_native" for r in control),
+        "peak_followup_pairs_done": len(neighbors),
+        "control_pairs_planned": sum(r["stage"] not in ("baseline", "peak_neighbor", "small_peak_neighbor") for r in queue),
+        "peak_followup_pairs_planned": sum(r["stage"] in ("peak_neighbor", "small_peak_neighbor") for r in queue),
         "new_native_successes": sum(r["status"] == "success" for r in resources),
         "failed_attempts": [{key: r[key] for key in ("case", "attempt", "failure")}
                             for r in resources if r["status"] == "failed"],
@@ -216,6 +244,20 @@ def summarize():
                                   above_higher_neighbor_db=val(row)-max(val(left), val(right)),
                                   status="C_pending_convergence_and_cross_solver"))
     summary["local_peaks_5_to_15_deg"] = peaks
+    small_angles = sorted([r for r in [*baseline, *neighbors] if float(r["angle_deg"]) <= 4],
+                          key=lambda r: float(r["angle_deg"]))
+    small = []
+    for left, row, right in zip(small_angles, small_angles[1:], small_angles[2:]):
+        for scope in ("fund", "guided"):
+            value = lambda member: float(member[f"{scope}_extra_il_db"])
+            prominence = value(row)-max(value(left), value(right))
+            if prominence > 0:
+                small.append(dict(scope=scope, angle_deg=float(row["angle_deg"]), loss_db=value(row),
+                                  left_angle_deg=float(left["angle_deg"]), right_angle_deg=float(right["angle_deg"]),
+                                  above_higher_neighbor_db=prominence,
+                                  status="C_pending_convergence_and_cross_solver"))
+    summary["small_angle_peak_candidates"] = small
+    write_table("beamprop_small_angle_peaks_native.csv", small)
     acceptance, resolution = assess(baseline, neighbors, control, queue)
     write_table("beamprop_acceptance.csv", acceptance)
     write_table("beamprop_peak_resolution.csv", resolution)
