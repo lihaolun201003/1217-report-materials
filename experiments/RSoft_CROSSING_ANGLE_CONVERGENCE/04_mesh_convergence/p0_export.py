@@ -1,0 +1,196 @@
+"""Build shareable P0 CSVs, evidence index and plots from the native case ledger."""
+import argparse
+import csv
+import json
+import math
+from pathlib import Path
+
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+
+from p0_run import ANGLES, GRIDS, MATRIX, STUDY, case_name, read_json
+from run_rsoft import write_json
+
+OUT = STUDY / "04_mesh_convergence"
+FIG = STUDY / "figures"
+COMPLETE = {"new_native", "strict_history", "mixed_native_strict_history"}
+SCOPE = ("fund", "guided_relative_only")
+
+
+def write_csv(path, rows, fields):
+    tmp = path.with_suffix(".csv.tmp")
+    with tmp.open("w", encoding="utf-8", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=fields, lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)
+    tmp.replace(path)
+
+
+def summarize(root):
+    matrix, data, evidence = [], [], []
+    for priority, (angle, grid) in enumerate(MATRIX, 1):
+        key = case_name(angle, grid)
+        path = root / "state" / (key + ".json")
+        state = read_json(path) if path.is_file() else {}
+        row = dict(case_id=key, phase="P0", angle_deg=angle, grid_um=grid,
+                   queue_priority=priority, status=state.get("status", "not_run"),
+                   reason=state.get("reason", ""), active_variant=state.get("active_variant", ""))
+        matrix.append(row)
+        for obs in state.get("observables", []):
+            if "excess_il_db" in obs:
+                replay = -10 * math.log10(obs["pair_tail_ratio"] / obs["control_tail_ratio"])
+                if not math.isclose(replay, obs["excess_il_db"], abs_tol=1e-12):
+                    raise ValueError(f"De-embedding replay disagrees in {key}")
+            data.append(dict(case_id=key, angle_deg=angle, grid_um=grid,
+                             case_status=row["status"], **obs))
+        variants = state.get("variants", {})
+        if variants or state.get("attempt_history"):
+            evidence.append(dict(case_id=key, status=row["status"], variants=variants,
+                                 attempts=state.get("attempt_history", [])))
+    return matrix, data, evidence
+
+
+def comparisons(data):
+    rows = []
+    eligible = {
+        (row["angle_deg"], row["grid_um"], row["port"], row["scope"]): row
+        for row in data if row["distance_um"] == 10 and row["case_status"] in COMPLETE
+    }
+    for angle in sorted(ANGLES):
+        for coarse, fine in zip(GRIDS, GRIDS[1:]):
+            for port, scope, field, tolerance in (
+                ("P2", "fund", "excess_il_db", .005),
+                ("P2", "guided_relative_only", "excess_il_db", .005),
+                ("P3", "fund", "xt_candidate_db", 1.0),
+                ("P4", "fund", "xt_candidate_db", 1.0),
+            ):
+                a = eligible.get((angle, coarse, port, scope), {})
+                b = eligible.get((angle, fine, port, scope), {})
+                delta = None
+                if field in a and field in b:
+                    delta = abs(a[field] - b[field])
+                    status = "within_project_threshold" if delta <= tolerance else "exceeds_project_threshold"
+                elif a and b:
+                    status = "not_comparable_at_observed_resolution"
+                else:
+                    status = "missing_observation"
+                rows.append(dict(angle_deg=angle, coarse_grid_um=coarse, fine_grid_um=fine,
+                                 port=port, scope=scope, abs_change_db=delta,
+                                 threshold_db=tolerance, screen_status=status))
+    return rows
+
+
+def core_rows(data, scope):
+    return [row for row in data if row["scope"] == scope and row["port"] == "P2"
+            and row["distance_um"] == 10 and row["case_status"] in COMPLETE and "excess_il_db" in row]
+
+
+def save(fig, name):
+    for ext in ("png", "svg", "pdf"):
+
+        path = FIG / f"{name}.{ext}"
+        metadata = {"Date": None} if ext == "svg" else {"CreationDate": None, "ModDate": None} if ext == "pdf" else {}
+        fig.savefig(path, dpi=180, bbox_inches="tight", metadata=metadata)
+        if ext == "svg":
+            content = path.read_text(encoding="utf-8")
+            path.write_text("\n".join(line.rstrip() for line in content.splitlines()) + "\n",
+                            encoding="utf-8", newline="\n")
+    plt.close(fig)
+
+
+def plot(data):
+    plt.rcParams.update({"figure.facecolor": "white", "font.size": 10, "svg.fonttype": "none",
+                         "pdf.fonttype": 42, "svg.hashsalt": "rsoft-p0", "axes.spines.top": False, "axes.spines.right": False})
+    colors = dict(zip(sorted(ANGLES), ("#216869", "#B94530", "#826322", "#425E91")))
+    markers = {"new_native": "o", "strict_history": "s", "mixed_native_strict_history": "D"}
+    source_name = {"new_native": "New native", "strict_history": "Strict historical",
+                   "mixed_native_strict_history": "Mixed matched pair"}
+    for xkey, grouping, name in (("grid_um", "angle_deg", "p0_mesh_response"),
+                                 ("angle_deg", "grid_um", "p0_matched_angle_response")):
+        fig, axes = plt.subplots(1, 2, figsize=(10.2, 4.0), sharey=True, layout="constrained")
+        for ax, scope, title in zip(axes, SCOPE, ("Fundamental mode", "Six-mode relative candidate")):
+            rows = core_rows(data, scope)
+            groups = sorted({r[grouping] for r in rows})
+            for i, group in enumerate(groups):
+                values = sorted((r for r in rows if r[grouping] == group), key=lambda r: r[xkey])
+                color = colors[group] if grouping == "angle_deg" else plt.get_cmap("viridis")((i + 1) / 11)
+                label = f"{group:g}°" if grouping == "angle_deg" else f"{group:g} µm"
+                ax.plot([r[xkey] for r in values], [r["excess_il_db"] for r in values],
+                        linewidth=1.0, alpha=.72, color=color, label=label)
+                for r in values:
+                    ax.scatter(r[xkey], r["excess_il_db"], marker=markers[r["case_status"]],
+                               s=39, color=color, zorder=3)
+            ax.set_title(title, loc="left", fontsize=11, fontweight="semibold")
+            ax.set_xlabel("Mesh spacing (µm)" if xkey == "grid_um" else "Crossing angle (°)")
+            ax.grid(axis="y", alpha=.23)
+            ax.set_xticks(sorted(GRIDS) if xkey == "grid_um" else sorted(ANGLES))
+            if xkey == "grid_um":
+                ax.tick_params(axis="x", labelrotation=45)
+                ax.invert_xaxis()
+            if groups:
+                ax.legend(frameon=False, ncols=2, fontsize=8)
+        axes[0].set_ylabel("Matched excess insertion loss (dB)")
+        present = [s for s in markers if any(r["case_status"] == s for r in data)]
+        handles = [plt.Line2D([], [], marker=markers[s], color="#202931", linewidth=0,
+                              label=source_name[s]) for s in present]
+        if handles:
+            fig.legend(handles=handles, frameon=False, loc="outside lower center", ncols=len(handles))
+        save(fig, name)
+
+    fig, axes = plt.subplots(1, 2, figsize=(9.4, 4.3), layout="constrained")
+    for ax, scope, title in zip(axes, SCOPE, ("Fundamental mode", "Six-mode relative candidate")):
+        for a in ANGLES:
+            ax.scatter([a] * len(GRIDS), GRIDS, s=38, c="#e7ebef", marker="s")
+        rows = core_rows(data, scope)
+        if rows:
+            values = ax.scatter([r["angle_deg"] for r in rows], [r["grid_um"] for r in rows],
+                                s=58, c=[r["excess_il_db"] for r in rows], marker="s", cmap="viridis")
+            fig.colorbar(values, ax=ax, label="Excess IL (dB)", shrink=.84)
+        ax.set_xticks(sorted(ANGLES))
+        ax.set_yticks(sorted(GRIDS))
+        ax.set_xlabel("Crossing angle (°)")
+        ax.set_title(title, loc="left", fontsize=11, fontweight="semibold")
+    axes[0].set_ylabel("Mesh spacing (µm)")
+    fig.supxlabel("Grey squares indicate no usable observation", fontsize=9)
+    save(fig, "p0_angle_mesh_matrix")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--native-root", type=Path, required=True)
+    args = parser.parse_args()
+    root = args.native_root.resolve(strict=True)
+    matrix, data, evidence = summarize(root)
+    FIG.mkdir(exist_ok=True)
+    manifest = dict(
+        phase="P0", frozen_main="922eb87d3aa174afe2ff72b4132c88d77dbf3cf3",
+        phase5_comparison="27a1c011858c0da46501a6cb1b1f9445b00f1a91",
+        branch="codex/rsoft-crossing-angle-convergence",
+        solver="RSoft FullWAVE 2020.03", mpi_ranks=4, simultaneous_cases=1,
+        model=dict(wavelength_um=1.31, core_index=1.5065, cladding_index=1.5,
+                   width_normal_um=7, height_um=7, pml_width_um=2,
+                   domain_xyz_um=[[-18, 18], [0, 10], [-18, 18]],
+                   symmetry="y-even TM fundamental", launch="Phase 3 native TM waveguide mode",
+                   launch_z_um=-14, port_distances_um=[8, 10, 12],
+                   aperture_um=16, maximum_ct_um=150,
+                   time_step="FullWAVE automatic; realized cdt is in native evidence"),
+        evidence_roots=dict(new_native="native-root/runs",
+                            strict_history="phase3-history/02_fullwave_convergence"),
+        input_fingerprint=read_json(root / "fingerprint.json"), cases=evidence,
+    )
+    write_csv(STUDY / "experiment_matrix.csv", matrix, list(matrix[0]))
+    obs_fields = ("case_id angle_deg grid_um case_status port distance_um scope native_input_overlap_min "
+                  "status pair_tail_ratio control_tail_ratio observed_floor excess_il_db tail_delta_db "
+                  "conditional_xt_threshold_db xt_candidate_db").split()
+    write_csv(OUT / "p0_native_observables.csv", data, obs_fields)
+    checks = comparisons(data)
+    write_csv(OUT / "p0_adjacent_mesh_checks.csv", checks, list(checks[0]))
+    write_json(STUDY / "simulation_manifest.json", manifest)
+    plot(data)
+    print({status: sum(row["status"] == status for row in matrix)
+           for status in sorted({row["status"] for row in matrix})})
+
+
+if __name__ == "__main__":
+    main()

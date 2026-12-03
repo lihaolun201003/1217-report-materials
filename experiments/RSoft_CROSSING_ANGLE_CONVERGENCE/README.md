@@ -1,0 +1,22 @@
+# RSoft 交叉角度与网格灵敏度
+
+当前工作在 P0。根目录 `experiment_matrix.csv` 记录全部 40 对交叉／直参考的状态。`simulation_manifest.json` 记录物理配置、执行参数及相对证据索引。原生场、原始运行日志和临时文件留在 Windows 的独立原生输出目录。
+
+- [P0 任务规格](SPEC.md)
+- [进度检查点](P0_CHECKPOINT.md)
+- [去嵌结果及串扰分辨线](04_mesh_convergence/p0_native_observables.csv)
+- [相邻网格筛选](04_mesh_convergence/p0_adjacent_mesh_checks.csv)
+- [网格响应](figures/p0_mesh_response.pdf)、[同网格角度响应](figures/p0_matched_angle_response.pdf)、[角度–网格观测图](figures/p0_angle_mesh_matrix.pdf)
+
+## 本机复现
+
+在独立工作树根目录运行 PowerShell。先将 `$p0Native`、`$phase3History`、`$rsoftInstall` 指向独立原生输出目录、只读 Phase 3 历史目录与已授权的 2020.03 安装目录。Phase 3 历史目录内需要 `00_baseline_audit/orthogonal_reference_fields/mode_*` 的 36 个参考场，校验值见清单。Python 需 numpy、psutil、pywin32 和 matplotlib。
+
+```powershell
+$p0 = 'experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/04_mesh_convergence'
+python -B "$p0/p0_run.py" --native-root $p0Native --history $phase3History --install $rsoftInstall --audit-history
+python -B "$p0/p0_run.py" --native-root $p0Native --history $phase3History --install $rsoftInstall --cases a60_g0.18 a75_g0.18
+python -B "$p0/p0_export.py" --native-root $p0Native
+```
+
+省略 `--cases` 执行完整 P0 矩阵。原生结果和每例状态随完成写盘。重跑时按原生输出与输入指纹校验，有效结果直接复用。Windows 原生进程使用受限作业和低于正常的优先级。四个 MPI rank 共同计算一个算例，交叉和参考先后执行。默认每个失败的原生算例重试一次。历史归档目录只读。

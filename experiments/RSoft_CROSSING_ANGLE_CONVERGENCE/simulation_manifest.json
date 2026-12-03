@@ -1,0 +1,231 @@
+{
+  "phase": "P0",
+  "frozen_main": "922eb87d3aa174afe2ff72b4132c88d77dbf3cf3",
+  "phase5_comparison": "27a1c011858c0da46501a6cb1b1f9445b00f1a91",
+  "branch": "codex/rsoft-crossing-angle-convergence",
+  "solver": "RSoft FullWAVE 2020.03",
+  "mpi_ranks": 4,
+  "simultaneous_cases": 1,
+  "model": {
+    "wavelength_um": 1.31,
+    "core_index": 1.5065,
+    "cladding_index": 1.5,
+    "width_normal_um": 7,
+    "height_um": 7,
+    "pml_width_um": 2,
+    "domain_xyz_um": [
+      [
+        -18,
+        18
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        -18,
+        18
+      ]
+    ],
+    "symmetry": "y-even TM fundamental",
+    "launch": "Phase 3 native TM waveguide mode",
+    "launch_z_um": -14,
+    "port_distances_um": [
+      8,
+      10,
+      12
+    ],
+    "aperture_um": 16,
+    "maximum_ct_um": 150,
+    "time_step": "FullWAVE automatic; realized cdt is in native evidence"
+  },
+  "evidence_roots": {
+    "new_native": "native-root/runs",
+    "strict_history": "phase3-history/02_fullwave_convergence"
+  },
+  "input_fingerprint": {
+    "solver_sha256": "7de27453636534f92fe536b658528ce7815b6b247024b11dff908a59eb83bb6a",
+    "launcher_sha256": "d901c50be6f912327e52c38aabee12b3db8efb589ac55db36d34e9c287d4814b",
+    "mpi": 4,
+    "auxiliary_sha256": {
+      "mode_ex.m00": "39777bf5492c1222cec313791cbc0d09afd1d134359b05bb5dfc48b2e342b6ec",
+      "mode_ex.m01": "f4648db3706264473bc6d3fd0eed298cb9055116d99a8940660bcaac52c4e1f0",
+      "mode_ex.m02": "136299dd007b86fe3cb78c04dca0f3622eb324ffca9d0d52e8d3b9cf5e3d6bea",
+      "mode_ex.m03": "b3fa915064b91464c54363143b2066de908ae9205b0b3f672e248c228226c7c5",
+      "mode_ex.m04": "749e264485f541dde814f6ad1dfef2486ffc6372e8c0150c7a6c11c1120ae4ae",
+      "mode_ex.m05": "47c27c007a8849de222c7c9dd3b0b1172a503401cd5ac637ae1e588568f4861b",
+      "mode_ey.m00": "37a400dccf00606708b76bcf54c80873fe5d68e45b1a302d40fde26008c892dc",
+      "mode_ey.m01": "dcf56cd2db63e4a1ed7a18ef3d93f28abc8295520287e0bdd7def8e878bf91b1",
+      "mode_ey.m02": "394bc1fb484d674ebe285259d12d48ad5a2804165265ebc79fe90fabfbf500d8",
+      "mode_ey.m03": "e1f9f6d78a2999b93bf7957750642043e0cfa4d466d2a9b762cbe28f34f96fea",
+      "mode_ey.m04": "52d82473f747f908e2b64631fbf6568f72c3c24337cb469ea11696a7f18107db",
+      "mode_ey.m05": "446482fee2e32d612595807d2d63c1d9c3f3918f5475def930db617c764f2d80",
+      "mode_ez.m00": "a021f709cba5e519e7baa7e5354c6350428b3b8a87074da4bcbd11c7d0294922",
+      "mode_ez.m01": "2ecf4e27ab1aebaf288d8cf007cb7c6d04334b5ff20eb8101cc5fc096f3a2a6a",
+      "mode_ez.m02": "415a423952e724b18dcbdbe32907545777307c0bd8176084f39c16f8ec32edab",
+      "mode_ez.m03": "796afe0021d1e5b2ad393cb39b7ca9b00d46d745bc814ec4a8e54f11f38574d2",
+      "mode_ez.m04": "caf338c763d393f3de8ff5ccfe874b742c08d568ab0c612d0e50e3beda868e8f",
+      "mode_ez.m05": "2421a1d5195aecc828cec11258bc6abdc20d5ff67e38a8951edc46f49a16443a",
+      "mode_hx.m00": "cfcfba6bf2a4c8e90a9873a1822141045bd0e172f7e3bb1e3c1ac834dd3f9392",
+      "mode_hx.m01": "3c84fc8371f4ea8527ec7298698ac5dee542ac945f7ddc221e2d8f4bb8154071",
+      "mode_hx.m02": "df2c98e3c39e4659de88b796fb7cbc303b6f4e8d0a73af1ba996b1ab15d730a9",
+      "mode_hx.m03": "c3ec98d6c6492c9f92dbf69fe28a3086459f792395578362f1fd8560b440074a",
+      "mode_hx.m04": "9214698a8887fff35a516140267799b526c6fe29ecc29cc1c45ea9f4ef388ec3",
+      "mode_hx.m05": "28f40dce2112816ccafa5f5a1f2b0aa1ffc46d4ae7ef5b77691bbd162d1d09a5",
+      "mode_hy.m00": "16cb8dfe8465cec52567451a9665e7aeb119ae8404238aadddcdb4d237f28255",
+      "mode_hy.m01": "a844ad3e28c320df1f98c1e1382b7f3078a349f66cffdd9a37096de846217b70",
+      "mode_hy.m02": "e987fee0660b4810ab73d8310d51f7fecb4e5336f63de3f35474bba2e0600fce",
+      "mode_hy.m03": "92575cfd2d9ea2f898e4179148f41564206b0d03e56149fe3c77528bc2f2ee74",
+      "mode_hy.m04": "9c10defef0c8bc17ad64a7a3ea635b272b8689c076b57d8e583f0e63eb5bccf2",
+      "mode_hy.m05": "865e108010b450173f865e886ba75910c188df8afe13f14956ec646671856cff",
+      "mode_hz.m00": "79331d6d6cdb1e158714b50e74b5d660b17abb71bac2138c503a9f3f5872e34e",
+      "mode_hz.m01": "5be545f392272a12de5ee95bcef2776387da798083756e9761d092c3ed39c088",
+      "mode_hz.m02": "daa687f9854f144b060f82309ffbd6194516eb0498f938c7fd898a906714a2a9",
+      "mode_hz.m03": "8ea5b0df50852f3e805a2e50fc22e98cd51b99c641fc9c89195785f0f8994f84",
+      "mode_hz.m04": "2388b4eaf91a1668e6a38f1d584996875c67b9502888b936e7ac061980a68482",
+      "mode_hz.m05": "5e1337f16c143441fe63c3a568d8713ba751a9476fdb59c9a881c49701c53bef"
+    },
+    "options": {},
+    "expected": [
+      "out.tmn"
+    ]
+  },
+  "cases": [
+    {
+      "case_id": "a60_g0.24",
+      "status": "strict_history",
+      "variants": {
+        "control": {
+          "source": "strict_history",
+          "evidence_path": "a60_g0.24_8bb321b94883_control/16100ab2b061d141/attempt-1796056264916199200",
+          "input_sha256": "39c107eb83da61ba9d97ba549e1f5ddc1e74ce4f102ec83b825e34733bc37695",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "e18d0736ad1b69e7d69f3c27f35286f41bc37b0011b02fe486f8f104770161be",
+            "out.tmn": "753b900dcbfeb78be1c3797354990f7225f6edba1fd300c6fdafce243cb7da14",
+            "out.txt": "7b600cbb055ab816c6c20378d69dd1252426aac1e58659c5a27d558adbb6d105"
+          },
+          "execution_seconds": 288.562,
+          "sampled_rank_rss_bytes": 724574208,
+          "job_peak_commit_bytes": null,
+          "final_ct_um": 149.995,
+          "time_step_ct_um": 0.109167,
+          "nx_ny_nz_nt": [
+            167,
+            51,
+            167,
+            1374
+          ],
+          "native_log_sha256": "d5979be99b11e02dfbe8d3d0969b2d2e35e2a37bf821831ce84e680ac29c62d2"
+        },
+        "pair": {
+          "source": "strict_history",
+          "evidence_path": "a60_g0.24_8bb321b94883_pair/d97d57cdb5d0081e/attempt-1796056553640403500",
+          "input_sha256": "9ca3a1fc499a96a562af948e391584d5bc367b23fc017db7e38a4cad21b5a5c6",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "1695f489ccf8de98cdd3b318c4eeedf5d25fa7c23def534c79e9a4c168891fc5",
+            "out.tmn": "5e64bb7c1a8c91a322c1794fcaa58fe5a3ffbb2fc3f1484ef5d54c6583065340",
+            "out.txt": "68840652795836c7d8e2812c7a13d2eefa0590bd9d9200b0476ccba50e31cf4a"
+          },
+          "execution_seconds": 294.5,
+          "sampled_rank_rss_bytes": 725209088,
+          "job_peak_commit_bytes": null,
+          "final_ct_um": 149.995,
+          "time_step_ct_um": 0.109167,
+          "nx_ny_nz_nt": [
+            167,
+            51,
+            167,
+            1374
+          ],
+          "native_log_sha256": "2ce0c3e8843d12f8de79f3cc053587c23984c7e28abee9e624edd30581d0ca3f"
+        }
+      },
+      "attempts": []
+    },
+    {
+      "case_id": "a75_g0.24",
+      "status": "strict_history",
+      "variants": {
+        "control": {
+          "source": "strict_history",
+          "evidence_path": "a75_g0.24_98a600ce6022_control/b81d5d5a324d5cf2/attempt-1796056848333330200",
+          "input_sha256": "58b0a45debdc1b0251eb11e8a5ec356defc1485d496f3c604f480bec5e8ba87d",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "b40454df1a2730444c5aa89ed899ef5b125a5e92c758d2f673183ccde07001b6",
+            "out.tmn": "42d2e2a43c549f0b2dd46c28506c2f7159dcb48b9eca2269a184d829a2835e6e",
+            "out.txt": "bdc4b4fe89bc67be671185b14e1c1e98401a0ad950e91625b4f4cfbcc83c1111"
+          },
+          "execution_seconds": 268.063,
+          "sampled_rank_rss_bytes": 718172160,
+          "job_peak_commit_bytes": null,
+          "final_ct_um": 149.995,
+          "time_step_ct_um": 0.109167,
+          "nx_ny_nz_nt": [
+            167,
+            51,
+            167,
+            1374
+          ],
+          "native_log_sha256": "7bc15d7a85b559006a7fa17089a3dc9e2ca77d180fcfb85793ba3e699960d933"
+        },
+        "pair": {
+          "source": "strict_history",
+          "evidence_path": "a75_g0.24_98a600ce6022_pair/8149c3810630f998/attempt-1796057116575751900",
+          "input_sha256": "7e3a86f42efd0afafb47d0cb01ac796e851b310ac1e86469ed71963cd916b2b6",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "ba576448c710fe52b0f4fe7d5dc5f300d86021477523f89a8c859993a341ccf1",
+            "out.tmn": "8432b48cd7407d2d69eb40f653d0b8fc1994b199a4a834e1af7d7c3db815701a",
+            "out.txt": "2477f16a81fd54d25db11aec78f00137437cca4a68ba35c017d989095757ee27"
+          },
+          "execution_seconds": 306.578,
+          "sampled_rank_rss_bytes": 718938112,
+          "job_peak_commit_bytes": null,
+          "final_ct_um": 149.995,
+          "time_step_ct_um": 0.109167,
+          "nx_ny_nz_nt": [
+            167,
+            51,
+            167,
+            1374
+          ],
+          "native_log_sha256": "a88823a5f66c61cdeafd5a4428f56a213e83d0600942255d5b86754e4c280a31"
+        }
+      },
+      "attempts": []
+    },
+    {
+      "case_id": "a60_g0.18",
+      "status": "running",
+      "variants": {
+        "control": {
+          "source": "new_native",
+          "evidence_path": "a60_g0.18_control/5a567b101689d09a/attempt-1796292863640201000",
+          "input_sha256": "70538b184308f46d2761b9b3f9a25013fa1c40adb1c2ccf3353d552b9fd3fed4",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "e18d0736ad1b69e7d69f3c27f35286f41bc37b0011b02fe486f8f104770161be",
+            "out.tmn": "d12aa860b2947ed15656a440d7aebd244e643a5fbcd6765c61ce403fa8f1067d",
+            "out.txt": "fd5d2627ddf541c4db1c3c8e3a77b0e4fba2a0d544093669359f67e7c2318d79"
+          },
+          "execution_seconds": 247.453,
+          "sampled_rank_rss_bytes": 976846848,
+          "job_peak_commit_bytes": 956456960,
+          "final_ct_um": 149.8313,
+          "time_step_ct_um": 0.081875,
+          "nx_ny_nz_nt": [
+            223,
+            68,
+            223,
+            1832
+          ],
+          "native_log_sha256": "8850736cc17a1422ec4abec2882a3bc5ee569f703e752612764313ba975f5474"
+        }
+      },
+      "attempts": []
+    }
+  ]
+}
