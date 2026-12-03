@@ -143,6 +143,8 @@ def plot(data):
     plt.rcParams.update({"figure.facecolor": "white", "font.size": 10, "svg.fonttype": "none",
                          "pdf.fonttype": 42, "svg.hashsalt": "rsoft-p0", "axes.spines.top": False, "axes.spines.right": False})
     colors = dict(zip(sorted(ANGLES), ("#216869", "#B94530", "#826322", "#425E91")))
+    mesh_colors = dict(zip(GRIDS, ("#6E7480", "#955D7D", "#685937", "#305C9B", "#558EAD",
+                                   "#A7432B", "#137A65", "#7D4294", "#9C5C17", "#2D3036")))
     markers = {"new_native": "o", "strict_history": "s", "mixed_native_strict_history": "D"}
     source_name = {"new_native": "New native", "strict_history": "Strict historical",
                    "mixed_native_strict_history": "Mixed matched pair"}
@@ -152,9 +154,9 @@ def plot(data):
         for ax, scope, title in zip(axes, SCOPE, ("Fundamental mode", "Six-mode relative candidate")):
             rows = core_rows(data, scope)
             groups = sorted({r[grouping] for r in rows})
-            for i, group in enumerate(groups):
+            for group in groups:
                 values = sorted((r for r in rows if r[grouping] == group), key=lambda r: r[xkey])
-                color = colors[group] if grouping == "angle_deg" else plt.get_cmap("viridis")((i + 1) / 11)
+                color = colors[group] if grouping == "angle_deg" else mesh_colors[group]
                 label = f"{group:g}°" if grouping == "angle_deg" else f"{group:g} µm"
                 ax.plot([r[xkey] for r in values], [r["excess_il_db"] for r in values],
                         linewidth=1.0, alpha=.72, color=color, label=label)

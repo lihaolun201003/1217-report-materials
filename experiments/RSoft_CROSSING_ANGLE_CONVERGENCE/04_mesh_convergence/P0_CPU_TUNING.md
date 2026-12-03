@@ -16,3 +16,12 @@
 细网格继续单算例运行。0.24 μm 及更粗的独立 FullWAVE 原生变体可使用通过实测的双路方案，前提是两组物理核分开、余量检查通过且现场不存在其他 FullWAVE。生产资源压力上升时恢复串行。BeamPROP、FemSIM 或不同尺寸的 FullWAVE 矩阵需要各自实测，以上数据来自当前机器与指定负载。
 
 90°、0.24 μm 的生产配对沿用该双路配置，约 142.797 秒，实际重叠 83.812 秒，系统 CPU 平均 9.68%、峰值 20.3%，可用物理内存最低约 4.75 GB。
+
+在当前阶段的原生求解器自然结束后，于独立工作树根目录复现吞吐试验。变量沿用研究 README；脚本会核对原生进程和磁盘、内存余量。
+
+```powershell
+$p0 = 'experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/04_mesh_convergence'
+python -B "$p0/p0_cpu_bench.py" --native-root $p0Native --history $phase3History --install $rsoftInstall
+python -B "$p0/p0_cpu_light_probe.py" --native-root $p0Native --history $phase3History --install $rsoftInstall
+python -B "$p0/p0_run.py" --native-root $p0Native --history $phase3History --install $rsoftInstall --measured-cpu-profile --cases a60_g0.12 a75_g0.12
+```
