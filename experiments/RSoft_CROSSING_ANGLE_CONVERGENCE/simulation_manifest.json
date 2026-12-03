@@ -1829,6 +1829,22 @@
       },
       "attempts": [],
       "dispatch_observations": []
+    },
+    {
+      "case_id": "a90_g0.10",
+      "status": "running",
+      "variants": {},
+      "attempts": [
+        {
+          "role": "control",
+          "status": "interrupted_environment",
+          "reason": "Windows disconnected; process stopped with a partial native monitor trace",
+          "evidence_path": "runs/a90_g0.10_control/4204169ab2d811f9/attempt-1796312325822103100",
+          "partial_monitor_bytes": 200937,
+          "partial_monitor_end_ct_um": 63.04375
+        }
+      ],
+      "dispatch_observations": []
     }
   ]
 }

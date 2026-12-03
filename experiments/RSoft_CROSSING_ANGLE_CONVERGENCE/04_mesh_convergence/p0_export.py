@@ -36,6 +36,12 @@ def write_csv(path, rows, fields):
 
 def native_attempts(root):
     rows = []
+    interrupted = {
+        attempt.get("evidence_path")
+        for state in (root / "state").glob("*.json")
+        for attempt in read_json(state).get("attempt_history", [])
+        if attempt.get("status") == "interrupted_environment"
+    }
     for path in sorted((root / "runs").glob("*/*/attempt-*/execution.json")):
         job = read_json(path)
         traces = path.with_name("resource_trace.json")
@@ -53,7 +59,9 @@ def native_attempts(root):
             peak_job_commit_bytes=(job.get("final_job_sample") or {}).get("peak_job_commit_bytes"),
             sampled_rank_rss_bytes=job.get("sampled_mpi_rank_aggregate_rss_bytes"),
             elapsed_s=job.get("time_s"), return_code=job.get("return_code"),
-            status="success" if job.get("success") else "failed" if "return_code" in job else "running_at_snapshot",
+            status=("success" if job.get("success") else "failed" if "return_code" in job
+                    else "interrupted_environment" if path.parent.relative_to(root).as_posix() in interrupted
+                    else "running_at_snapshot"),
             timed_out=job.get("timed_out", False), cancelled=job.get("cancelled", False),
             solver_error_count=len(job.get("solver_errors", [])),
             resource_trace_sha256=digest(traces) if samples and "return_code" in job else None,
