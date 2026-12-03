@@ -2,16 +2,13 @@
 import csv
 import json
 import math
-from pathlib import Path
-import re
-import statistics
 
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-import numpy as np
 
 from reduce_p2 import ROOT, write_table
+from run_p2 import FIXTURES
 
 
 def read_rows(name):
@@ -26,7 +23,11 @@ def save(fig, stem):
     out = ROOT / "figures"
     out.mkdir(exist_ok=True)
     for suffix in ("png", "svg", "pdf"):
-        fig.savefig(out / f"{stem}.{suffix}", dpi=220, bbox_inches="tight")
+        file = out / f"{stem}.{suffix}"
+        fig.savefig(file, dpi=220, bbox_inches="tight")
+        if suffix == "svg":
+            content = file.read_text(encoding="utf-8")
+            file.write_text("\n".join(line.rstrip() for line in content.splitlines()) + "\n", encoding="utf-8")
     plt.close(fig)
 
 
@@ -119,6 +120,52 @@ def resource_rows():
     return rows
 
 
+def assess(baseline, neighbors, control, queue):
+    settings = ("grid_um", "step_um", "pad_um", "pade_order", "boundary", "grid_shift_fraction_xy")
+    indexed = {tuple(row[key] for key in ("angle_deg", *settings)): row
+               for row in [*baseline, *neighbors, *control]}
+    triplets = []
+    for grid, step in (("0.25", "0.35"), ("0.175", "0.35"), ("0.125", "0.175"), ("0.1", "0.125")):
+        rows = [indexed.get((angle, grid, step, "24", "2", "BC_STBC", "0"))
+                for angle in ("7.25", "7.5", "7.75")]
+        if all(rows):
+            for scope in ("fund", "guided"):
+                powers = [float(row[f"{scope}_extra_il_db"]) for row in rows]
+                triplets.append(dict(scope=scope, grid_um=grid, step_um=step,
+                                     loss_at_7p25_db=powers[0], loss_at_7p5_db=powers[1],
+                                     loss_at_7p75_db=powers[2],
+                                     center_above_higher_flank_db=powers[1]-max(powers[0], powers[2])))
+    acceptance = []
+    for angle in FIXTURES:
+        target = [row for row in queue if row["angle_deg"] == str(angle)
+                  and row["stage"] not in ("baseline", "peak_neighbor")]
+        observed = [row for row in control if row["angle_deg"] == str(angle)]
+        for scope in ("fund", "guided"):
+            spans = {}
+            for stage, key in (("control_0", "grid_um"), ("control_1", "step_um")):
+                axis_rows = sorted((r for r in observed if r["stage"] == stage and r[key]),
+                                   key=lambda r: float(r[key]))[:3]
+                field = "fine_grid" if stage == "control_0" else "fine_step"
+                spans[f"{field}_count"] = len(axis_rows)
+                if len(axis_rows) != 3:
+                    continue
+                loss = [float(r[f"{scope}_extra_il_db"]) for r in axis_rows]
+                spans[f"{field}_loss_span_db"] = max(loss)-min(loss)
+                if all(r[f"{scope}_p3_status"] == "candidate_above_background" for r in axis_rows):
+                    xt = [float(r[f"{scope}_p3_candidate_db"]) for r in axis_rows]
+                    spans[f"{field}_p3_span_db"] = max(xt)-min(xt)
+            controls = [r for r in observed if r["stage"] in
+                        ("control_2", "control_3", "control_4", "control_5")]
+            if controls:
+                spans["other_controls_max_change_from_baseline_db"] = max(
+                    abs(float(r[f"{scope}_change_from_baseline_db"])) for r in controls)
+            acceptance.append(dict(angle_deg=angle, scope=scope, control_pairs_completed=len(observed),
+                                   control_pairs_planned=len(target), **spans,
+                                   status="pending" if len(observed) != len(target)
+                                   else "review_fine_grid_step_boundary_port_and_solver"))
+    return acceptance, triplets
+
+
 def summarize():
     baseline = read_rows("beamprop_baseline_native.csv")
     control = read_rows("beamprop_convergence_native.csv")
@@ -169,6 +216,11 @@ def summarize():
                                   above_higher_neighbor_db=val(row)-max(val(left), val(right)),
                                   status="C_pending_convergence_and_cross_solver"))
     summary["local_peaks_5_to_15_deg"] = peaks
+    acceptance, resolution = assess(baseline, neighbors, control, queue)
+    write_table("beamprop_acceptance.csv", acceptance)
+    write_table("beamprop_peak_resolution.csv", resolution)
+    if resolution:
+        summary["matched_peak_triplets"] = resolution
     write_table("beamprop_peaks_native.csv", peaks)
     path = ROOT / "p2_status.json"
     tmp = path.with_suffix(".tmp")

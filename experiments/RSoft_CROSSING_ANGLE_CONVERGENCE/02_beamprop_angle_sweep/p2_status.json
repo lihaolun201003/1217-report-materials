@@ -1,0 +1,68 @@
+{
+  "baseline_pairs_done": 55,
+  "baseline_pairs_planned": 55,
+  "baseline_reused_pairs": 26,
+  "baseline_new_pairs": 29,
+  "baseline_mixed_pairs": 0,
+  "baseline_angles_unavailable": [],
+  "control_pairs_done": 1,
+  "peak_followup_pairs_done": 4,
+  "control_pairs_planned": 168,
+  "peak_followup_pairs_planned": 4,
+  "new_native_successes": 68,
+  "failed_attempts": [
+    {
+      "case": "a40_g0.3_z0.35_p24_pa2_control",
+      "attempt": "attempt-1796302333828140200",
+      "failure": "operator pause"
+    }
+  ],
+  "nonbaseline_by_stage": {
+    "control_0": 0,
+    "control_1": 0,
+    "control_2": 0,
+    "control_3": 0,
+    "control_4": 0,
+    "control_5": 0,
+    "fine_grid_and_step": 0,
+    "peak_neighbor": 4,
+    "peak_resolution": 1
+  },
+  "sum_new_wall_s": 598.459,
+  "sum_new_cpu_s": 7123.828,
+  "max_new_peak_working_set_bytes": 41955328,
+  "max_new_peak_commit_bytes": 31764480,
+  "min_observed_host_available_bytes": 3321720832,
+  "min_observed_host_commit_available_bytes": 5503197184,
+  "local_peaks_5_to_15_deg": [
+    {
+      "scope": "guided",
+      "angle_deg": 7.5,
+      "loss_db": 0.29661450593799643,
+      "left_angle_deg": 7.25,
+      "right_angle_deg": 7.75,
+      "above_higher_neighbor_db": 8.234339769697119e-05,
+      "status": "C_pending_convergence_and_cross_solver"
+    }
+  ],
+  "matched_peak_triplets": [
+    {
+      "scope": "fund",
+      "grid_um": "0.25",
+      "step_um": "0.35",
+      "loss_at_7p25_db": 0.4147075686931242,
+      "loss_at_7p5_db": 0.40457318164278677,
+      "loss_at_7p75_db": 0.3934818587154698,
+      "center_above_higher_flank_db": -0.010134387050337423
+    },
+    {
+      "scope": "guided",
+      "grid_um": "0.25",
+      "step_um": "0.35",
+      "loss_at_7p25_db": 0.294856025960099,
+      "loss_at_7p5_db": 0.29661450593799643,
+      "loss_at_7p75_db": 0.29653216254029946,
+      "center_above_higher_flank_db": 8.234339769697119e-05
+    }
+  ]
+}
