@@ -259,6 +259,26 @@ def plot(data):
     save(fig, "p0_angle_mesh_matrix")
 
 
+def through_plane_diagnostics(data):
+    by_case = {}
+    for row in data:
+        if (row["case_status"] in COMPLETE and row["port"] == "P2"
+                and row["scope"] == "fund" and "excess_il_db" in row):
+            by_case.setdefault(row["case_id"], []).append(row)
+    diagnostics = []
+    for case, rows in by_case.items():
+        values = {r["distance_um"]: r["excess_il_db"] for r in rows}
+        if set(values) != {8., 10., 12.}:
+            continue
+        span = max(values.values()) - min(values.values())
+        diagnostics.append(dict(case_id=case, angle_deg=rows[0]["angle_deg"],
+                                grid_um=rows[0]["grid_um"], source=rows[0]["case_status"],
+                                fund_at_8_um_db=values[8.], fund_at_10_um_db=values[10.],
+                                fund_at_12_um_db=values[12.], span_db=span,
+                                marker="above_project_il_tolerance" if span > .005 else "within_project_il_tolerance"))
+    return diagnostics
+
+
 def mode_differences(data):
     guided = {r["case_id"]: r["excess_il_db"] for r in core_rows(data, "guided_relative_only")}
     return [
@@ -376,6 +396,9 @@ def main():
     if difference:
         write_csv(OUT / "p0_modal_excess_difference.csv", difference, list(difference[0]))
     plot_port_diagnostics(data, difference)
+    planes = through_plane_diagnostics(data)
+    if planes:
+        write_csv(OUT / "p0_through_plane_diagnostics.csv", planes, list(planes[0]))
     print({status: sum(row["status"] == status for row in matrix)
            for status in sorted({row["status"] for row in matrix})})
 
