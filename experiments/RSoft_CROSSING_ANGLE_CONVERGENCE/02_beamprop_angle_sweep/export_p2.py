@@ -1,0 +1,181 @@
+"""Write P2 figures, resource summary, and the numerical handoff from native evidence."""
+import csv
+import json
+import math
+from pathlib import Path
+import re
+import statistics
+
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+import numpy as np
+
+from reduce_p2 import ROOT, write_table
+
+
+def read_rows(name):
+    path = ROOT / name
+    if not path.is_file():
+        return []
+    with path.open(newline="", encoding="utf-8") as stream:
+        return list(csv.DictReader(stream))
+
+
+def save(fig, stem):
+    out = ROOT / "figures"
+    out.mkdir(exist_ok=True)
+    for suffix in ("png", "svg", "pdf"):
+        fig.savefig(out / f"{stem}.{suffix}", dpi=220, bbox_inches="tight")
+    plt.close(fig)
+
+
+def plot_baseline(baseline, neighbors):
+    if not baseline:
+        return
+    fig, axes = plt.subplots(3, 1, figsize=(8.4, 8.7), layout="constrained")
+    x = [float(row["angle_deg"]) for row in baseline]
+    for scope, name, color in (("fund", "Fundamental", "#1c547c"), ("guided", "Three guided modes", "#a74724")):
+        axes[0].scatter(x, [float(r[f"{scope}_extra_il_db"]) for r in baseline], s=14, label=name, color=color)
+        candidates = [r for r in baseline if r[f"{scope}_p3_status"] == "candidate_above_background"]
+        levels = [r for r in baseline if r[f"{scope}_p3_status"] == "conditional_floor"
+                  and r[f"{scope}_p3_floor_power"] and float(r[f"{scope}_p3_floor_power"]) > 0]
+        axes[2].scatter([float(r["angle_deg"]) for r in candidates],
+                        [float(r[f"{scope}_p3_candidate_db"]) for r in candidates],
+                        s=14, color=color, label=f"{name}, above background")
+        axes[2].scatter([float(r["angle_deg"]) for r in levels],
+                        [10*math.log10(float(r[f"{scope}_p3_floor_power"]))+10 for r in levels],
+                        s=18, marker="_", color=color, label=f"{name}, conditional threshold")
+    axes[1].scatter(x, [float(r["fund_extra_il_db"])-float(r["guided_extra_il_db"]) for r in baseline],
+                    s=14, color="#416958")
+    axes[0].set_ylabel("Excess loss (dB)")
+    axes[1].set_ylabel("Fundamental − guided (dB)")
+    axes[2].set_ylabel("Forward P3 (dB)")
+    for ax in axes:
+        ax.set(xlim=(0, 40.5), xlabel="Crossing angle (°)")
+        ax.grid(alpha=.20)
+    axes[0].annotate("0°: no independent crossing", xy=(.02, .93), xycoords="axes fraction", va="top")
+    for ax in (axes[0], axes[2]):
+        ax.legend(fontsize=8, frameon=False)
+    save(fig, "beamprop_baseline")
+
+    fig, ax = plt.subplots(figsize=(7.6, 3.6), layout="constrained")
+    for scope, name, color in (("fund", "Fundamental", "#1c547c"), ("guided", "Three guided modes", "#a74724")):
+        for source, marker, label in ((baseline, "o", "baseline"), (neighbors, "D", "peak follow-up")):
+            selected = [r for r in source if 5 <= float(r["angle_deg"]) <= 15]
+            if selected:
+                ax.scatter([float(r["angle_deg"]) for r in selected],
+                           [float(r[f"{scope}_extra_il_db"]) for r in selected],
+                           color=color, marker=marker, label=f"{name}, {label}", s=23)
+    ax.set(xlim=(5, 15), xlabel="Crossing angle (°)", ylabel="Excess loss (dB)")
+    ax.grid(alpha=.2)
+    ax.legend(fontsize=8, frameon=False)
+    save(fig, "beamprop_peak_neighborhood")
+
+
+def plot_convergence(baseline, control):
+    if not control:
+        return
+    fig, axes = plt.subplots(2, 2, figsize=(9, 6.7), layout="constrained")
+    starts = {r["angle_deg"]: r for r in baseline}
+    for column, stage, key, title in ((0, "control_0", "grid_um", "Transverse grid (µm)"),
+                                      (1, "control_1", "step_um", "Propagation step (µm)")):
+        angles = sorted({r["angle_deg"] for r in control if r["stage"] == stage}, key=float)
+        for a in angles:
+            rows = [r for r in control if r["stage"] == stage and r["angle_deg"] == a]
+            for axis, scope in zip(axes[:, column], ("fund", "guided")):
+                comparable = sorted([starts[a], *rows], key=lambda row: float(row[key]))
+                axis.plot([float(r[key]) for r in comparable],
+                          [float(r[f"{scope}_extra_il_db"]) for r in comparable],
+                          ".-", linewidth=.8, label=f"{a}°")
+                axis.set(xlabel=title, ylabel=("Fundamental" if scope == "fund" else "Guided") + " loss (dB)")
+                axis.grid(alpha=.20)
+        if angles:
+            axes[0, column].legend(fontsize=7, frameon=False, ncol=2)
+    save(fig, "beamprop_convergence")
+
+
+def resource_rows():
+    rows = []
+    for path in sorted((ROOT / "native_local").glob("*/attempt-*/execution.json")):
+        with path.open(encoding="utf-8") as stream:
+            result = json.load(stream)
+        if result.get("status") == "running":
+            continue
+        trace = path.with_name("resource_trace.json")
+        samples = json.loads(trace.read_text(encoding="utf-8")) if trace.is_file() else []
+        first = result.get("initial_resources", {})
+        fields = ("cpu_percent", "available_bytes", "commit_available_bytes", "disk_free_bytes",
+                  "fullwave_processes")
+        rows.append(dict(case=path.parent.parent.name, attempt=path.parent.name,
+                         **{key: result.get(key) for key in ("status", "failure", "priority",
+                            "return_code", "wall_s", "cpu_s", "peak_working_set_bytes",
+                            "peak_job_commit_bytes")},
+                         **{f"initial_{key}": first.get(key) for key in fields},
+                         **{f"minimum_{key}": min((s[key] for s in samples), default=first.get(key))
+                            for key in ("available_bytes", "commit_available_bytes", "disk_free_bytes")},
+                         peak_sampled_host_cpu_percent=max((s["cpu_percent"] for s in samples),
+                                                          default=first.get("cpu_percent"))))
+    return rows
+
+
+def summarize():
+    baseline = read_rows("beamprop_baseline_native.csv")
+    control = read_rows("beamprop_convergence_native.csv")
+    neighbors = read_rows("beamprop_peak_neighbors_native.csv")
+    queue = read_rows("p2_queue.csv")
+    resources = resource_rows()
+    write_table("beamprop_runtime_resources.csv", resources)
+    plot_baseline(baseline, neighbors)
+    plot_convergence(baseline, control)
+    summary = {
+        "baseline_pairs_done": len(baseline),
+        "baseline_pairs_planned": sum(r["stage"] == "baseline" for r in queue),
+        "baseline_reused_pairs": sum(r["pair_status"] == r["control_status"] == "phase3_native" for r in baseline),
+        "baseline_new_pairs": sum(r["pair_status"] == r["control_status"] == "new_native" for r in baseline),
+        "baseline_mixed_pairs": sum(r["pair_status"] != r["control_status"] for r in baseline),
+        "baseline_angles_unavailable": [r["angle_deg"] for r in queue
+                                        if r["stage"] == "baseline" and r["state"] != "paired_native"],
+        "control_pairs_done": len(control), "peak_followup_pairs_done": len(neighbors),
+        "control_pairs_planned": sum(r["stage"] not in ("baseline", "peak_neighbor") for r in queue),
+        "peak_followup_pairs_planned": sum(r["stage"] == "peak_neighbor" for r in queue),
+        "new_native_successes": sum(r["status"] == "success" for r in resources),
+        "failed_attempts": [{key: r[key] for key in ("case", "attempt", "failure")}
+                            for r in resources if r["status"] == "failed"],
+        "nonbaseline_by_stage": {stage: sum(r["stage"] == stage and r["state"] == "paired_native" for r in queue)
+                                 for stage in sorted({r["stage"] for r in queue if r["stage"] != "baseline"})},
+    }
+    if resources:
+        complete = [r for r in resources if r["status"] == "success"]
+        if complete:
+            summary.update(sum_new_wall_s=round(sum(r["wall_s"] for r in complete), 3),
+                           sum_new_cpu_s=round(sum(r["cpu_s"] for r in complete), 3),
+                           max_new_peak_working_set_bytes=max(r["peak_working_set_bytes"] for r in complete),
+                           max_new_peak_commit_bytes=max(r["peak_job_commit_bytes"] for r in complete),
+                           min_observed_host_available_bytes=min(r["minimum_available_bytes"] for r in complete),
+                           min_observed_host_commit_available_bytes=min(
+                               r["minimum_commit_available_bytes"] for r in complete))
+    zoom = sorted([r for r in [*baseline, *neighbors] if 5 <= float(r["angle_deg"]) <= 15],
+                  key=lambda r: float(r["angle_deg"]))
+    peaks = []
+    for left, row, right in zip(zoom, zoom[1:], zoom[2:]):
+        if float(right["angle_deg"])-float(left["angle_deg"]) > 2:
+            continue
+        for scope in ("fund", "guided"):
+            val = lambda r: float(r[f"{scope}_extra_il_db"])
+            if val(row) > max(val(left), val(right)):
+                peaks.append(dict(scope=scope, angle_deg=float(row["angle_deg"]), loss_db=val(row),
+                                  left_angle_deg=float(left["angle_deg"]), right_angle_deg=float(right["angle_deg"]),
+                                  above_higher_neighbor_db=val(row)-max(val(left), val(right)),
+                                  status="C_pending_convergence_and_cross_solver"))
+    summary["local_peaks_5_to_15_deg"] = peaks
+    write_table("beamprop_peaks_native.csv", peaks)
+    path = ROOT / "p2_status.json"
+    tmp = path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(summary, indent=2)+"\n", encoding="utf-8")
+    tmp.replace(path)
+    print(json.dumps(summary, indent=2))
+
+
+if __name__ == "__main__":
+    summarize()
