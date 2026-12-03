@@ -2446,7 +2446,7 @@
     },
     {
       "case_id": "a60_g0.25",
-      "status": "interrupted_environment",
+      "status": "new_native",
       "variants": {
         "control": {
           "source": "new_native",
@@ -2486,6 +2486,55 @@
             "3": 39
           },
           "native_log_sha256": "416e99a4605af42c38ddff7e241ea9f0fbd32c419122a758b9a7026567307525"
+        },
+        "pair": {
+          "source": "new_native",
+          "evidence_path": "a60_g0.25_pair/1392c61462c99cc0/attempt-1796320417753713800",
+          "input_sha256": "af20b060a3f757967d8e8d05b17f74e182c01c939dab8141e3a94a9cba17e1c8",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "1695f489ccf8de98cdd3b318c4eeedf5d25fa7c23def534c79e9a4c168891fc5",
+            "out.tmn": "d33483f701fac0fbe09690c2ee9cd5c348ad4eba0b85e8e5830e29d8259d02f7",
+            "out.txt": "30c42a7e64474fc0c26f578b85530416a8c69fd4cbb09e1dbbd4cbd12bd34583"
+          },
+          "mpi_ranks": 4,
+          "logical_cpu_affinity": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "execution_seconds": 127.453,
+          "sampled_rank_rss_bytes": 705482752,
+          "job_peak_commit_bytes": 670801920,
+          "final_ct_um": 149.995,
+          "time_step_ct_um": 0.109167,
+          "nx_ny_nz_nt": [
+            161,
+            50,
+            161,
+            1374
+          ],
+          "native_grid_line_status": "present",
+          "reported_rank_nx": {
+            "0": 39,
+            "1": 43,
+            "2": 43,
+            "3": 39
+          },
+          "native_log_sha256": "3355a64d13655fa26af88e1f25604276d64a186b894f6e6145084993cca703f9"
         }
       },
       "attempts": [
@@ -2499,6 +2548,318 @@
           "partial_monitor_end_ct_um": 149.1217
         }
       ],
+      "dispatch_observations": []
+    },
+    {
+      "case_id": "a75_g0.25",
+      "status": "new_native",
+      "variants": {
+        "control": {
+          "source": "new_native",
+          "evidence_path": "a75_g0.25_control/0d475e8f2414cab6/attempt-1796320552602319700",
+          "input_sha256": "e8b222eaab05d3d287be8f7f5c92d925d670423389222edcf51ee2fa4e3176af",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "b40454df1a2730444c5aa89ed899ef5b125a5e92c758d2f673183ccde07001b6",
+            "out.tmn": "1ddbdf0c81de8797f5c2e839923f4ea6b5a6a29089cafb821970acb80bbf9fd7",
+            "out.txt": "7c3e2cbc236475bb2429dedc0f9dc8b53853a245e7f0ee1537d696ed6fd9ad0d"
+          },
+          "mpi_ranks": 4,
+          "logical_cpu_affinity": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "execution_seconds": 122.141,
+          "sampled_rank_rss_bytes": 699265024,
+          "job_peak_commit_bytes": 664133632,
+          "final_ct_um": 149.995,
+          "time_step_ct_um": 0.109167,
+          "nx_ny_nz_nt": [
+            161,
+            50,
+            161,
+            1374
+          ],
+          "native_grid_line_status": "present",
+          "reported_rank_nx": {
+            "0": 39,
+            "1": 43,
+            "2": 43,
+            "3": 39
+          },
+          "native_log_sha256": "cb44115c9f39da54609a3c0e12afac2c12afd2fb32059ac9a937b6fe68bdb773"
+        },
+        "pair": {
+          "source": "new_native",
+          "evidence_path": "a75_g0.25_pair/63fc02703761fe1f/attempt-1796320676855862500",
+          "input_sha256": "008b37c6458acc00cfaa670ff89b1dda9435ff42cc36d2007f211f816be432fe",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "ba576448c710fe52b0f4fe7d5dc5f300d86021477523f89a8c859993a341ccf1",
+            "out.tmn": "a950fb979e522455a455b7f029f731b7a1a479fa1be1f718c7b371e9f6c35d1e",
+            "out.txt": "a9b6c2b3028957bd7319c10b887536457a1ca8b1b5ebcb26de85881125b4a99e"
+          },
+          "mpi_ranks": 4,
+          "logical_cpu_affinity": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "execution_seconds": 122.328,
+          "sampled_rank_rss_bytes": 697180160,
+          "job_peak_commit_bytes": 664018944,
+          "final_ct_um": 149.995,
+          "time_step_ct_um": 0.109167,
+          "nx_ny_nz_nt": [
+            161,
+            50,
+            161,
+            1374
+          ],
+          "native_grid_line_status": "present",
+          "reported_rank_nx": {
+            "0": 39,
+            "1": 43,
+            "2": 43,
+            "3": 39
+          },
+          "native_log_sha256": "eee8addaf6d21effaa91e16fdc47d203876d85ba5462791eddc10257fa0076bf"
+        }
+      },
+      "attempts": [],
+      "dispatch_observations": []
+    },
+    {
+      "case_id": "a45_g0.25",
+      "status": "new_native",
+      "variants": {
+        "control": {
+          "source": "new_native",
+          "evidence_path": "a45_g0.25_control/fcdd43de7eb5350c/attempt-1796320806945920400",
+          "input_sha256": "e66a9c791e2df839fd4da896b8595db57fb1ffde5fc695a0d73a1271aa59ab72",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "f02717db30011bf468839f74cadefe5c0cd23249af219daf8bd8641b36d4da78",
+            "out.tmn": "b34a82163be56bdcaec4bf44dbaaf4a71a80f6457ec98467aaa96113d63da0da",
+            "out.txt": "13f0edbf4c719df779500ab2fd3adbeec3d2cde98dd85b308ecfb0175fa0cc47"
+          },
+          "mpi_ranks": 4,
+          "logical_cpu_affinity": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "execution_seconds": 135.64,
+          "sampled_rank_rss_bytes": 699060224,
+          "job_peak_commit_bytes": 672509952,
+          "final_ct_um": 149.995,
+          "time_step_ct_um": 0.109167,
+          "nx_ny_nz_nt": [
+            161,
+            50,
+            161,
+            1374
+          ],
+          "native_grid_line_status": "present",
+          "reported_rank_nx": {
+            "0": 39,
+            "2": 43,
+            "3": 39
+          },
+          "native_log_sha256": "0908079219aaa754d28baba42065485faec9c6d2a633aaaab2fc64fc07482c64"
+        },
+        "pair": {
+          "source": "new_native",
+          "evidence_path": "a45_g0.25_pair/1e3a6ac6ef385f3f/attempt-1796320944696539900",
+          "input_sha256": "989ecd74923052c90e8308c9e4f40dabd7e15e8fc1ba6223e759449545a5e9ef",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "98f9028df71d571007a65991dab668e054d8958c33b22a07cc0191466f615614",
+            "out.tmn": "a8937521a34b84ca777d44555e190a39ce3020ec9f14991bacd7d4fdd0e890c8",
+            "out.txt": "bd95637bc33ae03e75c9720326e4518b4d912b9195d187f795ef973f9d1316f9"
+          },
+          "mpi_ranks": 4,
+          "logical_cpu_affinity": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "execution_seconds": 129.828,
+          "sampled_rank_rss_bytes": 707600384,
+          "job_peak_commit_bytes": 672960512,
+          "final_ct_um": 149.995,
+          "time_step_ct_um": 0.109167,
+          "nx_ny_nz_nt": null,
+          "native_grid_line_status": "missing_global_grid_line",
+          "reported_rank_nx": {
+            "0": 39,
+            "1": 43,
+            "2": 43,
+            "3": 39
+          },
+          "native_log_sha256": "a1ea5890bc4cb6fbf1ee104980e01a100379d35a0717d4e68ddf6d934ff3dee8"
+        }
+      },
+      "attempts": [],
+      "dispatch_observations": []
+    },
+    {
+      "case_id": "a90_g0.25",
+      "status": "new_native",
+      "variants": {
+        "control": {
+          "source": "new_native",
+          "evidence_path": "a90_g0.25_control/e60ec37e1f709518/attempt-1796321082142380700",
+          "input_sha256": "c46299b826d38a50c4d8f5fdbcd5fbadcee85cd7161bc279ac40d650c0a80037",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "2682a0f963f5b95c151c659261c700984baad28df5ab818d4f98f3a8b1d417ce",
+            "out.tmn": "f0e2daef8216220b2e88eebbee4194c53bcec296699fec085f22acad40387bd1",
+            "out.txt": "9d5bc22cafa9fd3b4d37c373d1ee1a28f6adc1a3c7aa4de6ea10b5bba122530d"
+          },
+          "mpi_ranks": 4,
+          "logical_cpu_affinity": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "execution_seconds": 119.109,
+          "sampled_rank_rss_bytes": 691240960,
+          "job_peak_commit_bytes": 655585280,
+          "final_ct_um": 149.995,
+          "time_step_ct_um": 0.109167,
+          "nx_ny_nz_nt": [
+            161,
+            50,
+            161,
+            1374
+          ],
+          "native_grid_line_status": "present",
+          "reported_rank_nx": {
+            "0": 39,
+            "1": 43,
+            "2": 43,
+            "3": 39
+          },
+          "native_log_sha256": "8147a047078ba105561f37a5ac882d8bd008f0a4109ef9ce69d5329257daaca5"
+        },
+        "pair": {
+          "source": "new_native",
+          "evidence_path": "a90_g0.25_pair/e762f9b07dc41d64/attempt-1796321203377943600",
+          "input_sha256": "0f76a6e55a395047f03f828d37430a2e81e3dd3ee6a215b6840b967b57351aad",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "c3ec8c5ad7d948436a069e8a113579f71277fc9e805e660bef0767e423ab4acc",
+            "out.tmn": "8413e4e3321baae95f37f0812f0ee8db0e2e0d49c6bf210c1e671c59154c619e",
+            "out.txt": "684359b432040493e23dee6179003db029e52457ab284ff91814408e18ff4e47"
+          },
+          "mpi_ranks": 4,
+          "logical_cpu_affinity": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "execution_seconds": 119.203,
+          "sampled_rank_rss_bytes": 689815552,
+          "job_peak_commit_bytes": 655851520,
+          "final_ct_um": 149.995,
+          "time_step_ct_um": 0.109167,
+          "nx_ny_nz_nt": [
+            161,
+            50,
+            161,
+            1374
+          ],
+          "native_grid_line_status": "present",
+          "reported_rank_nx": {
+            "0": 39,
+            "1": 43,
+            "2": 43,
+            "3": 39
+          },
+          "native_log_sha256": "d968fb421e453be8c3ff8217a8909365f50aaa1c90bae12ebac8b16fd2019879"
+        }
+      },
+      "attempts": [],
       "dispatch_observations": []
     }
   ]
