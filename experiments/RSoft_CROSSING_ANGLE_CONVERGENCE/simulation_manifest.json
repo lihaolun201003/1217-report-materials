@@ -302,6 +302,59 @@
         }
       },
       "attempts": []
+    },
+    {
+      "case_id": "a60_g0.15",
+      "status": "new_native",
+      "variants": {
+        "control": {
+          "source": "new_native",
+          "evidence_path": "a60_g0.15_control/a62075cb638d9b11/attempt-1796293817757538100",
+          "input_sha256": "4df31c9e283c316bba3ce1d3b341f7d1f04b3b7a6182391cf4405f902f53b449",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "e18d0736ad1b69e7d69f3c27f35286f41bc37b0011b02fe486f8f104770161be",
+            "out.tmn": "0b9bf3fb973342b42618d9ccb575a3003a3d27e2b57485b1103e22ec90ea1d3e",
+            "out.txt": "0a7df3a0fbdb91eb21ae35bea3550060bacad05a8aa136613f174ee1ab00409f"
+          },
+          "execution_seconds": 359.094,
+          "sampled_rank_rss_bytes": 1281835008,
+          "job_peak_commit_bytes": 1268346880,
+          "final_ct_um": 149.8313,
+          "time_step_ct_um": 0.081875,
+          "nx_ny_nz_nt": [
+            267,
+            81,
+            267,
+            1832
+          ],
+          "native_log_sha256": "f2788eaabefdae7dbb8071a7a2653e80de7529dd9434c03a28ab662904cef1d7"
+        },
+        "pair": {
+          "source": "new_native",
+          "evidence_path": "a60_g0.15_pair/efc7c2d576457b45/attempt-1796294178962505100",
+          "input_sha256": "8d77bc88060ec48be1954e5b85f108b4862af4ab43442d1fd2952b9918e88dc1",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "1695f489ccf8de98cdd3b318c4eeedf5d25fa7c23def534c79e9a4c168891fc5",
+            "out.tmn": "65a7edc9b0bd79ee7493f14c531800cf57f01a2a859528ef6d944df67ef178ca",
+            "out.txt": "9a8b4ccbbcc971127710b759440f2ac29a4a91411d97cd5d59bd7c94bfceb4a8"
+          },
+          "execution_seconds": 358.344,
+          "sampled_rank_rss_bytes": 1281355776,
+          "job_peak_commit_bytes": 1268297728,
+          "final_ct_um": 149.8313,
+          "time_step_ct_um": 0.081875,
+          "nx_ny_nz_nt": [
+            267,
+            81,
+            267,
+            1832
+          ],
+          "native_log_sha256": "04428e768f9fe0a3f0e2c88e78b218f159063fb0b6cf7007b98a90304a474760"
+        }
+      },
+      "attempts": []
     }
   ]
 }

@@ -22,3 +22,5 @@ python -B "$p0/p0_verify.py" --native-root $p0Native --history $phase3History
 ```
 
 省略 `--cases` 执行完整 P0 矩阵。原生结果和每例状态随完成写盘。重跑时按原生输出与输入指纹校验，有效结果直接复用。Windows 原生进程使用受限作业和低于正常的优先级。四个 MPI rank 共同计算一个算例，交叉和参考先后执行。默认每个失败的原生算例重试一次。历史归档目录只读。
+
+本机用冻结 Phase 3 的 36 个源模场在独立目录运行其 vector_references.py，复算的 36 个正交参考场与清单 SHA-256 全部一致，功率 Gram 矩阵偏离单位矩阵的最大值约 2.22×10⁻¹⁵。复算时以独立目录作为该脚本 ROOT，准备 00_baseline_audit/reference_fields 与 01_fullwave_solver_audit。
