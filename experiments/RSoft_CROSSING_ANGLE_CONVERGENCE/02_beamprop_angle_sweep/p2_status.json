@@ -5,19 +5,24 @@
   "baseline_new_pairs": 29,
   "baseline_mixed_pairs": 0,
   "baseline_angles_unavailable": [],
-  "control_pairs_done": 176,
-  "control_unique_configs_done": 174,
-  "control_pairs_new_native": 166,
+  "control_pairs_done": 177,
+  "control_unique_configs_done": 175,
+  "control_pairs_new_native": 167,
   "control_pairs_reused": 10,
   "peak_followup_pairs_done": 10,
   "control_pairs_planned": 178,
   "peak_followup_pairs_planned": 10,
-  "new_native_successes": 409,
+  "new_native_successes": 410,
   "failed_attempts": [
     {
       "case": "a10_g0.25_z0.35_p24_pa3_pair",
       "attempt": "attempt-1796304722080035900",
       "failure": "operator pause"
+    },
+    {
+      "case": "a1_g0.1_z0.125_p24_pa2_pair",
+      "attempt": "attempt-1796314062446503500",
+      "failure": "P0 host resource reserve"
     },
     {
       "case": "a40_g0.3_z0.35_p24_pa2_control",
@@ -32,15 +37,15 @@
     "control_3": 14,
     "control_4": 7,
     "control_5": 21,
-    "fine_grid_and_step": 17,
+    "fine_grid_and_step": 18,
     "peak_neighbor": 4,
     "peak_resolution": 9,
     "small_peak_grid": 7,
     "small_peak_neighbor": 6,
     "small_peak_step": 3
   },
-  "sum_new_wall_s": 18670.386,
-  "sum_new_cpu_s": 24873.547,
+  "sum_new_wall_s": 19148.855,
+  "sum_new_cpu_s": 25349.141,
   "max_new_peak_working_set_bytes": 76095488,
   "max_new_peak_commit_bytes": 73293824,
   "min_observed_host_available_bytes": 2710638592,
