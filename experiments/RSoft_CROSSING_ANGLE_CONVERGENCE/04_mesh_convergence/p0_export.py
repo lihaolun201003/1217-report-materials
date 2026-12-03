@@ -54,6 +54,31 @@ def native_attempts(root):
     return rows
 
 
+def shared_resource_summary(root):
+    path = root / "p0_shared_host.csv"
+    if not path.is_file():
+        return []
+    groups = {}
+    with path.open(encoding="utf-8", newline="") as stream:
+        for row in csv.DictReader(stream):
+            if not row.get("case_id") or not row.get("variant") or not row.get("beamprop_rss_bytes"):
+                continue
+            groups.setdefault((row["case_id"], row["variant"]), []).append(row)
+    return [
+        dict(case_id=case, variant=variant, sample_count=len(samples),
+             fullwave_active_samples=sum(int(r["fullwave_processes"]) > 0 for r in samples),
+             beamprop_overlap_samples=sum(int(r["beamprop_processes"]) > 0 and int(r["fullwave_processes"]) > 0
+                                          for r in samples),
+             min_phys_available_bytes=min(int(r["phys_available_bytes"]) for r in samples),
+             max_system_commit_bytes=max((int(r["system_commit_bytes"]) for r in samples
+                                          if r["system_commit_bytes"]), default=None),
+             max_pagefile_used_bytes=max(int(r["pagefile_used_bytes"]) for r in samples),
+             mean_host_cpu_percent=sum(float(r["cpu_percent"]) for r in samples) / len(samples),
+             max_beamprop_rss_bytes=max(int(r["beamprop_rss_bytes"]) for r in samples))
+        for (case, variant), samples in sorted(groups.items())
+    ]
+
+
 def summarize(root):
     matrix, data, evidence = [], [], []
     for priority, (angle, grid) in enumerate(MATRIX, 1):
@@ -233,6 +258,9 @@ def main():
     attempts = native_attempts(root)
     if attempts:
         write_csv(OUT / "p0_native_attempts.csv", attempts, list(attempts[0]))
+    shared = shared_resource_summary(root)
+    if shared:
+        write_csv(OUT / "p0_shared_resources.csv", shared, list(shared[0]))
     bench_results = [read_json(path) for path in sorted((root / "cpu_benchmark").glob("a*.json"))]
     if bench_results:
         write_json(OUT / "p0_cpu_benchmarks.json", dict(

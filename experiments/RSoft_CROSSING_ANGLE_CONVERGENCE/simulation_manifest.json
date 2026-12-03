@@ -727,6 +727,111 @@
       "attempts": []
     },
     {
+      "case_id": "a75_g0.10",
+      "status": "new_native",
+      "variants": {
+        "control": {
+          "source": "new_native",
+          "evidence_path": "a75_g0.10_control/34d3638aac1c7ada/attempt-1796301222970027100",
+          "input_sha256": "fd92f6864c877bfd3f242ff29f41c7e29244c12ecefd3c483324d9ca756fafdc",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "b40454df1a2730444c5aa89ed899ef5b125a5e92c758d2f673183ccde07001b6",
+            "out.tmn": "954e812fccb9ea9cd6329757da7b2a1a821a3ae8b29518bb7a03cc22691bff29",
+            "out.txt": "d70b53d2b16ae87eef15f596ac70e235be6a9b743d46d46181b2af0f2f561d8c"
+          },
+          "mpi_ranks": 4,
+          "logical_cpu_affinity": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "execution_seconds": 1135.985,
+          "sampled_rank_rss_bytes": 2766229504,
+          "job_peak_commit_bytes": 2812821504,
+          "final_ct_um": 149.8313,
+          "time_step_ct_um": 0.0545833,
+          "nx_ny_nz_nt": [
+            401,
+            122,
+            401,
+            2748
+          ],
+          "native_grid_line_status": "present",
+          "reported_rank_nx": {
+            "0": 96,
+            "1": 106,
+            "2": 106,
+            "3": 96
+          },
+          "native_log_sha256": "e1155e4c0f1d58a7ac3eaa70508afc1682cf4f3977219d572b050def7b4f9381"
+        },
+        "pair": {
+          "source": "new_native",
+          "evidence_path": "a75_g0.10_pair/45f3ad230815ce95/attempt-1796302361056264600",
+          "input_sha256": "18e18849d1c2367a2eb33836cc68fbd83d06cbe3c45ee421da37d8bbbc950cd8",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "ba576448c710fe52b0f4fe7d5dc5f300d86021477523f89a8c859993a341ccf1",
+            "out.tmn": "3c3738683395c04c6a2c722c4c0ce6f58acf03fd942feeaad54434e7d195bf71",
+            "out.txt": "2307a0efb9f56bb22b770cbacf2d331b041cc9565890e864eb842a01a8323a83"
+          },
+          "mpi_ranks": 4,
+          "logical_cpu_affinity": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "execution_seconds": 1091.188,
+          "sampled_rank_rss_bytes": 2749526016,
+          "job_peak_commit_bytes": 2813599744,
+          "final_ct_um": 149.8313,
+          "time_step_ct_um": 0.0545833,
+          "nx_ny_nz_nt": [
+            401,
+            122,
+            401,
+            2748
+          ],
+          "native_grid_line_status": "present",
+          "reported_rank_nx": {
+            "0": 96,
+            "1": 106,
+            "2": 106,
+            "3": 96
+          },
+          "native_log_sha256": "e1c2cb309d22eb4e839bb054ede30da8db2a89dd5e3372ed1201eb39a9c84c76"
+        }
+      },
+      "attempts": []
+    },
+    {
       "case_id": "a45_g0.24",
       "status": "new_native",
       "variants": {
