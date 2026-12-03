@@ -1,0 +1,15 @@
+BeamPROP Information:
+Warning:
+
+The default 3D implementation of Pade orders other than (1,0) has additional approximations, and the results may not always reflect the full-potential of the Pade expansion technique. The suitability of this implementation is very problem-dependent, and users must experiment to determine if it is useful for their application. For small problems, consider selecting the Direct Solver in the Wide-Angle Options dialog, as it does not have these approximations. Contact RSoft support for further guidance.
+
+Set pade_order_warning_3d=0 to disable this message.
+
+Message: NZ=409, NX=667, NY=321, Estimated Time = 0.161 min
+Warning: file name mapping for basis0.dat not handled.
+Warning: file name mapping for basis1.dat not handled.
+Warning: file name mapping for basis2.dat not handled.
+Warning: file name mapping for basis0.dat not handled.
+Warning: file name mapping for basis1.dat not handled.
+Warning: file name mapping for basis2.dat not handled.
+Message: Actual Computation Time = 0.133 min
