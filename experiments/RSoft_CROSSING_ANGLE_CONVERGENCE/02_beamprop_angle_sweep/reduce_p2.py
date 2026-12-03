@@ -142,7 +142,7 @@ def inspect_case(row, exe, inputs, hashes, solver_hash, allow):
                                  evidence(attempt)):
             row[role + "_" + suffix] = value
         finished.append(attempt)
-        if state in ("resource_deferred", "P0 host resource reserve", "paused", "operator pause",
+        if state in ("resource_deferred", "P0 host resource reserve", "P0 resumed during idle-host retry", "paused", "operator pause",
                      "license unavailable"):
             allow = False
             blocked = True

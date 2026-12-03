@@ -161,7 +161,7 @@ def non_fullwave_affinity():
     return sorted(visible)
 
 
-def launch(exe, attempt, initial, timeout):
+def launch(exe, attempt, initial, timeout, idle_retry=False):
     job = win32job.CreateJobObject(None, "")
     try:
         limits = win32job.QueryInformationJobObject(job, win32job.JobObjectExtendedLimitInformation)
@@ -211,8 +211,14 @@ def launch(exe, attempt, initial, timeout):
                             sample["elapsed_s"] = round(elapsed, 2)
                             samples.append(sample)
                             next_sample = elapsed + 2
+                            if idle_retry and sample["fullwave_processes"]:
+                                write_json(attempt / "resource_trace.json", samples)
+                                failure = "P0 resumed during idle-host retry"
+                                win32job.TerminateJobObject(job, 1)
+                                break
+                            commit_floor = 1.5*GIB if idle_retry else 2.5*GIB
                             low = (sample["available_bytes"] < 2.35*GIB
-                                   or sample["commit_available_bytes"] < 2.5*GIB)
+                                   or sample["commit_available_bytes"] < commit_floor)
                             pressure = pressure + 1 if low else 0
                             write_json(attempt / "resource_trace.json", samples)
                         if (ROOT / "PAUSED").exists() or pressure >= 5 or elapsed > timeout:
@@ -281,7 +287,21 @@ def _run_member(exe, source_inputs, input_hashes, solver_hash, a, config, pair, 
     cells = (52 + 2*pad) * (2*pad) / g**2
     estimated_working_bytes = 45 * 2**20 * cells / (100*48/.25**2)
     physical_reserve = max(2.75*GIB, 2.4*GIB + estimated_working_bytes)
-    if (initial["available_bytes"] < physical_reserve or initial["commit_available_bytes"] < 3.5*GIB
+    idle_retry = os.environ.get("P2_IDLE_HOST_RETRY") == "1" and not initial["fullwave_processes"]
+    if idle_retry:
+        # This optional single-case retry is reserved for a host with no active FullWAVE.
+        # The observed native peak commit of this configuration is below 0.08 GiB.
+        samples = [initial]
+        for _ in range(4):
+            time.sleep(6)
+            samples.append(resources())
+        idle_retry = all(not sample["fullwave_processes"]
+                         and sample["available_bytes"] >= 3.5*GIB
+                         and sample["commit_available_bytes"] >= 1.75*GIB
+                         for sample in samples)
+        initial = samples[-1]
+    commit_reserve = max(1.75*GIB, 5*estimated_working_bytes) if idle_retry else 3.5*GIB
+    if (initial["available_bytes"] < physical_reserve or initial["commit_available_bytes"] < commit_reserve
             or initial["cpu_percent"] >= 75 or initial["disk_free_bytes"] < 10*GIB):
         write_json(ROOT / "dispatch_status.json", {"status": "resource_deferred", "resources": initial,
                                                    "case": name, "utc": time.time()})
@@ -295,10 +315,10 @@ def _run_member(exe, source_inputs, input_hashes, solver_hash, a, config, pair, 
         (attempt / filename).write_bytes(value)
     print(f"START {name}", flush=True)
     meta = {"parameters": parameters, "initial_resources": initial, "status": "running",
-            "estimated_working_bytes": round(estimated_working_bytes)}
+            "estimated_working_bytes": round(estimated_working_bytes), "idle_host_retry": idle_retry}
     write_json(attempt / "execution.json", meta)
     try:
-        meta.update(launch(exe, attempt, initial, 5400))
+        meta.update(launch(exe, attempt, initial, 5400, idle_retry=idle_retry))
     except (OSError, RuntimeError) as exc:
         meta["failure"] = type(exc).__name__
     logs = "\n".join((attempt / log).read_text(errors="replace") for log in
