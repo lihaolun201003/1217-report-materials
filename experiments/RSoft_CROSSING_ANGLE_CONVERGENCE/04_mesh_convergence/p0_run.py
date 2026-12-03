@@ -162,6 +162,13 @@ def select_native(args, fingerprint, angle, grid, role, profiles):
     path, evidence = native_state(args.native_root / "runs", f"{cid}_{role}", "new_native", expected)
     if path is not None:
         return path, evidence
+    bench_root = args.native_root / "cpu_benchmark"
+    cohort_root = bench_root / "coarse_pair_concurrency" / cid / role / "runs"
+    path, evidence = native_state(cohort_root, cid, "new_native", expected)
+    if path is not None:
+        return path, dict(evidence, evidence_root="cpu_benchmark",
+                          evidence_path=path.relative_to(bench_root).as_posix(),
+                          cpu_profile="validated_coarse_concurrency")
     for label in profiles:
         name = f"a{angle:g}_g{grid:.2f}_{label}_{role}"
         path, evidence = native_state(args.native_root / "cpu_benchmark", name, "new_native", expected)

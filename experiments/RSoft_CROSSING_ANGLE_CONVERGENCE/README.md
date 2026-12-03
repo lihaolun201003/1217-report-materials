@@ -4,6 +4,7 @@
 
 - [P0 任务规格](SPEC.md)
 - [历史配置与复用核查](01_geometry_audit/HISTORICAL_REUSE.md)
+- [原生 CPU 吞吐实测](04_mesh_convergence/P0_CPU_TUNING.md)
 - [进度检查点](P0_CHECKPOINT.md)
 - [去嵌结果及串扰分辨线](04_mesh_convergence/p0_native_observables.csv)
 - [相邻网格筛选](04_mesh_convergence/p0_adjacent_mesh_checks.csv)、[已观测间距变化](04_mesh_convergence/p0_observed_mesh_changes.csv)、[新原生尝试与资源](04_mesh_convergence/p0_native_attempts.csv)

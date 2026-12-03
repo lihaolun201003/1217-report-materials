@@ -5,7 +5,7 @@
   "branch": "codex/rsoft-crossing-angle-convergence",
   "solver": "RSoft FullWAVE 2020.03",
   "baseline_mpi_ranks": 4,
-  "simultaneous_cases": 1,
+  "fine_grid_simultaneous_cases": 1,
   "model": {
     "wavelength_um": 1.31,
     "core_index": 1.5065,
@@ -412,7 +412,7 @@
     },
     {
       "case_id": "a60_g0.12",
-      "status": "native_reference_only",
+      "status": "running",
       "variants": {
         "control": {
           "source": "new_native",
@@ -424,6 +424,25 @@
             "out.tmn": "5ba70cdf933c8374252b43ede95b41584d86a11292eca0e8277e07a7432d7eae",
             "out.txt": "ba1ed2700add8413029159ec3fd0c47b0c88ffcd7b5b383b6ebf28f5b380509b"
           },
+          "mpi_ranks": 4,
+          "logical_cpu_affinity": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
           "execution_seconds": 654.437,
           "sampled_rank_rss_bytes": 1927311360,
           "job_peak_commit_bytes": 1936564224,
@@ -590,6 +609,91 @@
           "native_log_sha256": "e304059c65795528869365c90ce43cbef2cc91466fd5f94009a7117ff618040b",
           "evidence_root": "cpu_benchmark",
           "cpu_profile": "legacy4"
+        }
+      },
+      "attempts": []
+    },
+    {
+      "case_id": "a90_g0.24",
+      "status": "new_native",
+      "variants": {
+        "control": {
+          "input_sha256": "e783c428f9a3797e0cef10a65020f2f52a9889b6edbd868e3226f1122efdb9f0",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "2682a0f963f5b95c151c659261c700984baad28df5ab818d4f98f3a8b1d417ce",
+            "out.tmn": "ee8299c0052913ffaf73e1a5fdbd815a58072ba5939c04bbfe5bbb7a5680e3d5",
+            "out.txt": "99ad853f36480772cbc3896eb98ae24b7d147a6e257ae39025eb25cc5f2696f5"
+          },
+          "mpi_ranks": 4,
+          "logical_cpu_affinity": [
+            0,
+            2,
+            4,
+            6
+          ],
+          "execution_seconds": 138.656,
+          "sampled_rank_rss_bytes": 712544256,
+          "job_peak_commit_bytes": 677543936,
+          "final_ct_um": 149.995,
+          "time_step_ct_um": 0.109167,
+          "nx_ny_nz_nt": [
+            167,
+            51,
+            167,
+            1374
+          ],
+          "native_grid_line_status": "present",
+          "reported_rank_nx": {
+            "0": 41,
+            "1": 44,
+            "2": 44,
+            "3": 41
+          },
+          "native_log_sha256": "7bd2c2dcddcdea0ae95a1e6bcdb9e4dcac6fc0da27ee5829320ecd4b835de87e",
+          "source": "new_native",
+          "evidence_root": "cpu_benchmark",
+          "evidence_path": "coarse_pair_concurrency/a90_g0.24/control/runs/a90_g0.24/4ca5c9a22cd04188/attempt-1796297645599165100",
+          "cpu_profile": "validated_coarse_concurrency"
+        },
+        "pair": {
+          "input_sha256": "27ffb08cb15dda1704a711e78c45b305198f024261c9418f7acba0ef6b9e74dd",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "c3ec8c5ad7d948436a069e8a113579f71277fc9e805e660bef0767e423ab4acc",
+            "out.tmn": "501316437dd89202dbcaf59c636d762d44b22e5b4cb1e5a581e54c570ff6c378",
+            "out.txt": "4393721b3a8f8078b2ffa0af25d449f13888d661448e8c9d0b08d3d654d0b4b3"
+          },
+          "mpi_ranks": 4,
+          "logical_cpu_affinity": [
+            8,
+            10,
+            12,
+            14
+          ],
+          "execution_seconds": 83.812,
+          "sampled_rank_rss_bytes": 711065600,
+          "job_peak_commit_bytes": 677453824,
+          "final_ct_um": 149.995,
+          "time_step_ct_um": 0.109167,
+          "nx_ny_nz_nt": [
+            167,
+            51,
+            167,
+            1374
+          ],
+          "native_grid_line_status": "present",
+          "reported_rank_nx": {
+            "0": 41,
+            "1": 44,
+            "2": 44,
+            "3": 41
+          },
+          "native_log_sha256": "86b4945d3ec92ebe87d91cff60dafda88e021225d6968be046c0f42552047c00",
+          "source": "new_native",
+          "evidence_root": "cpu_benchmark",
+          "evidence_path": "coarse_pair_concurrency/a90_g0.24/pair/runs/a90_g0.24/04bfd47b67711c53/attempt-1796297645599165100",
+          "cpu_profile": "validated_coarse_concurrency"
         }
       },
       "attempts": []

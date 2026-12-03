@@ -207,7 +207,7 @@ def main():
         phase="P0", frozen_main="922eb87d3aa174afe2ff72b4132c88d77dbf3cf3",
         phase5_comparison="27a1c011858c0da46501a6cb1b1f9445b00f1a91",
         branch="codex/rsoft-crossing-angle-convergence",
-        solver="RSoft FullWAVE 2020.03", baseline_mpi_ranks=4, simultaneous_cases=1,
+        solver="RSoft FullWAVE 2020.03", baseline_mpi_ranks=4, fine_grid_simultaneous_cases=1,
         model=dict(wavelength_um=1.31, core_index=1.5065, cladding_index=1.5,
                    width_normal_um=7, height_um=7, pml_width_um=2,
                    domain_xyz_um=[[-18, 18], [0, 10], [-18, 18]],
