@@ -213,7 +213,7 @@ def save(fig, name):
     plt.close(fig)
 
 
-def plot(data):
+def plot(data, matrix):
     plt.rcParams.update({"figure.facecolor": "white", "font.size": 10, "svg.fonttype": "none",
                          "pdf.fonttype": 42, "svg.hashsalt": "rsoft-p0", "axes.spines.top": False, "axes.spines.right": False})
     colors = dict(zip(sorted(ANGLES), ("#216869", "#B94530", "#826322", "#425E91")))
@@ -252,10 +252,25 @@ def plot(data):
         save(fig, name)
 
     fig, axes = plt.subplots(1, 2, figsize=(9.4, 4.3), layout="constrained")
+    gaps = (
+        ("x", "#993B35", "Native measurement rejected", {"failed_quality", "failed_trace"}),
+        ("^", "#535D70", "Resource deferred", {"resource_deferred"}),
+        ("+", "#7C5168", "Execution incomplete", {"interrupted_environment", "failed_native", "failed_dispatch"}),
+    )
+    gap_statuses = set().union(*(statuses for _, _, _, statuses in gaps))
     for ax, scope, title in zip(axes, SCOPE, ("Fundamental mode", "Six-mode relative candidate")):
-        for a in ANGLES:
-            ax.scatter([a] * len(GRIDS), GRIDS, s=38, c="#e7ebef", marker="s")
         rows = core_rows(data, scope)
+        observed = {(r["angle_deg"], r["grid_um"]) for r in rows}
+        empty = [r for r in matrix if (r["angle_deg"], r["grid_um"]) not in observed
+                 and r["status"] not in gap_statuses]
+        if empty:
+            ax.scatter([r["angle_deg"] for r in empty], [r["grid_um"] for r in empty],
+                       s=32, c="#C8CDD3", marker="s", label="No usable observation")
+        for marker, color, label, statuses in gaps:
+            points = [r for r in matrix if r["status"] in statuses]
+            if points:
+                ax.scatter([r["angle_deg"] for r in points], [r["grid_um"] for r in points],
+                           s=38, c=color, marker=marker, label=label)
         if rows:
             values = ax.scatter([r["angle_deg"] for r in rows], [r["grid_um"] for r in rows],
                                 s=58, c=[r["excess_il_db"] for r in rows], marker="s", cmap="viridis")
@@ -265,7 +280,9 @@ def plot(data):
         ax.set_xlabel("Crossing angle (°)")
         ax.set_title(title, loc="left", fontsize=11, fontweight="semibold")
     axes[0].set_ylabel("Mesh spacing (µm)")
-    fig.supxlabel("Grey squares indicate no usable observation", fontsize=9)
+    handles, labels = axes[0].get_legend_handles_labels()
+    if handles:
+        fig.legend(handles, labels, frameon=False, loc="outside lower center", ncols=len(handles), fontsize=9)
     save(fig, "p0_angle_mesh_matrix")
 
 
@@ -401,7 +418,7 @@ def main():
             native_evidence_root="native-root/cpu_benchmark", benchmarks=bench_results,
         ))
     write_json(STUDY / "simulation_manifest.json", manifest)
-    plot(data)
+    plot(data, matrix)
     difference = mode_differences(data)
     if difference:
         write_csv(OUT / "p0_modal_excess_difference.csv", difference, list(difference[0]))
