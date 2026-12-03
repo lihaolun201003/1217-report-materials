@@ -220,6 +220,8 @@ def process_case(args, inputs, fingerprint, angle, grid, historical_only):
                 attempts.append(dict(params, status=row["status"], reason=row["reason"]))
                 rs.write_json(state, row)
                 return
+            job = args.native_root / "runs" / name
+            previous_deferrals = {item: item.stat().st_mtime_ns for item in job.glob("*/deferred.json")}
             row.update(status="running", active_variant=role)
             rs.write_json(state, row)
             try:
@@ -244,7 +246,6 @@ def process_case(args, inputs, fingerprint, angle, grid, historical_only):
                 return
             path, evidence = native_state(args.native_root / "runs", name, "new_native", expected)
             if path is None:
-                job = args.native_root / "runs" / name
                 events = []
                 for item in sorted(job.glob("*/attempt-*/execution.json")):
                     meta = read_json(item)
@@ -252,7 +253,8 @@ def process_case(args, inputs, fingerprint, angle, grid, historical_only):
                                        return_code=meta.get("return_code"), seconds=meta.get("time_s"),
                                        timed_out=bool(meta.get("timed_out")), cancelled=bool(meta.get("cancelled")),
                                        missing_outputs=meta.get("missing_outputs"), native_error_count=len(meta.get("solver_errors", []))))
-                deferred = sorted(job.glob("*/deferred.json"))
+                deferred = any(item.stat().st_mtime_ns != previous_deferrals.get(item)
+                               for item in job.glob("*/deferred.json"))
                 status = "resource_deferred" if deferred else "failed_native"
                 reason = "Dispatch headroom check" if deferred else "Native run without a verified success marker"
                 row.update(status=status, reason=reason)

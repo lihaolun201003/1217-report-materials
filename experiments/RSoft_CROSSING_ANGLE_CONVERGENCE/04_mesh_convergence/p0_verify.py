@@ -42,6 +42,35 @@ def expected_value(p, c, scope, plane):
     return 10 * math.log10(straight / cross)
 
 
+def verify_crosstalk(pair, control, row):
+    base = 10 * PORTS.index(float(row["distance_um"]))
+    incident = base + 9
+    output = base + {"P3": 3, "P4": 5}[row["port"]]
+    minimum = min(window[incident] for variant in (pair, control) for window in variant)
+    assert math.isclose(minimum, float(row["native_input_overlap_min"]), rel_tol=1e-12)
+    if minimum < .01:
+        assert row["status"] == "invalid_incident"
+        assert not row["xt_candidate_db"] and not row["conditional_xt_threshold_db"]
+        return
+    p_tail, p_early = (window[output] / window[incident] for window in pair)
+    c_tail, c_early = (window[output] / window[incident] for window in control)
+    floor = max(c_tail, abs(p_tail - p_early), abs(c_tail - c_early))
+    for field, value in (("pair_tail_ratio", p_tail), ("control_tail_ratio", c_tail), ("observed_floor", floor)):
+        assert math.isclose(value, float(row[field]), rel_tol=1e-12)
+    if floor == 0:
+        assert row["status"] == "no_resolution_estimate"
+        assert not row["xt_candidate_db"] and not row["conditional_xt_threshold_db"]
+        return
+    threshold = 10 * math.log10(10 * floor)
+    assert math.isclose(threshold, float(row["conditional_xt_threshold_db"]), abs_tol=1e-12)
+    if p_tail >= 10 * floor:
+        assert row["status"] == "resolved_in_configuration"
+        assert math.isclose(10 * math.log10(p_tail), float(row["xt_candidate_db"]), abs_tol=1e-12)
+    else:
+        assert row["status"] == "below_resolution"
+        assert not row["xt_candidate_db"]
+
+
 def verify_decks():
     for angle, grid in MATRIX:
         pair = design_for(angle, grid, True).decode("ascii")
@@ -82,6 +111,7 @@ def main():
              "strict_history": args.history / "02_fullwave_convergence"}
     cases = {row["case_id"]: row for row in matrix}
     replayed = 0
+    crosstalk_replayed = 0
     checked_variants = 0
     for record in manifest["cases"]:
         case = cases[record["case_id"]]
@@ -102,8 +132,17 @@ def main():
             native[role] = windows(path / "out.tmn")
             checked_variants += 1
         if set(native) == {"pair", "control"}:
-            for row in observables:
-                if row["case_id"] != case["case_id"] or not row["excess_il_db"]:
+            rows = [row for row in observables if row["case_id"] == case["case_id"]]
+            expected_keys = {(plane, port, "fund") for plane in PORTS for port in ("P2", "P3", "P4")}
+            expected_keys.add((10.0, "P2", "guided_relative_only"))
+            assert len(rows) == len(expected_keys)
+            assert {(float(row["distance_um"]), row["port"], row["scope"]) for row in rows} == expected_keys
+            for row in rows:
+                if row["port"] in ("P3", "P4"):
+                    verify_crosstalk(native["pair"], native["control"], row)
+                    crosstalk_replayed += 1
+                    continue
+                if not row["excess_il_db"]:
                     continue
                 scope = row["scope"]
                 plane = float(row["distance_um"])
@@ -112,7 +151,8 @@ def main():
                 assert math.isclose(full, float(row["excess_il_db"]), abs_tol=1e-12)
                 assert math.isclose(abs(full - early), float(row["tail_delta_db"]), abs_tol=1e-12)
                 replayed += 1
-    print(f"80 decks, 40 conditions, 144 grid comparisons, {checked_variants} native variants, {replayed} optical replays verified.")
+    print(f"80 decks, 40 conditions, 144 grid comparisons, {checked_variants} native variants, "
+          f"{replayed} IL and {crosstalk_replayed} crosstalk replays verified.")
 
 
 if __name__ == "__main__":
