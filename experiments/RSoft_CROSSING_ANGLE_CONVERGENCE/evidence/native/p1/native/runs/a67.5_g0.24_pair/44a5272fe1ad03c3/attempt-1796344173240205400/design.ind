@@ -1,0 +1,904 @@
+fdtd_bc_bottom = FDTD_BC_SYMMETRIC
+fdtd_pml_width_z = 2
+fdtd_pml_width_y = 2
+fdtd_pml_width_x = 2
+sim_tool = ST_FULLWAVE
+dimension = 3
+eim = 0
+structure = STRUCT_CHANNEL
+profile_type = PROF_STEPINDEX
+free_space_wavelength = 1.31
+background_index = 1.5
+delta = 0.0065
+width = 7.0
+height = 7.0
+grid_size = 0.24
+grid_size_y = 0.24
+boundary_min = -18.0
+boundary_max = 18.0
+boundary_min_y = 0
+boundary_max_y = 10
+alpha = 0
+background_alpha = 0
+step_size = 0.24
+domain_min = -18.0
+domain_max = 18.0
+fdtd_stop_time_auto = 0
+fdtd_stop_time = 150.0
+fdtd_time_step_auto = 1
+fdtd_monitor_time_auto = 0
+fdtd_monitor_time = 0.262
+fdtd_optimize_warned = 1
+fdtd_stop_auto = 0
+polarization = 1
+
+segment 1
+	begin.x = 0.000000000000
+	begin.y = 0
+	begin.z = -21.000000000000
+	end.x = 0.000000000000
+	end.y = 0
+	end.z = 21.000000000000
+	extended = 1
+end segment
+
+segment 2
+	begin.x = -21.000000000000
+	begin.y = 0
+	begin.z = -8.698484809835
+	end.x = 21.000000000000
+	end.y = 0
+	end.z = 8.698484809835
+	extended = 1
+	position_taper = TAPER_LINEAR
+end segment
+
+pathway 1
+	1
+end pathway
+
+launch_field 1
+	launch_pathway = 1
+	launch_type = LAUNCH_WGMODE
+	launch_position_z = -14.0
+end launch_field
+
+time_monitor 3
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 0.0000000000
+	begin.x = 0.0000000000
+	begin.y = 0
+	begin.z = 8.0000000000
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 4
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 128
+	phi = 0.0000000000
+	begin.x = 0.0000000000
+	begin.y = 0
+	begin.z = 8.0000000000
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 5
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 67.5000000000
+	begin.x = 7.3910362601
+	begin.y = 0
+	begin.z = 3.0614674589
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 6
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 128
+	phi = 67.5000000000
+	begin.x = 7.3910362601
+	begin.y = 0
+	begin.z = 3.0614674589
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 7
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 247.5000000000
+	begin.x = -7.3910362601
+	begin.y = 0
+	begin.z = -3.0614674589
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 8
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 128
+	phi = 247.5000000000
+	begin.x = -7.3910362601
+	begin.y = 0
+	begin.z = -3.0614674589
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 9
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 180.0000000000
+	begin.x = 0.0000000000
+	begin.y = 0
+	begin.z = -8.0000000000
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 10
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 128
+	phi = 180.0000000000
+	begin.x = 0.0000000000
+	begin.y = 0
+	begin.z = -8.0000000000
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 11
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 0.0000000000
+	begin.x = 0.0000000000
+	begin.y = 0
+	begin.z = -8.0000000000
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 12
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 128
+	phi = 0.0000000000
+	begin.x = 0.0000000000
+	begin.y = 0
+	begin.z = -8.0000000000
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 13
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 0.0000000000
+	begin.x = 0.0000000000
+	begin.y = 0
+	begin.z = 10.0000000000
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 14
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 128
+	phi = 0.0000000000
+	begin.x = 0.0000000000
+	begin.y = 0
+	begin.z = 10.0000000000
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 15
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 67.5000000000
+	begin.x = 9.2387953251
+	begin.y = 0
+	begin.z = 3.8268343237
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 16
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 128
+	phi = 67.5000000000
+	begin.x = 9.2387953251
+	begin.y = 0
+	begin.z = 3.8268343237
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 17
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 247.5000000000
+	begin.x = -9.2387953251
+	begin.y = 0
+	begin.z = -3.8268343237
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 18
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 128
+	phi = 247.5000000000
+	begin.x = -9.2387953251
+	begin.y = 0
+	begin.z = -3.8268343237
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 19
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 180.0000000000
+	begin.x = 0.0000000000
+	begin.y = 0
+	begin.z = -10.0000000000
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 20
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 128
+	phi = 180.0000000000
+	begin.x = 0.0000000000
+	begin.y = 0
+	begin.z = -10.0000000000
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 21
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 0.0000000000
+	begin.x = 0.0000000000
+	begin.y = 0
+	begin.z = -10.0000000000
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 22
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 128
+	phi = 0.0000000000
+	begin.x = 0.0000000000
+	begin.y = 0
+	begin.z = -10.0000000000
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 23
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 0.0000000000
+	begin.x = 0.0000000000
+	begin.y = 0
+	begin.z = 12.0000000000
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 24
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 128
+	phi = 0.0000000000
+	begin.x = 0.0000000000
+	begin.y = 0
+	begin.z = 12.0000000000
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 25
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 67.5000000000
+	begin.x = 11.0865543901
+	begin.y = 0
+	begin.z = 4.5922011884
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 26
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 128
+	phi = 67.5000000000
+	begin.x = 11.0865543901
+	begin.y = 0
+	begin.z = 4.5922011884
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 27
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 247.5000000000
+	begin.x = -11.0865543901
+	begin.y = 0
+	begin.z = -4.5922011884
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 28
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 128
+	phi = 247.5000000000
+	begin.x = -11.0865543901
+	begin.y = 0
+	begin.z = -4.5922011884
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 29
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 180.0000000000
+	begin.x = 0.0000000000
+	begin.y = 0
+	begin.z = -12.0000000000
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 30
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 128
+	phi = 180.0000000000
+	begin.x = 0.0000000000
+	begin.y = 0
+	begin.z = -12.0000000000
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 31
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 0.0000000000
+	begin.x = 0.0000000000
+	begin.y = 0
+	begin.z = -12.0000000000
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 32
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 128
+	phi = 0.0000000000
+	begin.x = 0.0000000000
+	begin.y = 0
+	begin.z = -12.0000000000
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 33
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 0.0000000000
+	overlap_type = 1
+	monitor_file = mode_ey.m00
+	begin.x = 0.0000000000
+	begin.y = 0
+	begin.z = 10.0000000000
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 34
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 0.0000000000
+	overlap_type = 1
+	monitor_file = mode_ey.m01
+	begin.x = 0.0000000000
+	begin.y = 0
+	begin.z = 10.0000000000
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 35
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 0.0000000000
+	overlap_type = 1
+	monitor_file = mode_ey.m02
+	begin.x = 0.0000000000
+	begin.y = 0
+	begin.z = 10.0000000000
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 36
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 0.0000000000
+	overlap_type = 1
+	monitor_file = mode_ey.m03
+	begin.x = 0.0000000000
+	begin.y = 0
+	begin.z = 10.0000000000
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 37
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 0.0000000000
+	overlap_type = 1
+	monitor_file = mode_ey.m04
+	begin.x = 0.0000000000
+	begin.y = 0
+	begin.z = 10.0000000000
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 38
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 0.0000000000
+	overlap_type = 1
+	monitor_file = mode_ey.m05
+	begin.x = 0.0000000000
+	begin.y = 0
+	begin.z = 10.0000000000
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 39
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 67.5000000000
+	overlap_type = 1
+	monitor_file = mode_ey.m00
+	begin.x = 9.2387953251
+	begin.y = 0
+	begin.z = 3.8268343237
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 40
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 67.5000000000
+	overlap_type = 1
+	monitor_file = mode_ey.m01
+	begin.x = 9.2387953251
+	begin.y = 0
+	begin.z = 3.8268343237
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 41
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 67.5000000000
+	overlap_type = 1
+	monitor_file = mode_ey.m02
+	begin.x = 9.2387953251
+	begin.y = 0
+	begin.z = 3.8268343237
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 42
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 67.5000000000
+	overlap_type = 1
+	monitor_file = mode_ey.m03
+	begin.x = 9.2387953251
+	begin.y = 0
+	begin.z = 3.8268343237
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 43
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 67.5000000000
+	overlap_type = 1
+	monitor_file = mode_ey.m04
+	begin.x = 9.2387953251
+	begin.y = 0
+	begin.z = 3.8268343237
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 44
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 67.5000000000
+	overlap_type = 1
+	monitor_file = mode_ey.m05
+	begin.x = 9.2387953251
+	begin.y = 0
+	begin.z = 3.8268343237
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 45
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 247.5000000000
+	overlap_type = 1
+	monitor_file = mode_ey.m00
+	begin.x = -9.2387953251
+	begin.y = 0
+	begin.z = -3.8268343237
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 46
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 247.5000000000
+	overlap_type = 1
+	monitor_file = mode_ey.m01
+	begin.x = -9.2387953251
+	begin.y = 0
+	begin.z = -3.8268343237
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 47
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 247.5000000000
+	overlap_type = 1
+	monitor_file = mode_ey.m02
+	begin.x = -9.2387953251
+	begin.y = 0
+	begin.z = -3.8268343237
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 48
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 247.5000000000
+	overlap_type = 1
+	monitor_file = mode_ey.m03
+	begin.x = -9.2387953251
+	begin.y = 0
+	begin.z = -3.8268343237
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 49
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 247.5000000000
+	overlap_type = 1
+	monitor_file = mode_ey.m04
+	begin.x = -9.2387953251
+	begin.y = 0
+	begin.z = -3.8268343237
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 50
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 247.5000000000
+	overlap_type = 1
+	monitor_file = mode_ey.m05
+	begin.x = -9.2387953251
+	begin.y = 0
+	begin.z = -3.8268343237
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 51
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 0.0000000000
+	overlap_type = 1
+	monitor_file = mode_ey.m00
+	begin.x = 0.0000000000
+	begin.y = 0
+	begin.z = -10.0000000000
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 52
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 0.0000000000
+	overlap_type = 1
+	monitor_file = mode_ey.m01
+	begin.x = 0.0000000000
+	begin.y = 0
+	begin.z = -10.0000000000
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 53
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 0.0000000000
+	overlap_type = 1
+	monitor_file = mode_ey.m02
+	begin.x = 0.0000000000
+	begin.y = 0
+	begin.z = -10.0000000000
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 54
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 0.0000000000
+	overlap_type = 1
+	monitor_file = mode_ey.m03
+	begin.x = 0.0000000000
+	begin.y = 0
+	begin.z = -10.0000000000
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 55
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 0.0000000000
+	overlap_type = 1
+	monitor_file = mode_ey.m04
+	begin.x = 0.0000000000
+	begin.y = 0
+	begin.z = -10.0000000000
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 56
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 0.0000000000
+	overlap_type = 1
+	monitor_file = mode_ey.m05
+	begin.x = 0.0000000000
+	begin.y = 0
+	begin.z = -10.0000000000
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 57
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 180.0000000000
+	overlap_type = 1
+	monitor_file = mode_ey.m00
+	begin.x = 0.0000000000
+	begin.y = 0
+	begin.z = -10.0000000000
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 58
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 180.0000000000
+	overlap_type = 1
+	monitor_file = mode_ey.m01
+	begin.x = 0.0000000000
+	begin.y = 0
+	begin.z = -10.0000000000
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 59
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 180.0000000000
+	overlap_type = 1
+	monitor_file = mode_ey.m02
+	begin.x = 0.0000000000
+	begin.y = 0
+	begin.z = -10.0000000000
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 60
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 180.0000000000
+	overlap_type = 1
+	monitor_file = mode_ey.m03
+	begin.x = 0.0000000000
+	begin.y = 0
+	begin.z = -10.0000000000
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 61
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 180.0000000000
+	overlap_type = 1
+	monitor_file = mode_ey.m04
+	begin.x = 0.0000000000
+	begin.y = 0
+	begin.z = -10.0000000000
+	begin.width = 16
+	begin.height = 16
+end time_monitor
+
+time_monitor 62
+	profile_type = PROF_INACTIVE
+	type = TIMEMON_EXTENDED
+	timeaverage = 2
+	monitoroutputmask = 1024
+	phi = 180.0000000000
+	overlap_type = 1
+	monitor_file = mode_ey.m05
+	begin.x = 0.0000000000
+	begin.y = 0
+	begin.z = -10.0000000000
+	begin.width = 16
+	begin.height = 16
+end time_monitor

@@ -1,0 +1,27 @@
+{
+  "from_stage": "O",
+  "target_stage": "P",
+  "P_started": false,
+  "Q_started": false,
+  "data_scope": "verified_local_coherent_candidates_full_board_withheld",
+  "new_v2_admitted_rows": 0,
+  "P_available": [
+    "D/E local finite-difference and phase/length sensitivity baseline",
+    "declared modal gauge, reference planes and Gram normalization",
+    "K relative scalar endpoint phase grid/window/step/lead diagnostics"
+  ],
+  "Q_available": [
+    "Scoped B/D diagnostics with exact source window and calibration masks",
+    "N ordered topology and coverage only",
+    "Covariance and algebra validation fixtures"
+  ],
+  "blocked": [
+    "absolute phase bridge between solvers",
+    "matched two-sided flux waves",
+    "reflection and radiation closure",
+    "absolute directional cross coupling",
+    "validated bent higher modal columns",
+    "physical coherent junction/cascade and board ranking"
+  ],
+  "application_rule": "Keep K joint event ownership exclusive. Store missing coefficients as null. Preserve v2.0 evidence grades."
+}

@@ -1,0 +1,31 @@
+{
+  "parameters": {
+    "input_sha256": "1fa3204614cab8a67e8cc7df6284bf576b510b53f1419aed8f31d1f488731989",
+    "solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+    "auxiliary_sha256": {
+      "basis0.dat": "9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a",
+      "basis1.dat": "db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83",
+      "basis2.dat": "7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d"
+    },
+    "options": {
+      "monitor_step_size": 4,
+      "num_threads": 2
+    }
+  },
+  "initial_resources": {
+    "available_bytes": 3534151680,
+    "commit_available_bytes": 7132454912,
+    "cpu_percent": 9.0,
+    "disk_free_bytes": 591389155328,
+    "fullwave_processes": 5
+  },
+  "status": "success",
+  "priority": "idle",
+  "return_code": 0,
+  "wall_s": 1.859,
+  "cpu_s": 20.375,
+  "peak_working_set_bytes": 37199872,
+  "peak_job_commit_bytes": 25853952,
+  "failure": null,
+  "success": true
+}

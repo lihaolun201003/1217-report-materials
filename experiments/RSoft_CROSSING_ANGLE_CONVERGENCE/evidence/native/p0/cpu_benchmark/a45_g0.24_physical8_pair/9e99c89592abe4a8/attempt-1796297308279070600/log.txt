@@ -1,0 +1,54 @@
+spawning cmd=mpiexec -np 8 -machinefile machines_2492.txt -localroot -env I_MPI_WAIT_MODE 1 -noprompt -wdir <recovery-root>\rsoft-crossing-p0-native\cpu_benchmark\a45_g0.24_physical8_pair\9e99c89592abe4a8\attempt-1796297308279070600 C:\Synopsys\PhotonicSolutions\2020.03\RSoft\bin\fullwave.exe -hide design.ind fdtd_usefloat=1 prefix=out wait=0 cliq_file=cliques_2492.txt rsoft_completion_file=done_2492.txt >mpiexeclog.txt!
+Rank 5: MPI_Init Called, NumProcs=8, mypid=32724.
+Rank 7: MPI_Init Called, NumProcs=8, mypid=17236.
+Rank 1: MPI_Init Called, NumProcs=8, mypid=5024.
+Rank 3: MPI_Init Called, NumProcs=8, mypid=29056.
+Rank 6: MPI_Init Called, NumProcs=8, mypid=17572.
+Rank 2: MPI_Init Called, NumProcs=8, mypid=13460.
+Rank 0: MPI_Init Called, NumProcs=8, mypid=17244.
+Rank 4: MPI_Init Called, NumProcs=8, mypid=31520.
+My Rank is 1.
+Using MPI Enabled Code
+NumProcs is 8.
+My Rank is 2.
+My Rank is 0.
+FDTD Auto Time Step = 0.109167, Stability Limit = 0.138564
+My Rank is 3.
+My Rank is 6.
+My Rank is 7.
+My Rank is 4.
+My Rank is 5.
+FDTD grid info: NX=167 NY=51 NZ=167, NT=1374
+Rank 0: FDTD estimated simulation memory usage: 14.8648 MB
+Rank 2: FDTD estimated simulation memory usage: 14.8648 MB
+Rank 3: FDTD estimated simulation memory usage: 14.8648 MB
+Rank 1: FDTD estimated simulation memory usage: 14.8648 MB
+Rank 4: FDTD estimated simulation memory usage: 14.8648 MB
+Rank 0: NX=19
+Rank 1: NX=23
+Rank 2: NX=23
+Rank 3: NX=22
+Rank 4: NX=22
+Rank 5: NX=23
+Rank 6: NX=23
+Rank 7: NX=19
+Rank 6: FDTD estimated simulation memory usage: 14.8648 MB
+Rank 7: FDTD estimated simulation memory usage: 14.8648 MB
+Rank 5: FDTD estimated simulation memory usage: 14.8648 MB
+Rank 1: FDTD estimated monitor memory usage: 0.005512 MB
+Rank 3: FDTD estimated monitor memory usage: 0.005512 MB
+Rank 7: FDTD estimated monitor memory usage: 0.005512 MB
+Rank 7: FDTD actual memory usage: 0 + 0 (base) = 0 MB
+Rank 6: FDTD estimated monitor memory usage: 0.005512 MB
+Rank 6: FDTD actual memory usage: 0 + 0 (base) = 0 MB
+Rank 5: FDTD estimated monitor memory usage: 0.005512 MB
+Rank 5: FDTD actual memory usage: 0 + 0 (base) = 0 MB
+Rank 3: FDTD actual memory usage: 0 + 0 (base) = 0 MB
+Rank 1: FDTD actual memory usage: 0 + 0 (base) = 0 MB
+Rank 2: FDTD estimated monitor memory usage: 0.005512 MB
+Rank 2: FDTD actual memory usage: 0 + 0 (base) = 0 MB
+Rank 4: FDTD estimated monitor memory usage: 0.005512 MB
+Rank 4: FDTD actual memory usage: 0 + 0 (base) = 0 MB
+Rank 0: FDTD estimated monitor memory usage: 120.728 MB
+Rank 0: FDTD actual memory usage: 0 + 0 (base) = 0 MB
+Actual Computation Time = 1.713 min (WALL = 1.713)

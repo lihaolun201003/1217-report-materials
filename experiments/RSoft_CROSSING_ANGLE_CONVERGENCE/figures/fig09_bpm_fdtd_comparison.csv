@@ -1,0 +1,37 @@
+panel,angle_deg,solver,grid_um,stage,loss_db,native_port_distance_um,quantity,modal_basis,status,source_csv,source_row
+representative_angles,5.0,BeamPROP,0.25,baseline,0.5381475431820271,,,scalar_fundamental,native_comparison_candidate,07_solver_comparison/p4_bpm_evidence.csv,2
+representative_angles,5.0,BeamPROP,0.0875,fine_grid_and_step,0.5390284695856846,,,scalar_fundamental,native_comparison_candidate,07_solver_comparison/p4_bpm_evidence.csv,3
+representative_angles,10.0,BeamPROP,0.25,baseline,0.2841516435953555,,,scalar_fundamental,native_comparison_candidate,07_solver_comparison/p4_bpm_evidence.csv,6
+representative_angles,10.0,BeamPROP,0.0875,fine_grid_and_step,0.2843419741794074,,,scalar_fundamental,native_comparison_candidate,07_solver_comparison/p4_bpm_evidence.csv,7
+representative_angles,15.0,BeamPROP,0.25,baseline,0.1367234190159791,,,scalar_fundamental,native_comparison_candidate,07_solver_comparison/p4_bpm_evidence.csv,9
+representative_angles,20.0,BeamPROP,0.25,baseline,0.0910717571988016,,,scalar_fundamental,native_comparison_candidate,07_solver_comparison/p4_bpm_evidence.csv,10
+representative_angles,20.0,BeamPROP,0.0875,fine_grid_and_step,0.0907663329148506,,,scalar_fundamental,native_comparison_candidate,07_solver_comparison/p4_bpm_evidence.csv,11
+representative_angles,30.0,BeamPROP,0.25,baseline,0.0583432092101014,,,scalar_fundamental,native_comparison_candidate,07_solver_comparison/p4_bpm_evidence.csv,13
+representative_angles,30.0,BeamPROP,0.0875,fine_grid_and_step,0.0584728565761351,,,scalar_fundamental,native_comparison_candidate,07_solver_comparison/p4_bpm_evidence.csv,14
+representative_angles,40.0,BeamPROP,0.25,baseline,0.0371845049515801,,,scalar_fundamental,native_comparison_candidate,07_solver_comparison/p4_bpm_evidence.csv,16
+representative_angles,40.0,BeamPROP,0.0875,fine_grid_and_step,0.0374414508280624,,,scalar_fundamental,native_comparison_candidate,07_solver_comparison/p4_bpm_evidence.csv,17
+representative_angles,45.0,BeamPROP,0.125,phase3_corrected_45_context,0.029943137626542,,,scalar_fundamental,native_comparison_candidate,07_solver_comparison/p4_bpm_evidence.csv,18
+representative_angles,45.0,FullWAVE,0.1,,0.0326166359121433,10.0,,vector_fundamental,native_unmatched_configuration,04_mesh_convergence/p0_native_observables.csv,185
+representative_angles,40.0,FullWAVE,0.24,,0.1137687857309835,10.0,fullwave_024_db,vector_fundamental,same_requested_fullwave_ports; BPM planes and solver settings differ,07_solver_comparison/p4_40_mesh_comparison.csv,5
+representative_angles,40.0,FullWAVE,0.18,,0.0537316913936632,10.0,fullwave_018_db,vector_fundamental,same_requested_fullwave_ports; BPM planes and solver settings differ,07_solver_comparison/p4_40_mesh_comparison.csv,5
+representative_angles,40.0,FullWAVE,0.12,,0.0386879436482789,10.0,fullwave_012_db,vector_fundamental,relative_candidate,03_fullwave_angle_sweep/finalization/p1_fit_handoff.csv,665
+40_degree_readout,40.0,FullWAVE,0.24,,0.0933295205009513,8.0,fullwave_024_db,vector_fundamental,same_requested_fullwave_ports; BPM planes and solver settings differ,07_solver_comparison/p4_40_mesh_comparison.csv,2
+40_degree_readout,40.0,FullWAVE,0.24,,0.1137687857309835,10.0,fullwave_024_db,vector_fundamental,same_requested_fullwave_ports; BPM planes and solver settings differ,07_solver_comparison/p4_40_mesh_comparison.csv,5
+40_degree_readout,40.0,FullWAVE,0.24,,0.1229180757072999,12.0,fullwave_024_db,vector_fundamental,same_requested_fullwave_ports; BPM planes and solver settings differ,07_solver_comparison/p4_40_mesh_comparison.csv,8
+40_degree_readout,40.0,FullWAVE,0.18,,0.0434973374067985,8.0,fullwave_018_db,vector_fundamental,same_requested_fullwave_ports; BPM planes and solver settings differ,07_solver_comparison/p4_40_mesh_comparison.csv,2
+40_degree_readout,40.0,FullWAVE,0.18,,0.0537316913936632,10.0,fullwave_018_db,vector_fundamental,same_requested_fullwave_ports; BPM planes and solver settings differ,07_solver_comparison/p4_40_mesh_comparison.csv,5
+40_degree_readout,40.0,FullWAVE,0.18,,0.0590277617624013,12.0,fullwave_018_db,vector_fundamental,same_requested_fullwave_ports; BPM planes and solver settings differ,07_solver_comparison/p4_40_mesh_comparison.csv,8
+40_degree_readout,40.0,BeamPROP,0.25,,0.0371845049515801,,bpm_baseline_db,scalar_fundamental,same_requested_fullwave_ports; BPM planes and solver settings differ,07_solver_comparison/p4_40_mesh_comparison.csv,2
+40_degree_readout,40.0,BeamPROP,0.25,,0.0371845049515801,,bpm_baseline_db,scalar_fundamental,same_requested_fullwave_ports; BPM planes and solver settings differ,07_solver_comparison/p4_40_mesh_comparison.csv,5
+40_degree_readout,40.0,BeamPROP,0.25,,0.0371845049515801,,bpm_baseline_db,scalar_fundamental,same_requested_fullwave_ports; BPM planes and solver settings differ,07_solver_comparison/p4_40_mesh_comparison.csv,8
+40_degree_readout,40.0,BeamPROP,0.0875,,0.0374414508280624,,bpm_finest_db,scalar_fundamental,same_requested_fullwave_ports; BPM planes and solver settings differ,07_solver_comparison/p4_40_mesh_comparison.csv,2
+40_degree_readout,40.0,BeamPROP,0.0875,,0.0374414508280624,,bpm_finest_db,scalar_fundamental,same_requested_fullwave_ports; BPM planes and solver settings differ,07_solver_comparison/p4_40_mesh_comparison.csv,5
+40_degree_readout,40.0,BeamPROP,0.0875,,0.0374414508280624,,bpm_finest_db,scalar_fundamental,same_requested_fullwave_ports; BPM planes and solver settings differ,07_solver_comparison/p4_40_mesh_comparison.csv,8
+40_degree_readout,40.0,FullWAVE,0.12,,0.0312569723798128,8.0,fullwave_012_db,vector_fundamental,relative_candidate,03_fullwave_angle_sweep/finalization/p1_fit_handoff.csv,662
+40_degree_readout,40.0,FullWAVE,0.12,,0.0386879436482789,10.0,fullwave_012_db,vector_fundamental,relative_candidate,03_fullwave_angle_sweep/finalization/p1_fit_handoff.csv,665
+40_degree_readout,40.0,FullWAVE,0.12,,0.0422589127743518,12.0,fullwave_012_db,vector_fundamental,relative_candidate,03_fullwave_angle_sweep/finalization/p1_fit_handoff.csv,669
+representative_angles,5.0,FullWAVE,,,,,,vector_fundamental,no_qualified_fullwave_archive_found,07_solver_comparison/p4_final_angle_audit.csv,2
+representative_angles,10.0,FullWAVE,,,,,,vector_fundamental,no_qualified_fullwave_archive_found,07_solver_comparison/p4_final_angle_audit.csv,3
+representative_angles,15.0,FullWAVE,,,,,,vector_fundamental,rejected_invalid_incident,07_solver_comparison/p4_final_angle_audit.csv,4
+representative_angles,20.0,FullWAVE,,,,,,vector_fundamental,rejected_invalid_incident,07_solver_comparison/p4_final_angle_audit.csv,5
+representative_angles,30.0,FullWAVE,,,,,,vector_fundamental,straight_reference_only,07_solver_comparison/p4_final_angle_audit.csv,6

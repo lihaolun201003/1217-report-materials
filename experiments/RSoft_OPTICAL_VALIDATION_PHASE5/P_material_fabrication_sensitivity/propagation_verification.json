@@ -1,0 +1,40 @@
+{
+  "status": "verified_analytic_conditional",
+  "scope": "propagation only, frozen modeled 3D route geometry, hypothetical common alpha",
+  "nominal_alpha_db_cm": 0.05,
+  "alpha_scenarios_db_cm": [
+    0.03,
+    0.04,
+    0.05,
+    0.06,
+    0.07
+  ],
+  "physical_routes": 7168,
+  "source_primitives": 60228,
+  "layouts": 9,
+  "per_route_scenarios": 35840,
+  "summary_groups": 45,
+  "geometry_max_recalculation_abs_mm": 3.126388037344441e-13,
+  "m_length_max_abs_mm": 3.126388037344441e-13,
+  "m_nominal_max_abs_db": 1.6653345369377348e-15,
+  "final_g4_routes_checked": 1024,
+  "final_g4_nominal_max_abs_db": 2.220446049250313e-16,
+  "p6_loss_max_recalculation_abs_db": 2.220446049250313e-15,
+  "p6_delta_max_recalculation_abs_db": 4.440892098500626e-16,
+  "p6_linear_transmission_max_abs": 4.440892098500626e-16,
+  "p6_summary_max_recalculation_abs": 2.842170943040401e-14,
+  "excluded_layouts": {
+    "512_E0": "missing physical 3D geometry",
+    "512_best": "byte-identical alias of 512_E4"
+  },
+  "alpha_measurement_uncertainty_db_cm": null,
+  "v2_admissions": 0,
+  "solvers_started": 0,
+  "sha256": {
+    "RSoft_OPTICAL_VALIDATION_PHASE5/00_audit/REAL_GEOMETRY_REQUIREMENTS.csv": "1e953f6fdaa940b15e70693625e14a47572b0fea1c4c0510b8218fb59a28813b",
+    "RSoft_OPTICAL_VALIDATION_PHASE5/M_single_channel_budget/board_per_route_loss_v2.csv": "aae7df075c073b51fdc88b02e2e70e614b4d06b83418698ff64004b58dc3e2a8",
+    "RSoft_FINAL/board_results/board_per_route_final.csv": "b1cd680af9aaabeb9fa6c9475a7f4cebbbee3e1b2c0c57522fa645ee942b2a6e",
+    "RSoft_OPTICAL_VALIDATION_PHASE5/P_material_fabrication_sensitivity/propagation_per_route.csv": "d69a617b28339d5ceb32d8af6ff6fa76355d4b30b0550b13371647c145c680c8",
+    "RSoft_OPTICAL_VALIDATION_PHASE5/P_material_fabrication_sensitivity/propagation_summary.csv": "c676e46c651c25019b615866cc218b597ba04ccf061f8a8e44b28e9856708fdb"
+  }
+}

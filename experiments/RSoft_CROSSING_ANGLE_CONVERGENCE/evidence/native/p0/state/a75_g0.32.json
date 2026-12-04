@@ -1,0 +1,180 @@
+{
+  "case_id": "a75_g0.32",
+  "angle_deg": 75.0,
+  "grid_um": 0.32,
+  "status": "failed_quality",
+  "variants": {
+    "control": {
+      "source": "new_native",
+      "evidence_path": "a75_g0.32_control/51a0032abf0b7ed1/attempt-1796322191073494300",
+      "input_sha256": "d33ef359d1f8ed2e15004bef17f2f95543270ff098223649f77e54eefa305af3",
+      "output_sha256": {
+        "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+        "out.ptm": "b40454df1a2730444c5aa89ed899ef5b125a5e92c758d2f673183ccde07001b6",
+        "out.tmn": "7dd2ac1005a9e3d39fab1072761d5ffee786b490e2c6ba5edbdddca1f3292bef",
+        "out.txt": "7137248b83d322b1a460146b531dba5f81ecd3bd670d72ac3bf3974146180b11"
+      },
+      "mpi_ranks": 4,
+      "logical_cpu_affinity": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "execution_seconds": 64.344,
+      "sampled_rank_rss_bytes": 586977280,
+      "job_peak_commit_bytes": 548610048,
+      "final_ct_um": 149.995,
+      "time_step_ct_um": 0.16375,
+      "nx_ny_nz_nt": [
+        125,
+        39,
+        125,
+        916
+      ],
+      "native_grid_line_status": "present",
+      "reported_rank_nx": {
+        "0": 31,
+        "1": 33,
+        "2": 33,
+        "3": 31
+      },
+      "native_log_sha256": "2fc1a5f5f64fb7b48434c516ab36cfacca489c2250fd268efe07edcf292d3efd"
+    },
+    "pair": {
+      "source": "new_native",
+      "evidence_path": "a75_g0.32_pair/cf582451faab4908/attempt-1796322257534787700",
+      "input_sha256": "1abbab47768fde3acfc75ce04429a04a2cb38b43270ab241347860226168713b",
+      "output_sha256": {
+        "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+        "out.ptm": "ba576448c710fe52b0f4fe7d5dc5f300d86021477523f89a8c859993a341ccf1",
+        "out.tmn": "f416abe99c1defc31568118c9b576d993edd94f58d837f9c87360203ee295343",
+        "out.txt": "4d23c981c0d2d9664f6a260441faaf05dceaf5537d2549f0f01ad5993dbce077"
+      },
+      "mpi_ranks": 4,
+      "logical_cpu_affinity": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "execution_seconds": 64.156,
+      "sampled_rank_rss_bytes": 586575872,
+      "job_peak_commit_bytes": 548945920,
+      "final_ct_um": 149.995,
+      "time_step_ct_um": 0.16375,
+      "nx_ny_nz_nt": [
+        125,
+        39,
+        125,
+        916
+      ],
+      "native_grid_line_status": "present",
+      "reported_rank_nx": {
+        "0": 31,
+        "1": 33,
+        "2": 33,
+        "3": 31
+      },
+      "native_log_sha256": "866855655f44a9f3200380d02a2919da7e6d8a40817c5d60e829fcd7d2f4de0f"
+    }
+  },
+  "attempt_history": [],
+  "observables": [
+    {
+      "port": "P2",
+      "distance_um": 8.0,
+      "scope": "fund",
+      "native_input_overlap_min": 0.0001595187949170325,
+      "status": "invalid_incident"
+    },
+    {
+      "port": "P3",
+      "distance_um": 8.0,
+      "scope": "fund",
+      "native_input_overlap_min": 0.0001595187949170325,
+      "status": "invalid_incident"
+    },
+    {
+      "port": "P4",
+      "distance_um": 8.0,
+      "scope": "fund",
+      "native_input_overlap_min": 0.0001595187949170325,
+      "status": "invalid_incident"
+    },
+    {
+      "port": "P2",
+      "distance_um": 10.0,
+      "scope": "fund",
+      "native_input_overlap_min": 0.0002242613210432566,
+      "status": "invalid_incident"
+    },
+    {
+      "port": "P2",
+      "distance_um": 10.0,
+      "scope": "guided_relative_only",
+      "native_input_overlap_min": 0.0002242613210432566,
+      "status": "invalid_incident"
+    },
+    {
+      "port": "P3",
+      "distance_um": 10.0,
+      "scope": "fund",
+      "native_input_overlap_min": 0.0002242613210432566,
+      "status": "invalid_incident"
+    },
+    {
+      "port": "P4",
+      "distance_um": 10.0,
+      "scope": "fund",
+      "native_input_overlap_min": 0.0002242613210432566,
+      "status": "invalid_incident"
+    },
+    {
+      "port": "P2",
+      "distance_um": 12.0,
+      "scope": "fund",
+      "native_input_overlap_min": 7.563057752478538e-05,
+      "status": "invalid_incident"
+    },
+    {
+      "port": "P3",
+      "distance_um": 12.0,
+      "scope": "fund",
+      "native_input_overlap_min": 7.563057752478538e-05,
+      "status": "invalid_incident"
+    },
+    {
+      "port": "P4",
+      "distance_um": 12.0,
+      "scope": "fund",
+      "native_input_overlap_min": 7.563057752478538e-05,
+      "status": "invalid_incident"
+    }
+  ],
+  "reason": "Central incident or through overlap invalid"
+}

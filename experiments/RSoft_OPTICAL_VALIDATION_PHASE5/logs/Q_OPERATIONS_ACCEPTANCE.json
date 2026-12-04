@@ -1,0 +1,156 @@
+{
+  "observed_utc": "2026-12-02T16:35:14.234+00:00",
+  "checks": {
+    "checkpoint_completed_and_no_remaining_jobs": true,
+    "historical_checkpoint_keys_preserved": true,
+    "global_checkpoint_matches_runtime": true,
+    "global_lock_free": true,
+    "no_native_solver_processes_observed": true,
+    "no_phase5_scheduler_processes_observed": true,
+    "python_process_command_lines_available": true,
+    "resource_samples_present_and_no_native_solver_observed": true,
+    "board_recorded_inputs_match_current_sources": true,
+    "board_completed_verified_and_reused": true,
+    "library_check_recorded_inputs_match_current_sources": true,
+    "library_check_completed_verified_and_reused": true,
+    "board_tests_recorded_inputs_match_current_sources": true,
+    "board_tests_completed_verified_and_reused": true,
+    "api_tests_recorded_inputs_match_current_sources": true,
+    "api_tests_completed_verified_and_reused": true,
+    "scheduler_tests_recorded_inputs_match_current_sources": true,
+    "scheduler_tests_completed_verified_and_reused": true
+  },
+  "passed": 18,
+  "total": 18,
+  "scientific_native_launches_in_Q": 0,
+  "license_requests_in_Q": 0,
+  "concurrent_production_jobs_limit": 1,
+  "scheduler_cache_key": "file SHA-256, Python/dependency versions and frozen RSoft evidence version",
+  "sampling_note": "Recorded snapshots are sampled estimates, not CPU time-weighted utilization.",
+  "combined_run_resource_observations": {
+    "sample_count": 93,
+    "mean_host_cpu_percent": 12.463440860215053,
+    "peak_host_cpu_percent": 53.3,
+    "samples_at_or_over_80_percent": 0,
+    "minimum_available_ram_bytes": 5085847552,
+    "minimum_disk_free_bytes": 599202942976,
+    "peak_sampled_job_rss_bytes": 848351232,
+    "peak_sampled_native_solvers": 0
+  },
+  "run_events": {
+    "started": 10,
+    "completed": 10,
+    "cache_hit": 5
+  },
+  "jobs": {
+    "board": {
+      "last_status": "cache_hit",
+      "last_input_key": "3792cff8a22b42233dacdf83a38b7e5f3b86301035f6d26b0624ed7c6abcb588",
+      "successful_attempt": "attempt-0001",
+      "event_counts": {
+        "started": 2,
+        "completed": 2,
+        "cache_hit": 1
+      },
+      "published_output_sha256": {
+        "Q_scheme_inventory.csv": "628e947bb2145918597beeb8503f96ed970d96b5e3de9a734a864f5876fc76f3",
+        "Q_board_summary.csv": "b0c6bcc545a5c729a203f5016f3926399c3607bf4f3bf0a4b8264009beb16009",
+        "Q_route_loss.csv": "3f8426464026a1741cec1477dad283a0416904f6c0ced8452e5c2335af8fe297",
+        "Q_loss_component_coverage.csv": "ec611501c1cd17f5fd7d62dfe1b5c1861fe6c9be244d2fccff6ca221f0be1a9a",
+        "Q_crossing_coverage.csv": "bc4d5bf7d1ae8a564aae56f8624827df3201625253327f66538bc54dd5482062",
+        "Q_crosstalk_coverage.csv": "f1461cd55177f7197b1afd1bea4ed96b6b853eda369d1a17e79ca7e79feafeb4",
+        "Q_sensitivity.csv": "3c35e088be0a63684df63349c5466de0dfc1e648ce68a5c942aac9a2609108f1",
+        "Q_crosstalk_route_mask.csv": "f64f7993b30f6418213814c71fe7e85012d29d2b325815080409de22e15c9239",
+        "Q_engineering_diagnostics.csv": "fa3b2de3cbcfacfdfd65372f86a1ceca38707791e9df975a403166ef2ef59d47",
+        "Q_BOARD_COMPARISON_REPORT.md": "f31d530cfec78ab3b0e49a77be5522cbc95b6e9b12feb4613765ca62af603872",
+        "Q_board_verification.json": "24ec77c874a9c6a7dc5805594708537547c48214c1688cff2bc7ebbe195781c3"
+      },
+      "retained_local_attempt_log_sha256": {
+        "stdout.log": "6b3df7888f18d860f4e6bc3b65e19e325d42b78fa94b76dacd49aba8b09925c6",
+        "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "result.json": "307e9561f45ff8b649aa83f198a58e8b12b4bf731cb6f5b0519017ce462204ae"
+      }
+    },
+    "library_check": {
+      "last_status": "cache_hit",
+      "last_input_key": "7e17c434d9bd265bffceef592ab93198ddbd424f796a5c42c1c3f340367c5b62",
+      "successful_attempt": "attempt-0001",
+      "event_counts": {
+        "started": 2,
+        "completed": 2,
+        "cache_hit": 1
+      },
+      "published_output_sha256": {},
+      "retained_local_attempt_log_sha256": {
+        "stdout.log": "0cf9b38c076e50f93220dca1549361327d65862c29288fe5e14428128feef001",
+        "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "result.json": "3ae893457f8ffd64317b7fcc559324bf79eef3c5352b209851a581a4fc1f8258"
+      }
+    },
+    "board_tests": {
+      "last_status": "cache_hit",
+      "last_input_key": "8b252d32904807fa83c558c2eea60e85556946a96f4e42915663a673b7977700",
+      "successful_attempt": "attempt-0001",
+      "event_counts": {
+        "started": 2,
+        "completed": 2,
+        "cache_hit": 1
+      },
+      "published_output_sha256": {},
+      "retained_local_attempt_log_sha256": {
+        "stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr.log": "08fe2f1a6f09a41cc394bc1ab5b7238eabd948eef140b2a51c4536ead9f29024",
+        "result.json": "0508a21d8a55799e0f24ff0b31fe8d659267d6feecee113f3ac4fb9c63a38bed"
+      }
+    },
+    "api_tests": {
+      "last_status": "cache_hit",
+      "last_input_key": "7e9359765d10a8a59904c6296e2e21de9cca5522adf62cf9c12840931dc8e9da",
+      "successful_attempt": "attempt-0001",
+      "event_counts": {
+        "started": 2,
+        "completed": 2,
+        "cache_hit": 1
+      },
+      "published_output_sha256": {},
+      "retained_local_attempt_log_sha256": {
+        "stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr.log": "7a14a6b7a78ab0c73959601709b293818678a1cfb496728a9dcd17340f008027",
+        "result.json": "ba3ae005c0d156ed22c59c011cd2279e98c2d3a26f402cc84dad24086a3de9ad"
+      }
+    },
+    "scheduler_tests": {
+      "last_status": "cache_hit",
+      "last_input_key": "8694ecb06686576315c04d58b59e4dbfa05053b52ade6dd34107a4a8a0923294",
+      "successful_attempt": "attempt-0001",
+      "event_counts": {
+        "started": 2,
+        "completed": 2,
+        "cache_hit": 1
+      },
+      "published_output_sha256": {},
+      "retained_local_attempt_log_sha256": {
+        "stdout.log": "0015f0cc7c953c27a514c59169b2076b3ccaf60fe7ec1fc0ac9a42c496a8bf61",
+        "stderr.log": "d59a3b1ecb346e7526dd0f0a67873ba59ef9856b15dc21ef8fe448fa75898f20",
+        "result.json": "11b207d81fbb4f2a207f58fe6ff108deca2cd1c8fee82a6421a4ea84754750c1"
+      }
+    }
+  },
+  "closeout": {
+    "control": "run",
+    "global_queue_lock": "free",
+    "native_solvers": [],
+    "historical_schedulers": [],
+    "q_schedulers": [],
+    "q_board_processes": [],
+    "python_command_line_unavailable": [],
+    "resources": {
+      "host_cpu_percent": 12.2,
+      "host_available_bytes": 5888503808,
+      "host_memory_total_bytes": 16858472448,
+      "disk_free_bytes": 599260479488,
+      "host_logical_cpus": 32,
+      "host_physical_cores": 24
+    }
+  }
+}

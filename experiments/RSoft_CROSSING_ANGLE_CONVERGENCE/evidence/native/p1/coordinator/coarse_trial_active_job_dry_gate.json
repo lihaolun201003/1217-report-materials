@@ -1,0 +1,103 @@
+{
+  "eligible": false,
+  "checks": {
+    "native_idle": false,
+    "physical": false,
+    "commit": true,
+    "disk": true,
+    "cpu": true,
+    "paging_measured": true,
+    "no_sustained_paging": true
+  },
+  "min_physical_bytes": 5945440256,
+  "min_commit_bytes": 1730822144,
+  "samples": [
+    {
+      "timestamp_utc": "2026-12-04T04:42:57.756795+00:00",
+      "available": 4289314816,
+      "total": 16858472448,
+      "memory_pct": 74.6,
+      "commit": 4204437504,
+      "pagefile_used": 481095680,
+      "disk": 586278948864,
+      "host_cpu_pct": 11.0,
+      "paging": {
+        "Page Reads/sec": 0.883554341198469,
+        "Page Writes/sec": 0.0,
+        "Pages Input/sec": 13.253315117977035,
+        "Pages Output/sec": 0.0
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-04T04:42:58.865062+00:00",
+      "available": 4275650560,
+      "total": 16858472448,
+      "memory_pct": 74.6,
+      "commit": 4223893504,
+      "pagefile_used": 481095680,
+      "disk": 586278948864,
+      "host_cpu_pct": 11.8,
+      "paging": {
+        "Page Reads/sec": 0.0,
+        "Page Writes/sec": 0.0,
+        "Pages Input/sec": 0.0,
+        "Pages Output/sec": 0.0
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-04T04:42:59.971312+00:00",
+      "available": 4268044288,
+      "total": 16858472448,
+      "memory_pct": 74.7,
+      "commit": 4122226688,
+      "pagefile_used": 481095680,
+      "disk": 586278948864,
+      "host_cpu_pct": 13.9,
+      "paging": {
+        "Page Reads/sec": 1.8080676521057255,
+        "Page Writes/sec": 0.0,
+        "Pages Input/sec": 15.368575042898666,
+        "Pages Output/sec": 0.0
+      }
+    }
+  ],
+  "native_processes": [
+    {
+      "pid": 22436,
+      "name": "fullwave.exe",
+      "created_utc": "2026-12-04T04:40:47.168850+00:00",
+      "attempt": null
+    },
+    {
+      "pid": 27068,
+      "name": "fwmpirun.exe",
+      "created_utc": "2026-12-04T04:40:22.210602+00:00",
+      "attempt": null
+    },
+    {
+      "pid": 29544,
+      "name": "fullwave.exe",
+      "created_utc": "2026-12-04T04:40:28.523426+00:00",
+      "attempt": null
+    },
+    {
+      "pid": 33500,
+      "name": "mpiexec.exe",
+      "created_utc": "2026-12-04T04:40:22.237830+00:00",
+      "attempt": "<recovery-root>\\rsoft-crossing-p1\\experiments\\RSoft_CROSSING_ANGLE_CONVERGENCE\\03_fullwave_angle_sweep\\_p1_generated\\native\\runs\\a40_g0.12_pair\\9d87a775510bd9e9\\attempt-1796359222181376800"
+    },
+    {
+      "pid": 33896,
+      "name": "fullwave.exe",
+      "created_utc": "2026-12-04T04:40:40.952316+00:00",
+      "attempt": null
+    },
+    {
+      "pid": 34736,
+      "name": "fullwave.exe",
+      "created_utc": "2026-12-04T04:40:34.731766+00:00",
+      "attempt": null
+    }
+  ],
+  "executed_native_launches": 0
+}

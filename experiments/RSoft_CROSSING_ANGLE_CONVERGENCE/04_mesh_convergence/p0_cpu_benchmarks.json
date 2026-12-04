@@ -1,0 +1,724 @@
+{
+  "documentation": "FullWAVE 2020.03 manual, sections 7.A.2 and 7.D",
+  "native_evidence_root": "native-root/cpu_benchmark",
+  "benchmarks": [
+    {
+      "angle_deg": 45.0,
+      "grid_um": 0.24,
+      "logical_cpu_count": 32,
+      "physical_cpu_count": 24,
+      "best_trial": "legacy4",
+      "trials": [
+        {
+          "label": "legacy4",
+          "mpi_ranks": 4,
+          "members": [
+            {
+              "role": "control",
+              "status": "success",
+              "source": "native_benchmark",
+              "evidence_path": "a45_g0.24_legacy4_control/9a596dc47f258d7a/attempt-1796296509203641100",
+              "input_sha256": "7f61b69d2a1dbd5016a6e28465e70d0352222f35a20d5037d29f1cce592689d8",
+              "output_sha256": {
+                "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+                "out.ptm": "f02717db30011bf468839f74cadefe5c0cd23249af219daf8bd8641b36d4da78",
+                "out.tmn": "4cf7ac7ba1949df1d4be2a55ae886a8426e32a68cd37e8c4aae16f79e35f7f5d",
+                "out.txt": "dfc228927050c3d6527f36123a4e5839f8dedc300d7793b9f380fb60f26050af"
+              },
+              "execution_seconds": 134.985,
+              "sampled_rank_rss_bytes": 732180480,
+              "job_peak_commit_bytes": 697856000,
+              "final_ct_um": 149.995,
+              "time_step_ct_um": 0.109167,
+              "nx_ny_nz_nt": [
+                167,
+                51,
+                167,
+                1374
+              ],
+              "native_grid_line_status": "present",
+              "reported_rank_nx": {
+                "0": 41,
+                "1": 44,
+                "2": 44,
+                "3": 41
+              },
+              "native_log_sha256": "9e64044b3432668d08b68f6453bc91ea0177b78ca9f6e65c9e82f40b0cedf2d2",
+              "output_bytes": 600129,
+              "min_available_phys_bytes": 5441118208,
+              "mean_host_cpu_percent": 9.081481481481482,
+              "peak_host_cpu_percent": 14.6,
+              "disk_free_bytes": 592964677632,
+              "system_swap_used_bytes": 224522240,
+              "avg_job_cpu_percent": null
+            },
+            {
+              "role": "pair",
+              "status": "success",
+              "source": "native_benchmark",
+              "evidence_path": "a45_g0.24_legacy4_pair/6783a6aee305d9dd/attempt-1796296687616442000",
+              "input_sha256": "f2d4feb087cd8ab5450264a330f530e230b3077b570f0b46eed6c77e51e96e9f",
+              "output_sha256": {
+                "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+                "out.ptm": "98f9028df71d571007a65991dab668e054d8958c33b22a07cc0191466f615614",
+                "out.tmn": "347cf83f5adf4fb083701594f39612fa589475dfc215f2b23486839083737902",
+                "out.txt": "fd8d3a2638fdfdc69a719a0e864497402fbd6a86a3348f164aaa1a1370b456a6"
+              },
+              "execution_seconds": 135.281,
+              "sampled_rank_rss_bytes": 732946432,
+              "job_peak_commit_bytes": 697974784,
+              "final_ct_um": 149.995,
+              "time_step_ct_um": 0.109167,
+              "nx_ny_nz_nt": [
+                167,
+                51,
+                167,
+                1374
+              ],
+              "native_grid_line_status": "present",
+              "reported_rank_nx": {
+                "0": 41,
+                "1": 44,
+                "2": 44,
+                "3": 41
+              },
+              "native_log_sha256": "e304059c65795528869365c90ce43cbef2cc91466fd5f94009a7117ff618040b",
+              "cpu_busy_seconds": 227.9375,
+              "logical_cpu_ids": [
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30,
+                31
+              ],
+              "job_read_bytes": 315451301,
+              "job_write_bytes": 607519,
+              "output_bytes": 600132,
+              "min_available_phys_bytes": 5332828160,
+              "mean_host_cpu_percent": 8.996296296296295,
+              "peak_host_cpu_percent": 14.8,
+              "disk_free_bytes": 592940478464,
+              "system_swap_used_bytes": 224522240,
+              "avg_job_cpu_percent": 5.265371245777308
+            }
+          ],
+          "paired_seconds": 270.266,
+          "center_relative_il_db": {
+            "fund": 0.10493945406879471,
+            "guided_relative_only": 0.09893967685459923
+          },
+          "center_resolved_xt_db": {
+            "P3": null,
+            "P4": null
+          },
+          "decision": "baseline"
+        },
+        {
+          "label": "performance4",
+          "mpi_ranks": 4,
+          "members": [
+            {
+              "role": "control",
+              "status": "success",
+              "source": "native_benchmark",
+              "evidence_path": "a45_g0.24_performance4_control/9a596dc47f258d7a/attempt-1796296825062748400",
+              "input_sha256": "7f61b69d2a1dbd5016a6e28465e70d0352222f35a20d5037d29f1cce592689d8",
+              "output_sha256": {
+                "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+                "out.ptm": "f02717db30011bf468839f74cadefe5c0cd23249af219daf8bd8641b36d4da78",
+                "out.tmn": "4cf7ac7ba1949df1d4be2a55ae886a8426e32a68cd37e8c4aae16f79e35f7f5d",
+                "out.txt": "dfc228927050c3d6527f36123a4e5839f8dedc300d7793b9f380fb60f26050af"
+              },
+              "execution_seconds": 142.453,
+              "sampled_rank_rss_bytes": 733061120,
+              "job_peak_commit_bytes": 697896960,
+              "final_ct_um": 149.995,
+              "time_step_ct_um": 0.109167,
+              "nx_ny_nz_nt": [
+                167,
+                51,
+                167,
+                1374
+              ],
+              "native_grid_line_status": "present",
+              "reported_rank_nx": {
+                "0": 41,
+                "1": 44,
+                "2": 44,
+                "3": 41
+              },
+              "native_log_sha256": "8fa970cb6176557326e006c305e2d6dfadc1813c141dd1ecc62b375c9c012969",
+              "cpu_busy_seconds": 116.21875,
+              "logical_cpu_ids": [
+                0,
+                2,
+                4,
+                6
+              ],
+              "job_read_bytes": 315450505,
+              "job_write_bytes": 607521,
+              "output_bytes": 600129,
+              "min_available_phys_bytes": 5447467008,
+              "mean_host_cpu_percent": 7.975862068965519,
+              "peak_host_cpu_percent": 11.8,
+              "disk_free_bytes": 592917405696,
+              "system_swap_used_bytes": 226320384,
+              "avg_job_cpu_percent": 2.549497685201435
+            },
+            {
+              "role": "pair",
+              "status": "success",
+              "source": "native_benchmark",
+              "evidence_path": "a45_g0.24_performance4_pair/6783a6aee305d9dd/attempt-1796296969646872800",
+              "input_sha256": "f2d4feb087cd8ab5450264a330f530e230b3077b570f0b46eed6c77e51e96e9f",
+              "output_sha256": {
+                "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+                "out.ptm": "98f9028df71d571007a65991dab668e054d8958c33b22a07cc0191466f615614",
+                "out.tmn": "347cf83f5adf4fb083701594f39612fa589475dfc215f2b23486839083737902",
+                "out.txt": "fd8d3a2638fdfdc69a719a0e864497402fbd6a86a3348f164aaa1a1370b456a6"
+              },
+              "execution_seconds": 142.953,
+              "sampled_rank_rss_bytes": 732852224,
+              "job_peak_commit_bytes": 697982976,
+              "final_ct_um": 149.995,
+              "time_step_ct_um": 0.109167,
+              "nx_ny_nz_nt": [
+                167,
+                51,
+                167,
+                1374
+              ],
+              "native_grid_line_status": "present",
+              "reported_rank_nx": {
+                "0": 41,
+                "1": 44,
+                "2": 44,
+                "3": 41
+              },
+              "native_log_sha256": "a05bc0d37039ed15942b4fc7c86c09e34d1c96d17341bb69bf9057e31c61420f",
+              "cpu_busy_seconds": 116.78125,
+              "logical_cpu_ids": [
+                0,
+                2,
+                4,
+                6
+              ],
+              "job_read_bytes": 315451301,
+              "job_write_bytes": 607520,
+              "output_bytes": 600132,
+              "min_available_phys_bytes": 5429731328,
+              "mean_host_cpu_percent": 6.227586206896552,
+              "peak_host_cpu_percent": 8.4,
+              "disk_free_bytes": 592891555840,
+              "system_swap_used_bytes": 226320384,
+              "avg_job_cpu_percent": 2.5528768633746757
+            }
+          ],
+          "paired_seconds": 285.406,
+          "center_relative_il_db": {
+            "fund": 0.10493945406879471,
+            "guided_relative_only": 0.09893967685459923
+          },
+          "center_resolved_xt_db": {
+            "P3": null,
+            "P4": null
+          },
+          "decision": "no_meaningful_speedup",
+          "speedup_vs_legacy4": 0.9469527620302307,
+          "relative_il_abs_change_db": {
+            "guided_relative_only": 0.0,
+            "fund": 0.0
+          },
+          "xt_abs_change_db": {},
+          "xt_detection_change": []
+        },
+        {
+          "label": "physical8",
+          "mpi_ranks": 8,
+          "members": [
+            {
+              "role": "control",
+              "status": "success",
+              "source": "native_benchmark",
+              "evidence_path": "a45_g0.24_physical8_control/4d73fae7c42055d7/attempt-1796297114742247400",
+              "input_sha256": "7f61b69d2a1dbd5016a6e28465e70d0352222f35a20d5037d29f1cce592689d8",
+              "output_sha256": {
+                "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+                "out.ptm": "f02717db30011bf468839f74cadefe5c0cd23249af219daf8bd8641b36d4da78",
+                "out.tmn": "8a36ec15f6c3ba0b70cab8d1eedd162faad7673c56ae146e6af2356d645f0567",
+                "out.txt": "7bb83bc89bc495181486475c3dc615a0ccdee4ac3e2c307cc094f5efa7a5a2b0"
+              },
+              "execution_seconds": 191.406,
+              "sampled_rank_rss_bytes": 1203929088,
+              "job_peak_commit_bytes": 1107607552,
+              "final_ct_um": 149.995,
+              "time_step_ct_um": 0.109167,
+              "nx_ny_nz_nt": [
+                167,
+                51,
+                167,
+                1374
+              ],
+              "native_grid_line_status": "present",
+              "reported_rank_nx": {
+                "0": 19,
+                "1": 23,
+                "2": 23,
+                "3": 22,
+                "4": 22,
+                "5": 23,
+                "6": 23,
+                "7": 19
+              },
+              "native_log_sha256": "f4aa72e48e097670ccada243092fe36dcfc67f1769c22f75baf806343144f402",
+              "cpu_busy_seconds": 121.796875,
+              "logical_cpu_ids": [
+                0,
+                2,
+                4,
+                6,
+                8,
+                10,
+                12,
+                14
+              ],
+              "job_read_bytes": 630898001,
+              "job_write_bytes": 615356,
+              "output_bytes": 600134,
+              "min_available_phys_bytes": 4973314048,
+              "mean_host_cpu_percent": 6.213157894736841,
+              "peak_host_cpu_percent": 9.7,
+              "disk_free_bytes": 592864387072,
+              "system_swap_used_bytes": 226320384,
+              "avg_job_cpu_percent": 1.988523005417803
+            },
+            {
+              "role": "pair",
+              "status": "success",
+              "source": "native_benchmark",
+              "evidence_path": "a45_g0.24_physical8_pair/9e99c89592abe4a8/attempt-1796297308279070600",
+              "input_sha256": "f2d4feb087cd8ab5450264a330f530e230b3077b570f0b46eed6c77e51e96e9f",
+              "output_sha256": {
+                "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+                "out.ptm": "98f9028df71d571007a65991dab668e054d8958c33b22a07cc0191466f615614",
+                "out.tmn": "8ea9cf73b4e4b4929af12329cad83b2538b6c8e4e5e23b54ccb7aa0d87c410aa",
+                "out.txt": "fd8d3a2638fdfdc69a719a0e864497402fbd6a86a3348f164aaa1a1370b456a6"
+              },
+              "execution_seconds": 173.297,
+              "sampled_rank_rss_bytes": 1203662848,
+              "job_peak_commit_bytes": 1107230720,
+              "final_ct_um": 149.995,
+              "time_step_ct_um": 0.109167,
+              "nx_ny_nz_nt": [
+                167,
+                51,
+                167,
+                1374
+              ],
+              "native_grid_line_status": "present",
+              "reported_rank_nx": {
+                "0": 19,
+                "1": 23,
+                "2": 23,
+                "3": 22,
+                "4": 22,
+                "5": 23,
+                "6": 23,
+                "7": 19
+              },
+              "native_log_sha256": "48679768fad6449ab81a02636f08e8ed05b4c178bc5a9959aeaaea677d3d2cc1",
+              "cpu_busy_seconds": 122.3125,
+              "logical_cpu_ids": [
+                0,
+                2,
+                4,
+                6,
+                8,
+                10,
+                12,
+                14
+              ],
+              "job_read_bytes": 630899593,
+              "job_write_bytes": 615358,
+              "output_bytes": 600137,
+              "min_available_phys_bytes": 4876140544,
+              "mean_host_cpu_percent": 6.128571428571429,
+              "peak_host_cpu_percent": 9.3,
+              "disk_free_bytes": 592840028160,
+              "system_swap_used_bytes": 226320384,
+              "avg_job_cpu_percent": 2.205615576149616
+            }
+          ],
+          "paired_seconds": 364.703,
+          "center_relative_il_db": {
+            "fund": 0.10493944445763452,
+            "guided_relative_only": 0.09893967994714363
+          },
+          "center_resolved_xt_db": {
+            "P3": null,
+            "P4": null
+          },
+          "decision": "no_meaningful_speedup",
+          "speedup_vs_legacy4": 0.7410577922309387,
+          "relative_il_abs_change_db": {
+            "guided_relative_only": 3.092544401117614e-09,
+            "fund": 9.611160187161794e-09
+          },
+          "xt_abs_change_db": {},
+          "xt_detection_change": []
+        }
+      ]
+    },
+    {
+      "trial": "same_decks_disjoint_cpu_allocations",
+      "angle_deg": 45.0,
+      "grid_um": 0.24,
+      "serial_configuration": "legacy4",
+      "serial_pair_seconds": 270.266,
+      "ranks_per_native_variant": 4,
+      "concurrent_variants": 2,
+      "initial_available_phys_bytes": 6132588544,
+      "estimated_bytes_per_job": 838860800,
+      "disk_free_before_bytes": 592840024064,
+      "wall_seconds": 156.81200000000536,
+      "speedup": 1.723503303318565,
+      "mean_host_cpu_percent": 10.017948717948714,
+      "peak_host_cpu_percent": 19.2,
+      "min_available_phys_bytes": 4693352448,
+      "max_system_swap_used_bytes": 230469632,
+      "disk_free_after_bytes": 592797458432,
+      "members": {
+        "control": {
+          "status": "success",
+          "source": "native_cohort_benchmark",
+          "evidence_path": "a45_g0.24/9a596dc47f258d7a/attempt-1796297486495091300",
+          "input_sha256": "7f61b69d2a1dbd5016a6e28465e70d0352222f35a20d5037d29f1cce592689d8",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "f02717db30011bf468839f74cadefe5c0cd23249af219daf8bd8641b36d4da78",
+            "out.tmn": "4cf7ac7ba1949df1d4be2a55ae886a8426e32a68cd37e8c4aae16f79e35f7f5d",
+            "out.txt": "dfc228927050c3d6527f36123a4e5839f8dedc300d7793b9f380fb60f26050af"
+          },
+          "mpi_ranks": 4,
+          "logical_cpu_affinity": [
+            0,
+            2,
+            4,
+            6
+          ],
+          "execution_seconds": 154.328,
+          "sampled_rank_rss_bytes": 734134272,
+          "job_peak_commit_bytes": 698265600,
+          "final_ct_um": 149.995,
+          "time_step_ct_um": 0.109167,
+          "nx_ny_nz_nt": [
+            167,
+            51,
+            167,
+            1374
+          ],
+          "native_grid_line_status": "present",
+          "reported_rank_nx": {
+            "0": 41,
+            "1": 44,
+            "2": 44,
+            "3": 41
+          },
+          "native_log_sha256": "2f8803413ec98147f463c6aa532ddc39cd2501247cbe36f643b7b9e6f360d936",
+          "cpu_busy_seconds": 128.203125,
+          "logical_cpu_ids": [
+            0,
+            2,
+            4,
+            6
+          ],
+          "job_read_bytes": 315450505,
+          "job_write_bytes": 607545,
+          "root_relative_attempt": "cpu_benchmark/coarse_pair_concurrency/a45_g0.24/control/runs/a45_g0.24/9a596dc47f258d7a/attempt-1796297486495091300",
+          "output_bytes": 600129
+        },
+        "pair": {
+          "status": "success",
+          "source": "native_cohort_benchmark",
+          "evidence_path": "a45_g0.24/6783a6aee305d9dd/attempt-1796297486495091300",
+          "input_sha256": "f2d4feb087cd8ab5450264a330f530e230b3077b570f0b46eed6c77e51e96e9f",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "98f9028df71d571007a65991dab668e054d8958c33b22a07cc0191466f615614",
+            "out.tmn": "347cf83f5adf4fb083701594f39612fa589475dfc215f2b23486839083737902",
+            "out.txt": "fd8d3a2638fdfdc69a719a0e864497402fbd6a86a3348f164aaa1a1370b456a6"
+          },
+          "mpi_ranks": 4,
+          "logical_cpu_affinity": [
+            8,
+            10,
+            12,
+            14
+          ],
+          "execution_seconds": 91.969,
+          "sampled_rank_rss_bytes": 732995584,
+          "job_peak_commit_bytes": 697942016,
+          "final_ct_um": 149.995,
+          "time_step_ct_um": 0.109167,
+          "nx_ny_nz_nt": [
+            167,
+            51,
+            167,
+            1374
+          ],
+          "native_grid_line_status": "present",
+          "reported_rank_nx": {
+            "0": 41,
+            "1": 44,
+            "2": 44,
+            "3": 41
+          },
+          "native_log_sha256": "c4e89cd423fb9aa2489ab5e5ec4ab69508597753a813e57144bca31e53e9e198",
+          "cpu_busy_seconds": 142.140625,
+          "logical_cpu_ids": [
+            8,
+            10,
+            12,
+            14
+          ],
+          "job_read_bytes": 315451301,
+          "job_write_bytes": 607546,
+          "root_relative_attempt": "cpu_benchmark/coarse_pair_concurrency/a45_g0.24/pair/runs/a45_g0.24/6783a6aee305d9dd/attempt-1796297486495091300",
+          "output_bytes": 600132
+        }
+      },
+      "native_solver_overlap_seconds": 91.96900010108948,
+      "native_variant_elapsed_span_seconds": 154.32800006866455,
+      "center_relative_il_db": {
+        "fund": 0.10493945406879471,
+        "guided_relative_only": 0.09893967685459923
+      },
+      "center_resolved_xt_db": {
+        "P3": null,
+        "P4": null
+      },
+      "relative_il_abs_change_db": {
+        "fund": 0.0,
+        "guided_relative_only": 0.0
+      },
+      "xt_abs_change_db": {},
+      "decision": "improved_throughput"
+    },
+    {
+      "trial": "coarse_production",
+      "angle_deg": 60.0,
+      "grid_um": 0.25,
+      "serial_configuration": "legacy4",
+      "serial_pair_seconds": 270.266,
+      "ranks_per_native_variant": 4,
+      "concurrent_variants": 2,
+      "initial_available_phys_bytes": 6507593728,
+      "estimated_bytes_per_job": 838860800,
+      "disk_free_before_bytes": 586717999104,
+      "initial_system_commit_headroom_bytes": 9160052736,
+      "wall_seconds": 338.6560000000027,
+      "speedup": null,
+      "mean_host_cpu_percent": 11.306547619047617,
+      "peak_host_cpu_percent": 24.5,
+      "min_available_phys_bytes": 5432954880,
+      "max_system_swap_used_bytes": 383721472,
+      "disk_free_after_bytes": 586654584832,
+      "members": {
+        "control": {
+          "status": "success",
+          "source": "native_cohort_benchmark",
+          "evidence_path": "a60_g0.25/b33a57d22b03aad5/attempt-1796317879738721800",
+          "input_sha256": "a2242206e5b3fb66b20ad64dcb37b52c45c345440a0916e3d13f143bd75d3493",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "e18d0736ad1b69e7d69f3c27f35286f41bc37b0011b02fe486f8f104770161be",
+            "out.tmn": "ee952f0edbde51d97884952251b6dc9292bbe7c72f8ca0d77f0ec085ef33f857",
+            "out.txt": "84c65e5ec24b99e51be7112dbaedf7841a7ee6f662c54860558a8ec930b00074"
+          },
+          "mpi_ranks": 4,
+          "logical_cpu_affinity": [
+            0,
+            2,
+            4,
+            6
+          ],
+          "execution_seconds": 90.484,
+          "sampled_rank_rss_bytes": 702857216,
+          "job_peak_commit_bytes": 670593024,
+          "final_ct_um": 149.995,
+          "time_step_ct_um": 0.109167,
+          "nx_ny_nz_nt": [
+            161,
+            50,
+            161,
+            1374
+          ],
+          "native_grid_line_status": "present",
+          "reported_rank_nx": {
+            "0": 39,
+            "1": 43,
+            "2": 43,
+            "3": 39
+          },
+          "native_log_sha256": "416e99a4605af42c38ddff7e241ea9f0fbd32c419122a758b9a7026567307525",
+          "cpu_busy_seconds": 64.546875,
+          "logical_cpu_ids": [
+            0,
+            2,
+            4,
+            6
+          ],
+          "job_read_bytes": 315463085,
+          "job_write_bytes": 257254,
+          "root_relative_attempt": "cpu_benchmark/coarse_pair_concurrency/a60_g0.25/control/runs/a60_g0.25/b33a57d22b03aad5/attempt-1796317879738721800",
+          "output_bytes": 600047
+        },
+        "pair": {
+          "status": "native_or_resource_failure"
+        }
+      },
+      "decision": "native_or_resource_failure"
+    },
+    {
+      "trial": "coarse_production",
+      "angle_deg": 90.0,
+      "grid_um": 0.24,
+      "serial_configuration": "legacy4",
+      "serial_pair_seconds": 270.266,
+      "ranks_per_native_variant": 4,
+      "concurrent_variants": 2,
+      "initial_available_phys_bytes": 6278045696,
+      "estimated_bytes_per_job": 838860800,
+      "disk_free_before_bytes": 592797450240,
+      "wall_seconds": 142.79700000000594,
+      "speedup": null,
+      "mean_host_cpu_percent": 9.684507042253514,
+      "peak_host_cpu_percent": 20.3,
+      "min_available_phys_bytes": 4749340672,
+      "max_system_swap_used_bytes": 230469632,
+      "disk_free_after_bytes": 592745500672,
+      "members": {
+        "control": {
+          "status": "success",
+          "source": "native_cohort_benchmark",
+          "evidence_path": "a90_g0.24/4ca5c9a22cd04188/attempt-1796297645599165100",
+          "input_sha256": "e783c428f9a3797e0cef10a65020f2f52a9889b6edbd868e3226f1122efdb9f0",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "2682a0f963f5b95c151c659261c700984baad28df5ab818d4f98f3a8b1d417ce",
+            "out.tmn": "ee8299c0052913ffaf73e1a5fdbd815a58072ba5939c04bbfe5bbb7a5680e3d5",
+            "out.txt": "99ad853f36480772cbc3896eb98ae24b7d147a6e257ae39025eb25cc5f2696f5"
+          },
+          "mpi_ranks": 4,
+          "logical_cpu_affinity": [
+            0,
+            2,
+            4,
+            6
+          ],
+          "execution_seconds": 138.656,
+          "sampled_rank_rss_bytes": 712544256,
+          "job_peak_commit_bytes": 677543936,
+          "final_ct_um": 149.995,
+          "time_step_ct_um": 0.109167,
+          "nx_ny_nz_nt": [
+            167,
+            51,
+            167,
+            1374
+          ],
+          "native_grid_line_status": "present",
+          "reported_rank_nx": {
+            "0": 41,
+            "1": 44,
+            "2": 44,
+            "3": 41
+          },
+          "native_log_sha256": "7bd2c2dcddcdea0ae95a1e6bcdb9e4dcac6fc0da27ee5829320ecd4b835de87e",
+          "cpu_busy_seconds": 112.625,
+          "logical_cpu_ids": [
+            0,
+            2,
+            4,
+            6
+          ],
+          "job_read_bytes": 315450584,
+          "job_write_bytes": 606221,
+          "root_relative_attempt": "cpu_benchmark/coarse_pair_concurrency/a90_g0.24/control/runs/a90_g0.24/4ca5c9a22cd04188/attempt-1796297645599165100",
+          "output_bytes": 598801
+        },
+        "pair": {
+          "status": "success",
+          "source": "native_cohort_benchmark",
+          "evidence_path": "a90_g0.24/04bfd47b67711c53/attempt-1796297645599165100",
+          "input_sha256": "27ffb08cb15dda1704a711e78c45b305198f024261c9418f7acba0ef6b9e74dd",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "c3ec8c5ad7d948436a069e8a113579f71277fc9e805e660bef0767e423ab4acc",
+            "out.tmn": "501316437dd89202dbcaf59c636d762d44b22e5b4cb1e5a581e54c570ff6c378",
+            "out.txt": "4393721b3a8f8078b2ffa0af25d449f13888d661448e8c9d0b08d3d654d0b4b3"
+          },
+          "mpi_ranks": 4,
+          "logical_cpu_affinity": [
+            8,
+            10,
+            12,
+            14
+          ],
+          "execution_seconds": 83.812,
+          "sampled_rank_rss_bytes": 711065600,
+          "job_peak_commit_bytes": 677453824,
+          "final_ct_um": 149.995,
+          "time_step_ct_um": 0.109167,
+          "nx_ny_nz_nt": [
+            167,
+            51,
+            167,
+            1374
+          ],
+          "native_grid_line_status": "present",
+          "reported_rank_nx": {
+            "0": 41,
+            "1": 44,
+            "2": 44,
+            "3": 41
+          },
+          "native_log_sha256": "86b4945d3ec92ebe87d91cff60dafda88e021225d6968be046c0f42552047c00",
+          "cpu_busy_seconds": 122.1875,
+          "logical_cpu_ids": [
+            8,
+            10,
+            12,
+            14
+          ],
+          "job_read_bytes": 315451373,
+          "job_write_bytes": 605552,
+          "root_relative_attempt": "cpu_benchmark/coarse_pair_concurrency/a90_g0.24/pair/runs/a90_g0.24/04bfd47b67711c53/attempt-1796297645599165100",
+          "output_bytes": 598132
+        }
+      },
+      "native_solver_overlap_seconds": 83.81200003623962,
+      "native_variant_elapsed_span_seconds": 138.65599989891052,
+      "center_relative_il_db": {
+        "fund": 0.06406489599999685,
+        "guided_relative_only": 0.06002805622232713
+      },
+      "center_resolved_xt_db": {
+        "P3": -77.01128237888487,
+        "P4": -77.01121517437075
+      },
+      "decision": "validated_coarse_production"
+    }
+  ]
+}

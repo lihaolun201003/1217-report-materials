@@ -1,0 +1,383 @@
+{
+  "utc": "2026-12-02T15:14:13+00:00",
+  "case_count": 38,
+  "status_counts": {
+    "verified_output_post_exit_exception": 25,
+    "failed": 1,
+    "post_validated_after_field_count_correction": 2,
+    "completed": 10
+  },
+  "original_status_counts": {
+    "verified_output_post_exit_exception": 25,
+    "failed": 3,
+    "completed": 10
+  },
+  "solver_launches": {
+    "FemSIM": 28,
+    "BeamPROP": 10
+  },
+  "checked_output_hashes": 839,
+  "active_native_solvers": [],
+  "shared_queue_lock_available": true,
+  "license_denials": [],
+  "cpu_logical": 32,
+  "samples": 528,
+  "wall_seconds_with_samples": 265,
+  "min_host_cpu_pct": 6.8,
+  "median_host_cpu_pct": 45.63333333333333,
+  "mean_host_cpu_pct": 45.574119496855346,
+  "max_host_cpu_pct": 100.0,
+  "host_seconds_at_or_above_80": 44,
+  "min_available_GiB": 3.915027618408203,
+  "min_free_disk_GiB": 564.1328392028809,
+  "peak_solver_rss_MiB": 923.96484375,
+  "longest_sample_period_s": 0.829,
+  "max_distinct_pids_observed_in_one_second": 2,
+  "peak_dispatched": 2,
+  "cpu_rule": "Mean of per-PID host samples within an observed UTC second; no interpolation across idle periods",
+  "resolution_note": "Stored RSoft 0xC0000005 after normal FemSIM completion is retained only with verified eigenpairs and field-grid checks; no grade A.",
+  "cases": [
+    {
+      "path": "fem/runs/eed68f578ba68391/attempt-1796223757321585300",
+      "input_key": "eed68f578ba68391a7c84df291751614527759dabf5423973f402ba351a9fa03",
+      "native_status": "verified_output_post_exit_exception",
+      "exit_code": 3221225477,
+      "note": null,
+      "elapsed_s": 7.155999999988126,
+      "input_sha": "b37330ca3cad73a25f380e49517c64bccba9e774bbac495e2cd2b9a9a3c5a1af"
+    },
+    {
+      "path": "fem/runs/23a6cd1926db5dec/attempt-1796223764705265900",
+      "input_key": "23a6cd1926db5dec0236a2482f3b7f0ef70325a202b958b70313863b1cb0adf4",
+      "native_status": "verified_output_post_exit_exception",
+      "exit_code": 3221225477,
+      "note": null,
+      "elapsed_s": 3.937999999994645,
+      "input_sha": "4c02df432ebbf9d94042830aef1dc6a32923709508ffbeb9156364ab06c09093"
+    },
+    {
+      "path": "fem/runs/caa36d7e75890b59/attempt-1796223765129303500",
+      "input_key": "caa36d7e75890b598c5e7267793ab07a8fd64b31c9c3c69db5ce71da755590b1",
+      "native_status": "verified_output_post_exit_exception",
+      "exit_code": 3221225477,
+      "note": null,
+      "elapsed_s": 7.812000000005355,
+      "input_sha": "76555fda17714e78d78da7f6d8ecc3e15c0e0568e4faa1cbed58314a6b24165e"
+    },
+    {
+      "path": "fem/runs/5c6663bc6bc4f921/attempt-1796223773343059600",
+      "input_key": "5c6663bc6bc4f921ace93733e31ca3409d9b524982364755fd1a9a41204ca1c4",
+      "native_status": "verified_output_post_exit_exception",
+      "exit_code": 3221225477,
+      "note": null,
+      "elapsed_s": 6.967999999993481,
+      "input_sha": "959cfc47ec8f0da56ea573443f6b5369866a4ac73ac6405049169f27bccd28d3"
+    },
+    {
+      "path": "fem/runs/93f53b87b1add823/attempt-1796223768862665200",
+      "input_key": "93f53b87b1add8231b888133e97bafcc96d277d0807200605e7d65a4c426c81c",
+      "native_status": "verified_output_post_exit_exception",
+      "exit_code": 3221225477,
+      "note": null,
+      "elapsed_s": 12.421999999991385,
+      "input_sha": "4d98a75dc25eed0cefb438f7c521513e922e9de17e8c7fcc34b6b9c5216f39c9"
+    },
+    {
+      "path": "fem/runs/d1006ecf7df8a214/attempt-1796223780647546900",
+      "input_key": "d1006ecf7df8a214280f644be7149d300b517d448dd2085c38b29625eb09889c",
+      "native_status": "verified_output_post_exit_exception",
+      "exit_code": 3221225477,
+      "note": null,
+      "elapsed_s": 6.187999999994645,
+      "input_sha": "bc271381798ce05c5a1afdbfb731df79a1db04de8998064a6f12e96b97934f0f"
+    },
+    {
+      "path": "fem/runs/9a3ed1dc68d77757/attempt-1796223781604393200",
+      "input_key": "9a3ed1dc68d77757f3aacd93da153d3cc7af6f6e280f6ee336a377268c59b6a8",
+      "native_status": "verified_output_post_exit_exception",
+      "exit_code": 3221225477,
+      "note": null,
+      "elapsed_s": 6.172000000020489,
+      "input_sha": "33e824e032703207c3ed824fae534675098a09d345247f8c6336ca6ebf511ef7"
+    },
+    {
+      "path": "fem/runs/a4e1f525d97f9731/attempt-1796223788104562500",
+      "input_key": "a4e1f525d97f9731a38993f59c4330d9afc3ba389f6adc7ee831e1f947c2a16a",
+      "native_status": "verified_output_post_exit_exception",
+      "exit_code": 3221225477,
+      "note": null,
+      "elapsed_s": 5.39100000000326,
+      "input_sha": "e36f20cb5eac55037b3cdfa12169470e33263ee00b3a2944a8142eb4ff8e9aab"
+    },
+    {
+      "path": "fem/runs/75dd485fb9f8bc91/attempt-1796223787165375600",
+      "input_key": "75dd485fb9f8bc91cbd9a0ebe4b15b6208c63eeb1f7784abd4f204cbe161aee6",
+      "native_status": "verified_output_post_exit_exception",
+      "exit_code": 3221225477,
+      "note": null,
+      "elapsed_s": 6.984000000025844,
+      "input_sha": "f55be899e2887e3892d3042085c3ed04e86ad7eeaa55d666f559e5b5239c2666"
+    },
+    {
+      "path": "fem/runs/bbf8fbc6d6077567/attempt-1796223793748283800",
+      "input_key": "bbf8fbc6d6077567e7c6d2353feda2929e49615166d2828668d98129ed404139",
+      "native_status": "verified_output_post_exit_exception",
+      "exit_code": 3221225477,
+      "note": null,
+      "elapsed_s": 6.98399999999674,
+      "input_sha": "36136efef8eaab93bc0e563d159ba5905b5b77e5fc23318e909ddc3b55f1674a"
+    },
+    {
+      "path": "fem/runs/9506c894e7b418d8/attempt-1796223794428473000",
+      "input_key": "9506c894e7b418d8d4171d57b2817263eb1dd41b3cbd6379e8e176a100f895aa",
+      "native_status": "verified_output_post_exit_exception",
+      "exit_code": 3221225477,
+      "note": null,
+      "elapsed_s": 7.73499999998603,
+      "input_sha": "981d343ab427c6ee56e28caf7143216d01f43c119e73deaea23712f1ce5a2d9b"
+    },
+    {
+      "path": "fem/runs/d26a31296b08493e/attempt-1796223875519984400",
+      "input_key": "d26a31296b08493e99e53905cbe11b578cc7b26edb708c4b39780c62e97ddc7d",
+      "native_status": "verified_output_post_exit_exception",
+      "exit_code": 3221225477,
+      "note": null,
+      "elapsed_s": 5.405999999988126,
+      "input_sha": "fd94a8dacd96db8821119e5bb2c678475967739a0d05f463d2576c8dd40f101d"
+    },
+    {
+      "path": "fem/runs/e5b36a67380531e6/attempt-1796223881310169600",
+      "input_key": "e5b36a67380531e61863bf34851b790e3b0ad61f1b98a0973350f4b0925e09b9",
+      "native_status": "verified_output_post_exit_exception",
+      "exit_code": 3221225477,
+      "note": null,
+      "elapsed_s": 7.0,
+      "input_sha": "183af107d864341795bb24b9541fa72a5fa7ca81b91258f5e899b7d918e5058a"
+    },
+    {
+      "path": "fem/runs/4dda70590ad2547c/attempt-1796223881734316700",
+      "input_key": "4dda70590ad2547cf2fdb6b21bd8791fcbbd97d64e206a5ac548f3208f622706",
+      "native_status": "verified_output_post_exit_exception",
+      "exit_code": 3221225477,
+      "note": null,
+      "elapsed_s": 8.546999999991385,
+      "input_sha": "837517afd7f970a3d46379944cec05af22de3936c4a41d8dae7d0be7e5433ffa"
+    },
+    {
+      "path": "fem/runs/806b4387445f2765/attempt-1796223890628056400",
+      "input_key": "806b4387445f276560bc0791cb9666b99061b2a681ada09ba5847280329c025d",
+      "native_status": "failed",
+      "exit_code": 32,
+      "note": "RuntimeError: unexpected exit 32",
+      "elapsed_s": 8.59299999999348,
+      "input_sha": "ff2d869911e177ff27b3bafb518961cd9eb06064a61e9553f9b4ddc438c23154"
+    },
+    {
+      "path": "fem/runs/5635f8f8b70a62b6/attempt-1796223888643281600",
+      "input_key": "5635f8f8b70a62b67e1019b017f7b253325c6d1a19411665288fbbdced6d920a",
+      "native_status": "verified_output_post_exit_exception",
+      "exit_code": 3221225477,
+      "note": null,
+      "elapsed_s": 11.030999999988126,
+      "input_sha": "e98bfc75c8f1d8109cdf8f439c0b437ba6fc7800f4c166816dad1f7e0fbeb5bb"
+    },
+    {
+      "path": "fem/runs/3ea31a27662a5d77/attempt-1796223989790911100",
+      "input_key": "3ea31a27662a5d7783decc763f0eb03a1a65b0c5a60579f8261cbdbe9cf8dee2",
+      "native_status": "verified_output_post_exit_exception",
+      "exit_code": 3221225477,
+      "note": null,
+      "elapsed_s": 9.344000000011874,
+      "input_sha": "06dc65b39ae0cb615151ff4541b1a9aaaf00f894b26a3bc2fabe22f209433623"
+    },
+    {
+      "path": "fem/runs/bf78e778fbb55222/attempt-1796223999915815400",
+      "input_key": "bf78e778fbb552227828b4c510159556c83189d8462b590a9af2b2fba7da833e",
+      "native_status": "verified_output_post_exit_exception",
+      "exit_code": 3221225477,
+      "note": null,
+      "elapsed_s": 12.421999999991385,
+      "input_sha": "42fee256c53a8a7b474f06f61555ced4adfaee334a2cb280cdb413c4497716c8"
+    },
+    {
+      "path": "fem/runs/8207e47a505a00f5/attempt-1796223999494022200",
+      "input_key": "8207e47a505a00f55c36edf39bbc71173b24597fcab07a1c3a9431f64d358564",
+      "native_status": "verified_output_post_exit_exception",
+      "exit_code": 3221225477,
+      "note": null,
+      "elapsed_s": 14.78100000001723,
+      "input_sha": "5ce871fc9eee2426c567877d27ace2a7ffbb52286883ef63e2886d2863e8e1f4"
+    },
+    {
+      "path": "fem/runs/67e1bd0e3142a116/attempt-1796224014603605700",
+      "input_key": "67e1bd0e3142a11636fa56828e776b617a153fe413ae5ddc86e0dcb204138c34",
+      "native_status": "verified_output_post_exit_exception",
+      "exit_code": 3221225477,
+      "note": null,
+      "elapsed_s": 14.0,
+      "input_sha": "064376fcfe6a197d053794971cbc974c0e5e89b2ecf84d7e7b9ecb69a8183b35"
+    },
+    {
+      "path": "fem/runs/a196b0f5a749b593/attempt-1796224012632222800",
+      "input_key": "a196b0f5a749b593d3571a0106050422663121999e8b9519466a65c1a479ee40",
+      "native_status": "verified_output_post_exit_exception",
+      "exit_code": 3221225477,
+      "note": null,
+      "elapsed_s": 16.39000000001397,
+      "input_sha": "7e46705e44c86c40e0c43536dff1ea4cfa8e95a310e6459142b72f34d1063568"
+    },
+    {
+      "path": "fem/runs/14e2f7a7d5d45e42/attempt-1796224028936525200",
+      "input_key": "14e2f7a7d5d45e4290fc5a9148cfeda71a526620a6702be05c47ea82a0c56b73",
+      "native_status": "verified_output_post_exit_exception",
+      "exit_code": 3221225477,
+      "note": null,
+      "elapsed_s": 14.85999999998603,
+      "input_sha": "7f786b06d080e7413080392a6962faf4c44a39aac91f90cf29f73b2a23695276"
+    },
+    {
+      "path": "fem/runs/bb197f7dcee68d6f/attempt-1796224091740684600",
+      "input_key": "bb197f7dcee68d6f825e161d6ea7a4a0315e05bf7b056d437f21a5b834492b2b",
+      "native_status": "post_validated_after_field_count_correction",
+      "exit_code": 3221225477,
+      "note": null,
+      "elapsed_s": 12.562000000005355,
+      "input_sha": "6482775c78e95fc888a97f1b6638a2b2fe864bdd3c36a503b2a8f2d948ea4348"
+    },
+    {
+      "path": "fem/runs/4d3bd8b28ad0b8d0/attempt-1796224092165969600",
+      "input_key": "4d3bd8b28ad0b8d0e621b4582983afa6655c3d0676a64cf4d225dc0727617d52",
+      "native_status": "post_validated_after_field_count_correction",
+      "exit_code": 3221225477,
+      "note": null,
+      "elapsed_s": 31.03100000001723,
+      "input_sha": "71e6d3b35c4e4f5066297196a737c2b12deb90ea67150f9242b9d2cb5cc03def"
+    },
+    {
+      "path": "fem/bpm_runs/a213c8cad35d2bb9/attempt-1796224181552540300",
+      "input_key": "a213c8cad35d2bb9826cde01f5bd7ec80af11e96848f29921f9acc69503b53eb",
+      "native_status": "completed",
+      "exit_code": 0,
+      "note": null,
+      "elapsed_s": 3.8910000000032596,
+      "input_sha": "203d11a4647c7111bb323527a8b272a383f1947e3035f7e6a841c420877b8167"
+    },
+    {
+      "path": "fem/bpm_runs/cd548d7d0c5cf8a4/attempt-1796224185827340300",
+      "input_key": "cd548d7d0c5cf8a46f3f3fc7e694b172fe3f9461931f7d6b6703f0f6cd33d404",
+      "native_status": "completed",
+      "exit_code": 0,
+      "note": null,
+      "elapsed_s": 4.655999999988126,
+      "input_sha": "6766570bc2ab09b255f0a8162c0c626806ebc1ae1ee8c24030b2bb71a10730dd"
+    },
+    {
+      "path": "fem/bpm_runs/d918866106fbc1e7/attempt-1796224186239329200",
+      "input_key": "d918866106fbc1e74f011b9f84208de03a607261e3d7a31b632c882aa4998c12",
+      "native_status": "completed",
+      "exit_code": 0,
+      "note": null,
+      "elapsed_s": 8.5,
+      "input_sha": "dd4aa6cd5499d5f6b73917d315798e2fa0275712623d83bdc55d578feb1adedf"
+    },
+    {
+      "path": "fem/bpm_runs/03877381e2c7a011/attempt-1796224190782705500",
+      "input_key": "03877381e2c7a01163d040da1877dba817460570b9f20d8563b1dfbb7935d0e0",
+      "native_status": "completed",
+      "exit_code": 0,
+      "note": null,
+      "elapsed_s": 10.125,
+      "input_sha": "00379c149aaa18fba8ba92661c7ea71efc0981f5aae0cecd9435c0eae68aaa60"
+    },
+    {
+      "path": "fem/bpm_runs/593744b6c54a93d1/attempt-1796224195079434000",
+      "input_key": "593744b6c54a93d10b3550c8c36c7bcb21e7509803890bf0f36bdae6ed171dc6",
+      "native_status": "completed",
+      "exit_code": 0,
+      "note": null,
+      "elapsed_s": 13.202999999979511,
+      "input_sha": "e2d7b81ff093bb1ab9415a4789d4d2a63e53180786faa64b02a97b9bb5d6b679"
+    },
+    {
+      "path": "fem/bpm_runs/5e572840475458bf/attempt-1796224201285556100",
+      "input_key": "5e572840475458bf32868d5568486a4242ca06a5a9d667a11fb6d8267c695f03",
+      "native_status": "completed",
+      "exit_code": 0,
+      "note": null,
+      "elapsed_s": 14.01500000001397,
+      "input_sha": "28a15e16eee3f5d48a1aafb062b2ffa0211c879ee249f5f0eb3d8239383ece7b"
+    },
+    {
+      "path": "fem/bpm_runs/970c5ff73896c484/attempt-1796224208753669000",
+      "input_key": "970c5ff73896c484bc78f67bf72f45286677972721f7918d5d68723201835ad7",
+      "native_status": "completed",
+      "exit_code": 0,
+      "note": null,
+      "elapsed_s": 25.780999999988126,
+      "input_sha": "052de615e684101710a4beec98d2e3284e326a624d9470da7e758d0acd608dd5"
+    },
+    {
+      "path": "fem/bpm_runs/96aad05022433498/attempt-1796224215716890400",
+      "input_key": "96aad05022433498dfa736d43bc1f77922310f338c39b9455fdc015ce61bf61d",
+      "native_status": "completed",
+      "exit_code": 0,
+      "note": null,
+      "elapsed_s": 23.437999999994645,
+      "input_sha": "6eb49938faee9ac8ec6a72cc5bc4e8d72a085b5cb060a980195339d3a57e8dd6"
+    },
+    {
+      "path": "fem/runs/1e78b4af9a847c24/attempt-1796224290623042000",
+      "input_key": "1e78b4af9a847c240a75bc8524b075a153941a143239deddc6a35b2a048c0841",
+      "native_status": "verified_output_post_exit_exception",
+      "exit_code": 3221225477,
+      "note": null,
+      "elapsed_s": 7.796999999991385,
+      "input_sha": "3f4d26559c2e89c61e2fb5ef6f1c04662a1136532aec76bf7d6d791e0e31041f"
+    },
+    {
+      "path": "fem/runs/848f65e6c33e7582/attempt-1796224298714093300",
+      "input_key": "848f65e6c33e7582e3d2607d344419eb39afe9f743402c232740e331ab81911b",
+      "native_status": "verified_output_post_exit_exception",
+      "exit_code": 3221225477,
+      "note": null,
+      "elapsed_s": 7.030999999988126,
+      "input_sha": "87e4bf3fce31f8b50d3a029a4a1bda9ec4c657953fb291b336a8ab08ee97a280"
+    },
+    {
+      "path": "fem/runs/d9f5a777b647a1fe/attempt-1796224299134335600",
+      "input_key": "d9f5a777b647a1fe9afb5b4030b31f3e0c51765268a2fec9af546a80784cabf9",
+      "native_status": "verified_output_post_exit_exception",
+      "exit_code": 3221225477,
+      "note": null,
+      "elapsed_s": 12.405999999988126,
+      "input_sha": "d6cd8878c07fdbe29a7e83d604169b5a0123ada5a273de9bd17f055612465c60"
+    },
+    {
+      "path": "fem/runs/2fc2fc7e8760623b/attempt-1796224305970847200",
+      "input_key": "2fc2fc7e8760623bd010608a35ebc124b48d71dc2472cf5dc920de2ab5be9d0b",
+      "native_status": "verified_output_post_exit_exception",
+      "exit_code": 3221225477,
+      "note": null,
+      "elapsed_s": 15.577999999979511,
+      "input_sha": "2dedcd52cb5c7a74fa3af708592146b94ac242dcbf8bc0b73cd49e80ba090458"
+    },
+    {
+      "path": "fem/bpm_runs/4e33a87205edae86/attempt-1796224394950860400",
+      "input_key": "4e33a87205edae86fa18cfbc9913ed0db30793c059c0eb3358f7a76d8d780f2f",
+      "native_status": "completed",
+      "exit_code": 0,
+      "note": null,
+      "elapsed_s": 10.078000000008615,
+      "input_sha": "caf652f35539e450bed189868f69aaea885b40e1d1e3f6a233b746aed94983bd"
+    },
+    {
+      "path": "fem/bpm_runs/2b8e43394c73aaaf/attempt-1796224405379165700",
+      "input_key": "2b8e43394c73aaafeadf84589d7b9194d595373c370ca48e3fb24140566797da",
+      "native_status": "completed",
+      "exit_code": 0,
+      "note": null,
+      "elapsed_s": 10.875,
+      "input_sha": "73bce5f4f3a89a1e20c15d0f55b355a5f7c6d03b68bce4684113b0e696dd672d"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "timestamp_utc": "2026-12-04T04:58:11.928339+00:00",
+  "method": "private_console_ctrl_c",
+  "pid": 32148,
+  "proc_created": 1796353909.81513,
+  "console_pids": [
+    37340,
+    32148
+  ],
+  "last_error_log_offset": 0,
+  "before": {
+    "timestamp_utc": "2026-12-04T04:58:11.094328+00:00",
+    "native_processes": [],
+    "p1_processes": [
+      {
+        "pid": 32148,
+        "created": 1796353909.81513,
+        "script": "p1_dispatch.py"
+      }
+    ],
+    "locks": {
+      "global_coordinator": true,
+      "p1_queue": true,
+      "p1_native": false
+    },
+    "shared_services": [
+      [
+        "lmgrd.exe",
+        6812,
+        1796230666.6061532
+      ],
+      [
+        "lmgrd.exe",
+        8988,
+        1796230666.8066847
+      ],
+      [
+        "rslmd.exe",
+        7136,
+        1796230666.6172795
+      ],
+      [
+        "smpd.exe",
+        6980,
+        1796230666.6112733
+      ],
+      [
+        "snpslmd.exe",
+        24276,
+        1796360006.5922034
+      ]
+    ]
+  },
+  "boundary": {
+    "timestamp_utc": "2026-12-04T04:53:22.716785+00:00",
+    "coordinator_pid": 32148,
+    "blocked_case": "a80_g0.12",
+    "native_at_boundary": [],
+    "pause_marker": "<recovery-root>\\rsoft-crossing-p1\\experiments\\RSoft_CROSSING_ANGLE_CONVERGENCE\\03_fullwave_angle_sweep\\_p1_generated\\native\\PAUSED",
+    "status": "no_new_native_launch"
+  }
+}

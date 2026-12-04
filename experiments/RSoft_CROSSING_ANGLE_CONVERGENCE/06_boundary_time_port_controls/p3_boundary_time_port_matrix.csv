@@ -1,0 +1,153 @@
+case_id,baseline_id,angle_deg,grid_um,factor,level,priority,prep_status,required_check
+a60_g0.24_baseline,a60_g0.24,60,0.24,baseline,0,baseline_evidence,pinned_baseline,Verify old deck and native output hashes before reuse
+a60_g0.24_time_1.5,a60_g0.24,60,0.24,stop_multiplier,1.5,first_024,deck_prepared,Verify realized cT and cdt; compare equal absolute tail windows
+a60_g0.24_time_2,a60_g0.24,60,0.24,stop_multiplier,2,follow_up,deck_prepared,Verify realized cT and cdt; compare equal absolute tail windows
+a60_g0.24_time_3,a60_g0.24,60,0.24,stop_multiplier,3,follow_up,deck_prepared,Verify realized cT and cdt; compare equal absolute tail windows
+a60_g0.24_pml_3,a60_g0.24,60,0.24,pml_um,3,follow_up,deck_prepared,Verify active PML cells and unchanged interior coordinates and realized cdt
+a60_g0.24_pml_4,a60_g0.24,60,0.24,pml_um,4,first_024,deck_prepared,Verify active PML cells and unchanged interior coordinates and realized cdt
+a60_g0.24_pml_6,a60_g0.24,60,0.24,pml_um,6,follow_up,deck_prepared,Verify active PML cells and unchanged interior coordinates and realized cdt
+a60_g0.24_domain_1.25,a60_g0.24,60,0.24,domain_multiplier,1.25,first_024,deck_prepared,"Verify phase-preserving snap, fixed source/ports and unclipped apertures"
+a60_g0.24_domain_1.5,a60_g0.24,60,0.24,domain_multiplier,1.5,follow_up,deck_prepared,"Verify phase-preserving snap, fixed source/ports and unclipped apertures"
+a60_g0.24_domain_2,a60_g0.24,60,0.24,domain_multiplier,2,follow_up,deck_prepared,"Verify phase-preserving snap, fixed source/ports and unclipped apertures"
+a60_g0.24_port_8,a60_g0.24,60,0.24,monitor_distance_um,8,follow_up,deck_prepared,"Verify plane indices, mapped aperture and matched reference"
+a60_g0.24_port_12,a60_g0.24,60,0.24,monitor_distance_um,12,follow_up,deck_prepared,"Verify plane indices, mapped aperture and matched reference"
+a60_g0.24_aperture_12,a60_g0.24,60,0.24,monitor_aperture_um,12,follow_up,deck_prepared,"Verify actual transverse aperture, basis support and mode Gram matrix"
+a60_g0.24_aperture_14,a60_g0.24,60,0.24,monitor_aperture_um,14,follow_up,deck_prepared,"Verify actual transverse aperture, basis support and mode Gram matrix"
+a60_g0.24_phasors,a60_g0.24,60,0.24,complex_field_capture,on,follow_up,deck_prepared,Verify six E/H components and sample axes for all four ports
+a60_g0.24_port_coordinates,a60_g0.24,60,0.24,port_coordinates,global_to_normal,follow_up,offline_after_phasors,Verify field axes and signed flux on the matched straight reference
+a60_g0.24_projection,a60_g0.24,60,0.24,mode_projection,vector_gram,follow_up,offline_after_phasors,"Verify interpolation, parity and finite-aperture vector Gram matrix"
+a60_g0.24_normalization,a60_g0.24,60,0.24,power_normalization,signed_flux_vs_modal,follow_up,offline_after_phasors,"Compare matched references, flux and projected power; retain absolute-calibration limitation"
+a60_g0.24_full_y,a60_g0.24,60,0.24,y_boundary,full_y,follow_up,deck_prepared,"Verify equal interior grid phase, pure TM parity and full/half matched reference"
+a60_g0.18_baseline,a60_g0.18,60,0.18,baseline,0,baseline_evidence,pinned_baseline,Verify old deck and native output hashes before reuse
+a60_g0.18_time_1.5,a60_g0.18,60,0.18,stop_multiplier,1.5,confirm_018,deck_prepared,Verify realized cT and cdt; compare equal absolute tail windows
+a60_g0.18_time_2,a60_g0.18,60,0.18,stop_multiplier,2,follow_up,deck_prepared,Verify realized cT and cdt; compare equal absolute tail windows
+a60_g0.18_time_3,a60_g0.18,60,0.18,stop_multiplier,3,follow_up,deck_prepared,Verify realized cT and cdt; compare equal absolute tail windows
+a60_g0.18_pml_3,a60_g0.18,60,0.18,pml_um,3,follow_up,deck_prepared,Verify active PML cells and unchanged interior coordinates and realized cdt
+a60_g0.18_pml_4,a60_g0.18,60,0.18,pml_um,4,confirm_018,deck_prepared,Verify active PML cells and unchanged interior coordinates and realized cdt
+a60_g0.18_pml_6,a60_g0.18,60,0.18,pml_um,6,follow_up,deck_prepared,Verify active PML cells and unchanged interior coordinates and realized cdt
+a60_g0.18_domain_1.25,a60_g0.18,60,0.18,domain_multiplier,1.25,confirm_018,deck_prepared,"Verify phase-preserving snap, fixed source/ports and unclipped apertures"
+a60_g0.18_domain_1.5,a60_g0.18,60,0.18,domain_multiplier,1.5,follow_up,deck_prepared,"Verify phase-preserving snap, fixed source/ports and unclipped apertures"
+a60_g0.18_domain_2,a60_g0.18,60,0.18,domain_multiplier,2,follow_up,deck_prepared,"Verify phase-preserving snap, fixed source/ports and unclipped apertures"
+a60_g0.18_port_8,a60_g0.18,60,0.18,monitor_distance_um,8,follow_up,deck_prepared,"Verify plane indices, mapped aperture and matched reference"
+a60_g0.18_port_12,a60_g0.18,60,0.18,monitor_distance_um,12,follow_up,deck_prepared,"Verify plane indices, mapped aperture and matched reference"
+a60_g0.18_aperture_12,a60_g0.18,60,0.18,monitor_aperture_um,12,follow_up,deck_prepared,"Verify actual transverse aperture, basis support and mode Gram matrix"
+a60_g0.18_aperture_14,a60_g0.18,60,0.18,monitor_aperture_um,14,follow_up,deck_prepared,"Verify actual transverse aperture, basis support and mode Gram matrix"
+a60_g0.18_phasors,a60_g0.18,60,0.18,complex_field_capture,on,follow_up,deck_prepared,Verify six E/H components and sample axes for all four ports
+a60_g0.18_port_coordinates,a60_g0.18,60,0.18,port_coordinates,global_to_normal,follow_up,offline_after_phasors,Verify field axes and signed flux on the matched straight reference
+a60_g0.18_projection,a60_g0.18,60,0.18,mode_projection,vector_gram,follow_up,offline_after_phasors,"Verify interpolation, parity and finite-aperture vector Gram matrix"
+a60_g0.18_normalization,a60_g0.18,60,0.18,power_normalization,signed_flux_vs_modal,follow_up,offline_after_phasors,"Compare matched references, flux and projected power; retain absolute-calibration limitation"
+a60_g0.18_full_y,a60_g0.18,60,0.18,y_boundary,full_y,follow_up,deck_prepared,"Verify equal interior grid phase, pure TM parity and full/half matched reference"
+a45_g0.24_baseline,a45_g0.24,45,0.24,baseline,0,baseline_evidence,pinned_baseline,Verify old deck and native output hashes before reuse
+a45_g0.24_time_1.5,a45_g0.24,45,0.24,stop_multiplier,1.5,follow_up,deck_prepared,Verify realized cT and cdt; compare equal absolute tail windows
+a45_g0.24_time_2,a45_g0.24,45,0.24,stop_multiplier,2,follow_up,deck_prepared,Verify realized cT and cdt; compare equal absolute tail windows
+a45_g0.24_time_3,a45_g0.24,45,0.24,stop_multiplier,3,follow_up,deck_prepared,Verify realized cT and cdt; compare equal absolute tail windows
+a45_g0.24_pml_3,a45_g0.24,45,0.24,pml_um,3,follow_up,deck_prepared,Verify active PML cells and unchanged interior coordinates and realized cdt
+a45_g0.24_pml_4,a45_g0.24,45,0.24,pml_um,4,follow_up,deck_prepared,Verify active PML cells and unchanged interior coordinates and realized cdt
+a45_g0.24_pml_6,a45_g0.24,45,0.24,pml_um,6,follow_up,deck_prepared,Verify active PML cells and unchanged interior coordinates and realized cdt
+a45_g0.24_domain_1.25,a45_g0.24,45,0.24,domain_multiplier,1.25,follow_up,deck_prepared,"Verify phase-preserving snap, fixed source/ports and unclipped apertures"
+a45_g0.24_domain_1.5,a45_g0.24,45,0.24,domain_multiplier,1.5,follow_up,deck_prepared,"Verify phase-preserving snap, fixed source/ports and unclipped apertures"
+a45_g0.24_domain_2,a45_g0.24,45,0.24,domain_multiplier,2,follow_up,deck_prepared,"Verify phase-preserving snap, fixed source/ports and unclipped apertures"
+a45_g0.24_port_8,a45_g0.24,45,0.24,monitor_distance_um,8,follow_up,deck_prepared,"Verify plane indices, mapped aperture and matched reference"
+a45_g0.24_port_12,a45_g0.24,45,0.24,monitor_distance_um,12,follow_up,deck_prepared,"Verify plane indices, mapped aperture and matched reference"
+a45_g0.24_aperture_12,a45_g0.24,45,0.24,monitor_aperture_um,12,follow_up,deck_prepared,"Verify actual transverse aperture, basis support and mode Gram matrix"
+a45_g0.24_aperture_14,a45_g0.24,45,0.24,monitor_aperture_um,14,follow_up,deck_prepared,"Verify actual transverse aperture, basis support and mode Gram matrix"
+a45_g0.24_phasors,a45_g0.24,45,0.24,complex_field_capture,on,follow_up,deck_prepared,Verify six E/H components and sample axes for all four ports
+a45_g0.24_port_coordinates,a45_g0.24,45,0.24,port_coordinates,global_to_normal,follow_up,offline_after_phasors,Verify field axes and signed flux on the matched straight reference
+a45_g0.24_projection,a45_g0.24,45,0.24,mode_projection,vector_gram,follow_up,offline_after_phasors,"Verify interpolation, parity and finite-aperture vector Gram matrix"
+a45_g0.24_normalization,a45_g0.24,45,0.24,power_normalization,signed_flux_vs_modal,follow_up,offline_after_phasors,"Compare matched references, flux and projected power; retain absolute-calibration limitation"
+a45_g0.24_full_y,a45_g0.24,45,0.24,y_boundary,full_y,follow_up,deck_prepared,"Verify equal interior grid phase, pure TM parity and full/half matched reference"
+a45_g0.18_baseline,a45_g0.18,45,0.18,baseline,0,baseline_evidence,pinned_baseline,Verify old deck and native output hashes before reuse
+a45_g0.18_time_1.5,a45_g0.18,45,0.18,stop_multiplier,1.5,follow_up,deck_prepared,Verify realized cT and cdt; compare equal absolute tail windows
+a45_g0.18_time_2,a45_g0.18,45,0.18,stop_multiplier,2,follow_up,deck_prepared,Verify realized cT and cdt; compare equal absolute tail windows
+a45_g0.18_time_3,a45_g0.18,45,0.18,stop_multiplier,3,follow_up,deck_prepared,Verify realized cT and cdt; compare equal absolute tail windows
+a45_g0.18_pml_3,a45_g0.18,45,0.18,pml_um,3,follow_up,deck_prepared,Verify active PML cells and unchanged interior coordinates and realized cdt
+a45_g0.18_pml_4,a45_g0.18,45,0.18,pml_um,4,follow_up,deck_prepared,Verify active PML cells and unchanged interior coordinates and realized cdt
+a45_g0.18_pml_6,a45_g0.18,45,0.18,pml_um,6,follow_up,deck_prepared,Verify active PML cells and unchanged interior coordinates and realized cdt
+a45_g0.18_domain_1.25,a45_g0.18,45,0.18,domain_multiplier,1.25,follow_up,deck_prepared,"Verify phase-preserving snap, fixed source/ports and unclipped apertures"
+a45_g0.18_domain_1.5,a45_g0.18,45,0.18,domain_multiplier,1.5,follow_up,deck_prepared,"Verify phase-preserving snap, fixed source/ports and unclipped apertures"
+a45_g0.18_domain_2,a45_g0.18,45,0.18,domain_multiplier,2,follow_up,deck_prepared,"Verify phase-preserving snap, fixed source/ports and unclipped apertures"
+a45_g0.18_port_8,a45_g0.18,45,0.18,monitor_distance_um,8,follow_up,deck_prepared,"Verify plane indices, mapped aperture and matched reference"
+a45_g0.18_port_12,a45_g0.18,45,0.18,monitor_distance_um,12,follow_up,deck_prepared,"Verify plane indices, mapped aperture and matched reference"
+a45_g0.18_aperture_12,a45_g0.18,45,0.18,monitor_aperture_um,12,follow_up,deck_prepared,"Verify actual transverse aperture, basis support and mode Gram matrix"
+a45_g0.18_aperture_14,a45_g0.18,45,0.18,monitor_aperture_um,14,follow_up,deck_prepared,"Verify actual transverse aperture, basis support and mode Gram matrix"
+a45_g0.18_phasors,a45_g0.18,45,0.18,complex_field_capture,on,follow_up,deck_prepared,Verify six E/H components and sample axes for all four ports
+a45_g0.18_port_coordinates,a45_g0.18,45,0.18,port_coordinates,global_to_normal,follow_up,offline_after_phasors,Verify field axes and signed flux on the matched straight reference
+a45_g0.18_projection,a45_g0.18,45,0.18,mode_projection,vector_gram,follow_up,offline_after_phasors,"Verify interpolation, parity and finite-aperture vector Gram matrix"
+a45_g0.18_normalization,a45_g0.18,45,0.18,power_normalization,signed_flux_vs_modal,follow_up,offline_after_phasors,"Compare matched references, flux and projected power; retain absolute-calibration limitation"
+a45_g0.18_full_y,a45_g0.18,45,0.18,y_boundary,full_y,follow_up,deck_prepared,"Verify equal interior grid phase, pure TM parity and full/half matched reference"
+a75_g0.24_baseline,a75_g0.24,75,0.24,baseline,0,baseline_evidence,pinned_baseline,Verify old deck and native output hashes before reuse
+a75_g0.24_time_1.5,a75_g0.24,75,0.24,stop_multiplier,1.5,follow_up,deck_prepared,Verify realized cT and cdt; compare equal absolute tail windows
+a75_g0.24_time_2,a75_g0.24,75,0.24,stop_multiplier,2,follow_up,deck_prepared,Verify realized cT and cdt; compare equal absolute tail windows
+a75_g0.24_time_3,a75_g0.24,75,0.24,stop_multiplier,3,follow_up,deck_prepared,Verify realized cT and cdt; compare equal absolute tail windows
+a75_g0.24_pml_3,a75_g0.24,75,0.24,pml_um,3,follow_up,deck_prepared,Verify active PML cells and unchanged interior coordinates and realized cdt
+a75_g0.24_pml_4,a75_g0.24,75,0.24,pml_um,4,follow_up,deck_prepared,Verify active PML cells and unchanged interior coordinates and realized cdt
+a75_g0.24_pml_6,a75_g0.24,75,0.24,pml_um,6,follow_up,deck_prepared,Verify active PML cells and unchanged interior coordinates and realized cdt
+a75_g0.24_domain_1.25,a75_g0.24,75,0.24,domain_multiplier,1.25,follow_up,deck_prepared,"Verify phase-preserving snap, fixed source/ports and unclipped apertures"
+a75_g0.24_domain_1.5,a75_g0.24,75,0.24,domain_multiplier,1.5,follow_up,deck_prepared,"Verify phase-preserving snap, fixed source/ports and unclipped apertures"
+a75_g0.24_domain_2,a75_g0.24,75,0.24,domain_multiplier,2,follow_up,deck_prepared,"Verify phase-preserving snap, fixed source/ports and unclipped apertures"
+a75_g0.24_port_8,a75_g0.24,75,0.24,monitor_distance_um,8,follow_up,deck_prepared,"Verify plane indices, mapped aperture and matched reference"
+a75_g0.24_port_12,a75_g0.24,75,0.24,monitor_distance_um,12,follow_up,deck_prepared,"Verify plane indices, mapped aperture and matched reference"
+a75_g0.24_aperture_12,a75_g0.24,75,0.24,monitor_aperture_um,12,follow_up,deck_prepared,"Verify actual transverse aperture, basis support and mode Gram matrix"
+a75_g0.24_aperture_14,a75_g0.24,75,0.24,monitor_aperture_um,14,follow_up,deck_prepared,"Verify actual transverse aperture, basis support and mode Gram matrix"
+a75_g0.24_phasors,a75_g0.24,75,0.24,complex_field_capture,on,follow_up,deck_prepared,Verify six E/H components and sample axes for all four ports
+a75_g0.24_port_coordinates,a75_g0.24,75,0.24,port_coordinates,global_to_normal,follow_up,offline_after_phasors,Verify field axes and signed flux on the matched straight reference
+a75_g0.24_projection,a75_g0.24,75,0.24,mode_projection,vector_gram,follow_up,offline_after_phasors,"Verify interpolation, parity and finite-aperture vector Gram matrix"
+a75_g0.24_normalization,a75_g0.24,75,0.24,power_normalization,signed_flux_vs_modal,follow_up,offline_after_phasors,"Compare matched references, flux and projected power; retain absolute-calibration limitation"
+a75_g0.24_full_y,a75_g0.24,75,0.24,y_boundary,full_y,follow_up,deck_prepared,"Verify equal interior grid phase, pure TM parity and full/half matched reference"
+a75_g0.18_baseline,a75_g0.18,75,0.18,baseline,0,baseline_evidence,pinned_baseline,Verify old deck and native output hashes before reuse
+a75_g0.18_time_1.5,a75_g0.18,75,0.18,stop_multiplier,1.5,follow_up,deck_prepared,Verify realized cT and cdt; compare equal absolute tail windows
+a75_g0.18_time_2,a75_g0.18,75,0.18,stop_multiplier,2,follow_up,deck_prepared,Verify realized cT and cdt; compare equal absolute tail windows
+a75_g0.18_time_3,a75_g0.18,75,0.18,stop_multiplier,3,follow_up,deck_prepared,Verify realized cT and cdt; compare equal absolute tail windows
+a75_g0.18_pml_3,a75_g0.18,75,0.18,pml_um,3,follow_up,deck_prepared,Verify active PML cells and unchanged interior coordinates and realized cdt
+a75_g0.18_pml_4,a75_g0.18,75,0.18,pml_um,4,follow_up,deck_prepared,Verify active PML cells and unchanged interior coordinates and realized cdt
+a75_g0.18_pml_6,a75_g0.18,75,0.18,pml_um,6,follow_up,deck_prepared,Verify active PML cells and unchanged interior coordinates and realized cdt
+a75_g0.18_domain_1.25,a75_g0.18,75,0.18,domain_multiplier,1.25,follow_up,deck_prepared,"Verify phase-preserving snap, fixed source/ports and unclipped apertures"
+a75_g0.18_domain_1.5,a75_g0.18,75,0.18,domain_multiplier,1.5,follow_up,deck_prepared,"Verify phase-preserving snap, fixed source/ports and unclipped apertures"
+a75_g0.18_domain_2,a75_g0.18,75,0.18,domain_multiplier,2,follow_up,deck_prepared,"Verify phase-preserving snap, fixed source/ports and unclipped apertures"
+a75_g0.18_port_8,a75_g0.18,75,0.18,monitor_distance_um,8,follow_up,deck_prepared,"Verify plane indices, mapped aperture and matched reference"
+a75_g0.18_port_12,a75_g0.18,75,0.18,monitor_distance_um,12,follow_up,deck_prepared,"Verify plane indices, mapped aperture and matched reference"
+a75_g0.18_aperture_12,a75_g0.18,75,0.18,monitor_aperture_um,12,follow_up,deck_prepared,"Verify actual transverse aperture, basis support and mode Gram matrix"
+a75_g0.18_aperture_14,a75_g0.18,75,0.18,monitor_aperture_um,14,follow_up,deck_prepared,"Verify actual transverse aperture, basis support and mode Gram matrix"
+a75_g0.18_phasors,a75_g0.18,75,0.18,complex_field_capture,on,follow_up,deck_prepared,Verify six E/H components and sample axes for all four ports
+a75_g0.18_port_coordinates,a75_g0.18,75,0.18,port_coordinates,global_to_normal,follow_up,offline_after_phasors,Verify field axes and signed flux on the matched straight reference
+a75_g0.18_projection,a75_g0.18,75,0.18,mode_projection,vector_gram,follow_up,offline_after_phasors,"Verify interpolation, parity and finite-aperture vector Gram matrix"
+a75_g0.18_normalization,a75_g0.18,75,0.18,power_normalization,signed_flux_vs_modal,follow_up,offline_after_phasors,"Compare matched references, flux and projected power; retain absolute-calibration limitation"
+a75_g0.18_full_y,a75_g0.18,75,0.18,y_boundary,full_y,follow_up,deck_prepared,"Verify equal interior grid phase, pure TM parity and full/half matched reference"
+a90_g0.24_baseline,a90_g0.24,90,0.24,baseline,0,baseline_evidence,pinned_baseline,Verify old deck and native output hashes before reuse
+a90_g0.24_time_1.5,a90_g0.24,90,0.24,stop_multiplier,1.5,follow_up,deck_prepared,Verify realized cT and cdt; compare equal absolute tail windows
+a90_g0.24_time_2,a90_g0.24,90,0.24,stop_multiplier,2,follow_up,deck_prepared,Verify realized cT and cdt; compare equal absolute tail windows
+a90_g0.24_time_3,a90_g0.24,90,0.24,stop_multiplier,3,follow_up,deck_prepared,Verify realized cT and cdt; compare equal absolute tail windows
+a90_g0.24_pml_3,a90_g0.24,90,0.24,pml_um,3,follow_up,deck_prepared,Verify active PML cells and unchanged interior coordinates and realized cdt
+a90_g0.24_pml_4,a90_g0.24,90,0.24,pml_um,4,follow_up,deck_prepared,Verify active PML cells and unchanged interior coordinates and realized cdt
+a90_g0.24_pml_6,a90_g0.24,90,0.24,pml_um,6,follow_up,deck_prepared,Verify active PML cells and unchanged interior coordinates and realized cdt
+a90_g0.24_domain_1.25,a90_g0.24,90,0.24,domain_multiplier,1.25,follow_up,deck_prepared,"Verify phase-preserving snap, fixed source/ports and unclipped apertures"
+a90_g0.24_domain_1.5,a90_g0.24,90,0.24,domain_multiplier,1.5,follow_up,deck_prepared,"Verify phase-preserving snap, fixed source/ports and unclipped apertures"
+a90_g0.24_domain_2,a90_g0.24,90,0.24,domain_multiplier,2,follow_up,deck_prepared,"Verify phase-preserving snap, fixed source/ports and unclipped apertures"
+a90_g0.24_port_8,a90_g0.24,90,0.24,monitor_distance_um,8,follow_up,deck_prepared,"Verify plane indices, mapped aperture and matched reference"
+a90_g0.24_port_12,a90_g0.24,90,0.24,monitor_distance_um,12,follow_up,deck_prepared,"Verify plane indices, mapped aperture and matched reference"
+a90_g0.24_aperture_12,a90_g0.24,90,0.24,monitor_aperture_um,12,follow_up,deck_prepared,"Verify actual transverse aperture, basis support and mode Gram matrix"
+a90_g0.24_aperture_14,a90_g0.24,90,0.24,monitor_aperture_um,14,follow_up,deck_prepared,"Verify actual transverse aperture, basis support and mode Gram matrix"
+a90_g0.24_phasors,a90_g0.24,90,0.24,complex_field_capture,on,follow_up,deck_prepared,Verify six E/H components and sample axes for all four ports
+a90_g0.24_port_coordinates,a90_g0.24,90,0.24,port_coordinates,global_to_normal,follow_up,offline_after_phasors,Verify field axes and signed flux on the matched straight reference
+a90_g0.24_projection,a90_g0.24,90,0.24,mode_projection,vector_gram,follow_up,offline_after_phasors,"Verify interpolation, parity and finite-aperture vector Gram matrix"
+a90_g0.24_normalization,a90_g0.24,90,0.24,power_normalization,signed_flux_vs_modal,follow_up,offline_after_phasors,"Compare matched references, flux and projected power; retain absolute-calibration limitation"
+a90_g0.24_full_y,a90_g0.24,90,0.24,y_boundary,full_y,follow_up,deck_prepared,"Verify equal interior grid phase, pure TM parity and full/half matched reference"
+a90_g0.18_baseline,a90_g0.18,90,0.18,baseline,0,baseline_evidence,pinned_baseline,Verify old deck and native output hashes before reuse
+a90_g0.18_time_1.5,a90_g0.18,90,0.18,stop_multiplier,1.5,follow_up,deck_prepared,Verify realized cT and cdt; compare equal absolute tail windows
+a90_g0.18_time_2,a90_g0.18,90,0.18,stop_multiplier,2,follow_up,deck_prepared,Verify realized cT and cdt; compare equal absolute tail windows
+a90_g0.18_time_3,a90_g0.18,90,0.18,stop_multiplier,3,follow_up,deck_prepared,Verify realized cT and cdt; compare equal absolute tail windows
+a90_g0.18_pml_3,a90_g0.18,90,0.18,pml_um,3,follow_up,deck_prepared,Verify active PML cells and unchanged interior coordinates and realized cdt
+a90_g0.18_pml_4,a90_g0.18,90,0.18,pml_um,4,follow_up,deck_prepared,Verify active PML cells and unchanged interior coordinates and realized cdt
+a90_g0.18_pml_6,a90_g0.18,90,0.18,pml_um,6,follow_up,deck_prepared,Verify active PML cells and unchanged interior coordinates and realized cdt
+a90_g0.18_domain_1.25,a90_g0.18,90,0.18,domain_multiplier,1.25,follow_up,deck_prepared,"Verify phase-preserving snap, fixed source/ports and unclipped apertures"
+a90_g0.18_domain_1.5,a90_g0.18,90,0.18,domain_multiplier,1.5,follow_up,deck_prepared,"Verify phase-preserving snap, fixed source/ports and unclipped apertures"
+a90_g0.18_domain_2,a90_g0.18,90,0.18,domain_multiplier,2,follow_up,deck_prepared,"Verify phase-preserving snap, fixed source/ports and unclipped apertures"
+a90_g0.18_port_8,a90_g0.18,90,0.18,monitor_distance_um,8,follow_up,deck_prepared,"Verify plane indices, mapped aperture and matched reference"
+a90_g0.18_port_12,a90_g0.18,90,0.18,monitor_distance_um,12,follow_up,deck_prepared,"Verify plane indices, mapped aperture and matched reference"
+a90_g0.18_aperture_12,a90_g0.18,90,0.18,monitor_aperture_um,12,follow_up,deck_prepared,"Verify actual transverse aperture, basis support and mode Gram matrix"
+a90_g0.18_aperture_14,a90_g0.18,90,0.18,monitor_aperture_um,14,follow_up,deck_prepared,"Verify actual transverse aperture, basis support and mode Gram matrix"
+a90_g0.18_phasors,a90_g0.18,90,0.18,complex_field_capture,on,follow_up,deck_prepared,Verify six E/H components and sample axes for all four ports
+a90_g0.18_port_coordinates,a90_g0.18,90,0.18,port_coordinates,global_to_normal,follow_up,offline_after_phasors,Verify field axes and signed flux on the matched straight reference
+a90_g0.18_projection,a90_g0.18,90,0.18,mode_projection,vector_gram,follow_up,offline_after_phasors,"Verify interpolation, parity and finite-aperture vector Gram matrix"
+a90_g0.18_normalization,a90_g0.18,90,0.18,power_normalization,signed_flux_vs_modal,follow_up,offline_after_phasors,"Compare matched references, flux and projected power; retain absolute-calibration limitation"
+a90_g0.18_full_y,a90_g0.18,90,0.18,y_boundary,full_y,follow_up,deck_prepared,"Verify equal interior grid phase, pure TM parity and full/half matched reference"

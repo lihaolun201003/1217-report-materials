@@ -1,0 +1,66 @@
+{
+  "stage": "P",
+  "arithmetic_validated": true,
+  "current_raw_records": 62,
+  "planned_expanded_raw_records": 62,
+  "expanded_plan_complete": true,
+  "source_sha256": {
+    "bend": "c92e57475a11f2b02730b73b04ac42b698ba76143c8a4413dc34ea1e648a1e8c",
+    "lift": "58556a6895295af6d0e7fb86053f732eedb5145420213c67082b427cb470bfa3",
+    "cross": "c4d39ad8a0a3fb6cb088a3998fa37c12b52649a2e96b6c29d09e49a4103f9d3c"
+  },
+  "historical_pilot_records_excluded": 6,
+  "summary_rows": 84,
+  "grades": {
+    "B": 34,
+    "D": 50
+  },
+  "verified_source_geometry": {
+    "bend": {
+      "nominal_length_um": 24161.944901923445,
+      "exact_source_geometry_consistent": true
+    },
+    "lift": {
+      "nominal_length_um": 1932.2914604368123,
+      "exact_source_geometry_consistent": true
+    },
+    "cross": {
+      "nominal_length_um": 320.0,
+      "exact_source_geometry_consistent": true
+    }
+  },
+  "previous_solver_references": {
+    "bend": {
+      "previous_fundamental_db": 0.031947105230756015,
+      "previous_scope": "B converged forward scalar, matched port length",
+      "scalar_fundamental_db": 0.0320405396909051,
+      "signed_scalar_minus_previous_db": 9.343446014908191e-05
+    },
+    "lift": {
+      "previous_fundamental_db": 0.058987132895439484,
+      "previous_scope": "F accepted BeamPROP scalar nominal cell",
+      "scalar_fundamental_db": 0.05621474008915519,
+      "signed_scalar_minus_previous_db": -0.002772392806284295
+    },
+    "cross": {
+      "previous_fundamental_db": 0.26425244571192175,
+      "previous_scope": "J BeamPROP scalar engineering candidate, different port planes and discretization",
+      "scalar_fundamental_db": 0.2744078496416457,
+      "signed_scalar_minus_previous_db": 0.010155403929723972
+    }
+  },
+  "resource_sample_count": 335,
+  "peak_sampled_cpu_pct": 100.0,
+  "lowest_sampled_available_memory_bytes": 2702004224,
+  "peak_sampled_geometry_worker_rss_bytes": 77942784,
+  "lowest_sampled_free_disk_bytes": 599430221824,
+  "solver_worker_active": false,
+  "v2_admitted": 0,
+  "limits": "Quantifies sampled spread only. Through-port forward scalar observables, no calibrated vector scattering.",
+  "output_sha256": {
+    "geometry_sensitivity.csv": "bf0109368ff246553fecad79430f9fda1a1397c1634dab4279fe75cb2e040b73",
+    "geometry_sensitivity.py": "50706213d63eb59587b12e277e1d29cb9943460c371907b43ec8e6f60e7e0466",
+    "geometry_run_status.json": "477767bb5dda304f1847ea3a6486c10d836feec246993ed71eec27a154c7b1ed",
+    "geometry_resource_usage.csv": "255bed2681c184d04b894b97b593c3cc7d1dbca43445bcc2994c6d19c1893ac7"
+  }
+}

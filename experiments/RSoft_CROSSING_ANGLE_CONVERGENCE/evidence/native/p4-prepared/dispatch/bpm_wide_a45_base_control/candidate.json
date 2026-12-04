@@ -1,0 +1,57 @@
+{
+  "job": {
+    "job_id": "bpm_wide_a45_base_control",
+    "kind": "native_beamprop",
+    "role": "control",
+    "priority": "wide_angle_conditional",
+    "dispatch_state": "coordinator_admission_required",
+    "purpose": "exploratory forward wide angle",
+    "depends_on": [],
+    "native_variants_to_dispatch": 1,
+    "reference_fingerprint_id": "beamprop_wide",
+    "input_sha256": "1dc1df2c9e11982e92f275e586456d84b37bb5a250ed8d39d9412c3cf2de70d5",
+    "stable_work_key": "0c319934d913e67d8319900bd221532d9dec4b6ababe2e644aabdc0b779fdf74",
+    "solver_expected_output": [
+      "out.mon",
+      "log.txt",
+      "execution.json"
+    ],
+    "resource_estimate": {
+      "estimated_job_bytes": 47185920,
+      "estimated_wall_seconds": 5,
+      "basis": "P2 a40_g0.25_z0.35_p24_pa2_BC_STBC_s0.25_control wall time scaled by length with 2x planning margin",
+      "measured_on_this_condition": false,
+      "reserves_are_separate": true
+    },
+    "admission_gates": [
+      "live_beamprop_seat_and_license",
+      "beamprop_memory_commit_disk_cpu",
+      "isolated_attempt_directory",
+      "input_fingerprint",
+      "wide_angle_geometry_preflight"
+    ],
+    "quality_gates": [
+      "native_monitor_and_propagation_complete",
+      "resolved_independent_output_samples",
+      "oblique_entrance_overlap_check",
+      "forward_only_P3_floor"
+    ]
+  },
+  "fingerprint": {
+    "solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+    "auxiliary_sha256": {
+      "basis0.dat": "9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a",
+      "basis1.dat": "db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83",
+      "basis2.dat": "7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d"
+    },
+    "options": {
+      "monitor_step_size": 1,
+      "num_threads": 2
+    },
+    "expected_outputs": [
+      "out.mon",
+      "log.txt",
+      "execution.json"
+    ]
+  }
+}

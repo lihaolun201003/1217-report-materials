@@ -1,0 +1,53 @@
+{
+  "from_stage": "P",
+  "target_stage": "Q",
+  "Q_started": false,
+  "status": "verified_scoped_sensitivity",
+  "v2_admitted_new_rows": 0,
+  "frozen_model": {
+    "wavelength_nm": 1310,
+    "width_um": 7,
+    "height_um": 7,
+    "profile": "step",
+    "n_clad": 1.5,
+    "n_core": 1.5065,
+    "delta_n": 0.0065,
+    "alpha_db_cm": 0.05
+  },
+  "propagation_scenario": {
+    "dataset": "propagation_per_route.csv",
+    "schemes": 9,
+    "routes": 7168,
+    "metric": "alpha_db_cm * length_mm / 10",
+    "scenarios_db_cm": [
+      0.03,
+      0.04,
+      0.05,
+      0.06,
+      0.07
+    ]
+  },
+  "engineering_diagnostics": [
+    "modal_sensitivity.csv",
+    "geometry_sensitivity.csv",
+    "bend_layer_femsim_summary.csv",
+    "layer_proxy_summary.csv",
+    "layer_decay_summary.csv",
+    "profile_summary.csv"
+  ],
+  "routing_rule": "Use only analytic propagation on the frozen routes for an explicitly selected alpha sensitivity scenario. Preserve K exclusive joint-event ownership. Propagate the upstream applicability masks and nulls.",
+  "unresolved": [
+    "material dispersion and measured tolerance distribution",
+    "absolute directional crossing crosstalk",
+    "nominal native layer-50 coupling resolution",
+    "cross-solver phase and reflection/radiation closure",
+    "manufactured parts and measured optical results"
+  ],
+  "report": "MATERIAL_AND_FABRICATION_SENSITIVITY_REPORT.md",
+  "verification": "P_verification.json",
+  "queue": {
+    "scheduler_pid": null,
+    "solver_pids": [],
+    "global_lock": "verified_free"
+  }
+}

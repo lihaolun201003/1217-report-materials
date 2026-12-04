@@ -1,0 +1,85 @@
+{
+  "inputs": {
+    "p0": {
+      "source": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/04_mesh_convergence/p0_native_observables.csv",
+      "source_sha256": "f0fcebbf2c235ab7a07067c4e303fa1ff216a474f457c4526987dfacdece8a21",
+      "bytes_sha256": "f0fcebbf2c235ab7a07067c4e303fa1ff216a474f457c4526987dfacdece8a21",
+      "revision": "a126185ffbc610d494368a7a914739bc673230d7",
+      "rows": 360
+    },
+    "p0_attempts": {
+      "source": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/04_mesh_convergence/p0_native_attempts.csv",
+      "source_sha256": "d55e6b696a8f0d2382ce0f8683368057950ddc7cd0d8d5318159340176c8d87b",
+      "bytes_sha256": "d55e6b696a8f0d2382ce0f8683368057950ddc7cd0d8d5318159340176c8d87b",
+      "revision": "a126185ffbc610d494368a7a914739bc673230d7",
+      "rows": 67
+    },
+    "p1": {
+      "source": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/03_fullwave_angle_sweep/p1_same_grid_center_observables.csv",
+      "source_sha256": "f7767e0083a55706bc110318ff0c8d964028580e055aa12e7d256c4052bc51b2",
+      "bytes_sha256": "f7767e0083a55706bc110318ff0c8d964028580e055aa12e7d256c4052bc51b2",
+      "revision": "0329abf1a87cae074d8155a4e7ea8a9b3c942fd0",
+      "rows": 284
+    },
+    "p1_fit_audit": {
+      "source": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/03_fullwave_angle_sweep/finalization/p1_fit_handoff.csv",
+      "source_sha256": "ad8fdf758d0bbbd656c17602c86f57307bfc8b5afdbcd40ee88969c219a81b53",
+      "bytes_sha256": "ad8fdf758d0bbbd656c17602c86f57307bfc8b5afdbcd40ee88969c219a81b53",
+      "revision": "0329abf1a87cae074d8155a4e7ea8a9b3c942fd0",
+      "rows": 710
+    },
+    "bpm": {
+      "source": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/02_beamprop_angle_sweep/beamprop_baseline_native.csv",
+      "source_sha256": "746abda89cc290a8751d6dd06ed2d75f6ffeb3c177c0a4cf62030942d9f7fad4",
+      "bytes_sha256": "746abda89cc290a8751d6dd06ed2d75f6ffeb3c177c0a4cf62030942d9f7fad4",
+      "revision": "db049187d471e78d94a993780cc4e890180a6260",
+      "rows": 55
+    },
+    "bpm_neighbors": {
+      "source": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/02_beamprop_angle_sweep/beamprop_peak_neighbors_native.csv",
+      "source_sha256": "761c0e3ed62f1c73dbbfb63462b05f574c143829baa614dcfb907cf1431f9cfe",
+      "bytes_sha256": "761c0e3ed62f1c73dbbfb63462b05f574c143829baa614dcfb907cf1431f9cfe",
+      "revision": "db049187d471e78d94a993780cc4e890180a6260",
+      "rows": 10
+    },
+    "bpm_controls": {
+      "source": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/02_beamprop_angle_sweep/beamprop_convergence_native.csv",
+      "source_sha256": "eacce05deeca581fbaa24f5e2b7b0560519a2926b224e90eb40d3372dfd4a6df",
+      "bytes_sha256": "eacce05deeca581fbaa24f5e2b7b0560519a2926b224e90eb40d3372dfd4a6df",
+      "revision": "db049187d471e78d94a993780cc4e890180a6260",
+      "rows": 178
+    },
+    "port_spans": {
+      "source": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/06_boundary_time_port_controls/p3_archived_port_spans.csv",
+      "source_sha256": "7bcaebf6c8e8f48b5a1ea3f388e8c019343d50174a4f46ac34bb69de3f4e34fa",
+      "bytes_sha256": "7bcaebf6c8e8f48b5a1ea3f388e8c019343d50174a4f46ac34bb69de3f4e34fa",
+      "revision": "83a3f4e36ed023e87e5d8d043ba28e22b461ee0f",
+      "rows": 196
+    },
+    "cross_solver": {
+      "source": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/07_solver_comparison/p4_40_mesh_comparison.csv",
+      "source_sha256": "33345bf1c6cd7864cc524649d364e63f26fbaa75718d5e8e9698abcd9add18ed",
+      "bytes_sha256": "33345bf1c6cd7864cc524649d364e63f26fbaa75718d5e8e9698abcd9add18ed",
+      "revision": "8535ac7257eead9e3bd53212b93f06db6c769e91",
+      "rows": 11
+    }
+  },
+  "python": "3.10.11",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "sha256": {
+    "native_observations.csv": "122ece5e40b0d6c9aec023c14f11d97939f6dc2e1628638bcf55d68fa411c241",
+    "native_training.csv": "81911c346a50d15f87d1ac2d476dccb96d7e25366dcf49be750ecc6904580e8c",
+    "xt_lookup.csv": "a5bfa151d932e0351fc2b0f73d421698bd5fa45cf7764fbbc9dd296cc69c7883",
+    "numerical_sensitivity.csv": "9911b2fd858a1d1c7f3f53b09ff9afe8ba209ec31b25454f2354ab24365c4a6a",
+    "engineering_predictions.csv": "07edc7dd11d74d12e8323acbe2b307314773b10168fc255d4b01aba9dae67cf5",
+    "model_candidate_predictions.csv": "c20806da2dc2512ad670677178551f1eb3476ec2124524b713fb57ebf593ad5b",
+    "model_residuals.csv": "15a74e2513f0e7bbec4e91b815c7651b84a88ee3b0950587f2dc45b4ddc06f58",
+    "model_metrics.csv": "075d9d56ff309179072be400fe7ba1daa45bf99a24bc8144f8896134a358cb07",
+    "mesh_correction_validation.csv": "99885b73d1a398a8985966abc3eb78b4f68e30b9825d3cf88d33b41cb4321b59",
+    "mesh_correction_metrics.csv": "56b4d675752f8ef621d63c69db74fc5567a590e188a4b63f4a22061a0c1c7eb0",
+    "cross_solver_overlap.csv": "33345bf1c6cd7864cc524649d364e63f26fbaa75718d5e8e9698abcd9add18ed",
+    "engineering_model.json": "a351b6d5edec0976d1d2cb9c99a3731fb4193edd0dc4167183771e67c39d1e60",
+    "model_parameters.json": "6d871196fd418b928e73ce98d199f5830c53e0b522f5a9713a0591b18c0b6958"
+  }
+}

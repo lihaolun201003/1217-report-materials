@@ -1,0 +1,57 @@
+{
+  "stage": "E",
+  "status": "finished",
+  "next_stage": "F",
+  "next_stage_started": false,
+  "report": "MODE_EVOLUTION_AND_RECOUPLING_REPORT.md",
+  "evidence": "E_verification.json",
+  "v2_admitted_rows": 0,
+  "native_completed": 17,
+  "historical_heights_um": [
+    50,
+    100,
+    200,
+    250,
+    300,
+    450,
+    700
+  ],
+  "released_scope": "scalar mechanism diagnostics and partial vector projections",
+  "controls": {
+    "geometry": "R=15 mm; equal and opposite arcs; 100 um straight terminal leads",
+    "gaps_um": [
+      0,
+      98,
+      195,
+      293,
+      390
+    ],
+    "fine_pure_straight_beat_um": 390.49404294480314,
+    "base_fine_fundamental_gap_max_delta_db": 0.000984343989534897,
+    "mixed_reference": "native_straight_mixed_beat.csv",
+    "raw": "native_gap_outputs.csv"
+  },
+  "carry_to_F": [
+    "Use same-length straight reference, common terminal window and endpoint s, and report fundamental, retained guided, and axial window separately.",
+    "For replication of the vertical model preserve both local polarization and the actual cross-sectional frame under rotation. Test entrance modal purity.",
+    "Retain the archive FINAL endpoint tables as frozen reference. Treat the E profiles as mechanism evidence with their listed settings.",
+    "Honor the Phase 5 serial queue and review actual resource measurements before changing concurrency."
+  ],
+  "gaps": [
+    "Bent higher modes and normal vector fields along S-bends and large-angle G4 routes",
+    "Native midsection x-y field centroids for H100/H200/H250/H300/H450/H700",
+    "Converged absolute radiation and reflection split",
+    "Raw FINAL fine along-path sources outside the designated native inventory"
+  ],
+  "phases": "Native BeamPROP, C scalar and D FemSIM retain separate conventions; D requires full conjugation with its convention before positive-i straight propagation.",
+  "references": {
+    "original_root_relative": "../仿真/RSoft_OPTICAL_VALIDATION_1024",
+    "hashes": "source_hashes.json",
+    "plan": "native_plan.json",
+    "complete_queue": "native_queue_summary.json",
+    "final_archived_endpoints": "frozen_endpoint_reference.json",
+    "cpu": "../resource_usage.csv",
+    "checkpoint": "../checkpoint.json"
+  },
+  "open_science_grade": "B candidate for H50 modal mechanism; D window/resolution diagnostics; E for missing fields"
+}

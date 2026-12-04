@@ -1,0 +1,44 @@
+{
+  "evidence": "D",
+  "scope": "actual forward 498 input, 278/280 fundamental ports; coherent three-core finite scalar propagation; conservative diagnostic without vector calibration or reciprocal controls",
+  "common_interval_mm": [
+    29.73111522404,
+    31.15054526906
+  ],
+  "length_um": 1418.4900207311446,
+  "min_pair_over_no_neighbour_db": -53.74019362811178,
+  "coarse_fine_three_core_shift_db": [
+    -11.290370101986234,
+    -21.69280769446115
+  ],
+  "port_power_matrix": [
+    [
+      0.9727625203273741,
+      0.9727625792258777,
+      0.9727625202454386,
+      0.9727625791581209
+    ],
+    [
+      5.961606250275267e-14,
+      5.989446109079391e-14,
+      1.4297347386463696e-08,
+      1.4171180327694068e-08
+    ],
+    [
+      3.8576940985757834e-12,
+      9.3180695694227e-08,
+      3.852127987988473e-12,
+      9.316502490310253e-08
+    ]
+  ],
+  "config": [
+    "all_three",
+    "main_and_278",
+    "main_and_280",
+    "main_only"
+  ],
+  "files": [
+    "multi/transition_three_6b8599bb0e0b3f12.json",
+    "multi/transition_three_1c27ab7d1391b0dc.json"
+  ]
+}

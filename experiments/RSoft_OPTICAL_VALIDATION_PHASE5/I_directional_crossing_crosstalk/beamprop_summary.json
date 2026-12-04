@@ -1,0 +1,118 @@
+[
+  {
+    "mode": 0,
+    "scope": "fund",
+    "source_port": "P1",
+    "output_port": "P3",
+    "evidence_grade": "B",
+    "best_case": "bpm_m0_fine_crossing",
+    "diagnostic_linear": 0.004116141857148822,
+    "diagnostic_db": "-23.855096662916928",
+    "background_linear": 3.5745842723559306e-06,
+    "configurations": {
+      "coarse": 0.003446806341090652,
+      "base": 0.0038929563418978346,
+      "fine": 0.004116141857148822,
+      "step": 0.003937799584759138,
+      "window": 0.0038916496644112084,
+      "pade": 0.003911443051319763
+    },
+    "configuration_backgrounds": {
+      "coarse": 3.560069924862287e-06,
+      "base": 3.5713945898246916e-06,
+      "fine": 3.552909382738254e-06,
+      "step": 3.5745842723559306e-06,
+      "window": 3.551954837834214e-06,
+      "pade": 3.5313579516336533e-06
+    },
+    "observed_absolute_spread": 0.0006693355160581698,
+    "max_minus_min_db": 0.7707345046234927,
+    "resolved_all_configurations": true,
+    "reference_case": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/I_directional_crossing_crosstalk/native/bpm_m0_fine_blank/4e1b9466f08a7e1a/attempt-1796217825856215600",
+    "source": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/I_directional_crossing_crosstalk/native/bpm_m0_fine_crossing/27607f784a490b9d/attempt-1796217825858253600",
+    "admitted": false
+  },
+  {
+    "mode": 0,
+    "scope": "guided_scalar_three",
+    "source_port": "P1",
+    "output_port": "P3",
+    "evidence_grade": "B",
+    "best_case": "bpm_m0_fine_crossing",
+    "diagnostic_linear": 0.013907761017064486,
+    "diagnostic_db": "-18.56742780590295",
+    "background_linear": 2.25949858265453e-05,
+    "configurations": {
+      "coarse": 0.013258688067790743,
+      "base": 0.013726218651965341,
+      "fine": 0.013907761017064486,
+      "step": 0.013774568735984458,
+      "window": 0.013724638135034245,
+      "pade": 0.013748202166260364
+    },
+    "configuration_backgrounds": {
+      "coarse": 2.231219134634666e-05,
+      "base": 2.258674052416993e-05,
+      "fine": 2.25949858265453e-05,
+      "step": 2.2572568730092836e-05,
+      "window": 2.2478887723024905e-05,
+      "pade": 2.2483201058414314e-05
+    },
+    "observed_absolute_spread": 0.0006490729492737435,
+    "max_minus_min_db": 0.20756666163498133,
+    "resolved_all_configurations": true,
+    "reference_case": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/I_directional_crossing_crosstalk/native/bpm_m0_fine_blank/4e1b9466f08a7e1a/attempt-1796217825856215600",
+    "source": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/I_directional_crossing_crosstalk/native/bpm_m0_fine_crossing/27607f784a490b9d/attempt-1796217825858253600",
+    "admitted": false
+  },
+  {
+    "mode": 1,
+    "scope": "fund",
+    "source_port": "P1",
+    "output_port": "P3",
+    "evidence_grade": "B",
+    "best_case": "bpm_m1g_fine_crossing",
+    "diagnostic_linear": 0.009458005,
+    "diagnostic_db": "-20.24200460729576",
+    "background_linear": 6.649307e-08,
+    "configurations": {
+      "base": 0.009117518,
+      "fine": 0.009458005
+    },
+    "configuration_backgrounds": {
+      "base": 5.610145e-08,
+      "fine": 6.649307e-08
+    },
+    "observed_absolute_spread": 0.00034048700000000043,
+    "max_minus_min_db": 0.15922909890258338,
+    "resolved_all_configurations": true,
+    "reference_case": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/I_directional_crossing_crosstalk/native/bpm_m1g_fine_blank/3fe4fef7d0d389ce/attempt-1796218293936681800",
+    "source": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/I_directional_crossing_crosstalk/native/bpm_m1g_fine_crossing/e7adcbd68362855a/attempt-1796218293935681700",
+    "admitted": false
+  },
+  {
+    "mode": 1,
+    "scope": "guided_scalar_three",
+    "source_port": "P1",
+    "output_port": "P3",
+    "evidence_grade": "B",
+    "best_case": "bpm_m1g_fine_crossing",
+    "diagnostic_linear": 0.022515035000002966,
+    "diagnostic_db": "-16.47527373582401",
+    "background_linear": 9.02185249149e-07,
+    "configurations": {
+      "base": 0.02241211800135131,
+      "fine": 0.022515035000002966
+    },
+    "configuration_backgrounds": {
+      "base": 9.02185249149e-07,
+      "fine": 8.63996370291e-07
+    },
+    "observed_absolute_spread": 0.00010291699865165593,
+    "max_minus_min_db": 0.01989726025565212,
+    "resolved_all_configurations": true,
+    "reference_case": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/I_directional_crossing_crosstalk/native/bpm_m1g_fine_blank/3fe4fef7d0d389ce/attempt-1796218293936681800",
+    "source": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/I_directional_crossing_crosstalk/native/bpm_m1g_fine_crossing/e7adcbd68362855a/attempt-1796218293935681700",
+    "admitted": false
+  }
+]

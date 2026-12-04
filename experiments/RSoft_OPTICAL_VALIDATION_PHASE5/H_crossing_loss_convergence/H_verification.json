@@ -1,0 +1,140 @@
+{
+  "phase": "H",
+  "queue_state": "batch_exited",
+  "scheduler_pid": null,
+  "solver_processes": [],
+  "I_started": false,
+  "total_target_angles": 21,
+  "target_rows": 42,
+  "grade_counts": {
+    "A": 18,
+    "B": 24
+  },
+  "release_counts": {
+    "inherited_A": 12,
+    "eligible_new_A": 6,
+    "withheld": 24
+  },
+  "new_native_observations": 394,
+  "checked_successful_manifest_paths": 81,
+  "native_status_counts": {
+    "cache_hit": 45,
+    "completed": 72,
+    "scheduler_error": 2
+  },
+  "successful_native_counts": {
+    "bpm": 42,
+    "fw": 39
+  },
+  "matched_BeamPROP_coarse_archive_inputs": {
+    "12.5_pair": {
+      "design_sha256": "b5e08d2f52f42a4eb7a9a26f895acc145ce93bc03614959710706736d9abb26e",
+      "execution_record": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a12.5_g0.25_z0.35_p24_pa2_pair/d5389d7cd0b5be16/attempt-1796054333258654200/execution.json",
+      "execution_sha256": "895c3f8f5dddc8c663695ff35474d15a22b473bf099587f06bf921b84c09c219"
+    },
+    "12.5_control": {
+      "design_sha256": "d8488ad0d998a0a121113c95e5bb19df8797a792d71c0226b68c4b23f5e0c998",
+      "execution_record": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a12.5_g0.25_z0.35_p24_pa2_control/d7977fb2b56b9869/attempt-1796054303430613500/execution.json",
+      "execution_sha256": "e9abdc4a97ca6614aaf61b1c2fc777f020371381b32c95982cc1a800bfa26b2d"
+    },
+    "25_pair": {
+      "design_sha256": "4dacb542ffda6374e2622865abc12473bceb42593a2be3538c1e3cc8c72a270a",
+      "execution_record": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a25_g0.25_z0.35_p24_pa2_pair/09012c2db38b87ae/attempt-1796054849473265200/execution.json",
+      "execution_sha256": "2372a9755f06403973b9ff5b63048473c94012accfa7c9fce7447b202448ce90"
+    },
+    "25_control": {
+      "design_sha256": "90ab5eb9de59c945f5f85fe790a6f541ac6b9fe9a568d01cb805552a89c94de0",
+      "execution_record": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a25_g0.25_z0.35_p24_pa2_control/33f05e47840349bf/attempt-1796054811246870300/execution.json",
+      "execution_sha256": "418b88b52ba19750d62c70d9e3816d5ae1814d1d802977a99076ce02a7d63be0"
+    },
+    "7.5_pair": {
+      "design_sha256": "2c74baf26107c467745b694dc2353f2af241fe0fd80315827abbd06fc8728f26",
+      "execution_record": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a7.5_g0.25_z0.35_p24_pa2_pair/a08250b10f27d3c4/attempt-1796053866370448100/execution.json",
+      "execution_sha256": "123668c7cb2a3ca3f52c9599494c26bb88bdd83fcc29488c1502d7e3f15490d3"
+    },
+    "7.5_control": {
+      "design_sha256": "5dcf44bbc01cc96fe905cab1a406140689a3d52504d5a6d00b855722895992ad",
+      "execution_record": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a7.5_g0.25_z0.35_p24_pa2_control/8eb64f01268d870d/attempt-1796053788236303300/execution.json",
+      "execution_sha256": "45b4e4386e571ccbf4029fcaddc49a5b941002282321d5259765ed5c6788491b"
+    }
+  },
+  "recalc": {
+    "FINAL_v1": {
+      "n": 42,
+      "max_abs_delta_db": 0.0
+    },
+    "G_paired_window_flux_D": {
+      "n": 3,
+      "max_abs_delta_db": 8.39091166340844e-16
+    },
+    "H_BeamPROP": {
+      "n": 42,
+      "max_abs_delta_db": 9.020562075079397e-16
+    },
+    "H_FullWAVE": {
+      "n": 352,
+      "max_abs_delta_db": 1.6788328539851793e-15
+    },
+    "historical_BeamPROP": {
+      "n": 142,
+      "max_abs_delta_db": 6.106226635438361e-16
+    },
+    "historical_FullWAVE": {
+      "n": 49,
+      "max_abs_delta_db": 7.355227538141662e-16
+    }
+  },
+  "resources": {
+    "n_distinct_seconds": 1938,
+    "n_process_samples": 2312,
+    "malformed_pre_lock_resource_samples": 1,
+    "peak_pid_count_in_same_second": 2,
+    "peak_dispatched": 2,
+    "mean_cpu_percent": 15.971465428276549,
+    "max_cpu_percent": 67.9,
+    "min_available_gib": 5.0690765380859375,
+    "min_disk_free_gib": 567.3581886291504,
+    "peak_sampled_process_rss_mib": 160.9296875
+  },
+  "artifact_sha256": {
+    "crossing_loss_final_v2.csv": "6da23a04bc92ef82b5744bca8b8a617092836b2d78cd2f466a3d8bebceddff9f",
+    "native_paired_power.csv": "211b9960abce3d3165373527288f59d7e8555d3ca046d2ce1916d677e201b298",
+    "historical_configuration_evidence.csv": "3aaa6738f34d783d2465df0946417fb3c5b1fd55458509f5eb0276172464085e",
+    "convergence_checks.csv": "c8699ded8e5e6da22e70156a365c7d226ea348cdf583a284d6d2686aa8eb69ba",
+    "real_angle_priorities.csv": "05921daf33930109a2985486c77d2952066e9e2aad85780a874a7a680ce77221",
+    "raw_data_index.csv": "c4c5e49a01b815e33ce0e863f41045db14ff628400f0856012f63792ac0048db",
+    "independent_recalculation.csv": "516db47395e4d2f37d1a3f9e45b689f35398e3e4f5842ce1645d9a9a08a1dc9c",
+    "independent_trace_verification.csv": "c6fdbd9957e228ac4df417bca9e232a70db9a1d6369f3e5705a00e1e2b870b6b",
+    "off_grid_validation.csv": "c1938d2a4e76dbc0b95617b7b7f57312906db49350d5204c9c9fc8ec488950b0",
+    "CROSSING_LOSS_CONVERGENCE_REPORT.md": "157b12cebd705c93919005a36641916fa95c81ba0e19eeb82ecf941d0f863953",
+    "queue_h.py": "f5db4cfcecf1b0f254e596162e5d0f35c27facffc7815fd442842a6d5df3992e",
+    "reduce_h.py": "0caff52acd9d17866fa0e639e4f95ded557d8f8bb691d141a0f7381eeb61ab3d",
+    "close_h.py": "b8080a70eb51241bfadd5c2fbdd951af13bf370e054f54f770d2c8e23a866e5f",
+    "native_queue_summary.json": "5ce96cb559cb02ef9ba5dfedc3d35eac9376ba5c7e086836a0cdf14252d0a448",
+    "native_resource_usage.csv": "e27bda92318e2f3550b4a00eaf77e5809c6fd1942cb09dce23fe1bde333aa9c3"
+  },
+  "fullwave_absolute_guided": "E_uncalibrated_G",
+  "G_verification_sha256": "72493ca91d2289373fc723606ee08b02b43838d51d047c72275993972a453f88",
+  "database_rows_written": 0,
+  "frozen_parameters": {
+    "wavelength_um": 1.31,
+    "normalized_core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_cladding": 1.5,
+    "nominal_propagation_loss_db_cm": 0.05,
+    "local_simulated_propagation_loss_db_cm": 0
+  },
+  "latest_plan": "native_plan_1796214560502517300.json",
+  "latest_plan_sha256": "7f261708deba052e34d7d875404f19bbc19f3fc2fc0191751e6aadea0d7ad5fe",
+  "latest_plan_logical_cases": 98,
+  "latest_plan_verified_cases": 98,
+  "latest_plan_unverified": {},
+  "independent_trace_rows": 394,
+  "independent_trace_max_abs_power_delta": 2.220446049250313e-16,
+  "checked_off_grid_rows": 6,
+  "remote_main_and_local_sha": "922eb87d3aa174afe2ff72b4132c88d77dbf3cf3",
+  "H_finished": true
+}

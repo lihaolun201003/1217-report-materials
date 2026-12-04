@@ -1,0 +1,185 @@
+case_id,baseline_id,angle_deg,grid_um,factor,level,priority,prep_status,required_check
+a60_g0.24_baseline,a60_g0.24,60,0.24,baseline,0,baseline_evidence,pinned_baseline,Verify old deck and native output hashes before reuse
+a60_g0.24_shift_x0_z0.25,a60_g0.24,60,0.24,lattice_phase_xz,"0,0.25",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a60_g0.24_shift_x0_z0.5,a60_g0.24,60,0.24,lattice_phase_xz,"0,0.5",first_024,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a60_g0.24_shift_x0_z0.75,a60_g0.24,60,0.24,lattice_phase_xz,"0,0.75",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a60_g0.24_shift_x0.25_z0,a60_g0.24,60,0.24,lattice_phase_xz,"0.25,0",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a60_g0.24_shift_x0.25_z0.25,a60_g0.24,60,0.24,lattice_phase_xz,"0.25,0.25",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a60_g0.24_shift_x0.25_z0.5,a60_g0.24,60,0.24,lattice_phase_xz,"0.25,0.5",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a60_g0.24_shift_x0.25_z0.75,a60_g0.24,60,0.24,lattice_phase_xz,"0.25,0.75",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a60_g0.24_shift_x0.5_z0,a60_g0.24,60,0.24,lattice_phase_xz,"0.5,0",first_024,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a60_g0.24_shift_x0.5_z0.25,a60_g0.24,60,0.24,lattice_phase_xz,"0.5,0.25",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a60_g0.24_shift_x0.5_z0.5,a60_g0.24,60,0.24,lattice_phase_xz,"0.5,0.5",first_024,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a60_g0.24_shift_x0.5_z0.75,a60_g0.24,60,0.24,lattice_phase_xz,"0.5,0.75",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a60_g0.24_shift_x0.75_z0,a60_g0.24,60,0.24,lattice_phase_xz,"0.75,0",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a60_g0.24_shift_x0.75_z0.25,a60_g0.24,60,0.24,lattice_phase_xz,"0.75,0.25",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a60_g0.24_shift_x0.75_z0.5,a60_g0.24,60,0.24,lattice_phase_xz,"0.75,0.5",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a60_g0.24_shift_x0.75_z0.75,a60_g0.24,60,0.24,lattice_phase_xz,"0.75,0.75",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a60_g0.24_yaw_15,a60_g0.24,60,0.24,yaw_deg,15,follow_up,rotation_port_unverified,"Verify waveguide-mode launch tilt, polarization and port field axes in RSoft"
+a60_g0.24_yaw_22.5,a60_g0.24,60,0.24,yaw_deg,22.5,follow_up,rotation_port_unverified,"Verify waveguide-mode launch tilt, polarization and port field axes in RSoft"
+a60_g0.24_yaw_30,a60_g0.24,60,0.24,yaw_deg,30,follow_up,rotation_port_unverified,"Verify waveguide-mode launch tilt, polarization and port field axes in RSoft"
+a60_g0.24_yaw_45,a60_g0.24,60,0.24,yaw_deg,45,follow_up,rotation_port_unverified,"Verify waveguide-mode launch tilt, polarization and port field axes in RSoft"
+a60_g0.24_mesh_auto,a60_g0.24,60,0.24,conformal_mesh,default_auto,baseline_evidence,pinned_baseline,Confirm documented per-case disable switch and exported Yee material data
+a60_g0.24_mesh_off,a60_g0.24,60,0.24,conformal_mesh,disabled,follow_up,disable_switch_unverified,Confirm documented per-case disable switch and exported Yee material data
+a60_g0.24_index_actual,a60_g0.24,60,0.24,index_diagnostic,actual_export,follow_up,export_pending,Record the export source and coordinates; CAD samples do not establish Yee coefficients
+a60_g0.18_baseline,a60_g0.18,60,0.18,baseline,0,baseline_evidence,pinned_baseline,Verify old deck and native output hashes before reuse
+a60_g0.18_shift_x0_z0.25,a60_g0.18,60,0.18,lattice_phase_xz,"0,0.25",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a60_g0.18_shift_x0_z0.5,a60_g0.18,60,0.18,lattice_phase_xz,"0,0.5",confirm_018,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a60_g0.18_shift_x0_z0.75,a60_g0.18,60,0.18,lattice_phase_xz,"0,0.75",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a60_g0.18_shift_x0.25_z0,a60_g0.18,60,0.18,lattice_phase_xz,"0.25,0",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a60_g0.18_shift_x0.25_z0.25,a60_g0.18,60,0.18,lattice_phase_xz,"0.25,0.25",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a60_g0.18_shift_x0.25_z0.5,a60_g0.18,60,0.18,lattice_phase_xz,"0.25,0.5",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a60_g0.18_shift_x0.25_z0.75,a60_g0.18,60,0.18,lattice_phase_xz,"0.25,0.75",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a60_g0.18_shift_x0.5_z0,a60_g0.18,60,0.18,lattice_phase_xz,"0.5,0",confirm_018,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a60_g0.18_shift_x0.5_z0.25,a60_g0.18,60,0.18,lattice_phase_xz,"0.5,0.25",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a60_g0.18_shift_x0.5_z0.5,a60_g0.18,60,0.18,lattice_phase_xz,"0.5,0.5",confirm_018,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a60_g0.18_shift_x0.5_z0.75,a60_g0.18,60,0.18,lattice_phase_xz,"0.5,0.75",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a60_g0.18_shift_x0.75_z0,a60_g0.18,60,0.18,lattice_phase_xz,"0.75,0",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a60_g0.18_shift_x0.75_z0.25,a60_g0.18,60,0.18,lattice_phase_xz,"0.75,0.25",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a60_g0.18_shift_x0.75_z0.5,a60_g0.18,60,0.18,lattice_phase_xz,"0.75,0.5",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a60_g0.18_shift_x0.75_z0.75,a60_g0.18,60,0.18,lattice_phase_xz,"0.75,0.75",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a60_g0.18_yaw_15,a60_g0.18,60,0.18,yaw_deg,15,follow_up,rotation_port_unverified,"Verify waveguide-mode launch tilt, polarization and port field axes in RSoft"
+a60_g0.18_yaw_22.5,a60_g0.18,60,0.18,yaw_deg,22.5,follow_up,rotation_port_unverified,"Verify waveguide-mode launch tilt, polarization and port field axes in RSoft"
+a60_g0.18_yaw_30,a60_g0.18,60,0.18,yaw_deg,30,follow_up,rotation_port_unverified,"Verify waveguide-mode launch tilt, polarization and port field axes in RSoft"
+a60_g0.18_yaw_45,a60_g0.18,60,0.18,yaw_deg,45,follow_up,rotation_port_unverified,"Verify waveguide-mode launch tilt, polarization and port field axes in RSoft"
+a60_g0.18_mesh_auto,a60_g0.18,60,0.18,conformal_mesh,default_auto,baseline_evidence,pinned_baseline,Confirm documented per-case disable switch and exported Yee material data
+a60_g0.18_mesh_off,a60_g0.18,60,0.18,conformal_mesh,disabled,follow_up,disable_switch_unverified,Confirm documented per-case disable switch and exported Yee material data
+a60_g0.18_index_actual,a60_g0.18,60,0.18,index_diagnostic,actual_export,follow_up,export_pending,Record the export source and coordinates; CAD samples do not establish Yee coefficients
+a45_g0.24_baseline,a45_g0.24,45,0.24,baseline,0,baseline_evidence,pinned_baseline,Verify old deck and native output hashes before reuse
+a45_g0.24_shift_x0_z0.25,a45_g0.24,45,0.24,lattice_phase_xz,"0,0.25",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a45_g0.24_shift_x0_z0.5,a45_g0.24,45,0.24,lattice_phase_xz,"0,0.5",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a45_g0.24_shift_x0_z0.75,a45_g0.24,45,0.24,lattice_phase_xz,"0,0.75",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a45_g0.24_shift_x0.25_z0,a45_g0.24,45,0.24,lattice_phase_xz,"0.25,0",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a45_g0.24_shift_x0.25_z0.25,a45_g0.24,45,0.24,lattice_phase_xz,"0.25,0.25",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a45_g0.24_shift_x0.25_z0.5,a45_g0.24,45,0.24,lattice_phase_xz,"0.25,0.5",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a45_g0.24_shift_x0.25_z0.75,a45_g0.24,45,0.24,lattice_phase_xz,"0.25,0.75",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a45_g0.24_shift_x0.5_z0,a45_g0.24,45,0.24,lattice_phase_xz,"0.5,0",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a45_g0.24_shift_x0.5_z0.25,a45_g0.24,45,0.24,lattice_phase_xz,"0.5,0.25",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a45_g0.24_shift_x0.5_z0.5,a45_g0.24,45,0.24,lattice_phase_xz,"0.5,0.5",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a45_g0.24_shift_x0.5_z0.75,a45_g0.24,45,0.24,lattice_phase_xz,"0.5,0.75",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a45_g0.24_shift_x0.75_z0,a45_g0.24,45,0.24,lattice_phase_xz,"0.75,0",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a45_g0.24_shift_x0.75_z0.25,a45_g0.24,45,0.24,lattice_phase_xz,"0.75,0.25",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a45_g0.24_shift_x0.75_z0.5,a45_g0.24,45,0.24,lattice_phase_xz,"0.75,0.5",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a45_g0.24_shift_x0.75_z0.75,a45_g0.24,45,0.24,lattice_phase_xz,"0.75,0.75",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a45_g0.24_yaw_15,a45_g0.24,45,0.24,yaw_deg,15,follow_up,rotation_port_unverified,"Verify waveguide-mode launch tilt, polarization and port field axes in RSoft"
+a45_g0.24_yaw_22.5,a45_g0.24,45,0.24,yaw_deg,22.5,follow_up,rotation_port_unverified,"Verify waveguide-mode launch tilt, polarization and port field axes in RSoft"
+a45_g0.24_yaw_30,a45_g0.24,45,0.24,yaw_deg,30,follow_up,rotation_port_unverified,"Verify waveguide-mode launch tilt, polarization and port field axes in RSoft"
+a45_g0.24_yaw_45,a45_g0.24,45,0.24,yaw_deg,45,follow_up,rotation_port_unverified,"Verify waveguide-mode launch tilt, polarization and port field axes in RSoft"
+a45_g0.24_mesh_auto,a45_g0.24,45,0.24,conformal_mesh,default_auto,baseline_evidence,pinned_baseline,Confirm documented per-case disable switch and exported Yee material data
+a45_g0.24_mesh_off,a45_g0.24,45,0.24,conformal_mesh,disabled,follow_up,disable_switch_unverified,Confirm documented per-case disable switch and exported Yee material data
+a45_g0.24_index_actual,a45_g0.24,45,0.24,index_diagnostic,actual_export,follow_up,export_pending,Record the export source and coordinates; CAD samples do not establish Yee coefficients
+a45_g0.18_baseline,a45_g0.18,45,0.18,baseline,0,baseline_evidence,pinned_baseline,Verify old deck and native output hashes before reuse
+a45_g0.18_shift_x0_z0.25,a45_g0.18,45,0.18,lattice_phase_xz,"0,0.25",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a45_g0.18_shift_x0_z0.5,a45_g0.18,45,0.18,lattice_phase_xz,"0,0.5",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a45_g0.18_shift_x0_z0.75,a45_g0.18,45,0.18,lattice_phase_xz,"0,0.75",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a45_g0.18_shift_x0.25_z0,a45_g0.18,45,0.18,lattice_phase_xz,"0.25,0",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a45_g0.18_shift_x0.25_z0.25,a45_g0.18,45,0.18,lattice_phase_xz,"0.25,0.25",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a45_g0.18_shift_x0.25_z0.5,a45_g0.18,45,0.18,lattice_phase_xz,"0.25,0.5",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a45_g0.18_shift_x0.25_z0.75,a45_g0.18,45,0.18,lattice_phase_xz,"0.25,0.75",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a45_g0.18_shift_x0.5_z0,a45_g0.18,45,0.18,lattice_phase_xz,"0.5,0",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a45_g0.18_shift_x0.5_z0.25,a45_g0.18,45,0.18,lattice_phase_xz,"0.5,0.25",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a45_g0.18_shift_x0.5_z0.5,a45_g0.18,45,0.18,lattice_phase_xz,"0.5,0.5",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a45_g0.18_shift_x0.5_z0.75,a45_g0.18,45,0.18,lattice_phase_xz,"0.5,0.75",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a45_g0.18_shift_x0.75_z0,a45_g0.18,45,0.18,lattice_phase_xz,"0.75,0",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a45_g0.18_shift_x0.75_z0.25,a45_g0.18,45,0.18,lattice_phase_xz,"0.75,0.25",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a45_g0.18_shift_x0.75_z0.5,a45_g0.18,45,0.18,lattice_phase_xz,"0.75,0.5",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a45_g0.18_shift_x0.75_z0.75,a45_g0.18,45,0.18,lattice_phase_xz,"0.75,0.75",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a45_g0.18_yaw_15,a45_g0.18,45,0.18,yaw_deg,15,follow_up,rotation_port_unverified,"Verify waveguide-mode launch tilt, polarization and port field axes in RSoft"
+a45_g0.18_yaw_22.5,a45_g0.18,45,0.18,yaw_deg,22.5,follow_up,rotation_port_unverified,"Verify waveguide-mode launch tilt, polarization and port field axes in RSoft"
+a45_g0.18_yaw_30,a45_g0.18,45,0.18,yaw_deg,30,follow_up,rotation_port_unverified,"Verify waveguide-mode launch tilt, polarization and port field axes in RSoft"
+a45_g0.18_yaw_45,a45_g0.18,45,0.18,yaw_deg,45,follow_up,rotation_port_unverified,"Verify waveguide-mode launch tilt, polarization and port field axes in RSoft"
+a45_g0.18_mesh_auto,a45_g0.18,45,0.18,conformal_mesh,default_auto,baseline_evidence,pinned_baseline,Confirm documented per-case disable switch and exported Yee material data
+a45_g0.18_mesh_off,a45_g0.18,45,0.18,conformal_mesh,disabled,follow_up,disable_switch_unverified,Confirm documented per-case disable switch and exported Yee material data
+a45_g0.18_index_actual,a45_g0.18,45,0.18,index_diagnostic,actual_export,follow_up,export_pending,Record the export source and coordinates; CAD samples do not establish Yee coefficients
+a75_g0.24_baseline,a75_g0.24,75,0.24,baseline,0,baseline_evidence,pinned_baseline,Verify old deck and native output hashes before reuse
+a75_g0.24_shift_x0_z0.25,a75_g0.24,75,0.24,lattice_phase_xz,"0,0.25",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a75_g0.24_shift_x0_z0.5,a75_g0.24,75,0.24,lattice_phase_xz,"0,0.5",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a75_g0.24_shift_x0_z0.75,a75_g0.24,75,0.24,lattice_phase_xz,"0,0.75",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a75_g0.24_shift_x0.25_z0,a75_g0.24,75,0.24,lattice_phase_xz,"0.25,0",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a75_g0.24_shift_x0.25_z0.25,a75_g0.24,75,0.24,lattice_phase_xz,"0.25,0.25",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a75_g0.24_shift_x0.25_z0.5,a75_g0.24,75,0.24,lattice_phase_xz,"0.25,0.5",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a75_g0.24_shift_x0.25_z0.75,a75_g0.24,75,0.24,lattice_phase_xz,"0.25,0.75",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a75_g0.24_shift_x0.5_z0,a75_g0.24,75,0.24,lattice_phase_xz,"0.5,0",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a75_g0.24_shift_x0.5_z0.25,a75_g0.24,75,0.24,lattice_phase_xz,"0.5,0.25",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a75_g0.24_shift_x0.5_z0.5,a75_g0.24,75,0.24,lattice_phase_xz,"0.5,0.5",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a75_g0.24_shift_x0.5_z0.75,a75_g0.24,75,0.24,lattice_phase_xz,"0.5,0.75",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a75_g0.24_shift_x0.75_z0,a75_g0.24,75,0.24,lattice_phase_xz,"0.75,0",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a75_g0.24_shift_x0.75_z0.25,a75_g0.24,75,0.24,lattice_phase_xz,"0.75,0.25",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a75_g0.24_shift_x0.75_z0.5,a75_g0.24,75,0.24,lattice_phase_xz,"0.75,0.5",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a75_g0.24_shift_x0.75_z0.75,a75_g0.24,75,0.24,lattice_phase_xz,"0.75,0.75",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a75_g0.24_yaw_15,a75_g0.24,75,0.24,yaw_deg,15,follow_up,rotation_port_unverified,"Verify waveguide-mode launch tilt, polarization and port field axes in RSoft"
+a75_g0.24_yaw_22.5,a75_g0.24,75,0.24,yaw_deg,22.5,follow_up,rotation_port_unverified,"Verify waveguide-mode launch tilt, polarization and port field axes in RSoft"
+a75_g0.24_yaw_30,a75_g0.24,75,0.24,yaw_deg,30,follow_up,rotation_port_unverified,"Verify waveguide-mode launch tilt, polarization and port field axes in RSoft"
+a75_g0.24_yaw_45,a75_g0.24,75,0.24,yaw_deg,45,follow_up,rotation_port_unverified,"Verify waveguide-mode launch tilt, polarization and port field axes in RSoft"
+a75_g0.24_mesh_auto,a75_g0.24,75,0.24,conformal_mesh,default_auto,baseline_evidence,pinned_baseline,Confirm documented per-case disable switch and exported Yee material data
+a75_g0.24_mesh_off,a75_g0.24,75,0.24,conformal_mesh,disabled,follow_up,disable_switch_unverified,Confirm documented per-case disable switch and exported Yee material data
+a75_g0.24_index_actual,a75_g0.24,75,0.24,index_diagnostic,actual_export,follow_up,export_pending,Record the export source and coordinates; CAD samples do not establish Yee coefficients
+a75_g0.18_baseline,a75_g0.18,75,0.18,baseline,0,baseline_evidence,pinned_baseline,Verify old deck and native output hashes before reuse
+a75_g0.18_shift_x0_z0.25,a75_g0.18,75,0.18,lattice_phase_xz,"0,0.25",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a75_g0.18_shift_x0_z0.5,a75_g0.18,75,0.18,lattice_phase_xz,"0,0.5",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a75_g0.18_shift_x0_z0.75,a75_g0.18,75,0.18,lattice_phase_xz,"0,0.75",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a75_g0.18_shift_x0.25_z0,a75_g0.18,75,0.18,lattice_phase_xz,"0.25,0",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a75_g0.18_shift_x0.25_z0.25,a75_g0.18,75,0.18,lattice_phase_xz,"0.25,0.25",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a75_g0.18_shift_x0.25_z0.5,a75_g0.18,75,0.18,lattice_phase_xz,"0.25,0.5",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a75_g0.18_shift_x0.25_z0.75,a75_g0.18,75,0.18,lattice_phase_xz,"0.25,0.75",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a75_g0.18_shift_x0.5_z0,a75_g0.18,75,0.18,lattice_phase_xz,"0.5,0",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a75_g0.18_shift_x0.5_z0.25,a75_g0.18,75,0.18,lattice_phase_xz,"0.5,0.25",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a75_g0.18_shift_x0.5_z0.5,a75_g0.18,75,0.18,lattice_phase_xz,"0.5,0.5",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a75_g0.18_shift_x0.5_z0.75,a75_g0.18,75,0.18,lattice_phase_xz,"0.5,0.75",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a75_g0.18_shift_x0.75_z0,a75_g0.18,75,0.18,lattice_phase_xz,"0.75,0",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a75_g0.18_shift_x0.75_z0.25,a75_g0.18,75,0.18,lattice_phase_xz,"0.75,0.25",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a75_g0.18_shift_x0.75_z0.5,a75_g0.18,75,0.18,lattice_phase_xz,"0.75,0.5",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a75_g0.18_shift_x0.75_z0.75,a75_g0.18,75,0.18,lattice_phase_xz,"0.75,0.75",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a75_g0.18_yaw_15,a75_g0.18,75,0.18,yaw_deg,15,follow_up,rotation_port_unverified,"Verify waveguide-mode launch tilt, polarization and port field axes in RSoft"
+a75_g0.18_yaw_22.5,a75_g0.18,75,0.18,yaw_deg,22.5,follow_up,rotation_port_unverified,"Verify waveguide-mode launch tilt, polarization and port field axes in RSoft"
+a75_g0.18_yaw_30,a75_g0.18,75,0.18,yaw_deg,30,follow_up,rotation_port_unverified,"Verify waveguide-mode launch tilt, polarization and port field axes in RSoft"
+a75_g0.18_yaw_45,a75_g0.18,75,0.18,yaw_deg,45,follow_up,rotation_port_unverified,"Verify waveguide-mode launch tilt, polarization and port field axes in RSoft"
+a75_g0.18_mesh_auto,a75_g0.18,75,0.18,conformal_mesh,default_auto,baseline_evidence,pinned_baseline,Confirm documented per-case disable switch and exported Yee material data
+a75_g0.18_mesh_off,a75_g0.18,75,0.18,conformal_mesh,disabled,follow_up,disable_switch_unverified,Confirm documented per-case disable switch and exported Yee material data
+a75_g0.18_index_actual,a75_g0.18,75,0.18,index_diagnostic,actual_export,follow_up,export_pending,Record the export source and coordinates; CAD samples do not establish Yee coefficients
+a90_g0.24_baseline,a90_g0.24,90,0.24,baseline,0,baseline_evidence,pinned_baseline,Verify old deck and native output hashes before reuse
+a90_g0.24_shift_x0_z0.25,a90_g0.24,90,0.24,lattice_phase_xz,"0,0.25",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a90_g0.24_shift_x0_z0.5,a90_g0.24,90,0.24,lattice_phase_xz,"0,0.5",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a90_g0.24_shift_x0_z0.75,a90_g0.24,90,0.24,lattice_phase_xz,"0,0.75",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a90_g0.24_shift_x0.25_z0,a90_g0.24,90,0.24,lattice_phase_xz,"0.25,0",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a90_g0.24_shift_x0.25_z0.25,a90_g0.24,90,0.24,lattice_phase_xz,"0.25,0.25",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a90_g0.24_shift_x0.25_z0.5,a90_g0.24,90,0.24,lattice_phase_xz,"0.25,0.5",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a90_g0.24_shift_x0.25_z0.75,a90_g0.24,90,0.24,lattice_phase_xz,"0.25,0.75",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a90_g0.24_shift_x0.5_z0,a90_g0.24,90,0.24,lattice_phase_xz,"0.5,0",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a90_g0.24_shift_x0.5_z0.25,a90_g0.24,90,0.24,lattice_phase_xz,"0.5,0.25",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a90_g0.24_shift_x0.5_z0.5,a90_g0.24,90,0.24,lattice_phase_xz,"0.5,0.5",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a90_g0.24_shift_x0.5_z0.75,a90_g0.24,90,0.24,lattice_phase_xz,"0.5,0.75",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a90_g0.24_shift_x0.75_z0,a90_g0.24,90,0.24,lattice_phase_xz,"0.75,0",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a90_g0.24_shift_x0.75_z0.25,a90_g0.24,90,0.24,lattice_phase_xz,"0.75,0.25",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a90_g0.24_shift_x0.75_z0.5,a90_g0.24,90,0.24,lattice_phase_xz,"0.75,0.5",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a90_g0.24_shift_x0.75_z0.75,a90_g0.24,90,0.24,lattice_phase_xz,"0.75,0.75",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a90_g0.24_yaw_15,a90_g0.24,90,0.24,yaw_deg,15,follow_up,rotation_port_unverified,"Verify waveguide-mode launch tilt, polarization and port field axes in RSoft"
+a90_g0.24_yaw_22.5,a90_g0.24,90,0.24,yaw_deg,22.5,follow_up,rotation_port_unverified,"Verify waveguide-mode launch tilt, polarization and port field axes in RSoft"
+a90_g0.24_yaw_30,a90_g0.24,90,0.24,yaw_deg,30,follow_up,rotation_port_unverified,"Verify waveguide-mode launch tilt, polarization and port field axes in RSoft"
+a90_g0.24_yaw_45,a90_g0.24,90,0.24,yaw_deg,45,follow_up,rotation_port_unverified,"Verify waveguide-mode launch tilt, polarization and port field axes in RSoft"
+a90_g0.24_mesh_auto,a90_g0.24,90,0.24,conformal_mesh,default_auto,baseline_evidence,pinned_baseline,Confirm documented per-case disable switch and exported Yee material data
+a90_g0.24_mesh_off,a90_g0.24,90,0.24,conformal_mesh,disabled,follow_up,disable_switch_unverified,Confirm documented per-case disable switch and exported Yee material data
+a90_g0.24_index_actual,a90_g0.24,90,0.24,index_diagnostic,actual_export,follow_up,export_pending,Record the export source and coordinates; CAD samples do not establish Yee coefficients
+a90_g0.18_baseline,a90_g0.18,90,0.18,baseline,0,baseline_evidence,pinned_baseline,Verify old deck and native output hashes before reuse
+a90_g0.18_shift_x0_z0.25,a90_g0.18,90,0.18,lattice_phase_xz,"0,0.25",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a90_g0.18_shift_x0_z0.5,a90_g0.18,90,0.18,lattice_phase_xz,"0,0.5",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a90_g0.18_shift_x0_z0.75,a90_g0.18,90,0.18,lattice_phase_xz,"0,0.75",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a90_g0.18_shift_x0.25_z0,a90_g0.18,90,0.18,lattice_phase_xz,"0.25,0",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a90_g0.18_shift_x0.25_z0.25,a90_g0.18,90,0.18,lattice_phase_xz,"0.25,0.25",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a90_g0.18_shift_x0.25_z0.5,a90_g0.18,90,0.18,lattice_phase_xz,"0.25,0.5",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a90_g0.18_shift_x0.25_z0.75,a90_g0.18,90,0.18,lattice_phase_xz,"0.25,0.75",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a90_g0.18_shift_x0.5_z0,a90_g0.18,90,0.18,lattice_phase_xz,"0.5,0",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a90_g0.18_shift_x0.5_z0.25,a90_g0.18,90,0.18,lattice_phase_xz,"0.5,0.25",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a90_g0.18_shift_x0.5_z0.5,a90_g0.18,90,0.18,lattice_phase_xz,"0.5,0.5",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a90_g0.18_shift_x0.5_z0.75,a90_g0.18,90,0.18,lattice_phase_xz,"0.5,0.75",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a90_g0.18_shift_x0.75_z0,a90_g0.18,90,0.18,lattice_phase_xz,"0.75,0",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a90_g0.18_shift_x0.75_z0.25,a90_g0.18,90,0.18,lattice_phase_xz,"0.75,0.25",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a90_g0.18_shift_x0.75_z0.5,a90_g0.18,90,0.18,lattice_phase_xz,"0.75,0.5",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a90_g0.18_shift_x0.75_z0.75,a90_g0.18,90,0.18,lattice_phase_xz,"0.75,0.75",follow_up,deck_prepared,Confirm actual grid phase and unchanged planes; test boundary translation confound
+a90_g0.18_yaw_15,a90_g0.18,90,0.18,yaw_deg,15,follow_up,rotation_port_unverified,"Verify waveguide-mode launch tilt, polarization and port field axes in RSoft"
+a90_g0.18_yaw_22.5,a90_g0.18,90,0.18,yaw_deg,22.5,follow_up,rotation_port_unverified,"Verify waveguide-mode launch tilt, polarization and port field axes in RSoft"
+a90_g0.18_yaw_30,a90_g0.18,90,0.18,yaw_deg,30,follow_up,rotation_port_unverified,"Verify waveguide-mode launch tilt, polarization and port field axes in RSoft"
+a90_g0.18_yaw_45,a90_g0.18,90,0.18,yaw_deg,45,follow_up,rotation_port_unverified,"Verify waveguide-mode launch tilt, polarization and port field axes in RSoft"
+a90_g0.18_mesh_auto,a90_g0.18,90,0.18,conformal_mesh,default_auto,baseline_evidence,pinned_baseline,Confirm documented per-case disable switch and exported Yee material data
+a90_g0.18_mesh_off,a90_g0.18,90,0.18,conformal_mesh,disabled,follow_up,disable_switch_unverified,Confirm documented per-case disable switch and exported Yee material data
+a90_g0.18_index_actual,a90_g0.18,90,0.18,index_diagnostic,actual_export,follow_up,export_pending,Record the export source and coordinates; CAD samples do not establish Yee coefficients

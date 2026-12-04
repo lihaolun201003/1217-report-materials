@@ -1,0 +1,93 @@
+{
+  "case_id": "a60_g0.24_time_1.5",
+  "role": "control",
+  "admission": {
+    "eligible": true,
+    "checks": {
+      "native_slot_clear": true,
+      "cpu_affinity": true,
+      "available_physical": true,
+      "available_commit": true,
+      "available_disk": true,
+      "cpu_below_cap": true,
+      "p3_not_paused": true
+    },
+    "native_processes": [],
+    "cpu_percent": 4.1,
+    "logical_cpu_affinity": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "estimated_job_bytes": 697974784,
+    "available_physical_bytes": 6376845312,
+    "physical_floor_bytes": 4912592896,
+    "commit_headroom_bytes": 6402113536,
+    "disk_free_bytes": 586830213120
+  }
+}
+OK a60_g0.24_time_1.5_control 193.328 s <recovery-root>\rsoft-crossing-p3\experiments\RSoft_CROSSING_ANGLE_CONVERGENCE\05_grid_shift_rotation\_p3_native\runs\a60_g0.24_time_1.5_control\adddd105a86c0bfd\attempt-1796354374151814100
+{
+  "case_id": "a60_g0.24_time_1.5",
+  "status": "await_matching_role",
+  "coarse_followup_reason": null,
+  "envelope_sha256": "f9026693add8728acf321c3a40dd205f88b9a0dccfac4a068f1d237a10848108",
+  "variants": {
+    "control": {
+      "source": "new_native",
+      "evidence_path": "a60_g0.24_time_1.5_control/adddd105a86c0bfd/attempt-1796354374151814100",
+      "input_sha256": "8b0ae6fd81145d89e3f1edbc3419b34af059881f4f5135675e58e25adf8f8826",
+      "output_sha256": {
+        "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+        "out.ptm": "e18d0736ad1b69e7d69f3c27f35286f41bc37b0011b02fe486f8f104770161be",
+        "out.tmn": "b4444ab2f7e1f6e2bb0246a619e99e9963b63004f3684bb9ed50eefd0e74b4f0",
+        "out.txt": "7d95b0faf61d3b6a48df675270e55058fb25040e30c81ccd133bf9ac43a205bb"
+      },
+      "mpi_ranks": 4,
+      "logical_cpu_affinity": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "execution_seconds": 193.328,
+      "sampled_rank_rss_bytes": 729272320,
+      "job_peak_commit_bytes": 695123968,
+      "achieved_ct_um": 224.8833,
+      "achieved_cdt_um": 0.109167,
+      "native_grid_dimensions": [
+        167,
+        51,
+        167,
+        2061
+      ],
+      "native_log_sha256": "d83d101583a3d261aab924989b3097a5a5142c7ec7f81efce9491d4945ba700e",
+      "trace_samples": 1030
+    }
+  }
+}

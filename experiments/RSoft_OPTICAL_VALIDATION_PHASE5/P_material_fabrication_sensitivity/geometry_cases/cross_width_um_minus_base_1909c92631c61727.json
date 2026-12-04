@@ -1,0 +1,118 @@
+{
+  "input_key": "1909c92631c617270dc0f68c1931e5d94d4b9b54f4cd9bd368180b16d770f37e",
+  "inputs": {
+    "kind": "cross",
+    "label": "width_um_minus",
+    "parameters": {},
+    "material": {
+      "wavelength_um": 1.31,
+      "delta_n": 0.0065,
+      "width_um": 6.5,
+      "height_um": 7.0
+    },
+    "config": [
+      0.4,
+      0.35,
+      56.0,
+      12.0
+    ],
+    "tier": "base",
+    "dependencies": {
+      "kernel_sha256": "467354de2907759d2ad90aa04cff8626788bfa52ad4e0812dd2a3dec4f5b8459",
+      "driver_sha256": "50706213d63eb59587b12e277e1d29cb9943460c371907b43ec8e6f60e7e0466",
+      "source_sha256": "c4d39ad8a0a3fb6cb088a3998fa37c12b52649a2e96b6c29d09e49a4103f9d3c",
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "python": "3.10.11"
+    }
+  },
+  "anchor": {
+    "scheme": "G4",
+    "event_id": 662,
+    "theta_b_deg": -10.47531384322943,
+    "kappa_a_um_inv": 0.0,
+    "kappa_b_um_inv": -6.666666666666667e-05,
+    "available_a_um": 5809.151681599416,
+    "available_b_um": 2742.430751161418,
+    "route_a": 427,
+    "route_b": 535,
+    "run_scalar": true
+  },
+  "geometry": {
+    "angle_deg": -10.47531384322943,
+    "kappa_b_um_inv": -6.666666666666667e-05,
+    "axial_half_window_um": 160.0,
+    "vertical_offset_um": 0.0,
+    "step_used_um": 0.34972677595628415,
+    "lead_um": 0
+  },
+  "model": "Task B finite-difference forward scalar split-step",
+  "model_scope": "G4 event 662 local exact tangent+curvature reconstruction at nominal; hypothetical rotation/vertical offset; only the A forward through arm is projected",
+  "boundary": "outer quartic complex absorbing potential on periodic FFT domain, not an electromagnetic PML",
+  "normalization": "unit discrete scalar launch norm; each monitored endpoint evaluated against its equal arc/axial length straight counterpart",
+  "output_port": "normal plane of principal guide at end; no directional cross port calibration",
+  "alpha_db_cm": 0,
+  "length_um": 320.0,
+  "neff_paraxial": [
+    1.5036185215158233,
+    1.5003136486158029,
+    1.500123675135589
+  ],
+  "eigen_residual": 3.789508909862187e-15,
+  "output": {
+    "modal_amplitudes_re_im": [
+      [
+        0.7848726863399718,
+        -0.5680492249492672
+      ],
+      [
+        5.781794589120637e-15,
+        3.794939709066958e-15
+      ],
+      [
+        0.07754609246925971,
+        0.014731906599477268
+      ]
+    ],
+    "modal_power": [
+      0.9387050557279869,
+      4.783071606623789e-29,
+      0.0062304255293066995
+    ],
+    "fundamental_power": 0.9387050557279869,
+    "guided_power": 0.9449354812572937,
+    "domain_power": 0.9999016961516574
+  },
+  "straight": {
+    "modal_amplitudes_re_im": [
+      [
+        0.7455362295285745,
+        -0.6664650984722383
+      ],
+      [
+        4.2357280705832367e-17,
+        2.3798623236899738e-15
+      ],
+      [
+        -1.1820137773552347e-16,
+        -7.619350167153441e-16
+      ]
+    ],
+    "modal_power": [
+      0.9999999970212936,
+      5.665538818947835e-30,
+      5.9451653539558775e-31
+    ],
+    "fundamental_power": 0.9999999970212936,
+    "guided_power": 0.9999999970212936,
+    "domain_power": 0.999999998876871
+  },
+  "contrast_db": {
+    "fundamental_db": 0.2747084178771856,
+    "guided_db": 0.24597842144721166,
+    "domain_db": 0.0004269442968802794
+  },
+  "directional_xt_db": null,
+  "elapsed_s": 35.312999999994645,
+  "payload_sha256": "7c9d76926f063e2eea27f4e130d332580067b80aefd9814cbead7b56a83cd479"
+}

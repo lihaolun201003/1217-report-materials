@@ -1,0 +1,28 @@
+{
+  "timestamp_utc": "2026-12-04T03:22:47.392320+00:00",
+  "duration_s": 10.72,
+  "solver_pids_stable": true,
+  "host_cpu_mean": 6.22,
+  "host_cpu_peak": 10.3,
+  "fullwave_cpu_s": 0,
+  "fullwave_logical_cores": 0.0,
+  "fullwave_host_pct": 0.0,
+  "min_phys_gib": 5.803,
+  "min_commit_headroom_gib": 5.163,
+  "pagefile_used_delta_bytes": 0,
+  "active_attempts": [
+    {
+      "pid": 18188,
+      "name": "mpiexec.exe",
+      "created_utc": "2026-12-04T03:22:52.324065+00:00",
+      "attempt": "<recovery-root>\\rsoft-crossing-p3\\experiments\\RSoft_CROSSING_ANGLE_CONVERGENCE\\05_grid_shift_rotation\\_p3_native\\runs\\a60_g0.24_time_1.5_pair\\74c8f245a1ea5ccc\\attempt-1796354572261581200"
+    }
+  ],
+  "p3_prelaunch_phys_available_gib": 5.968,
+  "p3_prelaunch_commit_headroom_gib": 5.983,
+  "p4_initial_physical_floor_gib": {
+    "fw_long_a40_g0.24_control": 7.279,
+    "fw_long_a35_g0.24_control": 7.703,
+    "fw_long_a30_g0.24_control": 8.181
+  }
+}

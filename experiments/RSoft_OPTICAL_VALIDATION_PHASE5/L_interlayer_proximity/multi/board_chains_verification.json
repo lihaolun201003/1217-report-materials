@@ -1,0 +1,57 @@
+{
+  "scopes": {
+    "G4": {
+      "line_records": 4267,
+      "known_flat_lines": 4267,
+      "chain_intervals": 5,
+      "conditional_model_intervals": 5
+    },
+    "variable_radius": {
+      "line_records": 4195,
+      "known_flat_lines": 4195,
+      "chain_intervals": 6,
+      "conditional_model_intervals": 6
+    },
+    "G5": {
+      "line_records": 4272,
+      "known_flat_lines": 4272,
+      "chain_intervals": 3,
+      "conditional_model_intervals": 3
+    },
+    "G6": {
+      "line_records": 4318,
+      "known_flat_lines": 4318,
+      "chain_intervals": 2,
+      "conditional_model_intervals": 2
+    },
+    "G7": {
+      "line_records": 4319,
+      "known_flat_lines": 4319,
+      "chain_intervals": 1,
+      "conditional_model_intervals": 1
+    },
+    "512_E1": {
+      "line_records": 1566,
+      "known_flat_lines": 1566
+    },
+    "512_E2": {
+      "line_records": 2424,
+      "known_flat_lines": 2424
+    },
+    "512_E3": {
+      "line_records": 3320,
+      "known_flat_lines": 3320
+    },
+    "512_E4": {
+      "line_records": 3590,
+      "known_flat_lines": 3590
+    }
+  },
+  "input_hash": "1e953f6fdaa940b15e70693625e14a47572b0fea1c4c0510b8218fb59a28813b",
+  "model_hash": "a7b726c3af84e6804c7f92a9f5bed8e356e25fea5dd6ab03261b87ce7b1b1c27",
+  "table_sha256": "804ba33c0d2da6a29b53a2a2b60f15fa508dc879b11674c97a745b6ea81b71e6",
+  "direction_tolerance": 1e-10,
+  "xy_endpoint_tolerance_mm": 4e-08,
+  "maximum_adjacent_spacing_um": 100,
+  "applicability": "Distinct-route, co-directed, coincident-XY flat straight core chains. Split at membership changes and merge adjacent identical primitive sets. local conditional single fundamental input; other non-coplanar neighbours, higher modes, differential phases and coupling beyond adjacent sites excluded; do not add rows to obtain path or board power."
+}

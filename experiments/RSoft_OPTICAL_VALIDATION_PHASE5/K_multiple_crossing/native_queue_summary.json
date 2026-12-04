@@ -1,0 +1,434 @@
+{
+  "status": "batch_exited",
+  "batches": [
+    "pairs",
+    "validation",
+    "additional",
+    "mode_order",
+    "distance"
+  ],
+  "updated_utc": "2026-12-02T14:53:36+00:00",
+  "peak_dispatched": 2,
+  "scheduler_pid": null,
+  "solver_processes": [],
+  "native_cases": {
+    "pair417_pilot_fwd_m0_R0": {
+      "status": "completed",
+      "path": "native/pair417_pilot_fwd_m0_R0/02116880db33050d/attempt-1796220870398788800",
+      "input_key": "02116880db33050da5dcb6c111f5965a66c6a677c8db47e994dbdfad03a2fa8f"
+    },
+    "pair417_pilot_fwd_m0_A": {
+      "status": "completed",
+      "path": "native/pair417_pilot_fwd_m0_A/70293c5c4054df30/attempt-1796220880213427500",
+      "input_key": "70293c5c4054df30cda6d9d0db7c0f7761db71552a206cc72e04a83265d018f9"
+    },
+    "pair417_pilot_fwd_m0_B": {
+      "status": "completed",
+      "path": "native/pair417_pilot_fwd_m0_B/cda72c0857cad7f8/attempt-1796220880623671700",
+      "input_key": "cda72c0857cad7f8275435b23556fd09c4e691ed3f3b84647eaee4e68bbaee12"
+    },
+    "pair417_pilot_fwd_m0_AB": {
+      "status": "completed",
+      "path": "native/pair417_pilot_fwd_m0_AB/ddd9206aa7ae1032/attempt-1796220890805422700",
+      "input_key": "ddd9206aa7ae103239e57bf93cfe7dac65b40e013413027c8fe8f8bd3d797f92"
+    },
+    "pair417_base_fwd_m0_R0": {
+      "status": "cache_hit",
+      "path": "native/pair417_base_fwd_m0_R0/bac3494d1ae57fe5/attempt-1796220891244936300",
+      "input_key": "bac3494d1ae57fe52205bff25764d2600e314c860696537ec0c0a7fa23a12c32"
+    },
+    "pair417_base_fwd_m0_A": {
+      "status": "cache_hit",
+      "path": "native/pair417_base_fwd_m0_A/c2c08bf814e3fbea/attempt-1796220901429442700",
+      "input_key": "c2c08bf814e3fbeac13ae62de85e517597b134892ac69638fb1146bf76e273a1"
+    },
+    "pair417_base_fwd_m0_B": {
+      "status": "cache_hit",
+      "path": "native/pair417_base_fwd_m0_B/ea806f5a529a4bba/attempt-1796220928786371000",
+      "input_key": "ea806f5a529a4bba3d357d91a01d4dd0b12a3f0078a4e7e1cad56c630e9937c6"
+    },
+    "pair417_base_fwd_m0_AB": {
+      "status": "cache_hit",
+      "path": "native/pair417_base_fwd_m0_AB/c2985ef7d0952ab4/attempt-1796220938999313400",
+      "input_key": "c2985ef7d0952ab4da5b852851c260f032322e50f962d8f89c480c763047cae7"
+    },
+    "pair417_ports_fwd_m0_R0": {
+      "status": "cache_hit",
+      "path": "native/pair417_ports_fwd_m0_R0/6828df08e22cd0a4/attempt-1796220967128775900",
+      "input_key": "6828df08e22cd0a4e710b799e0764d8cc7dc992330406cbde406ea9c0ecff475"
+    },
+    "pair417_ports_fwd_m0_A": {
+      "status": "cache_hit",
+      "path": "native/pair417_ports_fwd_m0_A/144be7bc307a4a43/attempt-1796220977338127800",
+      "input_key": "144be7bc307a4a43b174a92c5f126b2d7a846a130a2ac086601081823bbfc742"
+    },
+    "pair417_ports_fwd_m0_B": {
+      "status": "cache_hit",
+      "path": "native/pair417_ports_fwd_m0_B/30d758264929fb2b/attempt-1796221020169792500",
+      "input_key": "30d758264929fb2b7390ae2f2d000fa01ee95b8c393f592ad9dcddb49e848f35"
+    },
+    "pair417_ports_fwd_m0_AB": {
+      "status": "cache_hit",
+      "path": "native/pair417_ports_fwd_m0_AB/43f9642f7fcb3288/attempt-1796221031584012700",
+      "input_key": "43f9642f7fcb328845b1735902f63b8faacc65be6dacd8277ee5c8dcc60d23c9"
+    },
+    "pair417_fine_fwd_m0_R0": {
+      "status": "cache_hit",
+      "path": "native/pair417_fine_fwd_m0_R0/4aa7949641c76040/attempt-1796221074401314700",
+      "input_key": "4aa7949641c76040db55b0bca40c5ec0aeb25624fb5b2da282a5d7fcc1b818cb"
+    },
+    "pair417_fine_fwd_m0_A": {
+      "status": "cache_hit",
+      "path": "native/pair417_fine_fwd_m0_A/1613ec8ff8aebe99/attempt-1796221085412117200",
+      "input_key": "1613ec8ff8aebe9918583e19d45f69e704675bfe1c7a42f8390b654dc10484f6"
+    },
+    "pair417_fine_fwd_m0_B": {
+      "status": "cache_hit",
+      "path": "native/pair417_fine_fwd_m0_B/d35b3eb43a2da4e6/attempt-1796221158357262900",
+      "input_key": "d35b3eb43a2da4e683d97a7fc904355f941aab61c0a13dcd733bc87962742124"
+    },
+    "pair417_fine_fwd_m0_AB": {
+      "status": "cache_hit",
+      "path": "native/pair417_fine_fwd_m0_AB/3073726caeb20cc5/attempt-1796221168983135500",
+      "input_key": "3073726caeb20cc538feb9f469626d7ce26777814d6717f77706e74e650e929a"
+    },
+    "pair623_base_fwd_m0_R0": {
+      "status": "cache_hit",
+      "path": "native/pair623_base_fwd_m0_R0/8925e617a06ef082/attempt-1796221245580493500",
+      "input_key": "8925e617a06ef082244ed61b164b8908c43249a1713c19272b580075646fc81b"
+    },
+    "pair623_base_fwd_m0_A": {
+      "status": "cache_hit",
+      "path": "native/pair623_base_fwd_m0_A/df0473066ecb4644/attempt-1796221261523021100",
+      "input_key": "df0473066ecb464475fa7093603566920259a7e248aef8fd5415d561517e9e67"
+    },
+    "splitA417_base_fwd_m0_R0": {
+      "status": "completed",
+      "path": "native/splitA417_base_fwd_m0_R0/3994f1f54ea4e032/attempt-1796221322362862100",
+      "input_key": "3994f1f54ea4e0323a9eec1bab2773d45eccacb0fe6ed3222b5e9db97f2b0db6"
+    },
+    "splitB417_base_fwd_m0_R0": {
+      "status": "completed",
+      "path": "native/splitB417_base_fwd_m0_R0/0f12d0d63d6221a1/attempt-1796221340705147400",
+      "input_key": "0f12d0d63d6221a1bdce7f229f331444982f0b775848b915df0cd8857669221a"
+    },
+    "splitA417_base_fwd_m0_A": {
+      "status": "completed",
+      "path": "native/splitA417_base_fwd_m0_A/3327563b97df2206/attempt-1796221340290883200",
+      "input_key": "3327563b97df22068b433c516ee8726a4bf2ef39ad250fb085fd3b11817d83d1"
+    },
+    "splitB417_base_fwd_m0_A": {
+      "status": "completed",
+      "path": "native/splitB417_base_fwd_m0_A/bd05f36dcb4bcf73/attempt-1796221356653316600",
+      "input_key": "bd05f36dcb4bcf73c55e9d2550fc63724d74af2097d436bd9e979f0d0c6ac87a"
+    },
+    "splitB417_base_fwd_m1_R0": {
+      "status": "completed",
+      "path": "native/splitB417_base_fwd_m1_R0/c1ca87793d51ab49/attempt-1796221359125058800",
+      "input_key": "c1ca87793d51ab49d90adc9184300307dd8e55cc4169ebc8c215507c82ee9a0f"
+    },
+    "splitB417_base_fwd_m1_A": {
+      "status": "completed",
+      "path": "native/splitB417_base_fwd_m1_A/e2bc3c20324e0b22/attempt-1796221372625346300",
+      "input_key": "e2bc3c20324e0b22a1078300f2b1b966ce5d243691e8b01600596a2d4e18c150"
+    },
+    "splitB417_base_fwd_m2_R0": {
+      "status": "completed",
+      "path": "native/splitB417_base_fwd_m2_R0/3cc1a8d31c09dced/attempt-1796221374276208300",
+      "input_key": "3cc1a8d31c09dced32332781ed1278c3c89fa6e99c3d43365dd398961f184a19"
+    },
+    "splitB417_base_fwd_m2_A": {
+      "status": "completed",
+      "path": "native/splitB417_base_fwd_m2_A/14cb84be2126d974/attempt-1796221388591524300",
+      "input_key": "14cb84be2126d974ee30e205eeeabd95a3159f9e655ec0e8906a2cb4c39bc950"
+    },
+    "triple623_pilot_fwd_m0_R0": {
+      "status": "completed",
+      "path": "native/triple623_pilot_fwd_m0_R0/72a20fec258d2ba1/attempt-1796221390261381100",
+      "input_key": "72a20fec258d2ba1e814890cde1e1bba70f374740adc3251cb43b92b78e0a547"
+    },
+    "triple623_pilot_fwd_m0_A": {
+      "status": "completed",
+      "path": "native/triple623_pilot_fwd_m0_A/9b24e45d9ff0ac33/attempt-1796221404578109500",
+      "input_key": "9b24e45d9ff0ac33333e31ea4941a7c6c4db856228386246ece0e64cb5179bcc"
+    },
+    "triple623_pilot_fwd_m0_B": {
+      "status": "completed",
+      "path": "native/triple623_pilot_fwd_m0_B/d43cd03d62e1e110/attempt-1796221427070223100",
+      "input_key": "d43cd03d62e1e1106e0d625dcd20b9125b09e43946777eadfcde3e9c4d3e5bf4"
+    },
+    "triple623_pilot_fwd_m0_C": {
+      "status": "completed",
+      "path": "native/triple623_pilot_fwd_m0_C/50aec7d064eab71f/attempt-1796221441379904100",
+      "input_key": "50aec7d064eab71f9c1f21162353d585804b292dbed70a5840f09820827875da"
+    },
+    "triple623_pilot_fwd_m0_AB": {
+      "status": "completed",
+      "path": "native/triple623_pilot_fwd_m0_AB/052c588544be33d4/attempt-1796221464277605800",
+      "input_key": "052c588544be33d4e9b8220424144aa3fab6026107ed7b8e7ae366b2a7b1275a"
+    },
+    "triple623_pilot_fwd_m0_ABC": {
+      "status": "completed",
+      "path": "native/triple623_pilot_fwd_m0_ABC/1751d8a687425e6a/attempt-1796221478625103700",
+      "input_key": "1751d8a687425e6ab7b859c3329a5808d42bce1b8c212a694311506af349abfc"
+    },
+    "cluster417_pilot_fwd_m0_R0": {
+      "status": "completed",
+      "path": "native/cluster417_pilot_fwd_m0_R0/beb432631687564d/attempt-1796221500265599300",
+      "input_key": "beb432631687564d321298712610073f2d4b2308607655b8adc13e1d777fea51"
+    },
+    "cluster417_pilot_fwd_m0_A": {
+      "status": "completed",
+      "path": "native/cluster417_pilot_fwd_m0_A/9d64ca3c8b1e27a7/attempt-1796221515446507500",
+      "input_key": "9d64ca3c8b1e27a7ab217ffcc765334b58f2b4dc89974b1fa275ac10afd01d36"
+    },
+    "cluster417_pilot_fwd_m0_B": {
+      "status": "completed",
+      "path": "native/cluster417_pilot_fwd_m0_B/2e12de9cfcccf29c/attempt-1796221549856138100",
+      "input_key": "2e12de9cfcccf29c654d4a273f46afc097a1fbe38dbf62ac7ee8368fa1f9c199"
+    },
+    "cluster417_pilot_fwd_m0_AB": {
+      "status": "completed",
+      "path": "native/cluster417_pilot_fwd_m0_AB/80f5a9a8160985a6/attempt-1796221564588060600",
+      "input_key": "80f5a9a8160985a61bc3eb0990f631691799d6b37994b84507ba35946cef69d9"
+    },
+    "cluster417_base_fwd_m0_R0": {
+      "status": "cache_hit",
+      "path": "native/cluster417_base_fwd_m0_R0/c2d7b9aa67dbd4b5/attempt-1796221600153750400",
+      "input_key": "c2d7b9aa67dbd4b53e87b402446ea7511e9960e1d98159d07d1a339e41a63ca1"
+    },
+    "cluster417_base_fwd_m0_A": {
+      "status": "cache_hit",
+      "path": "native/cluster417_base_fwd_m0_A/53c4a5b0c5fea36d/attempt-1796221614899031800",
+      "input_key": "53c4a5b0c5fea36d927aa23a06b099f2ae4358b91db4ce286e8f8bf72ebbc0ef"
+    },
+    "cluster417_base_fwd_m0_B": {
+      "status": "cache_hit",
+      "path": "native/cluster417_base_fwd_m0_B/f7745b5643f204e0/attempt-1796221775115254400",
+      "input_key": "f7745b5643f204e06fd4d03d6a63893bc9636a3155a9a1fcb835b716f18b6984"
+    },
+    "cluster417_base_fwd_m0_AB": {
+      "status": "cache_hit",
+      "path": "native/cluster417_base_fwd_m0_AB/a3715132e5cf8c3d/attempt-1796221802891354700",
+      "input_key": "a3715132e5cf8c3daceed02b80cbfbeb2ee3ca7570cc1e1005ecc80e3fa868fa"
+    },
+    "pair417_thread_probe_fwd_m0_R0": {
+      "status": "completed",
+      "path": "native/pair417_thread_probe_fwd_m0_R0/33dd0206b7d5e5ae/attempt-1796221998306764800",
+      "input_key": "33dd0206b7d5e5aebea762a0d1cc1207138d0b1479e7b4450fdd677183e422a1"
+    },
+    "pair623_base_fwd_m0_AB": {
+      "status": "completed",
+      "path": "native/pair623_base_fwd_m0_AB/ecea9ae10f7b2b7b/attempt-1796222016571554200",
+      "input_key": "ecea9ae10f7b2b7b411786b51faa3fd12155a04955a269d575cb628bfcdc4bc9"
+    },
+    "pair623_base_fwd_m0_B": {
+      "status": "completed",
+      "path": "native/pair623_base_fwd_m0_B/b0a99de6e0d7739b/attempt-1796222016167210600",
+      "input_key": "b0a99de6e0d7739be5aef0981e7b6f45318fd49b89f7999e34fd072f368e01fc"
+    },
+    "pair974_base_fwd_m0_R0": {
+      "status": "completed",
+      "path": "native/pair974_base_fwd_m0_R0/d37be80e26036e43/attempt-1796222061520957400",
+      "input_key": "d37be80e26036e434e8f83b8e2cb05dcd851bf49bbeb8e7fd659921ca4967ca0"
+    },
+    "pair974_base_fwd_m0_A": {
+      "status": "completed",
+      "path": "native/pair974_base_fwd_m0_A/c0c7d91ef139f1e8/attempt-1796222061953851900",
+      "input_key": "c0c7d91ef139f1e81ff3a7e656b9f56aedb78464cec6a467fa40358655c6de65"
+    },
+    "pair974_base_fwd_m0_B": {
+      "status": "completed",
+      "path": "native/pair974_base_fwd_m0_B/77436291f6f0c497/attempt-1796222185127345300",
+      "input_key": "77436291f6f0c497f9000f32aa1b5d8d9e1dea9e268d7e9820f7a738bc5369fc"
+    },
+    "pair974_base_fwd_m0_AB": {
+      "status": "completed",
+      "path": "native/pair974_base_fwd_m0_AB/c10f7b6e8eb5566a/attempt-1796222186369217800",
+      "input_key": "c10f7b6e8eb5566af29b47230d06b12ca7ad2089a4264274a254aedfdd5057fd"
+    },
+    "pairV148_base_fwd_m0_R0": {
+      "status": "completed",
+      "path": "native/pairV148_base_fwd_m0_R0/2b34c753aa1b093b/attempt-1796222307917213000",
+      "input_key": "2b34c753aa1b093b293e0a66f91aff0c54dda51d6f3422a1b3e960af5c313c3e"
+    },
+    "pairV148_base_fwd_m0_A": {
+      "status": "completed",
+      "path": "native/pairV148_base_fwd_m0_A/c5185ee598ebc2f2/attempt-1796222309993585200",
+      "input_key": "c5185ee598ebc2f2e94847ce554c55e718afe433fcb1036f04ed32acb86b6e5a"
+    },
+    "pairV148_base_fwd_m0_B": {
+      "status": "completed",
+      "path": "native/pairV148_base_fwd_m0_B/5f3158b89af76074/attempt-1796222376469467100",
+      "input_key": "5f3158b89af760744453d59642f8c01b4a6aac7d6e742cb07450a880ac4951c8"
+    },
+    "pairV148_base_fwd_m0_AB": {
+      "status": "completed",
+      "path": "native/pairV148_base_fwd_m0_AB/fa5ab16ab995eb66/attempt-1796222379354041500",
+      "input_key": "fa5ab16ab995eb66193580efcd91049ac3fa52e6c6528a6b1e089401c1dd9d37"
+    },
+    "pair417_window_fwd_m0_R0": {
+      "status": "completed",
+      "path": "native/pair417_window_fwd_m0_R0/6ad7ebe1865762ac/attempt-1796222459841429800",
+      "input_key": "6ad7ebe1865762ac5119db13e23944fb9cc031715b81d27007a874783578b1b9"
+    },
+    "pair417_window_fwd_m0_A": {
+      "status": "completed",
+      "path": "native/pair417_window_fwd_m0_A/4c8e8b22cd3352b2/attempt-1796222460280469200",
+      "input_key": "4c8e8b22cd3352b2e935a33fc28d471897d610080c9763286c078c586bf7da78"
+    },
+    "pair417_window_fwd_m0_B": {
+      "status": "completed",
+      "path": "native/pair417_window_fwd_m0_B/df932332ee6ceb9a/attempt-1796222511753448400",
+      "input_key": "df932332ee6ceb9abf88402fdb25b22256093fa40e628736608c31c95c6ca0be"
+    },
+    "pair417_window_fwd_m0_AB": {
+      "status": "completed",
+      "path": "native/pair417_window_fwd_m0_AB/a7f1a2ee0d15d2da/attempt-1796222512200641700",
+      "input_key": "a7f1a2ee0d15d2dafaa0a28cdae26bf2bae6cd123d642ba337c5f599beff3c45"
+    },
+    "pair417_step_fwd_m0_R0": {
+      "status": "completed",
+      "path": "native/pair417_step_fwd_m0_R0/57b338c036f6b386/attempt-1796222563706646900",
+      "input_key": "57b338c036f6b3860d6a221749d1f771fb0d6fe096b819568d93c2307ef82d0d"
+    },
+    "pair417_step_fwd_m0_A": {
+      "status": "completed",
+      "path": "native/pair417_step_fwd_m0_A/4316f58e9c1450c7/attempt-1796222564955956700",
+      "input_key": "4316f58e9c1450c78c92c29ddc66dda2c3d72a211dbe30da629e63cbfd97213b"
+    },
+    "pair417_step_fwd_m0_B": {
+      "status": "completed",
+      "path": "native/pair417_step_fwd_m0_B/539d13d6cd4726cf/attempt-1796222631309592700",
+      "input_key": "539d13d6cd4726cfb878aed2fa43f9aa5fa5685421c86c31433718a299ee050d"
+    },
+    "pair417_step_fwd_m0_AB": {
+      "status": "completed",
+      "path": "native/pair417_step_fwd_m0_AB/44bf313010b11518/attempt-1796222633798173600",
+      "input_key": "44bf313010b11518765b1f21d1129d434eb907371eeef887245acb06005851e8"
+    },
+    "cross_arc535_base_fwd_m0_R0": {
+      "status": "completed",
+      "path": "native/cross_arc535_base_fwd_m0_R0/b015fea218bbea65/attempt-1796222701063567500",
+      "input_key": "b015fea218bbea659f7b9bcae58947f0c050930e69e5130e2702d797305abf33"
+    },
+    "cross_arc535_base_fwd_m0_A": {
+      "status": "completed",
+      "path": "native/cross_arc535_base_fwd_m0_A/8c937501e532d6e0/attempt-1796222701914594200",
+      "input_key": "8c937501e532d6e092f107593e22d7824d1f9003b05766a6abd7e150cf43d0e7"
+    },
+    "pair417_lead_only_fwd_m0_R0": {
+      "status": "completed",
+      "path": "native/pair417_lead_only_fwd_m0_R0/9b8ac787ed65650b/attempt-1796222736331741500",
+      "input_key": "9b8ac787ed65650bb7f86edc14af2f064d3669203311c0a280d25b98701cc20b"
+    },
+    "pair417_lead_only_fwd_m0_A": {
+      "status": "completed",
+      "path": "native/pair417_lead_only_fwd_m0_A/c08f42c5dd1dd83d/attempt-1796222737992151200",
+      "input_key": "c08f42c5dd1dd83d83776c95b8c02d658d5162d401a2b1c478d958ab0bcadc82"
+    },
+    "pair417_lead_only_fwd_m0_B": {
+      "status": "completed",
+      "path": "native/pair417_lead_only_fwd_m0_B/ba0e9e85fdde07a3/attempt-1796222780577319800",
+      "input_key": "ba0e9e85fdde07a3999c4b713f33701a810c4d9ebf8660d17e4c2fd12eb2ab34"
+    },
+    "pair417_lead_only_fwd_m0_AB": {
+      "status": "completed",
+      "path": "native/pair417_lead_only_fwd_m0_AB/04ef413d55028101/attempt-1796222782249382100",
+      "input_key": "04ef413d55028101b54e6cd4fbecc71e1bf72aa7c01f81e3d302689fddbd9c6b"
+    },
+    "pair743_pilot_fwd_m0_R0": {
+      "status": "completed",
+      "path": "native/pair743_pilot_fwd_m0_R0/55c160bcf58e270e/attempt-1796222823599825900",
+      "input_key": "55c160bcf58e270e863d9cfee4296f10c06fdeb70e395ff6c749df21c2262781"
+    },
+    "pair743_pilot_fwd_m0_A": {
+      "status": "completed",
+      "path": "native/pair743_pilot_fwd_m0_A/0d2c9e8de98d696e/attempt-1796222826481120900",
+      "input_key": "0d2c9e8de98d696e915663d4443062e1a934cf03ff8a4c85ddd327aea3bc68a9"
+    },
+    "pair743_pilot_fwd_m0_B": {
+      "status": "completed",
+      "path": "native/pair743_pilot_fwd_m0_B/ed40328d56cd3bb2/attempt-1796222904152529900",
+      "input_key": "ed40328d56cd3bb25750777543fbba55e6684abcb762b2ccfea0a654e4672d5b"
+    },
+    "pair743_pilot_fwd_m0_AB": {
+      "status": "completed",
+      "path": "native/pair743_pilot_fwd_m0_AB/07031ddae8590c66/attempt-1796222908251460000",
+      "input_key": "07031ddae8590c663ff4ec310c381ccbd7fe070882724f9b9c04fdad3f5f637e"
+    },
+    "pair417_base_rev_m0_R0": {
+      "status": "completed",
+      "path": "native/pair417_base_rev_m0_R0/24fa56c47b268f00/attempt-1796222983083522600",
+      "input_key": "24fa56c47b268f0011125cef4dee8ef7a750bbf68eab6077c1abfb01d1a588d0"
+    },
+    "pair417_base_rev_m0_A": {
+      "status": "completed",
+      "path": "native/pair417_base_rev_m0_A/ff23ecf6c551b232/attempt-1796222988423328900",
+      "input_key": "ff23ecf6c551b232d35b9bf6fc65815a3559f5cfd7a16b95bf7f3fa50c85e1b3"
+    },
+    "pair417_base_rev_m0_B": {
+      "status": "completed",
+      "path": "native/pair417_base_rev_m0_B/ac5903a9deeabdfe/attempt-1796223016655731400",
+      "input_key": "ac5903a9deeabdfea2fd22b847bd33321c9ced0faed38d75b2c019d98e41228c"
+    },
+    "pair417_base_rev_m0_AB": {
+      "status": "completed",
+      "path": "native/pair417_base_rev_m0_AB/53c507b4a55dcc71/attempt-1796223022000046000",
+      "input_key": "53c507b4a55dcc71cc791fa3cc900321f3e783d8e4b806e3c491bdf05e1d416d"
+    },
+    "pair417_base_fwd_m1_R0": {
+      "status": "completed",
+      "path": "native/pair417_base_fwd_m1_R0/12f4abdbe24fdaf4/attempt-1796223061700999600",
+      "input_key": "12f4abdbe24fdaf4593cc81c56aa75eab1de73e9f9f45531b68289db0f99f523"
+    },
+    "pair417_base_fwd_m1_A": {
+      "status": "completed",
+      "path": "native/pair417_base_fwd_m1_A/0ed1c14ced8aebf1/attempt-1796223067839682300",
+      "input_key": "0ed1c14ced8aebf1e65373942ebfa41c999b8a7369a5d2f045c654f0eac6d6ce"
+    },
+    "pair417_base_fwd_m1_B": {
+      "status": "completed",
+      "path": "native/pair417_base_fwd_m1_B/4744bde3b38f99d6/attempt-1796223098922691500",
+      "input_key": "4744bde3b38f99d6070536be2561734a7d005d2e3cc0a3c60b6f4a1c31e94d5e"
+    },
+    "pair417_base_fwd_m1_AB": {
+      "status": "completed",
+      "path": "native/pair417_base_fwd_m1_AB/82f8e62b0ce6297f/attempt-1796223105084763100",
+      "input_key": "82f8e62b0ce6297f8ab38610d7a289d5f13942a675ef017360aaec4339031cd7"
+    },
+    "pair417_base_fwd_m2_R0": {
+      "status": "completed",
+      "path": "native/pair417_base_fwd_m2_R0/d315f3f9fc1e9281/attempt-1796223136167455600",
+      "input_key": "d315f3f9fc1e9281d439a84c9f70e8bc4bd48ddd6c1b8654e1a1f1f7788452c2"
+    },
+    "pair417_base_fwd_m2_A": {
+      "status": "completed",
+      "path": "native/pair417_base_fwd_m2_A/2730f747e72f2951/attempt-1796223142336004200",
+      "input_key": "2730f747e72f2951286a61e851c074950bff88e45eb2264104740369e705281a"
+    },
+    "pair417_base_fwd_m2_B": {
+      "status": "completed",
+      "path": "native/pair417_base_fwd_m2_B/261c1694094e5e72/attempt-1796223173453553900",
+      "input_key": "261c1694094e5e723c1591d1c1508ff0addf7fa12eeb576db9be9f6bac42d3be"
+    },
+    "pair743_base_fwd_m0": {
+      "status": "geometry_withheld",
+      "detail": "grid exceeds K scalar pilot envelope (183612 cells/slice; z=7077.736 um)"
+    },
+    "pair417_base_fwd_m2_AB": {
+      "status": "completed",
+      "path": "native/pair417_base_fwd_m2_AB/bd4ad508bd1de763/attempt-1796223179613461200",
+      "input_key": "bd4ad508bd1de7637c9325e26b3f460894540849fdbd688791ef0e4b3b72d155"
+    }
+  },
+  "remaining": [],
+  "dispatch_limits": {
+    "target_cpu_pct": 80,
+    "min_available_gib_single": 2.75,
+    "min_available_gib_double": 3.5,
+    "min_free_disk_gib": 5,
+    "threads_per_solver": 2
+  },
+  "L_started": false
+}

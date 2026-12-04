@@ -1,0 +1,1967 @@
+{
+  "sources": {
+    "G4": {
+      "route_path": "experiments/variable_bend_radius_1024/00_baseline_frozen/routes_l3d.json",
+      "route_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753",
+      "routes": 1024,
+      "expected_events": 1283
+    },
+    "variable_radius": {
+      "route_path": "experiments/variable_bend_radius_1024/routes_l3d.json",
+      "route_sha256": "1cc5ba38a8479a860252b2e3d14f54d366cb6c6feee177208f5d0297bb001510",
+      "routes": 1024,
+      "expected_events": 1266
+    }
+  },
+  "orientation": "Native signs follow increasing route station and CCW XY as positive. B alignment flips its tangent and signed curvature for P4; theta_b_deg is measured from increasing A to aligned B.",
+  "frequency": "Count per scheme, unordered primitive structure and audit angle rounded to 0.001 degrees; each released event counted once.",
+  "threshold_context": "The 1 mm join/lift distance is a roster screening threshold in route chainage.",
+  "cases": [
+    {
+      "scheme": "G4",
+      "event_id": "581",
+      "path_a": {
+        "route_id": 723,
+        "segment": "2:2",
+        "station_mm": 39.97630873651585,
+        "position_mm": [
+          84.13066132140253,
+          124.58738824100155,
+          0.175
+        ],
+        "tangent_native": [
+          -0.8564142778175087,
+          -0.5162892452398316,
+          0.0
+        ],
+        "kind": "arc",
+        "kappa_native_mm_inv": 0.06666666666666667,
+        "radius_mm": 15.0,
+        "segment_start_mm": 31.83862324068996,
+        "segment_end_mm": 55.40056814261341,
+        "available_um": 8137.685495825888,
+        "nearest_joint_station_mm": 31.83862324068996,
+        "nearest_joint_um": 8137.685495825888,
+        "nearest_lift_stations_mm": [
+          0.25,
+          4.837042712766499
+        ],
+        "nearest_lift_um": 35139.26602374935,
+        "native_primitive": {
+          "kind": "arc",
+          "p0": [
+            91.875,
+            126.74117407373892
+          ],
+          "p1": [
+            76.875,
+            111.74117407373892
+          ],
+          "center": [
+            91.875,
+            111.74117407373892
+          ],
+          "radius": 15.0,
+          "start_angle": 1.5707963267948968,
+          "sweep": 1.5707963267948966,
+          "layer": 0
+        },
+        "interaction": {
+          "7": {
+            "start_mm": 39.898373388005105,
+            "start_status": "threshold_exit",
+            "end_mm": 40.054225927067606,
+            "end_status": "threshold_exit"
+          },
+          "14": {
+            "start_mm": 39.820417791081276,
+            "start_status": "threshold_exit",
+            "end_mm": 40.13212708063206,
+            "end_status": "threshold_exit"
+          }
+        }
+      },
+      "path_b": {
+        "route_id": 743,
+        "segment": "2:3",
+        "station_mm": 67.2060573729529,
+        "position_mm": [
+          84.13066132140253,
+          124.58738824100155,
+          0.175
+        ],
+        "tangent_native": [
+          -0.899329668284175,
+          -0.4372712519064975,
+          0.0
+        ],
+        "kind": "arc",
+        "kappa_native_mm_inv": 0.06666666666666667,
+        "radius_mm": 15.0,
+        "segment_start_mm": 60.417623997689944,
+        "segment_end_mm": 83.97956889961338,
+        "available_um": 6788.4333752629545,
+        "nearest_joint_station_mm": 60.417623997689944,
+        "nearest_joint_um": 6788.4333752629545,
+        "nearest_lift_stations_mm": [
+          0.25,
+          4.837042712766499
+        ],
+        "nearest_lift_um": 62369.0146601864,
+        "native_primitive": {
+          "kind": "arc",
+          "p0": [
+            90.68973009999999,
+            126.09744321673892
+          ],
+          "p1": [
+            75.68973009999999,
+            111.09744321673892
+          ],
+          "center": [
+            90.68973009999999,
+            111.09744321673892
+          ],
+          "radius": 15.0,
+          "start_angle": 1.5707963267948968,
+          "sweep": 1.5707963267948966,
+          "layer": 0
+        },
+        "interaction": {
+          "7": {
+            "start_mm": 67.12814018240114,
+            "start_status": "threshold_exit",
+            "end_mm": 67.28399272146365,
+            "end_status": "threshold_exit"
+          },
+          "14": {
+            "start_mm": 67.05023902883669,
+            "start_status": "threshold_exit",
+            "end_mm": 67.36194831838746,
+            "end_status": "threshold_exit"
+          }
+        }
+      },
+      "angle_deg": 5.153763467155588,
+      "signed_native_angle_deg": -5.153763467155506,
+      "theta_b_deg": -5.153763467155506,
+      "orientation_b_aligned": 1,
+      "frozen_branch": "P3",
+      "structure_ordered": "arc_arc",
+      "structure_audit_unordered": "arc_arc",
+      "arc_signs_native": "same",
+      "arc_signs_aligned": "same",
+      "radius_relation": "equal",
+      "equal_marker_group_frequency": 1,
+      "clearance_um": 0.0,
+      "within_1mm_of_joint": false,
+      "within_1mm_of_lift": false,
+      "case_role": "anchor",
+      "run_scalar": true,
+      "selection_reason": "Shallowest G4 crossing; historical curvature comparator."
+    },
+    {
+      "scheme": "G4",
+      "event_id": "423",
+      "path_a": {
+        "route_id": 419,
+        "segment": "2:1",
+        "station_mm": 24.507967701257428,
+        "position_mm": [
+          127.8258073235,
+          107.65727577040758,
+          0.075
+        ],
+        "tangent_native": [
+          -0.9978482819728285,
+          -0.06556528169599113,
+          -0.0
+        ],
+        "kind": "arc",
+        "kappa_native_mm_inv": -0.06666666666666667,
+        "radius_mm": 15.0,
+        "segment_start_mm": 13.73722219240378,
+        "segment_end_mm": 25.492152924370746,
+        "available_um": 984.1852231133181,
+        "nearest_joint_station_mm": 25.492152924370746,
+        "nearest_joint_um": 984.1852231133181,
+        "nearest_lift_stations_mm": [
+          0.25,
+          1.9822914604368123
+        ],
+        "nearest_lift_um": 22525.676240820616,
+        "native_primitive": {
+          "kind": "arc",
+          "p0": [
+            137.43049956437102,
+            112.0
+          ],
+          "p1": [
+            126.84232809806014,
+            107.625
+          ],
+          "center": [
+            126.84232809806014,
+            122.625
+          ],
+          "radius": 15.0,
+          "start_angle": -0.7871342779970986,
+          "sweep": -0.7836620487977978,
+          "layer": 0
+        },
+        "interaction": {
+          "7": {
+            "start_mm": 24.45447678023692,
+            "start_status": "threshold_exit",
+            "end_mm": 24.561471042932233,
+            "end_status": "threshold_exit"
+          },
+          "14": {
+            "start_mm": 24.40099762374278,
+            "start_status": "threshold_exit",
+            "end_mm": 24.61498749190684,
+            "end_status": "threshold_exit"
+          }
+        }
+      },
+      "path_b": {
+        "route_id": 437,
+        "segment": "6:2",
+        "station_mm": 130.16150733049486,
+        "position_mm": [
+          127.8258073235,
+          107.65727577040758,
+          0.075
+        ],
+        "tangent_native": [
+          0.9978482819728285,
+          -0.06556528169599068,
+          0.0
+        ],
+        "kind": "arc",
+        "kappa_native_mm_inv": 0.06666666666666667,
+        "radius_mm": 15.0,
+        "segment_start_mm": 119.3907618216412,
+        "segment_end_mm": 131.14569255360817,
+        "available_um": 984.1852231133164,
+        "nearest_joint_station_mm": 131.14569255360817,
+        "nearest_joint_um": 984.1852231133146,
+        "nearest_lift_stations_mm": [
+          150.3550770353502,
+          152.08736849578702
+        ],
+        "nearest_lift_um": 20193.56970485535,
+        "native_primitive": {
+          "kind": "arc",
+          "p0": [
+            118.22111508262898,
+            112.0
+          ],
+          "p1": [
+            128.80928654893987,
+            107.625
+          ],
+          "center": [
+            128.80928654893987,
+            122.625
+          ],
+          "radius": 15.0,
+          "start_angle": -2.3544583755926944,
+          "sweep": 0.7836620487977978,
+          "layer": 0
+        },
+        "interaction": {
+          "7": {
+            "start_mm": 130.10801640947435,
+            "start_status": "threshold_exit",
+            "end_mm": 130.21501067216965,
+            "end_status": "threshold_exit"
+          },
+          "14": {
+            "start_mm": 130.0545372529802,
+            "start_status": "threshold_exit",
+            "end_mm": 130.26852712114427,
+            "end_status": "threshold_exit"
+          }
+        }
+      },
+      "angle_deg": 7.518621272471249,
+      "signed_native_angle_deg": 172.48137872752875,
+      "theta_b_deg": -7.518621272471263,
+      "orientation_b_aligned": -1,
+      "frozen_branch": "P4",
+      "structure_ordered": "arc_arc",
+      "structure_audit_unordered": "arc_arc",
+      "arc_signs_native": "opposite",
+      "arc_signs_aligned": "same",
+      "radius_relation": "equal",
+      "equal_marker_group_frequency": 3,
+      "clearance_um": 0.0,
+      "within_1mm_of_joint": true,
+      "within_1mm_of_lift": false,
+      "case_role": "independent_check",
+      "run_scalar": true,
+      "selection_reason": "Shallow opposite native signs; disjoint from the anchor and other new specimens."
+    },
+    {
+      "scheme": "G4",
+      "event_id": "662",
+      "path_a": {
+        "route_id": 427,
+        "segment": "2:0",
+        "station_mm": 10.483990589927702,
+        "position_mm": [
+          80.625,
+          139.5237151254413,
+          0.225
+        ],
+        "tangent_native": [
+          0.0,
+          -0.9999999999999999,
+          0.0
+        ],
+        "kind": "line",
+        "kappa_native_mm_inv": 0.0,
+        "radius_mm": null,
+        "segment_start_mm": 3.716029008527117,
+        "segment_end_mm": 16.293142271527117,
+        "available_um": 5809.151681599416,
+        "nearest_joint_station_mm": 16.293142271527117,
+        "nearest_joint_um": 5809.1516815994155,
+        "nearest_lift_stations_mm": [
+          0.25,
+          3.716029008527117
+        ],
+        "nearest_lift_um": 6767.961581400585,
+        "native_primitive": {
+          "kind": "line",
+          "p0": [
+            80.625,
+            146.29167670684188
+          ],
+          "p1": [
+            80.625,
+            133.71456344384188
+          ],
+          "layer": 0
+        },
+        "interaction": {
+          "7": {
+            "start_mm": 10.445222691368132,
+            "start_status": "threshold_exit",
+            "end_mm": 10.522232792686491,
+            "end_status": "threshold_exit"
+          },
+          "14": {
+            "start_mm": 10.40590597994235,
+            "start_status": "threshold_exit",
+            "end_mm": 10.55997076876071,
+            "end_status": "threshold_exit"
+          }
+        }
+      },
+      "path_b": {
+        "route_id": 535,
+        "segment": "2:1",
+        "station_mm": 10.505701002894233,
+        "position_mm": [
+          80.625,
+          139.5237151254413,
+          0.225
+        ],
+        "tangent_native": [
+          -0.18181186857726178,
+          -0.9833333333333334,
+          -0.0
+        ],
+        "kind": "arc",
+        "kappa_native_mm_inv": -0.06666666666666667,
+        "radius_mm": 15.0,
+        "segment_start_mm": 7.7632702517328145,
+        "segment_end_mm": 31.32521515365626,
+        "available_um": 2742.430751161418,
+        "nearest_joint_station_mm": 7.7632702517328145,
+        "nearest_joint_um": 2742.430751161418,
+        "nearest_lift_stations_mm": [
+          0.25,
+          4.496184199732818
+        ],
+        "nearest_lift_um": 6009.516803161414,
+        "native_primitive": {
+          "kind": "arc",
+          "p0": [
+            80.875,
+            142.25089315410023
+          ],
+          "p1": [
+            65.875,
+            127.25089315410023
+          ],
+          "center": [
+            65.875,
+            142.25089315410023
+          ],
+          "radius": 15.0,
+          "start_angle": -1.2246467991473532e-16,
+          "sweep": -1.5707963267948966,
+          "layer": 0
+        },
+        "interaction": {
+          "7": {
+            "start_mm": 10.4669285877331,
+            "start_status": "threshold_exit",
+            "end_mm": 10.543938780604194,
+            "end_status": "threshold_exit"
+          },
+          "14": {
+            "start_mm": 10.427598234949897,
+            "start_status": "threshold_exit",
+            "end_mm": 10.581663695154974,
+            "end_status": "threshold_exit"
+          }
+        }
+      },
+      "angle_deg": 10.475313843229452,
+      "signed_native_angle_deg": -10.47531384322943,
+      "theta_b_deg": -10.47531384322943,
+      "orientation_b_aligned": 1,
+      "frozen_branch": "P3",
+      "structure_ordered": "line_arc",
+      "structure_audit_unordered": "line_arc",
+      "arc_signs_native": null,
+      "arc_signs_aligned": null,
+      "radius_relation": null,
+      "equal_marker_group_frequency": 35,
+      "clearance_um": 0.0,
+      "within_1mm_of_joint": false,
+      "within_1mm_of_lift": false,
+      "case_role": "frequency_check",
+      "run_scalar": true,
+      "selection_reason": "Representative shallow frequent line–arc group at 10.475 degrees, P3."
+    },
+    {
+      "scheme": "G4",
+      "event_id": "535",
+      "path_a": {
+        "route_id": 15,
+        "segment": "2:4",
+        "station_mm": 86.81660375195736,
+        "position_mm": [
+          142.875,
+          47.187710193079994,
+          0.175
+        ],
+        "tangent_native": [
+          0.0,
+          0.9999999999999999,
+          0.0
+        ],
+        "kind": "line",
+        "kappa_native_mm_inv": 0.0,
+        "radius_mm": null,
+        "segment_start_mm": 78.69603888919309,
+        "segment_end_mm": 186.38264590556165,
+        "available_um": 8120.564862764269,
+        "nearest_joint_station_mm": 78.69603888919309,
+        "nearest_joint_um": 8120.564862764269,
+        "nearest_lift_stations_mm": [
+          0.25,
+          3.251251408346202
+        ],
+        "nearest_lift_um": 83565.35234361116,
+        "native_primitive": {
+          "kind": "line",
+          "p0": [
+            142.875,
+            39.067145330315725
+          ],
+          "p1": [
+            142.875,
+            146.75375234668428
+          ],
+          "layer": 0
+        },
+        "interaction": {
+          "7": {
+            "start_mm": 86.77836154919856,
+            "start_status": "threshold_exit",
+            "end_mm": 86.85537165051693,
+            "end_status": "threshold_exit"
+          },
+          "14": {
+            "start_mm": 86.74062357312435,
+            "start_status": "threshold_exit",
+            "end_mm": 86.89468836194271,
+            "end_status": "threshold_exit"
+          }
+        }
+      },
+      "path_b": {
+        "route_id": 699,
+        "segment": "2:1",
+        "station_mm": 102.84539494192792,
+        "position_mm": [
+          142.875,
+          47.18771019307999,
+          0.175
+        ],
+        "tangent_native": [
+          -0.18181186857726203,
+          -0.9833333333333333,
+          -0.0
+        ],
+        "kind": "arc",
+        "kappa_native_mm_inv": -0.06666666666666667,
+        "radius_mm": 15.0,
+        "segment_start_mm": 100.1029641907665,
+        "segment_end_mm": 123.66490909268995,
+        "available_um": 2742.4307511614215,
+        "nearest_joint_station_mm": 100.1029641907665,
+        "nearest_joint_um": 2742.4307511614215,
+        "nearest_lift_stations_mm": [
+          0.25,
+          4.837042712766499
+        ],
+        "nearest_lift_um": 98008.35222916142,
+        "native_primitive": {
+          "kind": "arc",
+          "p0": [
+            143.125,
+            49.91488822173892
+          ],
+          "p1": [
+            128.125,
+            34.91488822173892
+          ],
+          "center": [
+            128.125,
+            49.91488822173892
+          ],
+          "radius": 15.0,
+          "start_angle": -1.2246467991473532e-16,
+          "sweep": -1.5707963267948966,
+          "layer": 0
+        },
+        "interaction": {
+          "7": {
+            "start_mm": 102.80662252676679,
+            "start_status": "threshold_exit",
+            "end_mm": 102.88363271963789,
+            "end_status": "threshold_exit"
+          },
+          "14": {
+            "start_mm": 102.76729217398359,
+            "start_status": "threshold_exit",
+            "end_mm": 102.92135763418867,
+            "end_status": "threshold_exit"
+          }
+        }
+      },
+      "angle_deg": 10.475313843229488,
+      "signed_native_angle_deg": 169.52468615677054,
+      "theta_b_deg": -10.475313843229443,
+      "orientation_b_aligned": -1,
+      "frozen_branch": "P4",
+      "structure_ordered": "line_arc",
+      "structure_audit_unordered": "line_arc",
+      "arc_signs_native": null,
+      "arc_signs_aligned": null,
+      "radius_relation": null,
+      "equal_marker_group_frequency": 35,
+      "clearance_um": 7.105427357601002e-12,
+      "within_1mm_of_joint": false,
+      "within_1mm_of_lift": false,
+      "case_role": "paired_frequency_check",
+      "run_scalar": true,
+      "selection_reason": "Same frequent angle group as 662, P4 with distinct route IDs."
+    },
+    {
+      "scheme": "G4",
+      "event_id": "778",
+      "path_a": {
+        "route_id": 744,
+        "segment": "2:3",
+        "station_mm": 56.5431085510445,
+        "position_mm": [
+          47.60741145715813,
+          35.812639821853686,
+          0.325
+        ],
+        "tangent_native": [
+          -0.10584752622029661,
+          0.9943823717227913,
+          -0.0
+        ],
+        "kind": "arc",
+        "kappa_native_mm_inv": -0.06666666666666667,
+        "radius_mm": 15.0,
+        "segment_start_mm": 34.57185629945056,
+        "segment_end_mm": 58.133801201374006,
+        "available_um": 1590.6926503295083,
+        "nearest_joint_station_mm": 58.133801201374006,
+        "nearest_joint_um": 1590.6926503295083,
+        "nearest_lift_stations_mm": [
+          0.25,
+          3.716029008527117
+        ],
+        "nearest_lift_um": 52827.07954251738,
+        "native_primitive": {
+          "kind": "arc",
+          "p0": [
+            62.523147033,
+            22.400352715158128
+          ],
+          "p1": [
+            47.523147033,
+            37.400352715158135
+          ],
+          "center": [
+            62.523147033,
+            37.400352715158135
+          ],
+          "radius": 15.0,
+          "start_angle": -1.5707963267948968,
+          "sweep": -1.5707963267948966,
+          "layer": 0
+        },
+        "interaction": {
+          "7": {
+            "start_mm": 56.47829112245563,
+            "start_status": "threshold_exit",
+            "end_mm": 56.61067106630328,
+            "end_status": "threshold_exit"
+          },
+          "14": {
+            "start_mm": 56.41590800477985,
+            "start_status": "threshold_exit",
+            "end_mm": 56.68136170961383,
+            "end_status": "threshold_exit"
+          }
+        }
+      },
+      "path_b": {
+        "route_id": 980,
+        "segment": "2:2",
+        "station_mm": 69.36470189630424,
+        "position_mm": [
+          47.60741145715813,
+          35.81263982185367,
+          0.325
+        ],
+        "tangent_native": [
+          6.783224207733654e-17,
+          1.0,
+          0.0
+        ],
+        "kind": "line",
+        "kappa_native_mm_inv": 0.0,
+        "radius_mm": null,
+        "segment_start_mm": 56.17706207445057,
+        "segment_end_mm": 160.92706207445056,
+        "available_um": 13187.639821853672,
+        "nearest_joint_station_mm": 56.17706207445057,
+        "nearest_joint_um": 13187.639821853672,
+        "nearest_lift_stations_mm": [
+          0.25,
+          3.716029008527117
+        ],
+        "nearest_lift_um": 65648.67288777712,
+        "native_primitive": {
+          "kind": "line",
+          "p0": [
+            47.60741145715813,
+            22.625
+          ],
+          "p1": [
+            47.607411457158136,
+            127.375
+          ],
+          "layer": 0
+        },
+        "interaction": {
+          "7": {
+            "start_mm": 69.29987696039116,
+            "start_status": "threshold_exit",
+            "end_mm": 69.43225650751029,
+            "end_status": "threshold_exit"
+          },
+          "14": {
+            "start_mm": 69.23747214471733,
+            "start_status": "threshold_exit",
+            "end_mm": 69.50292237054741,
+            "end_status": "threshold_exit"
+          }
+        }
+      },
+      "angle_deg": 6.075998357757367,
+      "signed_native_angle_deg": -6.075998357757344,
+      "theta_b_deg": -6.075998357757344,
+      "orientation_b_aligned": 1,
+      "frozen_branch": "P3",
+      "structure_ordered": "arc_line",
+      "structure_audit_unordered": "line_arc",
+      "arc_signs_native": null,
+      "arc_signs_aligned": null,
+      "radius_relation": null,
+      "equal_marker_group_frequency": 1,
+      "clearance_um": 1.4210854715202004e-11,
+      "within_1mm_of_joint": false,
+      "within_1mm_of_lift": false,
+      "case_role": "independent_check",
+      "run_scalar": true,
+      "selection_reason": "Shallow negative-curvature arc–line, P3."
+    },
+    {
+      "scheme": "G4",
+      "event_id": "427",
+      "path_a": {
+        "route_id": 443,
+        "segment": "2:1",
+        "station_mm": 39.79671570154986,
+        "position_mm": [
+          39.782795117499994,
+          98.5992904160879,
+          0.075
+        ],
+        "tangent_native": [
+          0.9850473055941401,
+          0.17228408441212664,
+          0.0
+        ],
+        "kind": "arc",
+        "kappa_native_mm_inv": 0.06666666666666667,
+        "radius_mm": 15.0,
+        "segment_start_mm": 37.19949634243681,
+        "segment_end_mm": 48.954427074403775,
+        "available_um": 2597.2193591130476,
+        "nearest_joint_station_mm": 37.19949634243681,
+        "nearest_joint_um": 2597.2193591130476,
+        "nearest_lift_stations_mm": [
+          0.25,
+          1.9822914604368123
+        ],
+        "nearest_lift_um": 37814.42424111305,
+        "native_primitive": {
+          "kind": "arc",
+          "p0": [
+            37.198533851318096,
+            98.375
+          ],
+          "p1": [
+            47.786705317628986,
+            102.75
+          ],
+          "center": [
+            37.198533851318096,
+            113.375
+          ],
+          "radius": 15.0,
+          "start_angle": -1.5707963267948966,
+          "sweep": 0.7836620487977978,
+          "layer": 0
+        },
+        "interaction": {
+          "7": {
+            "start_mm": 39.776089709728566,
+            "start_status": "threshold_exit",
+            "end_mm": 39.81733702418169,
+            "end_status": "threshold_exit"
+          },
+          "14": {
+            "start_mm": 39.75545900294146,
+            "start_status": "threshold_exit",
+            "end_mm": 39.83795375391802,
+            "end_status": "threshold_exit"
+          }
+        }
+      },
+      "path_b": {
+        "route_id": 461,
+        "segment": "6:1",
+        "station_mm": 110.23305044878728,
+        "position_mm": [
+          39.7827951175,
+          98.5992904160879,
+          0.075
+        ],
+        "tangent_native": [
+          -0.9850473055941402,
+          0.17228408441212628,
+          -0.0
+        ],
+        "kind": "arc",
+        "kappa_native_mm_inv": -0.06666666666666667,
+        "radius_mm": 15.0,
+        "segment_start_mm": 107.63583108967424,
+        "segment_end_mm": 119.3907618216412,
+        "available_um": 2597.219359113041,
+        "nearest_joint_station_mm": 107.63583108967424,
+        "nearest_joint_um": 2597.219359113041,
+        "nearest_lift_stations_mm": [
+          150.3550770353502,
+          152.08736849578702
+        ],
+        "nearest_lift_um": 40122.026586562926,
+        "native_primitive": {
+          "kind": "arc",
+          "p0": [
+            42.3670563836819,
+            98.375
+          ],
+          "p1": [
+            31.778884917371016,
+            102.75
+          ],
+          "center": [
+            42.3670563836819,
+            113.375
+          ],
+          "radius": 15.0,
+          "start_angle": -1.5707963267948968,
+          "sweep": -0.7836620487977978,
+          "layer": 0
+        },
+        "interaction": {
+          "7": {
+            "start_mm": 110.21242445696599,
+            "start_status": "threshold_exit",
+            "end_mm": 110.25367177141912,
+            "end_status": "threshold_exit"
+          },
+          "14": {
+            "start_mm": 110.19179375017889,
+            "start_status": "threshold_exit",
+            "end_mm": 110.27428850115544,
+            "end_status": "threshold_exit"
+          }
+        }
+      },
+      "angle_deg": 19.84129436624666,
+      "signed_native_angle_deg": 160.15870563375333,
+      "theta_b_deg": -19.84129436624667,
+      "orientation_b_aligned": -1,
+      "frozen_branch": "P4",
+      "structure_ordered": "arc_arc",
+      "structure_audit_unordered": "arc_arc",
+      "arc_signs_native": "opposite",
+      "arc_signs_aligned": "same",
+      "radius_relation": "equal",
+      "equal_marker_group_frequency": 1,
+      "clearance_um": 7.105427357601002e-12,
+      "within_1mm_of_joint": false,
+      "within_1mm_of_lift": false,
+      "case_role": "legacy_comparator",
+      "run_scalar": true,
+      "selection_reason": "Legacy event retained for reconstruction and applicability review."
+    },
+    {
+      "scheme": "G4",
+      "event_id": "542",
+      "path_a": {
+        "route_id": 16,
+        "segment": "2:1",
+        "station_mm": 104.59818111986625,
+        "position_mm": [
+          142.4347342133113,
+          45.416943497268775,
+          0.175
+        ],
+        "tangent_native": [
+          -0.15876988982770002,
+          -0.9873156142207516,
+          -0.0
+        ],
+        "kind": "arc",
+        "kappa_native_mm_inv": -0.06666666666666667,
+        "radius_mm": 15.0,
+        "segment_start_mm": 102.20651191034621,
+        "segment_end_mm": 125.76845681226965,
+        "available_um": 2391.669209520046,
+        "nearest_joint_station_mm": 102.20651191034621,
+        "nearest_joint_um": 2391.669209520046,
+        "nearest_lift_stations_mm": [
+          195.13264590556167,
+          198.13389731390788
+        ],
+        "nearest_lift_um": 90534.46478569543,
+        "native_primitive": {
+          "kind": "arc",
+          "p0": [
+            142.625,
+            47.79849184468428
+          ],
+          "p1": [
+            127.625,
+            32.79849184468428
+          ],
+          "center": [
+            127.625,
+            47.79849184468428
+          ],
+          "radius": 15.0,
+          "start_angle": -1.2246467991473532e-16,
+          "sweep": -1.5707963267948966,
+          "layer": 0
+        },
+        "interaction": {
+          "7": {
+            "start_mm": 104.54977583116997,
+            "start_status": "threshold_exit",
+            "end_mm": 104.6465976390313,
+            "end_status": "threshold_exit"
+          },
+          "14": {
+            "start_mm": 104.50138126940239,
+            "start_status": "threshold_exit",
+            "end_mm": 104.6950259227227,
+            "end_status": "threshold_exit"
+          }
+        }
+      },
+      "path_b": {
+        "route_id": 699,
+        "segment": "2:1",
+        "station_mm": 104.67119953547527,
+        "position_mm": [
+          142.4347342133113,
+          45.41694349726879,
+          0.175
+        ],
+        "tangent_native": [
+          -0.2998629816313419,
+          -0.9539822808874185,
+          -0.0
+        ],
+        "kind": "arc",
+        "kappa_native_mm_inv": -0.06666666666666667,
+        "radius_mm": 15.0,
+        "segment_start_mm": 100.1029641907665,
+        "segment_end_mm": 123.66490909268995,
+        "available_um": 4568.235344708768,
+        "nearest_joint_station_mm": 100.1029641907665,
+        "nearest_joint_um": 4568.235344708768,
+        "nearest_lift_stations_mm": [
+          0.25,
+          4.837042712766499
+        ],
+        "nearest_lift_um": 99834.15682270877,
+        "native_primitive": {
+          "kind": "arc",
+          "p0": [
+            143.125,
+            49.91488822173892
+          ],
+          "p1": [
+            128.125,
+            34.91488822173892
+          ],
+          "center": [
+            128.125,
+            49.91488822173892
+          ],
+          "radius": 15.0,
+          "start_angle": -1.2246467991473532e-16,
+          "sweep": -1.5707963267948966,
+          "layer": 0
+        },
+        "interaction": {
+          "7": {
+            "start_mm": 104.62278301631022,
+            "start_status": "threshold_exit",
+            "end_mm": 104.71960482417155,
+            "end_status": "threshold_exit"
+          },
+          "14": {
+            "start_mm": 104.57435473261881,
+            "start_status": "threshold_exit",
+            "end_mm": 104.76799938593913,
+            "end_status": "threshold_exit"
+          }
+        }
+      },
+      "angle_deg": 8.313870225160956,
+      "signed_native_angle_deg": -8.313870225160981,
+      "theta_b_deg": -8.313870225160981,
+      "orientation_b_aligned": 1,
+      "frozen_branch": "P3",
+      "structure_ordered": "arc_arc",
+      "structure_audit_unordered": "arc_arc",
+      "arc_signs_native": "same",
+      "arc_signs_aligned": "same",
+      "radius_relation": "equal",
+      "equal_marker_group_frequency": 1,
+      "clearance_um": 1.4210854715202004e-11,
+      "within_1mm_of_joint": false,
+      "within_1mm_of_lift": false,
+      "case_role": "geometry_reserve",
+      "run_scalar": false,
+      "selection_reason": "Two negative native curvatures; shares route 699 with case 535."
+    },
+    {
+      "scheme": "variable_radius",
+      "event_id": "101",
+      "path_a": {
+        "route_id": 28,
+        "segment": "2:0",
+        "station_mm": 7.702256347994832,
+        "position_mm": [
+          15.625,
+          142.30880626103638,
+          -0.075
+        ],
+        "tangent_native": [
+          0.09987492177719132,
+          -0.995,
+          0.0
+        ],
+        "kind": "arc",
+        "kappa_native_mm_inv": 0.02,
+        "radius_mm": 50.0,
+        "segment_start_mm": 2.7001706674178036,
+        "segment_end_mm": 32.72987701072036,
+        "available_um": 5002.085680577029,
+        "nearest_joint_station_mm": 2.7001706674178036,
+        "nearest_joint_um": 5002.085680577029,
+        "nearest_lift_stations_mm": [
+          0.25,
+          2.7001706674178036
+        ],
+        "nearest_lift_um": 5002.085680577029,
+        "native_primitive": {
+          "kind": "arc",
+          "p0": [
+            15.375,
+            147.30255234989593
+          ],
+          "p1": [
+            24.125,
+            119.04591596125265
+          ],
+          "center": [
+            65.375,
+            147.30255234989593
+          ],
+          "radius": 50.0,
+          "start_angle": 3.141592653589793,
+          "sweep": 0.6005941268660511,
+          "layer": 0
+        },
+        "interaction": {
+          "7": {
+            "start_mm": 7.631672317843465,
+            "start_status": "threshold_exit",
+            "end_mm": 7.77186137423995,
+            "end_status": "threshold_exit"
+          },
+          "14": {
+            "start_mm": 7.5600666354704185,
+            "start_status": "threshold_exit",
+            "end_mm": 7.840527145724325,
+            "end_status": "threshold_exit"
+          }
+        }
+      },
+      "path_b": {
+        "route_id": 29,
+        "segment": "2:4",
+        "station_mm": 151.1070868048618,
+        "position_mm": [
+          15.625,
+          142.30880626103635,
+          -0.075
+        ],
+        "tangent_native": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "kind": "line",
+        "kappa_native_mm_inv": 0.0,
+        "radius_mm": null,
+        "segment_start_mm": 61.1035652763906,
+        "segment_end_mm": 156.10083289372136,
+        "available_um": 4993.746088859567,
+        "nearest_joint_station_mm": 156.10083289372136,
+        "nearest_joint_um": 4993.746088859552,
+        "nearest_lift_stations_mm": [
+          156.10083289372136,
+          158.55100356113917
+        ],
+        "nearest_lift_um": 4993.746088859552,
+        "native_primitive": {
+          "kind": "line",
+          "p0": [
+            15.625,
+            52.30528473256515
+          ],
+          "p1": [
+            15.625,
+            147.30255234989593
+          ],
+          "layer": 0
+        },
+        "interaction": {
+          "7": {
+            "start_mm": 151.03747936772803,
+            "start_status": "threshold_exit",
+            "end_mm": 151.17766836308934,
+            "end_status": "threshold_exit"
+          },
+          "14": {
+            "start_mm": 150.9688063940952,
+            "start_status": "threshold_exit",
+            "end_mm": 151.2492665381382,
+            "end_status": "threshold_exit"
+          }
+        }
+      },
+      "angle_deg": 5.731967965197727,
+      "signed_native_angle_deg": 174.26803203480227,
+      "theta_b_deg": -5.731967965197748,
+      "orientation_b_aligned": -1,
+      "frozen_branch": "P4",
+      "structure_ordered": "arc_line",
+      "structure_audit_unordered": "line_arc",
+      "arc_signs_native": null,
+      "arc_signs_aligned": null,
+      "radius_relation": null,
+      "equal_marker_group_frequency": 4,
+      "clearance_um": 2.8421709430404007e-11,
+      "within_1mm_of_joint": false,
+      "within_1mm_of_lift": false,
+      "case_role": "independent_check",
+      "run_scalar": true,
+      "selection_reason": "Shallow 50 mm arc–line; new native curvature magnitude."
+    },
+    {
+      "scheme": "variable_radius",
+      "event_id": "417",
+      "path_a": {
+        "route_id": 795,
+        "segment": "2:3",
+        "station_mm": 57.90527299911721,
+        "position_mm": [
+          57.64282859124716,
+          25.603322985891552,
+          0.175
+        ],
+        "tangent_native": [
+          0.9850187369503118,
+          -0.17244734807126635,
+          -0.0
+        ],
+        "kind": "arc",
+        "kappa_native_mm_inv": -0.05714285714285714,
+        "radius_mm": 17.5,
+        "segment_start_mm": 54.87228322067719,
+        "segment_end_mm": 82.36121893958787,
+        "available_um": 3032.9897784400187,
+        "nearest_joint_station_mm": 54.87228322067719,
+        "nearest_joint_um": 3032.9897784400187,
+        "nearest_lift_stations_mm": [
+          85.90752372858788,
+          90.49456644135438
+        ],
+        "nearest_lift_um": 28002.250729470667,
+        "native_primitive": {
+          "kind": "arc",
+          "p0": [
+            54.625,
+            25.865495089261096
+          ],
+          "p1": [
+            72.125,
+            8.365495089261096
+          ],
+          "center": [
+            54.625,
+            8.365495089261096
+          ],
+          "radius": 17.5,
+          "start_angle": 1.5707963267948966,
+          "sweep": -1.5707963267948966,
+          "layer": 0
+        },
+        "interaction": {
+          "7": {
+            "start_mm": 57.86729172165139,
+            "start_status": "threshold_exit",
+            "end_mm": 57.94331595260842,
+            "end_status": "threshold_exit"
+          },
+          "14": {
+            "start_mm": 57.829371708223654,
+            "start_status": "threshold_exit",
+            "end_mm": 57.98142099411233,
+            "end_status": "threshold_exit"
+          }
+        }
+      },
+      "path_b": {
+        "route_id": 976,
+        "segment": "2:1",
+        "station_mm": 31.138321091864846,
+        "position_mm": [
+          57.64282859124716,
+          25.603322985891552,
+          0.175
+        ],
+        "tangent_native": [
+          -0.9364161492945777,
+          0.3508914295623579,
+          0.0
+        ],
+        "kind": "arc",
+        "kappa_native_mm_inv": 0.05,
+        "radius_mm": 20.0,
+        "segment_start_mm": 6.892852412505401,
+        "segment_end_mm": 38.30877894840333,
+        "available_um": 7170.457856538487,
+        "nearest_joint_station_mm": 38.30877894840333,
+        "nearest_joint_um": 7170.457856538484,
+        "nearest_lift_stations_mm": [
+          0.25,
+          4.837042712766499
+        ],
+        "nearest_lift_um": 26301.278379098345,
+        "native_primitive": {
+          "kind": "arc",
+          "p0": [
+            70.625,
+            6.874999999999997
+          ],
+          "p1": [
+            50.625,
+            26.874999999999996
+          ],
+          "center": [
+            50.625,
+            6.874999999999997
+          ],
+          "radius": 20.0,
+          "start_angle": 0.0,
+          "sweep": 1.5707963267948966,
+          "layer": 0
+        },
+        "interaction": {
+          "7": {
+            "start_mm": 31.10028521845176,
+            "start_status": "threshold_exit",
+            "end_mm": 31.17630941889121,
+            "end_status": "threshold_exit"
+          },
+          "14": {
+            "start_mm": 31.06220138666465,
+            "start_status": "threshold_exit",
+            "end_mm": 31.214250581000588,
+            "end_status": "threshold_exit"
+          }
+        }
+      },
+      "angle_deg": 10.611704982893484,
+      "signed_native_angle_deg": 169.3882950171065,
+      "theta_b_deg": -10.611704982893519,
+      "orientation_b_aligned": -1,
+      "frozen_branch": "P4",
+      "structure_ordered": "arc_arc",
+      "structure_audit_unordered": "arc_arc",
+      "arc_signs_native": "opposite",
+      "arc_signs_aligned": "same",
+      "radius_relation": "unequal",
+      "equal_marker_group_frequency": 1,
+      "clearance_um": 0.0,
+      "within_1mm_of_joint": false,
+      "within_1mm_of_lift": false,
+      "case_role": "independent_check",
+      "run_scalar": true,
+      "selection_reason": "Shallow unequal radii 17.5/20 mm; distinct from all other new specimens."
+    },
+    {
+      "scheme": "G4",
+      "event_id": "138",
+      "path_a": {
+        "route_id": 6,
+        "segment": "2:0",
+        "station_mm": 19.539293529649782,
+        "position_mm": [
+          42.125,
+          16.215953484699845,
+          -0.075
+        ],
+        "tangent_native": [
+          -0.901233722306385,
+          0.4333333333333334,
+          0.0
+        ],
+        "kind": "arc",
+        "kappa_native_mm_inv": 0.06666666666666667,
+        "radius_mm": 15.0,
+        "segment_start_mm": 2.7001706674178036,
+        "segment_end_mm": 22.1482363670118,
+        "available_um": 2608.9428373620185,
+        "nearest_joint_station_mm": 22.1482363670118,
+        "nearest_joint_um": 2608.9428373620185,
+        "nearest_lift_stations_mm": [
+          0.25,
+          2.7001706674178036
+        ],
+        "nearest_lift_um": 16839.12286223198,
+        "native_primitive": {
+          "kind": "arc",
+          "p0": [
+            50.625,
+            2.697447650104071
+          ],
+          "p1": [
+            39.6875,
+            17.136841465288974
+          ],
+          "center": [
+            35.625,
+            2.697447650104071
+          ],
+          "radius": 15.0,
+          "start_angle": 0.0,
+          "sweep": 1.2965377133062665,
+          "layer": 0
+        },
+        "interaction": {
+          "7": {
+            "start_mm": 19.531525417467165,
+            "start_status": "threshold_exit",
+            "end_mm": 19.5470596887074,
+            "end_status": "threshold_exit"
+          },
+          "14": {
+            "start_mm": 19.523755397935915,
+            "start_status": "threshold_exit",
+            "end_mm": 19.554823940416384,
+            "end_status": "threshold_exit"
+          }
+        }
+      },
+      "path_b": {
+        "route_id": 37,
+        "segment": "2:0",
+        "station_mm": 16.21867650201358,
+        "position_mm": [
+          42.125,
+          16.215953484699845,
+          -0.075
+        ],
+        "tangent_native": [
+          0.0,
+          0.9999999999999999,
+          0.0
+        ],
+        "kind": "line",
+        "kappa_native_mm_inv": 0.0,
+        "radius_mm": null,
+        "segment_start_mm": 2.7001706674178036,
+        "segment_end_mm": 106.9013768584178,
+        "available_um": 13518.505834595775,
+        "nearest_joint_station_mm": 2.7001706674178036,
+        "nearest_joint_um": 13518.505834595775,
+        "nearest_lift_stations_mm": [
+          0.25,
+          2.7001706674178036
+        ],
+        "nearest_lift_um": 13518.505834595775,
+        "native_primitive": {
+          "kind": "line",
+          "p0": [
+            42.125,
+            2.697447650104071
+          ],
+          "p1": [
+            42.125,
+            106.89865384110406
+          ],
+          "layer": 0
+        },
+        "interaction": {
+          "7": {
+            "start_mm": 16.21090893914737,
+            "start_status": "threshold_exit",
+            "end_mm": 16.226443210387604,
+            "end_status": "threshold_exit"
+          },
+          "14": {
+            "start_mm": 16.203140567565338,
+            "start_status": "threshold_exit",
+            "end_mm": 16.234209079528227,
+            "end_status": "threshold_exit"
+          }
+        }
+      },
+      "angle_deg": 64.32071138054314,
+      "signed_native_angle_deg": -64.32071138054314,
+      "theta_b_deg": -64.32071138054314,
+      "orientation_b_aligned": 1,
+      "frozen_branch": "P3",
+      "structure_ordered": "arc_line",
+      "structure_audit_unordered": "line_arc",
+      "arc_signs_native": null,
+      "arc_signs_aligned": null,
+      "radius_relation": null,
+      "equal_marker_group_frequency": 242,
+      "clearance_um": 0.0,
+      "within_1mm_of_joint": false,
+      "within_1mm_of_lift": false,
+      "case_role": "outside_shallow_scalar_scope",
+      "run_scalar": false,
+      "selection_reason": "Steep high-frequency class, 64.321 degrees."
+    },
+    {
+      "scheme": "G4",
+      "event_id": "857",
+      "path_a": {
+        "route_id": 514,
+        "segment": "2:1",
+        "station_mm": 129.03629986080108,
+        "position_mm": [
+          25.087734478912306,
+          116.16226552108769,
+          0.425
+        ],
+        "tangent_native": [
+          -0.35248436807251265,
+          -0.9358177014058462,
+          0.0
+        ],
+        "kind": "arc",
+        "kappa_native_mm_inv": 0.06666666666666667,
+        "radius_mm": 15.0,
+        "segment_start_mm": 110.87772301731374,
+        "segment_end_mm": 134.4396679192372,
+        "available_um": 5403.368058436108,
+        "nearest_joint_station_mm": 134.4396679192372,
+        "nearest_joint_um": 5403.3680584361155,
+        "nearest_lift_stations_mm": [
+          242.61722026913313,
+          245.06739093655094
+        ],
+        "nearest_lift_um": 113580.92040833205,
+        "native_primitive": {
+          "kind": "arc",
+          "p0": [
+            39.125,
+            125.875
+          ],
+          "p1": [
+            24.125,
+            110.875
+          ],
+          "center": [
+            39.125,
+            110.875
+          ],
+          "radius": 15.0,
+          "start_angle": 1.5707963267948968,
+          "sweep": 1.5707963267948966,
+          "layer": 0
+        },
+        "interaction": {
+          "7": {
+            "start_mm": 129.0269844158548,
+            "start_status": "threshold_exit",
+            "end_mm": 129.045613596763,
+            "end_status": "threshold_exit"
+          },
+          "14": {
+            "start_mm": 129.01766721614777,
+            "start_status": "threshold_exit",
+            "end_mm": 129.05492557796416,
+            "end_status": "threshold_exit"
+          }
+        }
+      },
+      "path_b": {
+        "route_id": 686,
+        "segment": "2:1",
+        "station_mm": 125.03109107574984,
+        "position_mm": [
+          25.087734478912314,
+          116.16226552108769,
+          0.425
+        ],
+        "tangent_native": [
+          -0.9358177014058462,
+          -0.3524843680725124,
+          0.0
+        ],
+        "kind": "arc",
+        "kappa_native_mm_inv": 0.06666666666666667,
+        "radius_mm": 15.0,
+        "segment_start_mm": 119.62772301731374,
+        "segment_end_mm": 143.1896679192372,
+        "available_um": 5403.368058436101,
+        "nearest_joint_station_mm": 119.62772301731374,
+        "nearest_joint_um": 5403.368058436101,
+        "nearest_lift_stations_mm": [
+          242.61722026913313,
+          245.06739093655094
+        ],
+        "nearest_lift_um": 117586.12919338328,
+        "native_primitive": {
+          "kind": "arc",
+          "p0": [
+            30.375,
+            117.125
+          ],
+          "p1": [
+            15.375,
+            102.125
+          ],
+          "center": [
+            30.375,
+            102.125
+          ],
+          "radius": 15.0,
+          "start_angle": 1.5707963267948968,
+          "sweep": 1.5707963267948966,
+          "layer": 0
+        },
+        "interaction": {
+          "7": {
+            "start_mm": 125.02177733978793,
+            "start_status": "threshold_exit",
+            "end_mm": 125.04040652069614,
+            "end_status": "threshold_exit"
+          },
+          "14": {
+            "start_mm": 125.01246535858675,
+            "start_status": "threshold_exit",
+            "end_mm": 125.04972372040316,
+            "end_status": "threshold_exit"
+          }
+        }
+      },
+      "angle_deg": 48.721308679441755,
+      "signed_native_angle_deg": -48.721308679441755,
+      "theta_b_deg": -48.721308679441755,
+      "orientation_b_aligned": 1,
+      "frozen_branch": "P3",
+      "structure_ordered": "arc_arc",
+      "structure_audit_unordered": "arc_arc",
+      "arc_signs_native": "same",
+      "arc_signs_aligned": "same",
+      "radius_relation": "equal",
+      "equal_marker_group_frequency": 164,
+      "clearance_um": 7.105427357601002e-12,
+      "within_1mm_of_joint": false,
+      "within_1mm_of_lift": false,
+      "case_role": "outside_shallow_scalar_scope",
+      "run_scalar": false,
+      "selection_reason": "Steep high-frequency arc–arc, 48.721 degrees."
+    },
+    {
+      "scheme": "G4",
+      "event_id": "610",
+      "path_a": {
+        "route_id": 5,
+        "segment": "2:6",
+        "station_mm": 153.2440387392615,
+        "position_mm": [
+          41.625,
+          24.875000000000004,
+          0.225
+        ],
+        "tangent_native": [
+          0.0,
+          -0.9999999999999999,
+          0.0
+        ],
+        "kind": "line",
+        "kappa_native_mm_inv": 0.0,
+        "radius_mm": null,
+        "segment_start_mm": 126.41060121792015,
+        "segment_end_mm": 174.41071544610338,
+        "available_um": 21166.676706841885,
+        "nearest_joint_station_mm": 174.41071544610338,
+        "nearest_joint_um": 21166.676706841885,
+        "nearest_lift_stations_mm": [
+          174.41071544610338,
+          177.8767444546305
+        ],
+        "nearest_lift_um": 21166.676706841885,
+        "native_primitive": {
+          "kind": "line",
+          "p0": [
+            41.625,
+            51.70843752134135
+          ],
+          "p1": [
+            41.625,
+            3.7083232931581165
+          ],
+          "layer": 0
+        },
+        "interaction": {
+          "7": {
+            "start_mm": 153.23703875452028,
+            "start_status": "threshold_exit",
+            "end_mm": 153.2510387240027,
+            "end_status": "threshold_exit"
+          },
+          "14": {
+            "start_mm": 153.23003875452028,
+            "start_status": "threshold_exit",
+            "end_mm": 153.25803872400272,
+            "end_status": "threshold_exit"
+          }
+        }
+      },
+      "path_b": {
+        "route_id": 527,
+        "segment": "2:4",
+        "station_mm": 165.52587762107927,
+        "position_mm": [
+          41.62499999999999,
+          24.875,
+          0.225
+        ],
+        "tangent_native": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "kind": "line",
+        "kappa_native_mm_inv": 0.0,
+        "radius_mm": null,
+        "segment_start_mm": 150.39878074095174,
+        "segment_end_mm": 202.6688568271795,
+        "available_um": 15127.09688012754,
+        "nearest_joint_station_mm": 150.39878074095174,
+        "nearest_joint_um": 15127.09688012754,
+        "nearest_lift_stations_mm": [
+          202.6688568271795,
+          206.9150410269123
+        ],
+        "nearest_lift_um": 37142.97920610022,
+        "native_primitive": {
+          "kind": "line",
+          "p0": [
+            56.75209688012753,
+            24.875
+          ],
+          "p1": [
+            4.482020793899764,
+            24.875
+          ],
+          "layer": 0
+        },
+        "interaction": {
+          "7": {
+            "start_mm": 165.51887760582048,
+            "start_status": "threshold_exit",
+            "end_mm": 165.5328776058205,
+            "end_status": "threshold_exit"
+          },
+          "14": {
+            "start_mm": 165.51187763633806,
+            "start_status": "threshold_exit",
+            "end_mm": 165.5398776058205,
+            "end_status": "threshold_exit"
+          }
+        }
+      },
+      "angle_deg": 90.0,
+      "signed_native_angle_deg": -90.0,
+      "theta_b_deg": -90.0,
+      "orientation_b_aligned": 1,
+      "frozen_branch": "P3",
+      "structure_ordered": "line_line",
+      "structure_audit_unordered": "line_line",
+      "arc_signs_native": null,
+      "arc_signs_aligned": null,
+      "radius_relation": null,
+      "equal_marker_group_frequency": 136,
+      "clearance_um": 7.944109290391274e-12,
+      "within_1mm_of_joint": false,
+      "within_1mm_of_lift": false,
+      "case_role": "outside_shallow_scalar_scope",
+      "run_scalar": false,
+      "selection_reason": "Orthogonal line–line group, 90 degrees."
+    },
+    {
+      "scheme": "G4",
+      "event_id": "161",
+      "path_a": {
+        "route_id": 30,
+        "segment": "2:3",
+        "station_mm": 54.04611096448441,
+        "position_mm": [
+          42.125,
+          106.394881920012,
+          -0.075
+        ],
+        "tangent_native": [
+          0.9090593428863095,
+          -0.4166666666666667,
+          -0.0
+        ],
+        "kind": "arc",
+        "kappa_native_mm_inv": -0.06666666666666667,
+        "radius_mm": 15.0,
+        "segment_start_mm": 54.04611096448441,
+        "segment_end_mm": 71.16142439683995,
+        "available_um": 0.0,
+        "nearest_joint_station_mm": 54.04611096448441,
+        "nearest_joint_um": 0.0,
+        "nearest_lift_stations_mm": [
+          0.25,
+          2.7001706674178036
+        ],
+        "nearest_lift_um": 51345.94029706661,
+        "native_primitive": {
+          "kind": "arc",
+          "p0": [
+            42.125,
+            106.39488192001201
+          ],
+          "p1": [
+            50.875,
+            92.75899177671735
+          ],
+          "center": [
+            35.875,
+            92.75899177671735
+          ],
+          "radius": 15.0,
+          "start_angle": 1.141020895490369,
+          "sweep": -1.141020895490369,
+          "layer": 0
+        },
+        "interaction": {
+          "7": {
+            "start_mm": 54.03840977735062,
+            "start_status": "threshold_exit",
+            "end_mm": 54.0538121516182,
+            "end_status": "threshold_exit"
+          },
+          "14": {
+            "start_mm": 54.03070680493852,
+            "start_status": "threshold_exit",
+            "end_mm": 54.06151512403031,
+            "end_status": "threshold_exit"
+          }
+        }
+      },
+      "path_b": {
+        "route_id": 37,
+        "segment": "2:0",
+        "station_mm": 106.39760493732574,
+        "position_mm": [
+          42.125,
+          106.39488192001198,
+          -0.075
+        ],
+        "tangent_native": [
+          0.0,
+          0.9999999999999999,
+          0.0
+        ],
+        "kind": "line",
+        "kappa_native_mm_inv": 0.0,
+        "radius_mm": null,
+        "segment_start_mm": 2.7001706674178036,
+        "segment_end_mm": 106.9013768584178,
+        "available_um": 503.77192109206703,
+        "nearest_joint_station_mm": 106.9013768584178,
+        "nearest_joint_um": 503.77192109206703,
+        "nearest_lift_stations_mm": [
+          152.50857923160427,
+          154.95874989902208
+        ],
+        "nearest_lift_um": 46110.97429427854,
+        "native_primitive": {
+          "kind": "line",
+          "p0": [
+            42.125,
+            2.697447650104071
+          ],
+          "p1": [
+            42.125,
+            106.89865384110406
+          ],
+          "layer": 0
+        },
+        "interaction": {
+          "7": {
+            "start_mm": 106.38990429950836,
+            "start_status": "threshold_exit",
+            "end_mm": 106.40530557514312,
+            "end_status": "threshold_exit"
+          },
+          "14": {
+            "start_mm": 106.38220288349272,
+            "start_status": "threshold_exit",
+            "end_mm": 106.41300699115875,
+            "end_status": "threshold_exit"
+          }
+        }
+      },
+      "angle_deg": 65.37568164783592,
+      "signed_native_angle_deg": 114.62431835216408,
+      "theta_b_deg": -65.37568164783592,
+      "orientation_b_aligned": -1,
+      "frozen_branch": "P4",
+      "structure_ordered": "arc_line",
+      "structure_audit_unordered": "line_arc",
+      "arc_signs_native": null,
+      "arc_signs_aligned": null,
+      "radius_relation": null,
+      "equal_marker_group_frequency": 32,
+      "clearance_um": 1.4210854715202004e-11,
+      "within_1mm_of_joint": true,
+      "within_1mm_of_lift": false,
+      "case_role": "joint_geometry_only",
+      "run_scalar": false,
+      "selection_reason": "Event lies at a native curvature joint."
+    },
+    {
+      "scheme": "G4",
+      "event_id": "558",
+      "path_a": {
+        "route_id": 31,
+        "segment": "2:4",
+        "station_mm": 135.41950886699001,
+        "position_mm": [
+          6.061780648789572,
+          88.13309035684456,
+          0.175
+        ],
+        "tangent_native": [
+          0.7415647609074086,
+          0.6708812900806952,
+          -0.0
+        ],
+        "kind": "arc",
+        "kappa_native_mm_inv": -0.06666666666666667,
+        "radius_mm": 15.0,
+        "segment_start_mm": 122.88851250211079,
+        "segment_end_mm": 138.59647577005975,
+        "available_um": 3176.9669030697382,
+        "nearest_joint_station_mm": 138.59647577005975,
+        "nearest_joint_um": 3176.96690306974,
+        "nearest_lift_stations_mm": [
+          198.0678103279264,
+          201.0690617362726
+        ],
+        "nearest_lift_um": 62648.30146093638,
+        "native_primitive": {
+          "kind": "arc",
+          "p0": [
+            1.125,
+            77.00961894323343
+          ],
+          "p1": [
+            8.625,
+            90.00000000000001
+          ],
+          "center": [
+            16.125,
+            77.00961894323343
+          ],
+          "radius": 15.0,
+          "start_angle": 3.141592653589793,
+          "sweep": -1.0471975511965979,
+          "layer": 0
+        },
+        "interaction": {
+          "7": {
+            "start_mm": 135.40868387004178,
+            "start_status": "threshold_exit",
+            "end_mm": 135.4303501298074,
+            "end_status": "threshold_exit"
+          },
+          "14": {
+            "start_mm": 135.39787509318631,
+            "start_status": "threshold_exit",
+            "end_mm": 135.4412078263406,
+            "end_status": "threshold_exit"
+          }
+        }
+      },
+      "path_b": {
+        "route_id": 947,
+        "segment": "2:6",
+        "station_mm": 74.07418414072112,
+        "position_mm": [
+          6.061780648789592,
+          88.13309035684458,
+          0.175
+        ],
+        "tangent_native": [
+          -0.9994606428770282,
+          -0.032839356568566756,
+          -0.0
+        ],
+        "kind": "arc",
+        "kappa_native_mm_inv": -0.06666666666666667,
+        "radius_mm": 15.0,
+        "segment_start_mm": 51.00491816714132,
+        "segment_end_mm": 74.56686306906477,
+        "available_um": 492.67892834365057,
+        "nearest_joint_station_mm": 74.56686306906477,
+        "nearest_joint_um": 492.67892834365057,
+        "nearest_lift_stations_mm": [
+          74.56686306906477,
+          79.15390578183127
+        ],
+        "nearest_lift_um": 492.67892834365057,
+        "native_primitive": {
+          "kind": "arc",
+          "p0": [
+            20.56919030026109,
+            103.125
+          ],
+          "p1": [
+            5.569190300261091,
+            88.125
+          ],
+          "center": [
+            5.569190300261091,
+            103.125
+          ],
+          "radius": 15.0,
+          "start_angle": -1.2246467991473532e-16,
+          "sweep": -1.5707963267948966,
+          "layer": 0
+        },
+        "interaction": {
+          "7": {
+            "start_mm": 74.06334287790374,
+            "start_status": "threshold_exit",
+            "end_mm": 74.08500913766936,
+            "end_status": "threshold_exit"
+          },
+          "14": {
+            "start_mm": 74.05248518137053,
+            "start_status": "threshold_exit",
+            "end_mm": 74.09581791452483,
+            "end_status": "threshold_exit"
+          }
+        }
+      },
+      "angle_deg": 40.25322479663493,
+      "signed_native_angle_deg": 139.74677520336508,
+      "theta_b_deg": -40.253224796634925,
+      "orientation_b_aligned": -1,
+      "frozen_branch": "P4",
+      "structure_ordered": "arc_arc",
+      "structure_audit_unordered": "arc_arc",
+      "arc_signs_native": "same",
+      "arc_signs_aligned": "opposite",
+      "radius_relation": "equal",
+      "equal_marker_group_frequency": 1,
+      "clearance_um": 2.488485102624676e-11,
+      "within_1mm_of_joint": true,
+      "within_1mm_of_lift": true,
+      "case_role": "lift_geometry_only",
+      "run_scalar": false,
+      "selection_reason": "Lift boundary is only about 493 um from the event on one arm."
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "input_key": "c1b6a448dbdcbbb951518564832ea5c786b299e594fbe9ed437ef7cea8d37b25",
+  "payload_sha256": "ddc9700eba3949d1f3d32e687833a1982e9f603e9d833e8e17d89037be38880e",
+  "result": {
+    "tests": {
+      "outward_reference_plane_and_internal_transport": true,
+      "near_degenerate_complex_polar_alignment": true,
+      "rotated_non_diagonal_propagation_covariance": true,
+      "rotated_flux_invariance": true,
+      "unitary_reciprocal_fixture_after_deembedding": true,
+      "d_beat_recomputed_from_transformed_operator": true,
+      "signed_relative_straight_phase": true,
+      "two_path_uniform_phase_mean": true,
+      "two_path_uniform_phase_variance": true,
+      "two_path_uniform_phase_quantiles": true,
+      "source_diagonal_is_incoherent_power": true,
+      "same_source_path_power": true,
+      "independent_sources_keep_intrasource_interference": true,
+      "non_psd_covariance_rejected": true
+    },
+    "beat": {
+      "D_Fx_H1_um": 390.32017874875885,
+      "E_BeamPROP_base_fine_um": [
+        390.86774091765864,
+        390.49404294480314
+      ],
+      "E_BeamPROP_base_fine_relative_slope_rad_um": [
+        -0.01607496513380269,
+        -0.016090348676760027
+      ],
+      "D_generator_relative_slope_rad_um": -0.016097515960669675,
+      "phase_drift_vs_E_rad_at_195um": [
+        0.00439741123906193,
+        0.001397620362381391
+      ],
+      "same_mode_absolute_phase_rad_per_um": 7.212446178350315,
+      "length_for_0p1_rad_absolute_um": 0.013864921488103605
+    },
+    "reference_plane": {
+      "internal_move_um_each": 37.0,
+      "external_offsets_um": [
+        31.5,
+        13.75
+      ],
+      "full_block_recovery_max_abs": 7.108895957933346e-16,
+      "rotated_cascade_max_abs": 3.7238012298709097e-16,
+      "rotated_propagation_offdiagonal_max": 0.0044037672269756694,
+      "fixture_alignment": {
+        "singular_values": [
+          1.0,
+          0.9999999999999999
+        ],
+        "principal_angles_deg_indicator": [
+          0.0,
+          8.537736462515939e-07
+        ],
+        "max_singular_value_excess_over_one": 0.0,
+        "polar_residual_norm": 1.1102230246251565e-16
+      }
+    },
+    "two_path": {
+      "sequence": "P15 -> S(195 um) -> M15",
+      "launch": "F_x",
+      "receive": "F_x",
+      "paths": [
+        "straight F_x",
+        "straight H_1"
+      ],
+      "a": {
+        "real": -0.9323137723480716,
+        "imag": -0.3514030266179941
+      },
+      "b": {
+        "real": -0.00163848152171253,
+        "imag": -0.0006223953131553122
+      },
+      "retained_six_amplitude": {
+        "real": -0.9355879114275174,
+        "imag": -0.35263031424909824
+      },
+      "two_path_amplitude": {
+        "real": -0.9339522538697841,
+        "imag": -0.35202542193114944
+      },
+      "omitted_retained_paths_amplitude": {
+        "real": -0.001635657557733318,
+        "imag": -0.0006048923179488225
+      },
+      "phase_rms_model": "uniform phase, separate from fixed phase local fixture",
+      "same_source_fixed_power": 0.9961887101942534,
+      "independent_paths_power": 0.9926961292238013,
+      "aligned_power": 0.9961887217920805,
+      "antialigned_power": 0.9892035366555222,
+      "uniform_variance": 6.099101423999527e-06,
+      "uniform_quantiles_05_50_95": [
+        0.9892465362656627,
+        0.9926961292238013,
+        0.99614572218194
+      ],
+      "rng_1701_samples": 100000,
+      "rng_mean_power": 0.9927004329051704,
+      "rng_variance": 6.089575543006064e-06,
+      "partially_correlated_source_power": 0.9936622447667091,
+      "two_independent_sources_with_first_two_paths": 0.9961917821918763
+    }
+  }
+}

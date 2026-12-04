@@ -1,0 +1,24 @@
+spawning cmd=mpiexec -np 4 -machinefile machines_10976.txt -localroot -env I_MPI_WAIT_MODE 1 -noprompt -wdir <recovery-root>\rsoft-crossing-p0-native\quality-repeat\runs\a60_g0.30_pair\daea739aece6859d\attempt-1796322691363728700 C:\Synopsys\PhotonicSolutions\2020.03\RSoft\bin\fullwave.exe -hide design.ind fdtd_usefloat=1 prefix=out wait=0 cliq_file=cliques_10976.txt rsoft_completion_file=done_10976.txt >mpiexeclog.txt!
+Rank 2: MPI_Init Called, NumProcs=4, mypid=35540.
+Rank 1: MPI_Init Called, NumProcs=4, mypid=34112.
+Rank 0: MPI_Init Called, NumProcs=4, mypid=14604.
+My Rank is 2.
+Using MPI EnablMy Rank is 1.
+NumProcs is 4.
+My Rank is 0.
+FDTD Auto Time Step = 0.16375, Stability Limit = 0.173205
+Rank 2: FDTD estimated simulation memory usage: 14.7196 MB
+Rank 1: FDTD estimated simulation memory usage: 14.7196 MB
+FDTD grid info: NX=135 NY=42 NZ=135, NT=916
+Rank 0: FDTD estimated simulation memory usage: 14.7196 MB
+Rank 0: NX=33
+Rank 1: NX=36
+Rank 2: NX=36
+Rank 3: NX=33
+Rank 1: FDTD estimated monitor memory usage: 0.00368 MB
+Rank 2: FDTD actual memory usage: 0 + 0 (base) = 0 MB
+Rank 3: FDTD actual memory usage: 0 + 0 (base) = 0 MB
+Rank 1: FDTD actual memory usage: 0 + 0 (base) = 0 MB
+Rank 0: FDTD estimated monitor memory usage: 77.4374 MB
+Rank 0: FDTD actual memory usage: 0 + 0 (base) = 0 MB
+Actual Computation Time = 0.830 min (WALL = 0.830)

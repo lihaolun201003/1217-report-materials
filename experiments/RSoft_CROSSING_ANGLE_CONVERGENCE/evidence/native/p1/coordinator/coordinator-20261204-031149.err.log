@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "<recovery-root>\rsoft-crossing-p1\experiments\RSoft_CROSSING_ANGLE_CONVERGENCE\03_fullwave_angle_sweep\p1_dispatch.py", line 245, in <module>
+    for row in plan[:6]]
+  File "<recovery-root>\rsoft-crossing-p1\experiments\RSoft_CROSSING_ANGLE_CONVERGENCE\03_fullwave_angle_sweep\p1_dispatch.py", line 231, in main
+    ap.add_argument("--commit", action="store_true")
+  File "<recovery-root>\rsoft-crossing-p1\experiments\RSoft_CROSSING_ANGLE_CONVERGENCE\03_fullwave_angle_sweep\p1_dispatch.py", line 174, in run
+    config = read(HERE / "p1_config_lock.json")
+  File "<recovery-root>\rsoft-crossing-p1\experiments\RSoft_CROSSING_ANGLE_CONVERGENCE\03_fullwave_angle_sweep\p1_dispatch.py", line 211, in ready_for_cases
+    if not args.watch:
+  File "<recovery-root>\AppData\Local\Programs\Python\Python310\lib\threading.py", line 607, in wait
+    signaled = self._cond.wait(timeout)
+  File "<recovery-root>\AppData\Local\Programs\Python\Python310\lib\threading.py", line 324, in wait
+    gotit = waiter.acquire(True, timeout)
+KeyboardInterrupt

@@ -1,0 +1,42 @@
+{
+  "utc": "2026-12-02T15:15:07.103300+00:00",
+  "unique_pair_and_single_arm_propagation_configs": 58,
+  "real_geometry_optical_samples": 6,
+  "real_geometry_optical_ids": [
+    "G4.227.2:1.239.0:1.0",
+    "512_E4.142.14:1.250.2:2.0",
+    "512_E4.180.6:0.242.6:0.0",
+    "512_E4.278.2:2.498.6:0.0",
+    "G4_335_829_endpoint_300",
+    "512_E4.43.5:0.205.3:0.0"
+  ],
+  "engineering_candidate_ids": [
+    "cross_h10_a5_x0",
+    "native_5deg_h10_594um"
+  ],
+  "grid_config_pair_control_fields": 2,
+  "sha256": {
+    "vertical_crossing_coupling.csv": "f8df921bd7a82fd30227168dcfd8b0fac2a3c56180fc59f6e99320b0a52ca8ea",
+    "transition_neighbour_coupling.csv": "c77ce12ecf1e58ffcd43b513ab32f0676c7907cd53b0e5de0e56b0a1adb4b0cb",
+    "complex\\actual_complex.py": "f8ab3621cf3a41283829ad542617a619cd589dc7f913d6f45bf2762e5bd003f8",
+    "complex\\join_native.py": "15042ba523dfa8d5499044959cf3ff3ddbad6ebdd6d6c213e1563a6b7574ff9f",
+    "complex\\join_three.py": "a65faefacf897dfa00fc4f0e5f24f42089e1824215ec93851c62bf33fcae7b71",
+    "complex\\length_complex.py": "5a833457f6d458473e941b698b1b6d21e96f9ab134a8352a392a868f621a385e",
+    "complex\\phase_mismatch.py": "c5e82a0c4180e5dd38c432e41c3eb74a57a564ffc1be72ec292cd2f08d0e69fb",
+    "complex\\refine_complex.py": "925fb1f5fb1d8e4fc75dab7712c5a4c64510531564312d6743783531804d1df7",
+    "complex\\run_complex.py": "d1b1ce625b11af4b63601ea18368eb143f21178921b4c3877b45d18db7b628b8",
+    "complex\\verify_complex.py": "1c6874d4e0fbb09896e60bf70d45e991b72df020d8b7333bbb2302c74fac10b7",
+    "complex\\local_phase_mismatch.csv": "fb1d333583f4a2f24ad9201e60aec613663c2f6d38be946f451a0c184e41131b",
+    "complex\\longitudinal_window_sensitivity.csv": "86ddca597ae3fc9463a2c787bbf57086c00cf8c76065e866fc4bee8cbff63aaa",
+    "complex\\modal_phase_projection.csv": "30beaf474016d1a699fd0f72a72b63f01771567c44d65acdbd38ba51a26eda07",
+    "complex\\native_projection_controls.csv": "de1aa3b80ce09fc5a9e01f7af938190646321dc55aeb3f0625bf05e7198327aa"
+  },
+  "total_propagation_wall_s": 65.980863900244,
+  "max_sampled_rss_mib": 77.50390625,
+  "min_free_gib": 4.18304443359375,
+  "min_free_disk_gib": 564.2920570373535,
+  "numerical_workers_per_propagation": 1,
+  "native_solver_launches_by_independent_scalar_script": 0,
+  "matched_native_configurations": 5,
+  "validation": "raw complex powers, passive whole-window power, unique hashes, scientific classifications, linked paths, controls, finite window and tangent-phase rows checked"
+}

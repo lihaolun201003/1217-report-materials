@@ -1,0 +1,60 @@
+{
+  "schemes": {
+    "G4": 1283,
+    "variable_radius": 1266,
+    "G5": 4136,
+    "G6": 4578,
+    "G7": 4353
+  },
+  "route_count": 5120,
+  "route_scope_rows": 10240,
+  "direction_event_scope_rows": 62464,
+  "crossing_model_status": "candidate",
+  "verified_frozen_v1_files": {
+    "crossing_crosstalk_final.csv": "34f5db9b3f70d64d2b8756c9a0a4750bb4622b9154d2d4e948d2ab4be707b2a2",
+    "crossing_crosstalk_selection.json": "a061392101f09bccec99c6c1c29810b3a33eebfd80e9a20f084565f16794a0dd",
+    "crossing_loss_final.csv": "bc0a3ea640aedd7a753efca96d28882d53cbdf48585dcd50e844db2072bdfaf4",
+    "database_schema.md": "d116c7e50182fe3645bd5b6ed4ca42099ef8494f6da8b57c1c90da745bd5580c",
+    "interlayer_coupling.csv": "636f83bb6cd38bab9e9f7ca515846f5ba65f972a6a6b5a349904bd5048a3d1f5",
+    "local_mode_mismatch.csv": "f6f157028ea3de352defe586ece30ee1d71c911bff78503e839fd0009f75773e",
+    "material_parameters.json": "219a8321138a74bf9066add85f48a3709b05af75ea8a3e6ea16aeba63a13bc8a",
+    "mode_properties.csv": "36e9939789f959b3f6dc28535a36c49ac74599ce3a93f10a5081ad1aeb575193",
+    "parallel_coupling.csv": "a485a1dfed85fee7eff50b4d4448ca0c6b3f41e7a428ca2bb821544266ae4da0",
+    "planar_bending_loss.csv": "a700d015290817fa987d775d72fdd4438650154d565e63a0c15c5684aeeb3b72",
+    "propagation_loss.json": "21b855304f761e8c6874ae2397ccc27faafe718fecae7a4bf9aab4729183215b",
+    "real_curvature_crossing.csv": "a3b2285a7dbab92b8d5c2cb07d6e819d25ca7943f59c77422ca128827fbcb923",
+    "s_bend_loss_final.csv": "f3be9fdcd4f32a899ed0034e098c5cb69247de1600cd069006e79b0ebde2722d"
+  },
+  "input_sha256": {
+    "experiments/RSoft_FINAL/board_results/scheme_comparison.csv": "2c6fa2f00c9f3d404e6b3220af8c2560f24f2bb69b176d7bc7e72af9caefb9f4",
+    "experiments/RSoft_FINAL/board_results/04_geometry_mapping/G4_geometry.json": "f4386fc4c71022e691067a233c53a9f491a2d32dcd300d77389729965d0468a3",
+    "experiments/RSoft_FINAL/board_results/04_geometry_mapping/G4_events.csv": "ed1eaec9c982650a3b6894058bd0db20afeafbb6061cf43ebc105acaefc84ac8",
+    "experiments/RSoft_FINAL/board_results/06_scheme_comparison/G4_routes.csv": "dc78680a50e1abce7645e3dba2f31e3ce92df9aaa20230a365406c4fae2a311a",
+    "experiments/RSoft_FINAL/board_results/04_geometry_mapping/variable_radius_geometry.json": "7fdfe403bd8b21b70ed3c65e4863ba118e624c5fbd6394a9ae54cb24c84aa89b",
+    "experiments/RSoft_FINAL/board_results/04_geometry_mapping/variable_radius_events.csv": "65ca84b60ba3ff87586918bf6284f0ddc8cdac2cb6ddd1099601caa419806572",
+    "experiments/RSoft_FINAL/board_results/06_scheme_comparison/variable_radius_routes.csv": "5a2f4e5a6a6e6ed09ccaf758fd511f0e46faa08e79e10e5f9ff0825fb6c6444d",
+    "experiments/RSoft_FINAL/board_results/04_geometry_mapping/G5_geometry.json": "b049aa22af8c73c68b06c3792709a145000a443b07d083424b85264dc89deaa6",
+    "experiments/RSoft_FINAL/board_results/04_geometry_mapping/G5_events.csv": "902f4c481c667fc3a21ce17c5e0d4a1718e06cc3bc7117ab0bfbecf361221aa8",
+    "experiments/RSoft_FINAL/board_results/06_scheme_comparison/G5_routes.csv": "8f13469294806f1601d04e5e84dfac3ec51f262d54485290cd0c75591ac52307",
+    "experiments/RSoft_FINAL/board_results/04_geometry_mapping/G6_geometry.json": "7385f40fcb768519aef0ebed6b57b96bf78f21d1ee9c53c301dd4e09e24ad4b4",
+    "experiments/RSoft_FINAL/board_results/04_geometry_mapping/G6_events.csv": "7e3e665f7f0f1167f459fb66efbda0b7a2bfd81b83e4caeb60f9afa02c156ca6",
+    "experiments/RSoft_FINAL/board_results/06_scheme_comparison/G6_routes.csv": "30ab0e3793492b86c784c51a4ce21ce58aebcb6ebcec375e7e572ae581b6fbb4",
+    "experiments/RSoft_FINAL/board_results/04_geometry_mapping/G7_geometry.json": "bda2255b2e5a9b87f7d3b83feaca70ad4890238957e94b0beda9643bcbbd3e7b",
+    "experiments/RSoft_FINAL/board_results/04_geometry_mapping/G7_events.csv": "8d36b1a222c3ffa3d414406819f892693d48940a7101abc722e0403bf59191e2",
+    "experiments/RSoft_FINAL/board_results/06_scheme_comparison/G7_routes.csv": "714d478c1afb6bb531f45870fc561e38e7238e45467fb330aa7f8cf591d0b6ac",
+    "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/09_curve_fitting/engineering_model.json": "a351b6d5edec0976d1d2cb9c99a3731fb4193edd0dc4167183771e67c39d1e60",
+    "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/09_curve_fitting/xt_lookup.csv": "a5bfa151d932e0351fc2b0f73d421698bd5fa45cf7764fbbc9dd296cc69c7883",
+    "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/09_curve_fitting/model_api.py": "ff5d0633b2382fc2ec5ef184b676db8f0bb343d40739615ae03cb644c8038172",
+    "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/09_curve_fitting/model_metrics.csv": "075d9d56ff309179072be400fe7ba1daa45bf99a24bc8144f8896134a358cb07"
+  },
+  "output_sha256": {
+    "board_comparison.csv": "a48f895dd9e2b38dbf144285ec80eac6831e99d2b6519d9ab33eeba317c44621",
+    "route_budgets.csv.gz": "132cb5a81cd71dc266acd6077acb8c89d60e8f8dfca2aaf17de82d57f7e3d65e",
+    "event_model_overlay.csv.gz": "8e644dbc6e8ada17d60fe8ad6d3d61145a8e8ddbdaba8fdc434e3cbe8d76bf30",
+    "frozen_crossing_angles.csv": "afbd98e058be294727c042e5d1dd66e7007dd63637aff740694821857ee074d2",
+    "frozen_geometry_audit.csv": "0cea4151d240426b5ec90299608c9149c640c9bf1a0c40c0c623fcd3ec6f7427",
+    "directional_xt_coverage.csv": "bf2a9ef06a13d1eb76e6b738422ecfa4f0d2cd23e4a70fa285e5eac42676cadf",
+    "guided_six_mode_crossing_only.csv": "25d2af245f31922ff53f81f69a027ad2b035cf66e08ff32878b536a0f1e45932",
+    "propagation_scenarios.csv": "1e5416589cbda9d5666a4324595ed9852e6e3b36a5fe0ad789f146823ff4beeb"
+  }
+}

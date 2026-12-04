@@ -1,0 +1,115 @@
+{
+  "source_event_sha256": "a3f43b6f1077fcd23438922f625b424cd595d2425667b889527812ba2359e0a6",
+  "independent_scan_sha256": "7bd3a66ff8f361febb821354546785f26ddd36fb830f6b0a535204e5b0028f88",
+  "mapped_event_count": 417,
+  "unique_event_keys": 417,
+  "all_codirected_parallel": {
+    "G4": 91,
+    "variable_radius": 87,
+    "G5": 82,
+    "G6": 80,
+    "G7": 76,
+    "512_E4": 11
+  },
+  "extrapolated_D_count": 10,
+  "B_by_native_grade": {
+    "D": 397,
+    "E": 20
+  },
+  "D_by_native_grade": {
+    "E": 10
+  },
+  "geometry_events_by_class": {
+    "G4": {
+      "projected_crossing": 59844,
+      "transition_line": 42,
+      "parallel": 207,
+      "projected_tangency_or_coincidence": 371,
+      "nonparallel": 416,
+      "same_layer_crossing": 1302,
+      "transition_arc": 26,
+      "end_to_end": 1,
+      "transition_transition": 4
+    },
+    "variable_radius": {
+      "projected_crossing": 59258,
+      "transition_line": 35,
+      "parallel": 200,
+      "projected_tangency_or_coincidence": 357,
+      "nonparallel": 357,
+      "same_layer_crossing": 1281,
+      "transition_arc": 39,
+      "transition_transition": 4
+    },
+    "G5": {
+      "projected_crossing": 58053,
+      "transition_line": 63,
+      "same_layer_crossing": 4160,
+      "parallel": 185,
+      "projected_tangency_or_coincidence": 325,
+      "nonparallel": 388,
+      "transition_arc": 40,
+      "end_to_end": 1,
+      "transition_transition": 3
+    },
+    "G6": {
+      "projected_crossing": 58701,
+      "transition_line": 62,
+      "same_layer_crossing": 4600,
+      "parallel": 184,
+      "projected_tangency_or_coincidence": 310,
+      "nonparallel": 374,
+      "transition_arc": 40,
+      "transition_transition": 3
+    },
+    "G7": {
+      "projected_crossing": 58495,
+      "transition_line": 60,
+      "same_layer_crossing": 4375,
+      "parallel": 179,
+      "projected_tangency_or_coincidence": 312,
+      "nonparallel": 423,
+      "transition_arc": 47,
+      "transition_transition": 3
+    },
+    "512_E4": {
+      "projected_crossing": 11840,
+      "transition_line": 622,
+      "nonparallel": 318,
+      "same_layer_crossing": 316,
+      "transition_transition": 40,
+      "parallel": 42,
+      "projected_tangency_or_coincidence": 57,
+      "transition_arc": 39
+    }
+  },
+  "conditionally_mapped_by_class": {
+    "G4": {
+      "parallel": 87
+    },
+    "variable_radius": {
+      "parallel": 86
+    },
+    "G5": {
+      "parallel": 81
+    },
+    "G6": {
+      "parallel": 78
+    },
+    "G7": {
+      "parallel": 74
+    },
+    "512_E4": {
+      "parallel": 11
+    }
+  },
+  "scope": "One unordered primitive event per output. Fundamental, uniform, co-directed, identical square cores at an axial displacement or one of thirteen explicitly integrated oblique vectors, positive common length; unit launch, matched beta, no additional guides. Third-route flags mark finite overlap of geometric screened intervals on either member. Outputs carry no coherent phase, bidirectional power or measured fabrication variability. model_stress_power is the frozen stress scenario. The sampled_scalar ranges are the spread of the L1 source-field mesh/window integrations for the same transverse displacement, not a rigorous bound or a confidence interval. Beyond 100 um the independent four-field integrations are D extrapolations excluded from B candidate coverage.",
+  "missing_physical_route_set": "512_E0 has no complete metric 3D paths; denominator unavailable",
+  "unique_512_choice": "512_E4 equals 512_best by source hash; counted once.",
+  "excluded_from_six_primary_designs": [
+    "512_E1",
+    "512_E2",
+    "512_E3"
+  ],
+  "printed_power_zero_underflow": 0
+}

@@ -1,5 +1,9 @@
 # 1217 汇报研究材料
 
+## RSoft 交叉角度专项研究
+
+[结题报告](experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/FINAL_REPORT.md) · [候选光学数据库](experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/10_optical_database/RSoft_7um_1310nm_OpticalDB_v2.0/) · [五方案复算](experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/11_board_evaluation/) · [科研图件](experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/figures/) · [原生档案](experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/evidence/)
+
 ## 1024 通道三维光波导光学仿真
 
 [RSoft 最终归档](experiments/RSoft_FINAL/)汇总 Phase 1–4 的局部原生求解、1024 通道整板工程预算和五方案对照。最终数据库版本为 `RSoft_7um_1310nm_OpticalDB_v1.0`。
@@ -12,5 +16,5 @@
 
 ## 其他研究
 
-- [实验索引](experiments/)
+- [实验索引](experiments/INDEX.md)
 - [512 通道真实拓扑迁移](REAL512_TOPOLOGY_MIGRATION_20H_R15/)

@@ -1,0 +1,93 @@
+{
+  "stage": "O",
+  "utc": "2026-12-02T15:56:04.097+00:00",
+  "integrity_checks": {
+    "O_scoped_status": true,
+    "report_present": true,
+    "global_O_matches_local_O": true,
+    "N_handoff_hash_unchanged": true,
+    "N_partial_coverage_boundary": true,
+    "all_output_hashes_match": true,
+    "all_source_hashes_match": true,
+    "all_queue_code_hashes_match": true,
+    "P_and_Q_unstarted": true,
+    "no_active_native_solver": true,
+    "no_new_v2_rows": true,
+    "report_after_all_reduction_checks": true,
+    "D_native_coordinate_mirror": true
+  },
+  "analytic_fixtures": {
+    "tests": {
+      "geometric_series": true,
+      "two_port_reciprocal": true,
+      "two_port_lossless": true,
+      "attenuated_two_port_contractive": true,
+      "external_reference_preserves_reciprocity_and_losslessness": true,
+      "internal_reference_recovers_reflection_and_transmission": true,
+      "xt_independent_sources_retain_same_source_paths": true,
+      "xt_independent_paths_randomized": true,
+      "singular_loop_rejected": true
+    },
+    "complete_two_port_scattering_fixture": {
+      "real": [
+        [
+          -0.15987209946806613,
+          0.5517617267499959
+        ],
+        [
+          0.5517617267499959,
+          -0.22482013987696792
+        ]
+      ],
+      "imag": [
+        [
+          0.807710658940367,
+          0.13267780575383964
+        ],
+        [
+          0.13267780575383958,
+          0.792093114134891
+        ]
+      ]
+    },
+    "max_lossless_residual": 3.3306690738754696e-16,
+    "internal_plane_round_trip_residual": 1.2412670766236366e-16,
+    "attenuated_sigma_max": 0.9182452613386248,
+    "xt_independent_sources_linear": 3e-05,
+    "xt_independent_paths_linear": 2e-05,
+    "evidence": "Analytical synthetic fixture only. The admitted physical S matrix remains null."
+  },
+  "D_native_coordinate_mirror": {
+    "passed": true,
+    "max_abs_residual": 8.96621213719306e-11,
+    "overlap": {
+      "real": [
+        [
+          -1.0000000000000024,
+          4.183565073110474e-11
+        ],
+        [
+          4.183514380421452e-11,
+          0.9999999999999978
+        ]
+      ],
+      "imag": [
+        [
+          4.87149147346573e-11,
+          -1.6997332206970817e-11
+        ],
+        [
+          1.6997277702475314e-11,
+          8.966212134443639e-11
+        ]
+      ]
+    },
+    "scope": "Native +/-15 mm FemSIM fundamental fields, x mirror, polar E and axial H."
+  },
+  "remote_main": "922eb87d3aa174afe2ff72b4132c88d77dbf3cf3",
+  "local_head": "922eb87d3aa174afe2ff72b4132c88d77dbf3cf3",
+  "upstream_files_verified": 541,
+  "P_started": false,
+  "Q_started": false,
+  "confirmed_native_processes": []
+}

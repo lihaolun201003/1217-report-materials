@@ -1,0 +1,229 @@
+{
+  "case_id": "a90_g0.20",
+  "angle_deg": 90.0,
+  "grid_um": 0.2,
+  "status": "new_native",
+  "variants": {
+    "control": {
+      "source": "new_native",
+      "evidence_path": "a90_g0.20_control/b0d9406c1648fd1a/attempt-1796317414752797800",
+      "input_sha256": "fa710b747a132f129ee33f35e58be59b7a2908df9ade7634fde29b8dd69e94af",
+      "output_sha256": {
+        "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+        "out.ptm": "2682a0f963f5b95c151c659261c700984baad28df5ab818d4f98f3a8b1d417ce",
+        "out.tmn": "d1972c00bd896d0bbaa6df9d870d2f140f8d1106000ff367c55f215633b953c1",
+        "out.txt": "deefe0d13fabdb102036700f0bf5d4d65cfb33c4b7603b60b2432b6ab8d480ca"
+      },
+      "mpi_ranks": 4,
+      "logical_cpu_affinity": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "execution_seconds": 230.0,
+      "sampled_rank_rss_bytes": 857772032,
+      "job_peak_commit_bytes": 826982400,
+      "final_ct_um": 149.995,
+      "time_step_ct_um": 0.109167,
+      "nx_ny_nz_nt": [
+        201,
+        62,
+        201,
+        1374
+      ],
+      "native_grid_line_status": "present",
+      "reported_rank_nx": {
+        "0": 49,
+        "1": 53,
+        "2": 53,
+        "3": 49
+      },
+      "native_log_sha256": "e1f628f143b0479d66737df8f10784e931645484b87ff4b2e80bbfdb7bf91212"
+    },
+    "pair": {
+      "source": "new_native",
+      "evidence_path": "a90_g0.20_pair/3ee3152a70a75597/attempt-1796317646899749600",
+      "input_sha256": "a7d7b405b5ce3b9db939ae095a987bf411060207800437757672134d120aff94",
+      "output_sha256": {
+        "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+        "out.ptm": "c3ec8c5ad7d948436a069e8a113579f71277fc9e805e660bef0767e423ab4acc",
+        "out.tmn": "748d3a27afae88219d070c576d2bb4f6fc83739eb6a558c8085069acfc8a11c3",
+        "out.txt": "cccfaa3e1694b99bfcc54665d364c28be52a07eb06e786968947c399b63cfe97"
+      },
+      "mpi_ranks": 4,
+      "logical_cpu_affinity": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "execution_seconds": 215.735,
+      "sampled_rank_rss_bytes": 855879680,
+      "job_peak_commit_bytes": 827064320,
+      "final_ct_um": 149.995,
+      "time_step_ct_um": 0.109167,
+      "nx_ny_nz_nt": [
+        201,
+        62,
+        201,
+        1374
+      ],
+      "native_grid_line_status": "present",
+      "reported_rank_nx": {
+        "0": 49,
+        "1": 53,
+        "2": 53,
+        "3": 49
+      },
+      "native_log_sha256": "d00228981769e9507bc56b9d9b79fa84b106812cf716b73b593ae576116443ab"
+    }
+  },
+  "attempt_history": [],
+  "observables": [
+    {
+      "port": "P2",
+      "distance_um": 8.0,
+      "scope": "fund",
+      "native_input_overlap_min": 0.7531534596359197,
+      "status": "relative_candidate",
+      "pair_tail_ratio": 0.9845579741418776,
+      "control_tail_ratio": 0.9924454213466393,
+      "observed_floor": 0.9924454213466393,
+      "excess_il_db": 0.0346533848107569,
+      "tail_delta_db": 0.0002741729691153119
+    },
+    {
+      "port": "P3",
+      "distance_um": 8.0,
+      "scope": "fund",
+      "native_input_overlap_min": 0.7531534596359197,
+      "status": "resolved_in_configuration",
+      "pair_tail_ratio": 9.011063185021954e-10,
+      "control_tail_ratio": 5.632795048869893e-11,
+      "observed_floor": 5.632795048869893e-11,
+      "conditional_xt_threshold_db": -92.49276050427025,
+      "xt_candidate_db": -90.45223965053356
+    },
+    {
+      "port": "P4",
+      "distance_um": 8.0,
+      "scope": "fund",
+      "native_input_overlap_min": 0.7531534596359197,
+      "status": "resolved_in_configuration",
+      "pair_tail_ratio": 9.010362704180006e-10,
+      "control_tail_ratio": 5.6341043023408633e-11,
+      "observed_floor": 5.6341043023408633e-11,
+      "conditional_xt_threshold_db": -92.49175117323304,
+      "xt_candidate_db": -90.45257726528875
+    },
+    {
+      "port": "P2",
+      "distance_um": 10.0,
+      "scope": "fund",
+      "native_input_overlap_min": 0.7538424590493497,
+      "status": "relative_candidate",
+      "pair_tail_ratio": 0.9836182840168555,
+      "control_tail_ratio": 0.991740825504063,
+      "observed_floor": 0.991740825504063,
+      "excess_il_db": 0.03571598512406221,
+      "tail_delta_db": 1.1712254605833472e-05
+    },
+    {
+      "port": "P2",
+      "distance_um": 10.0,
+      "scope": "guided_relative_only",
+      "native_input_overlap_min": 0.7538424590493497,
+      "status": "relative_candidate",
+      "pair_tail_ratio": 1.0094038024612402,
+      "control_tail_ratio": 1.017295305052911,
+      "observed_floor": 1.017295305052911,
+      "excess_il_db": 0.03382103774127887,
+      "tail_delta_db": 9.822223049418821e-07
+    },
+    {
+      "port": "P3",
+      "distance_um": 10.0,
+      "scope": "fund",
+      "native_input_overlap_min": 0.7538424590493497,
+      "status": "resolved_in_configuration",
+      "pair_tail_ratio": 9.145971813873024e-10,
+      "control_tail_ratio": 4.044550783839059e-11,
+      "observed_floor": 4.044550783839059e-11,
+      "conditional_xt_threshold_db": -93.93129707162618,
+      "xt_candidate_db": -90.38770141365383
+    },
+    {
+      "port": "P4",
+      "distance_um": 10.0,
+      "scope": "fund",
+      "native_input_overlap_min": 0.7538424590493497,
+      "status": "resolved_in_configuration",
+      "pair_tail_ratio": 9.145116952134011e-10,
+      "control_tail_ratio": 4.044288401086428e-11,
+      "observed_floor": 4.044288401086428e-11,
+      "conditional_xt_threshold_db": -93.93157882127912,
+      "xt_candidate_db": -90.3881073618629
+    },
+    {
+      "port": "P2",
+      "distance_um": 12.0,
+      "scope": "fund",
+      "native_input_overlap_min": 0.754307312108879,
+      "status": "relative_candidate",
+      "pair_tail_ratio": 0.9830870759038939,
+      "control_tail_ratio": 0.9914779627219318,
+      "observed_floor": 0.9914779627219318,
+      "excess_il_db": 0.03691079004854133,
+      "tail_delta_db": 0.00011304696211932724
+    },
+    {
+      "port": "P3",
+      "distance_um": 12.0,
+      "scope": "fund",
+      "native_input_overlap_min": 0.754307312108879,
+      "status": "resolved_in_configuration",
+      "pair_tail_ratio": 9.14221532802701e-10,
+      "control_tail_ratio": 3.136211039611862e-11,
+      "observed_floor": 3.136211039611862e-11,
+      "conditional_xt_threshold_db": -95.03594720778706,
+      "xt_candidate_db": -90.3894855392039
+    },
+    {
+      "port": "P4",
+      "distance_um": 12.0,
+      "scope": "fund",
+      "native_input_overlap_min": 0.754307312108879,
+      "status": "resolved_in_configuration",
+      "pair_tail_ratio": 9.142173042598088e-10,
+      "control_tail_ratio": 3.1363619439238066e-11,
+      "observed_floor": 3.1363619439238066e-11,
+      "conditional_xt_threshold_db": -95.0357382443835,
+      "xt_candidate_db": -90.38950562664469
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "version": "RSoft_7um_1310nm_OpticalDB_v2.0",
+  "stage": "J",
+  "model_type": "discrete_lookup",
+  "accepted_new_optical_rows": 0,
+  "nullable_values": true,
+  "keys": [
+    "scheme",
+    "event_id",
+    "traversal",
+    "mode_scope"
+  ],
+  "threshold_db": 0.005,
+  "formal_table": "real_crossing_database_v2.csv",
+  "engineering_observables": "curvature_effect_validation.csv",
+  "independent_validation": "independent_model_validation.csv",
+  "engineering_model": "same-angle straight baseline plus a one-coefficient scalar curvature diagnostic",
+  "continuous_interpolation_admitted": false,
+  "query_unknown_event_or_mode": "return null",
+  "independent_holdout_counts": {
+    "fund": 8,
+    "same_pol_guided": 8
+  },
+  "heldout_exceedances": {
+    "fund": 6,
+    "same_pol_guided": 8
+  },
+  "disallowed": [
+    "continuous extrapolation",
+    "high-angle BeamPROP",
+    "joint/lift optical estimation",
+    "full-vector guided power",
+    "directional XT",
+    "multi-event coherent composition"
+  ],
+  "historical_581_status": "reproduced for original excitation and ports; engineering scope",
+  "source_edges": {
+    "h_relative_straight": [
+      {
+        "angle": 7.5,
+        "scope": "fund",
+        "value_db": 0.40373560186362323,
+        "grade": "A"
+      },
+      {
+        "angle": 7.5,
+        "scope": "guided",
+        "value_db": 0.29596141860884617,
+        "grade": "A"
+      },
+      {
+        "angle": 12.5,
+        "scope": "fund",
+        "value_db": 0.19183305686900315,
+        "grade": "A"
+      },
+      {
+        "angle": 12.5,
+        "scope": "guided",
+        "value_db": 0.17776627667583828,
+        "grade": "A"
+      },
+      {
+        "angle": 25.0,
+        "scope": "fund",
+        "value_db": 0.07190466096317619,
+        "grade": "A"
+      },
+      {
+        "angle": 25.0,
+        "scope": "guided",
+        "value_db": 0.07124027678110523,
+        "grade": "A"
+      }
+    ],
+    "i_absolute_directional_eligible": 0
+  }
+}

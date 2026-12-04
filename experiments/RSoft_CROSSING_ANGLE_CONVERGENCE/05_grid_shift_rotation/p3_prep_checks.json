@@ -1,0 +1,42 @@
+{
+  "matrix_rows": 328,
+  "statuses": {
+    "deck_prepared": 240,
+    "disable_switch_unverified": 8,
+    "export_pending": 8,
+    "offline_after_phasors": 24,
+    "pinned_baseline": 16,
+    "rotation_port_unverified": 32
+  },
+  "in_memory_decks": 512,
+  "p0_deck_sha_matches": 16,
+  "p1_pinned_observations": 40,
+  "rotation_geometry_tests": 20,
+  "max_synthetic_flux_rotation_error": 0.0,
+  "synthetic_overlap_errors_um3": {
+    "a60_yaw0_g0.24": -5.1886846641,
+    "a60_yaw22.5_g0.18": 1.7442673359,
+    "a90_yaw45_g0.24": -5.846464
+  },
+  "new_native_runs": 0,
+  "dispatch_status": "held",
+  "historical_files_verified": 80,
+  "fixed_window_a60_g0_18": {
+    "status": "relative_candidate",
+    "native_input_overlap_min": 0.7564201280534436,
+    "fundamental_excess_db": 0.03604344290230265,
+    "six_mode_relative_excess_db": 0.03455404041191647,
+    "directional_linear_pair_and_control": {
+      "P3": [
+        3.2089703457064814e-08,
+        2.4262802614489805e-09
+      ],
+      "P4": [
+        3.1182997779728605e-09,
+        2.3150319601687503e-09
+      ]
+    }
+  },
+  "executables_checked": 2,
+  "input_mode_fields_checked": 36
+}

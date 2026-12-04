@@ -1,0 +1,287 @@
+{
+  "timestamp_utc": "2026-12-04T04:51:39.595926+00:00",
+  "preview": true,
+  "coordinator_parked": false,
+  "evidence_checkpoint_sha256": "f7d729252e87666a6e64cf3436eb2d3505ecddf73eb38876cefaff5553b1e026",
+  "frozen_historical_sha256": "bc0a3ea640aedd7a753efca96d28882d53cbdf48585dcd50e844db2072bdfaf4",
+  "model_config_sha256": "0bb08461a242be974c49737a9d682e241b17d8ff6da94e65b14e5f2c65c294c9",
+  "stage_status": {
+    "P0": {
+      "registered_rows": 40,
+      "target": 36,
+      "verified": 28,
+      "complete_pct": 77.78,
+      "remaining": 8,
+      "statuses": {
+        "verified": 28,
+        "failed_quality": 8
+      },
+      "extra": {
+        "conditional": 4
+      }
+    },
+    "P1": {
+      "registered_rows": 445,
+      "target": 147,
+      "verified": 60,
+      "complete_pct": 40.82,
+      "remaining": 87,
+      "statuses": {
+        "p0_reuse_verified": 18,
+        "p1_matched_verified": 42,
+        "pending": 86,
+        "running": 1
+      },
+      "extra": {
+        "superseded": 298
+      },
+      "per_grid": {
+        "0.24": {
+          "target": 61,
+          "verified": 21,
+          "superseded": 28,
+          "retained_verified_outside_scope": 0
+        },
+        "0.18": {
+          "target": 61,
+          "verified": 21,
+          "superseded": 28,
+          "retained_verified_outside_scope": 0
+        },
+        "0.15": {
+          "target": 11,
+          "verified": 6,
+          "superseded": 78,
+          "retained_verified_outside_scope": 4
+        },
+        "0.12": {
+          "target": 10,
+          "verified": 8,
+          "superseded": 79,
+          "retained_verified_outside_scope": 2
+        },
+        "0.10": {
+          "target": 4,
+          "verified": 4,
+          "superseded": 85,
+          "retained_verified_outside_scope": 4
+        }
+      }
+    },
+    "P3": {
+      "registered_rows": 371,
+      "target": 328,
+      "verified": 16,
+      "complete_pct": 4.88,
+      "remaining": 312,
+      "statuses": {
+        "verified": 16,
+        "candidate_ready": 239,
+        "rotation_port_unverified": 32,
+        "disable_switch_unverified": 8,
+        "export_pending": 8,
+        "paired_trace_verified_control_acceptance_pending": 1,
+        "offline_after_phasors": 24
+      },
+      "extra": {
+        "targeted_baseline_reuse": 12,
+        "evidence_targeted_control": 27,
+        "conditional_p0_dedup": 4
+      }
+    },
+    "P4": {
+      "registered_rows": 234,
+      "target": 97,
+      "verified": 0,
+      "complete_pct": 0.0,
+      "remaining": 97,
+      "statuses": {
+        "awaiting_native_executor": 64,
+        "resource_deferred_estimate": 33
+      },
+      "extra": {
+        "superseded": 32,
+        "conditional_key_validation": 4,
+        "archived_reuse": 76,
+        "external_read_only": 7,
+        "exploratory_beamprop": 18
+      }
+    },
+    "P2": {
+      "baseline": {
+        "target": 55,
+        "verified": 55,
+        "remaining": 0
+      },
+      "peak_followup": {
+        "target": 10,
+        "verified": 10,
+        "remaining": 0
+      },
+      "control": {
+        "target": 178,
+        "verified": 178,
+        "remaining": 0
+      },
+      "historical_failed_attempts": 4
+    }
+  },
+  "fit_rows": 700,
+  "fit_unique_pairs": 70,
+  "strict_native_role_replays": 140,
+  "comparison_rows": 162,
+  "drain_boundary": {},
+  "native_processes": [
+    {
+      "pid": 22436,
+      "name": "fullwave.exe",
+      "created_utc": "2026-12-04T04:40:47.168850+00:00",
+      "attempt": null
+    },
+    {
+      "pid": 27068,
+      "name": "fwmpirun.exe",
+      "created_utc": "2026-12-04T04:40:22.210602+00:00",
+      "attempt": null
+    },
+    {
+      "pid": 29544,
+      "name": "fullwave.exe",
+      "created_utc": "2026-12-04T04:40:28.523426+00:00",
+      "attempt": null
+    },
+    {
+      "pid": 33500,
+      "name": "mpiexec.exe",
+      "created_utc": "2026-12-04T04:40:22.237830+00:00",
+      "attempt": "<recovery-root>\\rsoft-crossing-p1\\experiments\\RSoft_CROSSING_ANGLE_CONVERGENCE\\03_fullwave_angle_sweep\\_p1_generated\\native\\runs\\a40_g0.12_pair\\9d87a775510bd9e9\\attempt-1796359222181376800"
+    },
+    {
+      "pid": 33896,
+      "name": "fullwave.exe",
+      "created_utc": "2026-12-04T04:40:40.952316+00:00",
+      "attempt": null
+    },
+    {
+      "pid": 34736,
+      "name": "fullwave.exe",
+      "created_utc": "2026-12-04T04:40:34.731766+00:00",
+      "attempt": null
+    }
+  ],
+  "locks": {
+    "global_coordinator": true,
+    "p1_queue": true,
+    "p1_native": true
+  },
+  "same_g018_target": 61,
+  "same_g018_complete": 21,
+  "same_g018_missing": [
+    "59",
+    "61",
+    "58",
+    "62",
+    "57",
+    "63",
+    "56",
+    "64",
+    "54",
+    "66",
+    "53",
+    "67",
+    "52",
+    "68",
+    "51",
+    "69",
+    "49",
+    "71",
+    "48",
+    "72",
+    "47",
+    "73",
+    "46",
+    "74",
+    "44",
+    "76",
+    "43",
+    "77",
+    "42",
+    "78",
+    "41",
+    "79",
+    "81",
+    "82",
+    "83",
+    "84",
+    "86",
+    "87",
+    "88",
+    "89"
+  ],
+  "unlaunched_proposed_anchors": [
+    "a59_g0.18",
+    "a61_g0.18"
+  ],
+  "jobs": {
+    "P0": {
+      "unique_native_attempts": 67,
+      "status_counts": {
+        "success": 63,
+        "interrupted_environment": 3,
+        "cancelled_memory_pressure": 1
+      },
+      "known_wall_s": 23472.996,
+      "attempts_missing_wall_s": 3
+    },
+    "P1": {
+      "unique_native_attempts": 104,
+      "status_counts": {
+        "native_success": 101,
+        "incomplete_or_interrupted": 3
+      },
+      "known_wall_s": 33465.675,
+      "attempts_missing_wall_s": 3
+    },
+    "P2": {
+      "unique_native_attempts": 415,
+      "status_counts": {
+        "success": 411,
+        "failed": 4
+      },
+      "known_wall_s": 21560.714,
+      "attempts_missing_wall_s": 0
+    },
+    "P3": {
+      "unique_native_attempts": 2,
+      "status_counts": {
+        "native_success": 2
+      },
+      "known_wall_s": 381.343,
+      "attempts_missing_wall_s": 0
+    },
+    "P4": {
+      "unique_native_attempts": 0,
+      "status_counts": {},
+      "known_wall_s": 0,
+      "attempts_missing_wall_s": 0
+    }
+  },
+  "p1_disposition": {
+    "retained_verified": 70,
+    "routine_cancelled_at_closeout": 84,
+    "superseded_unlaunched": 288,
+    "draining_existing_case": 1,
+    "conditional_anchor_not_released": 2
+  },
+  "historical_mixed_source": "experiments\\RSoft_FINAL\\optical_database\\crossing_loss_final.csv",
+  "roots": {
+    "P1_runs": "<recovery-root>\\rsoft-crossing-p1\\experiments\\RSoft_CROSSING_ANGLE_CONVERGENCE\\03_fullwave_angle_sweep\\_p1_generated\\native\\runs",
+    "P1_cpu_benchmark": "<recovery-root>\\rsoft-crossing-p1\\experiments\\RSoft_CROSSING_ANGLE_CONVERGENCE\\03_fullwave_angle_sweep\\_p1_generated\\native\\cpu_benchmark",
+    "P0_runs": "<recovery-root>\\rsoft-crossing-p0-native\\runs",
+    "P0_cpu_benchmark": "<recovery-root>\\rsoft-crossing-p0-native\\cpu_benchmark",
+    "phase3_strict_history": "<recovery-root>\\Desktop\\Graduation Project\\experiments\\RSoft_OPTICAL_VALIDATION_PHASE3\\02_fullwave_convergence"
+  },
+  "costing": "Known native wall seconds summed per unique attempt; reused aliases and dispatch duration excluded. Stage sums can overlap and do not represent elapsed project time.",
+  "source_coverage": "P0 and P2 stage runtime CSVs; P1/P3/P4 raw native runs roots and P1 dispatch audits. Old off-ledger historical sources are excluded.",
+  "conclusion": "No verified physical peak near 60 degrees on these sampled common-grid center-plane nodes; 0.005 dB and 1 dB gates remain to be confirmed jointly."
+}

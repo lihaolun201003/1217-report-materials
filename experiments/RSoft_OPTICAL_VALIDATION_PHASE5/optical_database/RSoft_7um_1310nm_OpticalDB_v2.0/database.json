@@ -1,0 +1,1316 @@
+{
+  "database_version": "RSoft_7um_1310nm_OpticalDB_v2.0",
+  "source_sha256": {
+    "experiments/RSoft_FINAL/optical_database/database_manifest.json": "28a32bdca92c82db5d401f767d5a850483565a69e429bc2845421ad0b1c2b288",
+    "experiments/RSoft_FINAL/optical_database/material_parameters.json": "219a8321138a74bf9066add85f48a3709b05af75ea8a3e6ea16aeba63a13bc8a",
+    "experiments/RSoft_FINAL/optical_database/propagation_loss.json": "21b855304f761e8c6874ae2397ccc27faafe718fecae7a4bf9aab4729183215b",
+    "experiments/RSoft_FINAL/optical_database/s_bend_loss_final.csv": "f3be9fdcd4f32a899ed0034e098c5cb69247de1600cd069006e79b0ebde2722d",
+    "experiments/RSoft_FINAL/optical_database/crossing_loss_final.csv": "bc0a3ea640aedd7a753efca96d28882d53cbdf48585dcd50e844db2072bdfaf4",
+    "experiments/RSoft_FINAL/optical_database/crossing_crosstalk_final.csv": "34f5db9b3f70d64d2b8756c9a0a4750bb4622b9154d2d4e948d2ab4be707b2a2",
+    "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/H_verification.json": "d5873818b254addf73291dcffb2b126c93b077642def76d9859c8b559d3fe003",
+    "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/crossing_loss_final_v2.csv": "6da23a04bc92ef82b5744bca8b8a617092836b2d78cd2f466a3d8bebceddff9f",
+    "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/convergence_checks.csv": "c8699ded8e5e6da22e70156a365c7d226ea348cdf583a284d6d2686aa8eb69ba",
+    "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native_paired_power.csv": "211b9960abce3d3165373527288f59d7e8555d3ca046d2ce1916d677e201b298",
+    "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/independent_trace_verification.csv": "c6fdbd9957e228ac4df417bca9e232a70db9a1d6369f3e5705a00e1e2b870b6b",
+    "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/raw_data_index.csv": "c4c5e49a01b815e33ce0e863f41045db14ff628400f0856012f63792ac0048db",
+    "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/off_grid_validation.csv": "c1938d2a4e76dbc0b95617b7b7f57312906db49350d5204c9c9fc8ec488950b0",
+    "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/F_s_bend_extension/F_verification.json": "600f085ac970dc778d14207b9bcd887fc0ed3a89d8945a0d9c3fdf6c575484de",
+    "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/F_s_bend_extension/frozen_A_raw_power.csv": "e7c51dc4073cb2ba72c6cb7bbd70ab79402c50b26e068297159c3520e8f672cc"
+  },
+  "frozen_material_source": "experiments/RSoft_FINAL/optical_database/material_parameters.json",
+  "frozen_material": {
+    "software": {
+      "name": "RSoft",
+      "version": "2020.03",
+      "solvers": [
+        "BeamPROP",
+        "FemSIM",
+        "FullWAVE"
+      ]
+    },
+    "wavelength_nm": 1310,
+    "core_width_um": 7,
+    "core_height_um": 7,
+    "core_index": 1.5065,
+    "cladding_index": 1.5,
+    "index_difference": 0.0065,
+    "index_profile": "step_index",
+    "minimum_design_radius_mm": 15,
+    "routing_occupancy_width_um": 50,
+    "centreline_spacing": "Measured locally between centre lines; geometry-dependent.",
+    "physical_layer_pitch_um": 50,
+    "nominal_alpha_db_per_cm": 0.05,
+    "board_size_mm": [
+      150,
+      150
+    ],
+    "main_channel_count": 1024,
+    "material_basis": "Nominal simulation inputs; device fabrication and measurements are pending.",
+    "data_version": "RSoft_7um_1310nm_OpticalDB_v1.0",
+    "normal_core_um": "7 x 7",
+    "unit": "named_by_field",
+    "method": "experiment_specification",
+    "source": "experiments/RSoft_OPTICAL_VALIDATION_1024/README.md",
+    "precision_state": "nominal_input",
+    "record_type": "nominal_input",
+    "validity": "applicable",
+    "applicability": "final nominal study configuration"
+  },
+  "propagation_nominal": {
+    "alpha_db_per_cm": 0.05,
+    "source": "experiments/RSoft_FINAL/optical_database/propagation_loss.json",
+    "material_uncertainty": null
+  },
+  "isolated_scalar_crossing_loss": [
+    {
+      "angle_deg": 5.0,
+      "mode_scope": "fund",
+      "grade": "A",
+      "admission": "inherited_A",
+      "solver": "BeamPROP",
+      "solver_version": "RSoft 2020.03",
+      "value_db": 0.5386556529897714,
+      "record_type": "native_solve_derived",
+      "power_definition": "scalar projected mode 0",
+      "observed_sensitivity_db": 0.0005081098077442947,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "observed_interval_db": [
+        0.5381475431820271,
+        0.5391637627975157
+      ],
+      "sources": [
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/crossing_loss_final_v2.csv:2",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a5_g0.125_z0.35_p24_pa2_pair/730a609642eb7394/attempt-1796052214850469900",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a5_g0.125_z0.35_p24_pa2_control/535c0841993dcea1/attempt-1796052099888020200"
+      ],
+      "native_artifacts": [],
+      "raw_power": null
+    },
+    {
+      "angle_deg": 5.0,
+      "mode_scope": "guided",
+      "grade": "A",
+      "admission": "inherited_A",
+      "solver": "BeamPROP",
+      "solver_version": "RSoft 2020.03",
+      "value_db": 0.2401315131956376,
+      "record_type": "native_solve_derived",
+      "power_definition": "scalar sum of three transverse modes",
+      "observed_sensitivity_db": 0.00045353357454852583,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "observed_interval_db": [
+        0.23967797962108908,
+        0.24058504677018613
+      ],
+      "sources": [
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/crossing_loss_final_v2.csv:3",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a5_g0.125_z0.35_p24_pa2_pair/730a609642eb7394/attempt-1796052214850469900",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a5_g0.125_z0.35_p24_pa2_control/535c0841993dcea1/attempt-1796052099888020200"
+      ],
+      "native_artifacts": [],
+      "raw_power": null
+    },
+    {
+      "angle_deg": 5.153763,
+      "mode_scope": "fund",
+      "grade": "A",
+      "admission": "inherited_A",
+      "solver": "BeamPROP",
+      "solver_version": "RSoft 2020.03",
+      "value_db": 0.5187670159464133,
+      "record_type": "native_solve_derived",
+      "power_definition": "scalar projected mode 0",
+      "observed_sensitivity_db": 0.0004296705621293917,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "observed_interval_db": [
+        0.5183373453842839,
+        0.5191966865085427
+      ],
+      "sources": [
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/crossing_loss_final_v2.csv:4",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a5.153763_g0.125_z0.35_p24_pa2_pair/e0ea5c5c61831639/attempt-1796052643534876700",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a5.153763_g0.125_z0.35_p24_pa2_control/16b59339a9ce2688/attempt-1796052541041331600"
+      ],
+      "native_artifacts": [],
+      "raw_power": null
+    },
+    {
+      "angle_deg": 5.153763,
+      "mode_scope": "guided",
+      "grade": "A",
+      "admission": "inherited_A",
+      "solver": "BeamPROP",
+      "solver_version": "RSoft 2020.03",
+      "value_db": 0.2407830796518302,
+      "record_type": "native_solve_derived",
+      "power_definition": "scalar sum of three transverse modes",
+      "observed_sensitivity_db": 0.0002692303184342326,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "observed_interval_db": [
+        0.24051384933339598,
+        0.24105230997026444
+      ],
+      "sources": [
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/crossing_loss_final_v2.csv:5",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a5.153763_g0.125_z0.35_p24_pa2_pair/e0ea5c5c61831639/attempt-1796052643534876700",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a5.153763_g0.125_z0.35_p24_pa2_control/16b59339a9ce2688/attempt-1796052541041331600"
+      ],
+      "native_artifacts": [],
+      "raw_power": null
+    },
+    {
+      "angle_deg": 7.5,
+      "mode_scope": "fund",
+      "grade": "A",
+      "admission": "eligible_new_A",
+      "solver": "BeamPROP",
+      "solver_version": "RSoft 2020.03",
+      "value_db": 0.40373560186362323,
+      "record_type": "native_paired_derived",
+      "power_definition": "scalar projected mode 0",
+      "observed_sensitivity_db": 0.0010137643769454474,
+      "uncertainty_kind": "summed_observed_factor_excursions",
+      "observed_interval_db": [
+        0.4027218374866778,
+        0.4047493662405687
+      ],
+      "sources": [
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/crossing_loss_final_v2.csv:6",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_a7.5_g0.125_z0.35_p24_pa2_pair/049d0035e59a62bd/attempt-1796214404588069400",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_a7.5_g0.125_z0.35_p24_pa2_control/62709b04a0c3d58e/attempt-1796214391806059000"
+      ],
+      "native_artifacts": [
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_a7.5_g0.125_z0.35_p24_pa2_pair/049d0035e59a62bd/attempt-1796214404588069400/case.json",
+          "sha256": "da75ff027b166d3451a665d9dca8030ea029821e3f81edc84a166c897e41fba5"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_a7.5_g0.125_z0.35_p24_pa2_pair/049d0035e59a62bd/attempt-1796214404588069400/design.ind",
+          "sha256": "3cb480ed0d982a35fecb67b008283d88351832aca9c4538a97d0e14888a659d3"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_a7.5_g0.125_z0.35_p24_pa2_pair/049d0035e59a62bd/attempt-1796214404588069400/out.mon",
+          "sha256": "1fa4b3e746d875be9b1f330a014feaeac97bcb919bdeff3aa2956b761382c97f"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_a7.5_g0.125_z0.35_p24_pa2_pair/049d0035e59a62bd/attempt-1796214404588069400/result.json",
+          "sha256": "e5542658eb4c11ed207f879ccb61c8e7bd51d1cc6aff3420b48674338dc45fee"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_a7.5_g0.125_z0.35_p24_pa2_control/62709b04a0c3d58e/attempt-1796214391806059000/case.json",
+          "sha256": "45421ecd398c62a3f2e5c52339cb99af4a701eb4e5744862b67d5a49ebeb09af"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_a7.5_g0.125_z0.35_p24_pa2_control/62709b04a0c3d58e/attempt-1796214391806059000/design.ind",
+          "sha256": "c6c547a8fa52ef2dab1d516d86a8bdf4f438d4a993ef9013c31daefa12ef2b3f"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_a7.5_g0.125_z0.35_p24_pa2_control/62709b04a0c3d58e/attempt-1796214391806059000/out.mon",
+          "sha256": "62fca9124477484795cd74083f0c44926c7a72d197f836c60dffce68abb718ea"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_a7.5_g0.125_z0.35_p24_pa2_control/62709b04a0c3d58e/attempt-1796214391806059000/result.json",
+          "sha256": "1f70737c37ec1a05050866adec76b516fa67d17492da298ec7803961296ac72f"
+        }
+      ],
+      "raw_power": {
+        "cross_output_power": 0.9079852,
+        "cross_input_power": 0.9963488,
+        "straight_output_power": 0.9964427,
+        "straight_input_power": 0.9963488,
+        "port_z_um": 392.0
+      }
+    },
+    {
+      "angle_deg": 7.5,
+      "mode_scope": "guided",
+      "grade": "A",
+      "admission": "eligible_new_A",
+      "solver": "BeamPROP",
+      "solver_version": "RSoft 2020.03",
+      "value_db": 0.29596141860884617,
+      "record_type": "native_paired_derived",
+      "power_definition": "scalar sum of three transverse modes",
+      "observed_sensitivity_db": 0.0008871184538901677,
+      "uncertainty_kind": "summed_observed_factor_excursions",
+      "observed_interval_db": [
+        0.295074300154956,
+        0.29684853706273634
+      ],
+      "sources": [
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/crossing_loss_final_v2.csv:7",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_a7.5_g0.125_z0.35_p24_pa2_pair/049d0035e59a62bd/attempt-1796214404588069400",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_a7.5_g0.125_z0.35_p24_pa2_control/62709b04a0c3d58e/attempt-1796214391806059000"
+      ],
+      "native_artifacts": [
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_a7.5_g0.125_z0.35_p24_pa2_pair/049d0035e59a62bd/attempt-1796214404588069400/case.json",
+          "sha256": "da75ff027b166d3451a665d9dca8030ea029821e3f81edc84a166c897e41fba5"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_a7.5_g0.125_z0.35_p24_pa2_pair/049d0035e59a62bd/attempt-1796214404588069400/design.ind",
+          "sha256": "3cb480ed0d982a35fecb67b008283d88351832aca9c4538a97d0e14888a659d3"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_a7.5_g0.125_z0.35_p24_pa2_pair/049d0035e59a62bd/attempt-1796214404588069400/out.mon",
+          "sha256": "1fa4b3e746d875be9b1f330a014feaeac97bcb919bdeff3aa2956b761382c97f"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_a7.5_g0.125_z0.35_p24_pa2_pair/049d0035e59a62bd/attempt-1796214404588069400/result.json",
+          "sha256": "e5542658eb4c11ed207f879ccb61c8e7bd51d1cc6aff3420b48674338dc45fee"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_a7.5_g0.125_z0.35_p24_pa2_control/62709b04a0c3d58e/attempt-1796214391806059000/case.json",
+          "sha256": "45421ecd398c62a3f2e5c52339cb99af4a701eb4e5744862b67d5a49ebeb09af"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_a7.5_g0.125_z0.35_p24_pa2_control/62709b04a0c3d58e/attempt-1796214391806059000/design.ind",
+          "sha256": "c6c547a8fa52ef2dab1d516d86a8bdf4f438d4a993ef9013c31daefa12ef2b3f"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_a7.5_g0.125_z0.35_p24_pa2_control/62709b04a0c3d58e/attempt-1796214391806059000/out.mon",
+          "sha256": "62fca9124477484795cd74083f0c44926c7a72d197f836c60dffce68abb718ea"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_a7.5_g0.125_z0.35_p24_pa2_control/62709b04a0c3d58e/attempt-1796214391806059000/result.json",
+          "sha256": "1f70737c37ec1a05050866adec76b516fa67d17492da298ec7803961296ac72f"
+        }
+      ],
+      "raw_power": {
+        "cross_output_power": 0.9307996000009101,
+        "cross_input_power": 0.9963488,
+        "straight_output_power": 0.9964427000049558,
+        "straight_input_power": 0.9963488,
+        "port_z_um": 392.0
+      }
+    },
+    {
+      "angle_deg": 10.0,
+      "mode_scope": "fund",
+      "grade": "A",
+      "admission": "inherited_A",
+      "solver": "BeamPROP",
+      "solver_version": "RSoft 2020.03",
+      "value_db": 0.2842060552675132,
+      "record_type": "native_solve_derived",
+      "power_definition": "scalar projected mode 0",
+      "observed_sensitivity_db": 0.00020421644622709012,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "observed_interval_db": [
+        0.2840018388212861,
+        0.2844102717137403
+      ],
+      "sources": [
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/crossing_loss_final_v2.csv:8",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a10_g0.125_z0.35_p24_pa2_pair/a26e1591e2e40a82/attempt-1796052886966517700",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a10_g0.125_z0.35_p24_pa2_control/b0686dba92739fdc/attempt-1796052832866724300"
+      ],
+      "native_artifacts": [],
+      "raw_power": null
+    },
+    {
+      "angle_deg": 10.0,
+      "mode_scope": "guided",
+      "grade": "A",
+      "admission": "inherited_A",
+      "solver": "BeamPROP",
+      "solver_version": "RSoft 2020.03",
+      "value_db": 0.24705478969359165,
+      "record_type": "native_solve_derived",
+      "power_definition": "scalar sum of three transverse modes",
+      "observed_sensitivity_db": 0.00022850925352457807,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "observed_interval_db": [
+        0.24686772512596847,
+        0.24724185426121484
+      ],
+      "sources": [
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/crossing_loss_final_v2.csv:9",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a10_g0.125_z0.35_p24_pa2_pair/a26e1591e2e40a82/attempt-1796052886966517700",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a10_g0.125_z0.35_p24_pa2_control/b0686dba92739fdc/attempt-1796052832866724300"
+      ],
+      "native_artifacts": [],
+      "raw_power": null
+    },
+    {
+      "angle_deg": 12.5,
+      "mode_scope": "fund",
+      "grade": "A",
+      "admission": "eligible_new_A",
+      "solver": "BeamPROP",
+      "solver_version": "RSoft 2020.03",
+      "value_db": 0.19183305686900315,
+      "record_type": "native_paired_derived",
+      "power_definition": "scalar projected mode 0",
+      "observed_sensitivity_db": 0.0006399358996780902,
+      "uncertainty_kind": "summed_observed_factor_excursions",
+      "observed_interval_db": [
+        0.19119312096932506,
+        0.19247299276868124
+      ],
+      "sources": [
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/crossing_loss_final_v2.csv:10",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_12.5_g125z350p24o2_pair/1885639ac529fa10/attempt-1796214606533202700",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_a12.5_g0.125_z0.35_p24_pa2_control/1875546c34236c78/attempt-1796214547810759700"
+      ],
+      "native_artifacts": [
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_12.5_g125z350p24o2_pair/1885639ac529fa10/attempt-1796214606533202700/case.json",
+          "sha256": "14b4c87d20560dd494542eb959c29865c94d32325911e9261a3b38418df141e8"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_12.5_g125z350p24o2_pair/1885639ac529fa10/attempt-1796214606533202700/design.ind",
+          "sha256": "01086b7da4eede04a7e8092a0797176896486d267874a868777457c05e0acf9a"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_12.5_g125z350p24o2_pair/1885639ac529fa10/attempt-1796214606533202700/out.mon",
+          "sha256": "144c04135cdc92e8682ca3019d48b97d2a38cbc88387a4bd79acc72ac3bc6ede"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_12.5_g125z350p24o2_pair/1885639ac529fa10/attempt-1796214606533202700/result.json",
+          "sha256": "05cf079bfb6486ec09cb9889d3debabdd818295db2e0c99a06ca9e2a0a322ea9"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_a12.5_g0.125_z0.35_p24_pa2_control/1875546c34236c78/attempt-1796214547810759700/case.json",
+          "sha256": "cbb27b1bdab6d6869c702fd6fced26a400cbc6dff4760389b699e0d4a7226299"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_a12.5_g0.125_z0.35_p24_pa2_control/1875546c34236c78/attempt-1796214547810759700/design.ind",
+          "sha256": "f52b7c40e8f0971827e785462130ebb347d38c6be48f3388ac46f007309cb72f"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_a12.5_g0.125_z0.35_p24_pa2_control/1875546c34236c78/attempt-1796214547810759700/out.mon",
+          "sha256": "6e1d683a4c70f1a98dc3d8fb4709ef76811e1271a9395454870cde0b73ee3089"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_a12.5_g0.125_z0.35_p24_pa2_control/1875546c34236c78/attempt-1796214547810759700/result.json",
+          "sha256": "4130920bc97994e15ffa5e528c70e617cee7c35a45db5969cc1554d01518ac83"
+        }
+      ],
+      "raw_power": {
+        "cross_output_power": 0.9533679,
+        "cross_input_power": 0.9963488,
+        "straight_output_power": 0.9964232,
+        "straight_input_power": 0.9963488,
+        "port_z_um": 232.05
+      }
+    },
+    {
+      "angle_deg": 12.5,
+      "mode_scope": "guided",
+      "grade": "A",
+      "admission": "eligible_new_A",
+      "solver": "BeamPROP",
+      "solver_version": "RSoft 2020.03",
+      "value_db": 0.17776627667583828,
+      "record_type": "native_paired_derived",
+      "power_definition": "scalar sum of three transverse modes",
+      "observed_sensitivity_db": 0.0005338767754673734,
+      "uncertainty_kind": "summed_observed_factor_excursions",
+      "observed_interval_db": [
+        0.1772323999003709,
+        0.17830015345130565
+      ],
+      "sources": [
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/crossing_loss_final_v2.csv:11",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_12.5_g125z350p24o2_pair/1885639ac529fa10/attempt-1796214606533202700",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_a12.5_g0.125_z0.35_p24_pa2_control/1875546c34236c78/attempt-1796214547810759700"
+      ],
+      "native_artifacts": [
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_12.5_g125z350p24o2_pair/1885639ac529fa10/attempt-1796214606533202700/case.json",
+          "sha256": "14b4c87d20560dd494542eb959c29865c94d32325911e9261a3b38418df141e8"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_12.5_g125z350p24o2_pair/1885639ac529fa10/attempt-1796214606533202700/design.ind",
+          "sha256": "01086b7da4eede04a7e8092a0797176896486d267874a868777457c05e0acf9a"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_12.5_g125z350p24o2_pair/1885639ac529fa10/attempt-1796214606533202700/out.mon",
+          "sha256": "144c04135cdc92e8682ca3019d48b97d2a38cbc88387a4bd79acc72ac3bc6ede"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_12.5_g125z350p24o2_pair/1885639ac529fa10/attempt-1796214606533202700/result.json",
+          "sha256": "05cf079bfb6486ec09cb9889d3debabdd818295db2e0c99a06ca9e2a0a322ea9"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_a12.5_g0.125_z0.35_p24_pa2_control/1875546c34236c78/attempt-1796214547810759700/case.json",
+          "sha256": "cbb27b1bdab6d6869c702fd6fced26a400cbc6dff4760389b699e0d4a7226299"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_a12.5_g0.125_z0.35_p24_pa2_control/1875546c34236c78/attempt-1796214547810759700/design.ind",
+          "sha256": "f52b7c40e8f0971827e785462130ebb347d38c6be48f3388ac46f007309cb72f"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_a12.5_g0.125_z0.35_p24_pa2_control/1875546c34236c78/attempt-1796214547810759700/out.mon",
+          "sha256": "6e1d683a4c70f1a98dc3d8fb4709ef76811e1271a9395454870cde0b73ee3089"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_a12.5_g0.125_z0.35_p24_pa2_control/1875546c34236c78/attempt-1796214547810759700/result.json",
+          "sha256": "4130920bc97994e15ffa5e528c70e617cee7c35a45db5969cc1554d01518ac83"
+        }
+      ],
+      "raw_power": {
+        "cross_output_power": 0.9564608610000183,
+        "cross_input_power": 0.9963488,
+        "straight_output_power": 0.9964232000000556,
+        "straight_input_power": 0.9963488,
+        "port_z_um": 232.05
+      }
+    },
+    {
+      "angle_deg": 15.0,
+      "mode_scope": "fund",
+      "grade": "A",
+      "admission": "inherited_A",
+      "solver": "BeamPROP",
+      "solver_version": "RSoft 2020.03",
+      "value_db": 0.13684169546152006,
+      "record_type": "native_solve_derived",
+      "power_definition": "scalar projected mode 0",
+      "observed_sensitivity_db": 0.00011827644554096572,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "observed_interval_db": [
+        0.1367234190159791,
+        0.13695997190706102
+      ],
+      "sources": [
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/crossing_loss_final_v2.csv:12",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a15_g0.125_z0.35_p24_pa2_pair/ecafe9e5954a4546/attempt-1796053024676112300",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a15_g0.125_z0.35_p24_pa2_control/e6977702f76c1d82/attempt-1796052992094243600"
+      ],
+      "native_artifacts": [],
+      "raw_power": null
+    },
+    {
+      "angle_deg": 15.0,
+      "mode_scope": "guided",
+      "grade": "A",
+      "admission": "inherited_A",
+      "solver": "BeamPROP",
+      "solver_version": "RSoft 2020.03",
+      "value_db": 0.1309237404393014,
+      "record_type": "native_solve_derived",
+      "power_definition": "scalar sum of three transverse modes",
+      "observed_sensitivity_db": 0.00010398359728733264,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "observed_interval_db": [
+        0.13081975684201408,
+        0.13102772403658874
+      ],
+      "sources": [
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/crossing_loss_final_v2.csv:13",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a15_g0.125_z0.35_p24_pa2_pair/ecafe9e5954a4546/attempt-1796053024676112300",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a15_g0.125_z0.35_p24_pa2_control/e6977702f76c1d82/attempt-1796052992094243600"
+      ],
+      "native_artifacts": [],
+      "raw_power": null
+    },
+    {
+      "angle_deg": 20.0,
+      "mode_scope": "fund",
+      "grade": "A",
+      "admission": "inherited_A",
+      "solver": "BeamPROP",
+      "solver_version": "RSoft 2020.03",
+      "value_db": 0.09080622856270626,
+      "record_type": "native_solve_derived",
+      "power_definition": "scalar projected mode 0",
+      "observed_sensitivity_db": 0.0003093432273350849,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "observed_interval_db": [
+        0.09054069992661089,
+        0.09107175719880163
+      ],
+      "sources": [
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/crossing_loss_final_v2.csv:14",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a20_g0.125_z0.35_p24_pa2_pair/09edaab307c663e2/attempt-1796053109040652200",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a20_g0.125_z0.35_p24_pa2_control/041b849c3be45157/attempt-1796053090055462500"
+      ],
+      "native_artifacts": [],
+      "raw_power": null
+    },
+    {
+      "angle_deg": 20.0,
+      "mode_scope": "guided",
+      "grade": "A",
+      "admission": "inherited_A",
+      "solver": "BeamPROP",
+      "solver_version": "RSoft 2020.03",
+      "value_db": 0.08921621414172078,
+      "record_type": "native_solve_derived",
+      "power_definition": "scalar sum of three transverse modes",
+      "observed_sensitivity_db": 0.0002952569702231733,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "observed_interval_db": [
+        0.08896463357456583,
+        0.08946779470887573
+      ],
+      "sources": [
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/crossing_loss_final_v2.csv:15",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a20_g0.125_z0.35_p24_pa2_pair/09edaab307c663e2/attempt-1796053109040652200",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a20_g0.125_z0.35_p24_pa2_control/041b849c3be45157/attempt-1796053090055462500"
+      ],
+      "native_artifacts": [],
+      "raw_power": null
+    },
+    {
+      "angle_deg": 25.0,
+      "mode_scope": "fund",
+      "grade": "A",
+      "admission": "eligible_new_A",
+      "solver": "BeamPROP",
+      "solver_version": "RSoft 2020.03",
+      "value_db": 0.07190466096317619,
+      "record_type": "native_paired_derived",
+      "power_definition": "scalar projected mode 0",
+      "observed_sensitivity_db": 0.0004099253882265119,
+      "uncertainty_kind": "summed_observed_factor_excursions",
+      "observed_interval_db": [
+        0.07149473557494967,
+        0.0723145863514027
+      ],
+      "sources": [
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/crossing_loss_final_v2.csv:16",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_25_g125z350p24o2_pair/17b720cf29c52d7f/attempt-1796214677888821300",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_25_g125z350p24o2_control/00462dea07cc109f/attempt-1796214672326330800"
+      ],
+      "native_artifacts": [
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_25_g125z350p24o2_pair/17b720cf29c52d7f/attempt-1796214677888821300/case.json",
+          "sha256": "abc33fce28a8fb450e5ca0cb893c16ad5f786cd9e43be08ab589fa8d48ac30f6"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_25_g125z350p24o2_pair/17b720cf29c52d7f/attempt-1796214677888821300/design.ind",
+          "sha256": "a55be5673b8db79d8d76dd4cdef460b2552cde2e1f1c9c6adaabe920d0340f37"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_25_g125z350p24o2_pair/17b720cf29c52d7f/attempt-1796214677888821300/out.mon",
+          "sha256": "07e4ebf6e03a52676d73e16d5ef4b8e430327611dfc02e634b9fecd090c28d05"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_25_g125z350p24o2_pair/17b720cf29c52d7f/attempt-1796214677888821300/result.json",
+          "sha256": "cc2d2586168eea79148bdb1f8a57a0e75fa1465e10de7dc2242b33f69ae03bf5"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_25_g125z350p24o2_control/00462dea07cc109f/attempt-1796214672326330800/case.json",
+          "sha256": "44e1cc85f5b61dab4e0614e148cb454adfae1aac5c680a240342868f0ef9c8ba"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_25_g125z350p24o2_control/00462dea07cc109f/attempt-1796214672326330800/design.ind",
+          "sha256": "31236fe8abbd172d19d0ae9042455f470e1fd7495cbe4bbed6b10a062a78f09d"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_25_g125z350p24o2_control/00462dea07cc109f/attempt-1796214672326330800/out.mon",
+          "sha256": "f19675f23ddef9ab53247b7c2db0cd672e486d302eef710f83e2f30e327843f6"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_25_g125z350p24o2_control/00462dea07cc109f/attempt-1796214672326330800/result.json",
+          "sha256": "a8c714c6aaac924653c82006f4dc8f29b847f87d3eb96ba5754d6b690232a158"
+        }
+      ],
+      "raw_power": {
+        "cross_output_power": 0.9801263,
+        "cross_input_power": 0.9963488,
+        "straight_output_power": 0.996489,
+        "straight_input_power": 0.9963488,
+        "port_z_um": 108.15
+      }
+    },
+    {
+      "angle_deg": 25.0,
+      "mode_scope": "guided",
+      "grade": "A",
+      "admission": "eligible_new_A",
+      "solver": "BeamPROP",
+      "solver_version": "RSoft 2020.03",
+      "value_db": 0.07124027678110523,
+      "record_type": "native_paired_derived",
+      "power_definition": "scalar sum of three transverse modes",
+      "observed_sensitivity_db": 0.00040242159286672796,
+      "uncertainty_kind": "summed_observed_factor_excursions",
+      "observed_interval_db": [
+        0.0708378551882385,
+        0.07164269837397196
+      ],
+      "sources": [
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/crossing_loss_final_v2.csv:17",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_25_g125z350p24o2_pair/17b720cf29c52d7f/attempt-1796214677888821300",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_25_g125z350p24o2_control/00462dea07cc109f/attempt-1796214672326330800"
+      ],
+      "native_artifacts": [
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_25_g125z350p24o2_pair/17b720cf29c52d7f/attempt-1796214677888821300/case.json",
+          "sha256": "abc33fce28a8fb450e5ca0cb893c16ad5f786cd9e43be08ab589fa8d48ac30f6"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_25_g125z350p24o2_pair/17b720cf29c52d7f/attempt-1796214677888821300/design.ind",
+          "sha256": "a55be5673b8db79d8d76dd4cdef460b2552cde2e1f1c9c6adaabe920d0340f37"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_25_g125z350p24o2_pair/17b720cf29c52d7f/attempt-1796214677888821300/out.mon",
+          "sha256": "07e4ebf6e03a52676d73e16d5ef4b8e430327611dfc02e634b9fecd090c28d05"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_25_g125z350p24o2_pair/17b720cf29c52d7f/attempt-1796214677888821300/result.json",
+          "sha256": "cc2d2586168eea79148bdb1f8a57a0e75fa1465e10de7dc2242b33f69ae03bf5"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_25_g125z350p24o2_control/00462dea07cc109f/attempt-1796214672326330800/case.json",
+          "sha256": "44e1cc85f5b61dab4e0614e148cb454adfae1aac5c680a240342868f0ef9c8ba"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_25_g125z350p24o2_control/00462dea07cc109f/attempt-1796214672326330800/design.ind",
+          "sha256": "31236fe8abbd172d19d0ae9042455f470e1fd7495cbe4bbed6b10a062a78f09d"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_25_g125z350p24o2_control/00462dea07cc109f/attempt-1796214672326330800/out.mon",
+          "sha256": "f19675f23ddef9ab53247b7c2db0cd672e486d302eef710f83e2f30e327843f6"
+        },
+        {
+          "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/native/bp_25_g125z350p24o2_control/00462dea07cc109f/attempt-1796214672326330800/result.json",
+          "sha256": "a8c714c6aaac924653c82006f4dc8f29b847f87d3eb96ba5754d6b690232a158"
+        }
+      ],
+      "raw_power": {
+        "cross_output_power": 0.980276251300022,
+        "cross_input_power": 0.9963488,
+        "straight_output_power": 0.9964890000000047,
+        "straight_input_power": 0.9963488,
+        "port_z_um": 108.15
+      }
+    },
+    {
+      "angle_deg": 30.0,
+      "mode_scope": "fund",
+      "grade": "A",
+      "admission": "inherited_A",
+      "solver": "BeamPROP",
+      "solver_version": "RSoft 2020.03",
+      "value_db": 0.05843277741216565,
+      "record_type": "native_solve_derived",
+      "power_definition": "scalar projected mode 0",
+      "observed_sensitivity_db": 0.00020283420042791628,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "observed_interval_db": [
+        0.05822994321173773,
+        0.05863561161259356
+      ],
+      "sources": [
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/crossing_loss_final_v2.csv:18",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a30_g0.125_z0.35_p24_pa2_pair/c5e63eb133416724/attempt-1796053180406931500",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a30_g0.125_z0.35_p24_pa2_control/a8586c3a9b1ab40c/attempt-1796053160505037700"
+      ],
+      "native_artifacts": [],
+      "raw_power": null
+    },
+    {
+      "angle_deg": 30.0,
+      "mode_scope": "guided",
+      "grade": "A",
+      "admission": "inherited_A",
+      "solver": "BeamPROP",
+      "solver_version": "RSoft 2020.03",
+      "value_db": 0.0580930346848446,
+      "record_type": "native_solve_derived",
+      "power_definition": "scalar sum of three transverse modes",
+      "observed_sensitivity_db": 0.00020298421425540836,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "observed_interval_db": [
+        0.05789005047058919,
+        0.05829601889910001
+      ],
+      "sources": [
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/crossing_loss_final_v2.csv:19",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a30_g0.125_z0.35_p24_pa2_pair/c5e63eb133416724/attempt-1796053180406931500",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a30_g0.125_z0.35_p24_pa2_control/a8586c3a9b1ab40c/attempt-1796053160505037700"
+      ],
+      "native_artifacts": [],
+      "raw_power": null
+    }
+  ],
+  "isolated_r15_dual_arc_lift": [
+    {
+      "height_um": 50.0,
+      "radius_mm": 15,
+      "mode_scope": "fund",
+      "grade": "A",
+      "admission": "inherited_A",
+      "value_db": 0.058987132895439484,
+      "verification_scope": "tested_controls_within_target",
+      "observed_sensitivity_db": 0.000807923013139332,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "sources": [
+        "experiments/RSoft_FINAL/optical_database/s_bend_loss_final.csv:2",
+        "phase2:01_s_bend_convergence/h50_g0.2_z1_p24_o0_BC_STBC_bend/85cd8b6d8ed62154/attempt-1796047554919199500",
+        "phase2:01_s_bend_convergence/h50_g0.2_z1_p24_o0_BC_STBC_straight/74ac025036c7d257/attempt-1796047519910198400"
+      ],
+      "raw_power": {
+        "bend_output": 0.98298,
+        "straight_output": 0.9964222
+      }
+    },
+    {
+      "height_um": 50.0,
+      "radius_mm": 15,
+      "mode_scope": "guided",
+      "grade": "A",
+      "admission": "inherited_A",
+      "value_db": 0.042521676317433955,
+      "verification_scope": "tested_controls_within_target",
+      "observed_sensitivity_db": 0.00014443922290718197,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "sources": [
+        "experiments/RSoft_FINAL/optical_database/s_bend_loss_final.csv:2",
+        "phase2:01_s_bend_convergence/h50_g0.2_z1_p24_o0_BC_STBC_bend/85cd8b6d8ed62154/attempt-1796047554919199500",
+        "phase2:01_s_bend_convergence/h50_g0.2_z1_p24_o0_BC_STBC_straight/74ac025036c7d257/attempt-1796047519910198400"
+      ],
+      "raw_power": {
+        "bend_output": 0.9867138569999999,
+        "straight_output": 0.9964222
+      }
+    },
+    {
+      "height_um": 100.0,
+      "radius_mm": 15,
+      "mode_scope": "fund",
+      "grade": "A",
+      "admission": "inherited_A",
+      "value_db": 0.041665922182361766,
+      "verification_scope": "tested_controls_within_target",
+      "observed_sensitivity_db": 0.00011519177642790174,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "sources": [
+        "experiments/RSoft_FINAL/optical_database/s_bend_loss_final.csv:3",
+        "phase2:01_s_bend_convergence/h100_g0.2_z1_p24_o0_BC_STBC_bend/911a208faf467199/attempt-1796047458763850400",
+        "phase2:01_s_bend_convergence/h100_g0.2_z1_p24_o0_BC_STBC_straight/6a22f6d985a13d5e/attempt-1796047407682406900"
+      ],
+      "raw_power": {
+        "bend_output": 0.9869086,
+        "straight_output": 0.9964225
+      }
+    },
+    {
+      "height_um": 100.0,
+      "radius_mm": 15,
+      "mode_scope": "guided",
+      "grade": "A",
+      "admission": "inherited_A",
+      "value_db": 0.039208055894239466,
+      "verification_scope": "tested_controls_within_target",
+      "observed_sensitivity_db": 0.0004935780991270552,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "sources": [
+        "experiments/RSoft_FINAL/optical_database/s_bend_loss_final.csv:3",
+        "phase2:01_s_bend_convergence/h100_g0.2_z1_p24_o0_BC_STBC_bend/911a208faf467199/attempt-1796047458763850400",
+        "phase2:01_s_bend_convergence/h100_g0.2_z1_p24_o0_BC_STBC_straight/6a22f6d985a13d5e/attempt-1796047407682406900"
+      ],
+      "raw_power": {
+        "bend_output": 0.9874672937,
+        "straight_output": 0.9964225
+      }
+    },
+    {
+      "height_um": 150.0,
+      "radius_mm": 15,
+      "mode_scope": "fund",
+      "grade": "A",
+      "admission": "inherited_A",
+      "value_db": 0.07018952306268138,
+      "verification_scope": "tested_controls_within_target",
+      "observed_sensitivity_db": 0.0018524528752361658,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "sources": [
+        "experiments/RSoft_FINAL/optical_database/s_bend_loss_final.csv:4",
+        "phase2:01_s_bend_convergence/h150_g0.125_z1_p24_o0_BC_STBC_bend/96226811532f5225/attempt-1796047612291853300",
+        "phase2:01_s_bend_convergence/h150_g0.125_z1_p24_o0_BC_STBC_straight/551ac6081e5f8c58/attempt-1796047546609990100"
+      ],
+      "raw_power": {
+        "bend_output": 0.9804676,
+        "straight_output": 0.9964424
+      }
+    },
+    {
+      "height_um": 150.0,
+      "radius_mm": 15,
+      "mode_scope": "guided",
+      "grade": "A",
+      "admission": "inherited_A",
+      "value_db": 0.05677622873553445,
+      "verification_scope": "tested_controls_within_target",
+      "observed_sensitivity_db": 0.0010689075542458862,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "sources": [
+        "experiments/RSoft_FINAL/optical_database/s_bend_loss_final.csv:4",
+        "phase2:01_s_bend_convergence/h150_g0.125_z1_p24_o0_BC_STBC_bend/96226811532f5225/attempt-1796047612291853300",
+        "phase2:01_s_bend_convergence/h150_g0.125_z1_p24_o0_BC_STBC_straight/551ac6081e5f8c58/attempt-1796047546609990100"
+      ],
+      "raw_power": {
+        "bend_output": 0.98350048,
+        "straight_output": 0.9964424
+      }
+    },
+    {
+      "height_um": 200.0,
+      "radius_mm": 15,
+      "mode_scope": "fund",
+      "grade": "A",
+      "admission": "inherited_A",
+      "value_db": 0.13857397318803055,
+      "verification_scope": "tested_controls_within_target",
+      "observed_sensitivity_db": 0.0006299763145979631,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "sources": [
+        "experiments/RSoft_FINAL/optical_database/s_bend_loss_final.csv:5",
+        "phase2:01_s_bend_convergence/h200_g0.175_z1_p24_o0_BC_STBC_bend/31490765355d4e01/attempt-1796047797462008000",
+        "phase2:01_s_bend_convergence/h200_g0.175_z1_p24_o0_BC_STBC_straight/dc2a3f92d378100a/attempt-1796047724557004200"
+      ],
+      "raw_power": {
+        "bend_output": 0.9651614,
+        "straight_output": 0.9964542
+      }
+    },
+    {
+      "height_um": 200.0,
+      "radius_mm": 15,
+      "mode_scope": "guided",
+      "grade": "A",
+      "admission": "inherited_A",
+      "value_db": 0.08893203474858168,
+      "verification_scope": "tested_controls_within_target",
+      "observed_sensitivity_db": 0.0010583084239481483,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "sources": [
+        "experiments/RSoft_FINAL/optical_database/s_bend_loss_final.csv:5",
+        "phase2:01_s_bend_convergence/h200_g0.175_z1_p24_o0_BC_STBC_bend/31490765355d4e01/attempt-1796047797462008000",
+        "phase2:01_s_bend_convergence/h200_g0.175_z1_p24_o0_BC_STBC_straight/dc2a3f92d378100a/attempt-1796047724557004200"
+      ],
+      "raw_power": {
+        "bend_output": 0.9762569500660254,
+        "straight_output": 0.9964542002898353
+      }
+    },
+    {
+      "height_um": 250.0,
+      "radius_mm": 15,
+      "mode_scope": "fund",
+      "grade": "A",
+      "admission": "inherited_A",
+      "value_db": 0.0583184363381534,
+      "verification_scope": "tested_controls_within_target",
+      "observed_sensitivity_db": 0.0014441375540513793,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "sources": [
+        "experiments/RSoft_FINAL/optical_database/s_bend_loss_final.csv:6",
+        "phase2:01_s_bend_convergence/h250_g0.125_z1_p24_o0_BC_STBC_bend/288eb8f94e1ccf2a/attempt-1796048732074890300",
+        "phase2:01_s_bend_convergence/h250_g0.125_z1_p24_o0_BC_STBC_straight/ca326d4ba478965a/attempt-1796048713120318500"
+      ],
+      "raw_power": {
+        "bend_output": 0.9831509,
+        "straight_output": 0.996442
+      }
+    },
+    {
+      "height_um": 250.0,
+      "radius_mm": 15,
+      "mode_scope": "guided",
+      "grade": "A",
+      "admission": "inherited_A",
+      "value_db": 0.05354418437610712,
+      "verification_scope": "tested_controls_within_target",
+      "observed_sensitivity_db": 0.0011846913392442385,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "sources": [
+        "experiments/RSoft_FINAL/optical_database/s_bend_loss_final.csv:6",
+        "phase2:01_s_bend_convergence/h250_g0.125_z1_p24_o0_BC_STBC_bend/288eb8f94e1ccf2a/attempt-1796048732074890300",
+        "phase2:01_s_bend_convergence/h250_g0.125_z1_p24_o0_BC_STBC_straight/ca326d4ba478965a/attempt-1796048713120318500"
+      ],
+      "raw_power": {
+        "bend_output": 0.9842322840000031,
+        "straight_output": 0.996442000000001
+      }
+    },
+    {
+      "height_um": 300.0,
+      "radius_mm": 15,
+      "mode_scope": "fund",
+      "grade": "A",
+      "admission": "inherited_A",
+      "value_db": 0.12775261846930788,
+      "verification_scope": "tested_controls_within_target",
+      "observed_sensitivity_db": 0.0006573884172109412,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "sources": [
+        "experiments/RSoft_FINAL/optical_database/s_bend_loss_final.csv:7",
+        "phase2:01_s_bend_convergence/h300_g0.175_z1_p24_o0_BC_STBC_bend/f7e3464cca30f8c1/attempt-1796047966287485000",
+        "phase2:01_s_bend_convergence/h300_g0.175_z1_p24_o0_BC_STBC_straight/2b780ac9a89eada3/attempt-1796047917505622600"
+      ],
+      "raw_power": {
+        "bend_output": 0.9675693,
+        "straight_output": 0.9964542
+      }
+    },
+    {
+      "height_um": 300.0,
+      "radius_mm": 15,
+      "mode_scope": "guided",
+      "grade": "A",
+      "admission": "inherited_A",
+      "value_db": 0.0894382173980632,
+      "verification_scope": "tested_controls_within_target",
+      "observed_sensitivity_db": 0.0019665060609573293,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "sources": [
+        "experiments/RSoft_FINAL/optical_database/s_bend_loss_final.csv:7",
+        "phase2:01_s_bend_convergence/h300_g0.175_z1_p24_o0_BC_STBC_bend/f7e3464cca30f8c1/attempt-1796047966287485000",
+        "phase2:01_s_bend_convergence/h300_g0.175_z1_p24_o0_BC_STBC_straight/2b780ac9a89eada3/attempt-1796047917505622600"
+      ],
+      "raw_power": {
+        "bend_output": 0.9761431711427839,
+        "straight_output": 0.996454200277457
+      }
+    },
+    {
+      "height_um": 350.0,
+      "radius_mm": 15,
+      "mode_scope": "fund",
+      "grade": "A",
+      "admission": "inherited_A",
+      "value_db": 0.08147853061092848,
+      "verification_scope": "tested_nearby_controls_within_target",
+      "observed_sensitivity_db": 0.0016248076686182639,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "sources": [
+        "experiments/RSoft_FINAL/optical_database/s_bend_loss_final.csv:8",
+        "07_s_bend_final/h350_g0.0875_z1_p24_o0_BC_STBC_bend/b2403de6315c0c68/attempt-1796052118800573900",
+        "07_s_bend_final/h350_g0.0875_z1_p24_o0_BC_STBC_straight/72d2abc6bf8e4473/attempt-1796051983595803600"
+      ],
+      "raw_power": {
+        "bend_output": 0.9779113,
+        "straight_output": 0.9964312
+      }
+    },
+    {
+      "height_um": 350.0,
+      "radius_mm": 15,
+      "mode_scope": "guided",
+      "grade": "A",
+      "admission": "inherited_A",
+      "value_db": 0.06812683907594812,
+      "verification_scope": "tested_nearby_controls_within_target",
+      "observed_sensitivity_db": 0.0009979749022235307,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "sources": [
+        "experiments/RSoft_FINAL/optical_database/s_bend_loss_final.csv:8",
+        "07_s_bend_final/h350_g0.0875_z1_p24_o0_BC_STBC_bend/b2403de6315c0c68/attempt-1796052118800573900",
+        "07_s_bend_final/h350_g0.0875_z1_p24_o0_BC_STBC_straight/72d2abc6bf8e4473/attempt-1796051983595803600"
+      ],
+      "raw_power": {
+        "bend_output": 0.9809223586179739,
+        "straight_output": 0.996431200078563
+      }
+    },
+    {
+      "height_um": 400.0,
+      "radius_mm": 15,
+      "mode_scope": "fund",
+      "grade": "A",
+      "admission": "inherited_A",
+      "value_db": 0.08291795545226249,
+      "verification_scope": "tested_controls_within_target",
+      "observed_sensitivity_db": 0.0010289085779059542,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "sources": [
+        "experiments/RSoft_FINAL/optical_database/s_bend_loss_final.csv:9",
+        "phase2:01_s_bend_convergence/h400_g0.175_z1_p24_o0_BC_STBC_bend/088f833587123cac/attempt-1796048019312204100",
+        "phase2:01_s_bend_convergence/h400_g0.175_z1_p24_o0_BC_STBC_straight/5e1779fc4bcef6fa/attempt-1796047948829606600"
+      ],
+      "raw_power": {
+        "bend_output": 0.9776098,
+        "straight_output": 0.9964542
+      }
+    },
+    {
+      "height_um": 400.0,
+      "radius_mm": 15,
+      "mode_scope": "guided",
+      "grade": "A",
+      "admission": "inherited_A",
+      "value_db": 0.07216435429144069,
+      "verification_scope": "tested_controls_within_target",
+      "observed_sensitivity_db": 0.0009112671748465889,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "sources": [
+        "experiments/RSoft_FINAL/optical_database/s_bend_loss_final.csv:9",
+        "phase2:01_s_bend_convergence/h400_g0.175_z1_p24_o0_BC_STBC_bend/088f833587123cac/attempt-1796048019312204100",
+        "phase2:01_s_bend_convergence/h400_g0.175_z1_p24_o0_BC_STBC_straight/5e1779fc4bcef6fa/attempt-1796047948829606600"
+      ],
+      "raw_power": {
+        "bend_output": 0.9800334670808649,
+        "straight_output": 0.9964542000738744
+      }
+    },
+    {
+      "height_um": 450.0,
+      "radius_mm": 15,
+      "mode_scope": "fund",
+      "grade": "A",
+      "admission": "inherited_A",
+      "value_db": 0.12848818901945208,
+      "verification_scope": "tested_nearby_controls_within_target",
+      "observed_sensitivity_db": 0.002545730888655895,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "sources": [
+        "experiments/RSoft_FINAL/optical_database/s_bend_loss_final.csv:10",
+        "07_s_bend_final/h450_g0.0875_z1_p24_o0_BC_STBC_bend/75850ac71006bc69/attempt-1796053128734811600",
+        "07_s_bend_final/h450_g0.0875_z1_p24_o0_BC_STBC_straight/df2b46253057f6cf/attempt-1796052994361250700"
+      ],
+      "raw_power": {
+        "bend_output": 0.9673833,
+        "straight_output": 0.9964314
+      }
+    },
+    {
+      "height_um": 450.0,
+      "radius_mm": 15,
+      "mode_scope": "guided",
+      "grade": "A",
+      "admission": "inherited_A",
+      "value_db": 0.0911771559321072,
+      "verification_scope": "tested_nearby_controls_within_target",
+      "observed_sensitivity_db": 0.0015034203033019028,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "sources": [
+        "experiments/RSoft_FINAL/optical_database/s_bend_loss_final.csv:10",
+        "07_s_bend_final/h450_g0.0875_z1_p24_o0_BC_STBC_bend/75850ac71006bc69/attempt-1796053128734811600",
+        "07_s_bend_final/h450_g0.0875_z1_p24_o0_BC_STBC_straight/df2b46253057f6cf/attempt-1796052994361250700"
+      ],
+      "raw_power": {
+        "bend_output": 0.975730069860448,
+        "straight_output": 0.9964314000622027
+      }
+    },
+    {
+      "height_um": 700.0,
+      "radius_mm": 15,
+      "mode_scope": "fund",
+      "grade": "A",
+      "admission": "inherited_A",
+      "value_db": 0.09072833855778561,
+      "verification_scope": "tested_nearby_controls_within_target",
+      "observed_sensitivity_db": 0.001101014310423698,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "sources": [
+        "experiments/RSoft_FINAL/optical_database/s_bend_loss_final.csv:11",
+        "phase2:01_s_bend_convergence/h700_g0.125_z1_p24_o0_BC_STBC_bend/e81dd4c255b42044/attempt-1796047676278516000",
+        "phase2:01_s_bend_convergence/h700_g0.125_z1_p24_o0_BC_STBC_straight/ffeb1422ec3a989c/attempt-1796047546609990100"
+      ],
+      "raw_power": {
+        "bend_output": 0.9758409,
+        "straight_output": 0.9964416
+      }
+    },
+    {
+      "height_um": 700.0,
+      "radius_mm": 15,
+      "mode_scope": "guided",
+      "grade": "A",
+      "admission": "inherited_A",
+      "value_db": 0.07890432324023333,
+      "verification_scope": "tested_nearby_controls_within_target",
+      "observed_sensitivity_db": 0.0016725693460672292,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "sources": [
+        "experiments/RSoft_FINAL/optical_database/s_bend_loss_final.csv:11",
+        "phase2:01_s_bend_convergence/h700_g0.125_z1_p24_o0_BC_STBC_bend/e81dd4c255b42044/attempt-1796047676278516000",
+        "phase2:01_s_bend_convergence/h700_g0.125_z1_p24_o0_BC_STBC_straight/ffeb1422ec3a989c/attempt-1796047546609990100"
+      ],
+      "raw_power": {
+        "bend_output": 0.9785013250218844,
+        "straight_output": 0.996441600000003
+      }
+    }
+  ],
+  "historical_p3_scalar_receiver_projection": [
+    {
+      "angle_deg": 5.0,
+      "mode_scope": "fund",
+      "port": "P3",
+      "grade": "A",
+      "admission": "inherited_A",
+      "value_db": -18.310940673270636,
+      "observed_sensitivity_db": 0.03312484634260926,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "sources": [
+        "experiments/RSoft_FINAL/optical_database/crossing_crosstalk_final.csv:2",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a5_g0.125_z0.35_p24_pa2_pair/730a609642eb7394/attempt-1796052214850469900"
+      ],
+      "raw_power": {
+        "receiver_projection": 0.014753869327689259,
+        "blank_receiver_projection": 5.576510956805488e-06
+      }
+    },
+    {
+      "angle_deg": 5.0,
+      "mode_scope": "guided",
+      "port": "P3",
+      "grade": "A",
+      "admission": "inherited_A",
+      "value_db": -17.376420531200743,
+      "observed_sensitivity_db": 0.026343333827576032,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "sources": [
+        "experiments/RSoft_FINAL/optical_database/crossing_crosstalk_final.csv:4",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a5_g0.125_z0.35_p24_pa2_pair/730a609642eb7394/attempt-1796052214850469900"
+      ],
+      "raw_power": {
+        "receiver_projection": 0.018296075631938018,
+        "blank_receiver_projection": 3.106390449840457e-05
+      }
+    },
+    {
+      "angle_deg": 5.153763,
+      "mode_scope": "fund",
+      "port": "P3",
+      "grade": "A",
+      "admission": "inherited_A",
+      "value_db": -17.530426181403037,
+      "observed_sensitivity_db": 0.022728371230641642,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "sources": [
+        "experiments/RSoft_FINAL/optical_database/crossing_crosstalk_final.csv:6",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a5.153763_g0.125_z0.35_p24_pa2_pair/e0ea5c5c61831639/attempt-1796052643534876700"
+      ],
+      "raw_power": {
+        "receiver_projection": 0.01765864524552044,
+        "blank_receiver_projection": 5.467104491920902e-06
+      }
+    },
+    {
+      "angle_deg": 5.153763,
+      "mode_scope": "guided",
+      "port": "P3",
+      "grade": "A",
+      "admission": "inherited_A",
+      "value_db": -17.026923585778025,
+      "observed_sensitivity_db": 0.015382152444484376,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "sources": [
+        "experiments/RSoft_FINAL/optical_database/crossing_crosstalk_final.csv:8",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a5.153763_g0.125_z0.35_p24_pa2_pair/e0ea5c5c61831639/attempt-1796052643534876700"
+      ],
+      "raw_power": {
+        "receiver_projection": 0.019829311784711205,
+        "blank_receiver_projection": 3.093221681152222e-05
+      }
+    },
+    {
+      "angle_deg": 10.0,
+      "mode_scope": "fund",
+      "port": "P3",
+      "grade": "A",
+      "admission": "inherited_A",
+      "value_db": -22.21591493266629,
+      "observed_sensitivity_db": 0.6636771128804391,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "sources": [
+        "experiments/RSoft_FINAL/optical_database/crossing_crosstalk_final.csv:14",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a10_g0.125_z0.35_p24_pa2_pair/a26e1591e2e40a82/attempt-1796052886966517700"
+      ],
+      "raw_power": {
+        "receiver_projection": 0.006003555180675683,
+        "blank_receiver_projection": 4.699001996088117e-06
+      }
+    },
+    {
+      "angle_deg": 10.0,
+      "mode_scope": "guided",
+      "port": "P3",
+      "grade": "A",
+      "admission": "inherited_A",
+      "value_db": -17.49627106295997,
+      "observed_sensitivity_db": 0.15544287835207982,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "sources": [
+        "experiments/RSoft_FINAL/optical_database/crossing_crosstalk_final.csv:16",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a10_g0.125_z0.35_p24_pa2_pair/a26e1591e2e40a82/attempt-1796052886966517700"
+      ],
+      "raw_power": {
+        "receiver_projection": 0.017798069310743892,
+        "blank_receiver_projection": 2.3849634891309046e-05
+      }
+    },
+    {
+      "angle_deg": 15.0,
+      "mode_scope": "fund",
+      "port": "P3",
+      "grade": "A",
+      "admission": "inherited_A",
+      "value_db": -43.221828994282276,
+      "observed_sensitivity_db": 0.2966370323200991,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "sources": [
+        "experiments/RSoft_FINAL/optical_database/crossing_crosstalk_final.csv:22",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE4/02_crossing_crosstalk/a15_g0.1_z0.35_p24_pa2_pair/907e7e387b3a465e/attempt-1796120978138968400"
+      ],
+      "raw_power": {
+        "receiver_projection": 4.7623038419044436e-05,
+        "blank_receiver_projection": 5.2618997626511134e-08
+      }
+    },
+    {
+      "angle_deg": 20.0,
+      "mode_scope": "fund",
+      "port": "P3",
+      "grade": "A",
+      "admission": "inherited_A",
+      "value_db": -42.293852726664234,
+      "observed_sensitivity_db": 0.11845250069451652,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "sources": [
+        "experiments/RSoft_FINAL/optical_database/crossing_crosstalk_final.csv:26",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a20_g0.125_z0.35_p24_pa2_pair/09edaab307c663e2/attempt-1796053109040652200"
+      ],
+      "raw_power": {
+        "receiver_projection": 5.8967773133264176e-05,
+        "blank_receiver_projection": 7.4484036112654525e-09
+      }
+    },
+    {
+      "angle_deg": 20.0,
+      "mode_scope": "guided",
+      "port": "P3",
+      "grade": "A",
+      "admission": "inherited_A",
+      "value_db": -42.24535289641457,
+      "observed_sensitivity_db": 0.19708366876729144,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "sources": [
+        "experiments/RSoft_FINAL/optical_database/crossing_crosstalk_final.csv:28",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a20_g0.125_z0.35_p24_pa2_pair/09edaab307c663e2/attempt-1796053109040652200"
+      ],
+      "raw_power": {
+        "receiver_projection": 5.9629986408747795e-05,
+        "blank_receiver_projection": 9.921601737998179e-08
+      }
+    },
+    {
+      "angle_deg": 25.0,
+      "mode_scope": "fund",
+      "port": "P3",
+      "grade": "A",
+      "admission": "inherited_A",
+      "value_db": -50.83076636755166,
+      "observed_sensitivity_db": 0.36831607968758107,
+      "uncertainty_kind": "inherited_observed_sensitivity",
+      "sources": [
+        "experiments/RSoft_FINAL/optical_database/crossing_crosstalk_final.csv:30",
+        "experiments/RSoft_OPTICAL_VALIDATION_PHASE4/02_crossing_crosstalk/a25_g0.125_z0.35_p24_pa2_pair/af8db6e2206cb14d/attempt-1796121089741663800"
+      ],
+      "raw_power": {
+        "receiver_projection": 8.258921975918472e-06,
+        "blank_receiver_projection": 1.5783157464534508e-09
+      }
+    }
+  ]
+}

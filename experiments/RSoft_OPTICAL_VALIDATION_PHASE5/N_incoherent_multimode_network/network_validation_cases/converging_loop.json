@@ -1,0 +1,76 @@
+{
+  "case": "converging_loop",
+  "edges": [
+    [
+      "As",
+      "Aa",
+      1
+    ],
+    [
+      "Aa",
+      "Ba",
+      0.5
+    ],
+    [
+      "Ba",
+      "Aa",
+      0.5
+    ],
+    [
+      "Aa",
+      "At",
+      0.5
+    ]
+  ],
+  "input": "As",
+  "outputs": [
+    "At"
+  ],
+  "expected": [
+    [
+      0.5
+    ],
+    [
+      0.0
+    ],
+    [
+      0.16666666666666666
+    ]
+  ],
+  "observed": [
+    [
+      0.5
+    ],
+    [
+      0.0
+    ],
+    [
+      0.16666666666606034
+    ]
+  ],
+  "mask": [
+    [
+      true
+    ],
+    [
+      true
+    ],
+    [
+      true
+    ]
+  ],
+  "accepted_only": [
+    [
+      0.5
+    ],
+    [
+      0.0
+    ],
+    [
+      0.16666666666606034
+    ]
+  ],
+  "coverage": "analytic_synthetic",
+  "iterations": 41,
+  "tail_bound": 9.094947017729282e-13
+}

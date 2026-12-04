@@ -1,0 +1,84 @@
+{
+  "source_sha256": {
+    "REAL_GEOMETRY_REQUIREMENTS.csv": "1e953f6fdaa940b15e70693625e14a47572b0fea1c4c0510b8218fb59a28813b",
+    "geometry_evidence.json": "a64dd9c1dbe769247669ff888341493f3b426163df8f799bfc1e0ff0923868b1",
+    "EXPERIMENT_PRIORITY.json": "c92e57475a11f2b02730b73b04ac42b698ba76143c8a4413dc34ea1e648a1e8c",
+    "s_bend_loss_final.csv": "f3be9fdcd4f32a899ed0034e098c5cb69247de1600cd069006e79b0ebde2722d"
+  },
+  "schemes": {
+    "G4": 1024,
+    "variable_radius": 1024,
+    "G5": 1024,
+    "G6": 1024,
+    "G7": 1024,
+    "512_E1": 512,
+    "512_E2": 512,
+    "512_E3": 512,
+    "512_E4": 512
+  },
+  "transition_total": 14218,
+  "midpoint_total": 14218,
+  "priority_stage": "A",
+  "statuses": {
+    "covered_A_scalar_conditional": 69,
+    "uncovered_geometry": 1,
+    "not_applicable_no_transition": 1,
+    "covered_A_alias_of_512_E4": 7
+  },
+  "worksheet": "R15 equal-and-opposite tangent double arc",
+  "final_A_rows": 10,
+  "off_grid_pairs": 7,
+  "native_F_valid_cases": 6,
+  "thresholds_db": {
+    "fund": 0.005,
+    "retained_3": 0.002
+  },
+  "max_LOO_error_db": {
+    "error_fund_db": 0.07484485949051581,
+    "error_guided3_db": 0.035640941697215316
+  },
+  "query_mode": "exact_discrete_height_only",
+  "v2_admitted_new_rows": 0,
+  "native_queue_status": "finished",
+  "native_attempts": 6,
+  "controls": {
+    "base_to_fine_signed_delta_db": {
+      "lfund_db": 0.00131689465544034,
+      "lguided3_db": -0.00027031119028807227,
+      "lwindow_db": -0.004152519715258464
+    },
+    "plus_to_mirror_signed_delta_db": {
+      "lfund_db": 0.0,
+      "lguided3_db": 0.0,
+      "lwindow_db": 0.0
+    },
+    "mirror_relative_odd_phase_minus_180_deg": -2.99999999811007e-05,
+    "mirror_modal_loss_threshold_pass": true
+  },
+  "native_resource_measurements": {
+    "peak_concurrency": 2,
+    "n_samples": 393,
+    "cpu_peak": 99.7,
+    "cpu_mean": 72.15521628498728,
+    "mem_min_bytes": 5716971520,
+    "disk_min_bytes": 604909113344,
+    "rss_peak_bytes": 58671104,
+    "solver_processes": [],
+    "by_concurrency": {
+      "1": {
+        "samples": 175,
+        "cpu_mean": 49.24571428571428
+      },
+      "2": {
+        "samples": 218,
+        "cpu_mean": 90.54587155963303
+      }
+    }
+  },
+  "independent_projection": {
+    "fits": 6,
+    "max_abs_fund_fraction_delta": 1.3721762773810653e-06
+  },
+  "shared_queue_lock_reacquired": true,
+  "source_git_head": "922eb87d3aa174afe2ff72b4132c88d77dbf3cf3"
+}

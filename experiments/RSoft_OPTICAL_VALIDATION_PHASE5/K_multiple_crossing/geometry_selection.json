@@ -1,0 +1,1482 @@
+{
+  "scope": "Geometry-only derived K sampling from verified, coplanar released crossings; no new solver outcomes.",
+  "source_sha256": {
+    "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/J_real_geometry_crossing/K_HANDOFF.json": "e0273a6b8c54678e0fa4bd54f356b9051417b1ec3c880b5a258e4989885e747c",
+    "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/J_real_geometry_crossing/geometry_inventory.csv": "4a74a5da31c49a6969738d97c7a165717c5ecdf35692f5f3ec7d3e27bd10811b",
+    "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/J_real_geometry_crossing/k_neighbor_intervals.csv": "066ab73a81c4ba5f2ba74c17e8b9daa5f179717317645df9246ecb72bc4ef776"
+  },
+  "frozen_route_sources": {
+    "G4": {
+      "route_path": "experiments/variable_bend_radius_1024/00_baseline_frozen/routes_l3d.json",
+      "route_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753",
+      "routes": 1024,
+      "expected_events": 1283
+    },
+    "variable_radius": {
+      "route_path": "experiments/variable_bend_radius_1024/routes_l3d.json",
+      "route_sha256": "1cc5ba38a8479a860252b2e3d14f54d366cb6c6feee177208f5d0297bb001510",
+      "routes": 1024,
+      "expected_events": 1266
+    }
+  },
+  "validation": {
+    "event_count_by_scheme": {
+      "G4": 1283,
+      "variable_radius": 1266
+    },
+    "pair_count_by_scheme": {
+      "G4": 1919,
+      "variable_radius": 1885
+    },
+    "all_adjacent_pairs_rebuilt_from_J_event_inventory": true,
+    "native_route_hashes_verified": true
+  },
+  "screening": {
+    "scalar_angle_deg_max_inclusive": 25.0,
+    "angle_scope": "Geometry screen only; inspect monitor isolation, branch trajectories and launch before native solve.",
+    "local_context_um": 1000.0,
+    "context_scope": "Arclength plan-selection rule; no optical spacing threshold is implied.",
+    "order_statistics": "Ascending center chainage; index round(p*(n-1)/100), zero-based, ties by scheme/route/event key.",
+    "branch_sign": "CCW positive from the increasing shared tangent to the forward-aligned branch tangent; J's frozen marker retains its native a/b convention.",
+    "independence": "Rows are oriented along a shared route. Shared events, repeated branches, cross-scheme geometry reuse and shared clusters can correlate rows."
+  },
+  "spacing_distribution": {
+    "G4": {
+      "all": {
+        "count": 1919,
+        "station_spacing_order_statistics_um": {
+          "p00": {
+            "spacing_um": 105.67330444746403,
+            "rank_1_based": 1,
+            "pair": [
+              "G4",
+              "117",
+              "72",
+              "73"
+            ]
+          },
+          "p01": {
+            "spacing_um": 250.0,
+            "rank_1_based": 20,
+            "pair": [
+              "G4",
+              "155",
+              "109",
+              "106"
+            ]
+          },
+          "p05": {
+            "spacing_um": 278.6580460179664,
+            "rank_1_based": 97,
+            "pair": [
+              "G4",
+              "114",
+              "41",
+              "50"
+            ]
+          },
+          "p10": {
+            "spacing_um": 278.6580460179806,
+            "rank_1_based": 193,
+            "pair": [
+              "G4",
+              "725",
+              "500",
+              "499"
+            ]
+          },
+          "p25": {
+            "spacing_um": 1319.4539812553644,
+            "rank_1_based": 481,
+            "pair": [
+              "G4",
+              "666",
+              "960",
+              "963"
+            ]
+          },
+          "p50": {
+            "spacing_um": 6645.713680216062,
+            "rank_1_based": 960,
+            "pair": [
+              "G4",
+              "123",
+              "77",
+              "79"
+            ]
+          },
+          "p75": {
+            "spacing_um": 11154.129415661217,
+            "rank_1_based": 1439,
+            "pair": [
+              "G4",
+              "463",
+              "249",
+              "262"
+            ]
+          },
+          "p90": {
+            "spacing_um": 29743.71817321815,
+            "rank_1_based": 1727,
+            "pair": [
+              "G4",
+              "787",
+              "539",
+              "532"
+            ]
+          },
+          "p95": {
+            "spacing_um": 70387.0573246868,
+            "rank_1_based": 1823,
+            "pair": [
+              "G4",
+              "648",
+              "1251",
+              "1246"
+            ]
+          },
+          "p100": {
+            "spacing_um": 204122.6892285322,
+            "rank_1_based": 1919,
+            "pair": [
+              "G4",
+              "612",
+              "1068",
+              "1069"
+            ]
+          }
+        }
+      },
+      "both_angles_le_25": {
+        "count": 79,
+        "station_spacing_order_statistics_um": {
+          "p00": {
+            "spacing_um": 402.709911585049,
+            "rank_1_based": 1,
+            "pair": [
+              "G4",
+              "417",
+              "341",
+              "342"
+            ]
+          },
+          "p01": {
+            "spacing_um": 402.709911585049,
+            "rank_1_based": 2,
+            "pair": [
+              "G4",
+              "435",
+              "347",
+              "342"
+            ]
+          },
+          "p05": {
+            "spacing_um": 744.7138689947366,
+            "rank_1_based": 5,
+            "pair": [
+              "G4",
+              "623",
+              "652",
+              "653"
+            ]
+          },
+          "p10": {
+            "spacing_um": 1141.3923789318865,
+            "rank_1_based": 9,
+            "pair": [
+              "G4",
+              "671",
+              "679",
+              "667"
+            ]
+          },
+          "p25": {
+            "spacing_um": 2381.432255232475,
+            "rank_1_based": 21,
+            "pair": [
+              "G4",
+              "973",
+              "685",
+              "642"
+            ]
+          },
+          "p50": {
+            "spacing_um": 8517.455832453777,
+            "rank_1_based": 40,
+            "pair": [
+              "G4",
+              "527",
+              "668",
+              "660"
+            ]
+          },
+          "p75": {
+            "spacing_um": 19720.02977837453,
+            "rank_1_based": 59,
+            "pair": [
+              "G4",
+              "478",
+              "204",
+              "203"
+            ]
+          },
+          "p90": {
+            "spacing_um": 68821.61529080421,
+            "rank_1_based": 71,
+            "pair": [
+              "G4",
+              "759",
+              "591",
+              "592"
+            ]
+          },
+          "p95": {
+            "spacing_um": 81064.13554947084,
+            "rank_1_based": 75,
+            "pair": [
+              "G4",
+              "432",
+              "347",
+              "332"
+            ]
+          },
+          "p100": {
+            "spacing_um": 115216.2454033413,
+            "rank_1_based": 79,
+            "pair": [
+              "G4",
+              "28",
+              "158",
+              "141"
+            ]
+          }
+        }
+      }
+    },
+    "variable_radius": {
+      "all": {
+        "count": 1885,
+        "station_spacing_order_statistics_um": {
+          "p00": {
+            "spacing_um": 52.04985026898612,
+            "rank_1_based": 1,
+            "pair": [
+              "variable_radius",
+              "559",
+              "690",
+              "684"
+            ]
+          },
+          "p01": {
+            "spacing_um": 250.0,
+            "rank_1_based": 20,
+            "pair": [
+              "variable_radius",
+              "836",
+              "1209",
+              "1191"
+            ]
+          },
+          "p05": {
+            "spacing_um": 301.35593274370717,
+            "rank_1_based": 95,
+            "pair": [
+              "variable_radius",
+              "788",
+              "219",
+              "222"
+            ]
+          },
+          "p10": {
+            "spacing_um": 321.1827300178953,
+            "rank_1_based": 189,
+            "pair": [
+              "variable_radius",
+              "952",
+              "1142",
+              "1146"
+            ]
+          },
+          "p25": {
+            "spacing_um": 750.0,
+            "rank_1_based": 472,
+            "pair": [
+              "variable_radius",
+              "742",
+              "355",
+              "364"
+            ]
+          },
+          "p50": {
+            "spacing_um": 6751.329437757491,
+            "rank_1_based": 943,
+            "pair": [
+              "variable_radius",
+              "519",
+              "983",
+              "982"
+            ]
+          },
+          "p75": {
+            "spacing_um": 14360.645232959116,
+            "rank_1_based": 1414,
+            "pair": [
+              "variable_radius",
+              "712",
+              "1100",
+              "1098"
+            ]
+          },
+          "p90": {
+            "spacing_um": 35464.62028909637,
+            "rank_1_based": 1697,
+            "pair": [
+              "variable_radius",
+              "976",
+              "406",
+              "415"
+            ]
+          },
+          "p95": {
+            "spacing_um": 57850.62145626959,
+            "rank_1_based": 1791,
+            "pair": [
+              "variable_radius",
+              "411",
+              "7",
+              "33"
+            ]
+          },
+          "p100": {
+            "spacing_um": 199830.65249648114,
+            "rank_1_based": 1885,
+            "pair": [
+              "variable_radius",
+              "612",
+              "768",
+              "772"
+            ]
+          }
+        }
+      },
+      "both_angles_le_25": {
+        "count": 46,
+        "station_spacing_order_statistics_um": {
+          "p00": {
+            "spacing_um": 658.947626467679,
+            "rank_1_based": 1,
+            "pair": [
+              "variable_radius",
+              "623",
+              "197",
+              "202"
+            ]
+          },
+          "p01": {
+            "spacing_um": 658.947626467679,
+            "rank_1_based": 1,
+            "pair": [
+              "variable_radius",
+              "623",
+              "197",
+              "202"
+            ]
+          },
+          "p05": {
+            "spacing_um": 879.5833092795107,
+            "rank_1_based": 3,
+            "pair": [
+              "variable_radius",
+              "442",
+              "213",
+              "212"
+            ]
+          },
+          "p10": {
+            "spacing_um": 948.6272884943717,
+            "rank_1_based": 5,
+            "pair": [
+              "variable_radius",
+              "691",
+              "365",
+              "368"
+            ]
+          },
+          "p25": {
+            "spacing_um": 2236.819681962551,
+            "rank_1_based": 12,
+            "pair": [
+              "variable_radius",
+              "669",
+              "1246",
+              "1247"
+            ]
+          },
+          "p50": {
+            "spacing_um": 8230.34130016532,
+            "rank_1_based": 23,
+            "pair": [
+              "variable_radius",
+              "527",
+              "200",
+              "213"
+            ]
+          },
+          "p75": {
+            "spacing_um": 21203.268398810338,
+            "rank_1_based": 35,
+            "pair": [
+              "variable_radius",
+              "228",
+              "50",
+              "41"
+            ]
+          },
+          "p90": {
+            "spacing_um": 72036.35641609009,
+            "rank_1_based": 41,
+            "pair": [
+              "variable_radius",
+              "421",
+              "201",
+              "202"
+            ]
+          },
+          "p95": {
+            "spacing_um": 93648.02097728667,
+            "rank_1_based": 44,
+            "pair": [
+              "variable_radius",
+              "669",
+              "1247",
+              "1250"
+            ]
+          },
+          "p100": {
+            "spacing_um": 109543.88380512239,
+            "rank_1_based": 46,
+            "pair": [
+              "variable_radius",
+              "28",
+              "101",
+              "89"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "selected_pairs": [
+    {
+      "pair": [
+        "G4",
+        "114",
+        "41",
+        "50"
+      ],
+      "reasons": [
+        "all:p05"
+      ]
+    },
+    {
+      "pair": [
+        "G4",
+        "117",
+        "72",
+        "73"
+      ],
+      "reasons": [
+        "all:p00",
+        "minimum_t14_edge_gap"
+      ]
+    },
+    {
+      "pair": [
+        "G4",
+        "123",
+        "77",
+        "79"
+      ],
+      "reasons": [
+        "all:p50"
+      ]
+    },
+    {
+      "pair": [
+        "G4",
+        "155",
+        "109",
+        "106"
+      ],
+      "reasons": [
+        "all:p01"
+      ]
+    },
+    {
+      "pair": [
+        "G4",
+        "28",
+        "158",
+        "141"
+      ],
+      "reasons": [
+        "both_angles_le_25:p100"
+      ]
+    },
+    {
+      "pair": [
+        "G4",
+        "417",
+        "341",
+        "342"
+      ],
+      "reasons": [
+        "both_angles_le_25:p00",
+        "shortest_shallow_branch_order_CW_then_CW",
+        "planned_K1_short_shallow"
+      ]
+    },
+    {
+      "pair": [
+        "G4",
+        "432",
+        "341",
+        "347"
+      ],
+      "reasons": [
+        "shortest_shallow_branch_order_CCW_then_CW",
+        "triangle_third_side"
+      ]
+    },
+    {
+      "pair": [
+        "G4",
+        "432",
+        "347",
+        "332"
+      ],
+      "reasons": [
+        "both_angles_le_25:p95"
+      ]
+    },
+    {
+      "pair": [
+        "G4",
+        "435",
+        "347",
+        "342"
+      ],
+      "reasons": [
+        "both_angles_le_25:p01",
+        "shortest_shallow_branch_order_CCW_then_CCW",
+        "triangle_second_side"
+      ]
+    },
+    {
+      "pair": [
+        "G4",
+        "448",
+        "124",
+        "125"
+      ],
+      "reasons": [
+        "shortest_same_branch"
+      ]
+    },
+    {
+      "pair": [
+        "G4",
+        "463",
+        "249",
+        "262"
+      ],
+      "reasons": [
+        "all:p75"
+      ]
+    },
+    {
+      "pair": [
+        "G4",
+        "478",
+        "204",
+        "203"
+      ],
+      "reasons": [
+        "both_angles_le_25:p75"
+      ]
+    },
+    {
+      "pair": [
+        "G4",
+        "527",
+        "668",
+        "660"
+      ],
+      "reasons": [
+        "both_angles_le_25:p50"
+      ]
+    },
+    {
+      "pair": [
+        "G4",
+        "535",
+        "679",
+        "662"
+      ],
+      "reasons": [
+        "shallow_shared_curvature_change",
+        "shortest_shallow_branch_order_CW_then_CCW"
+      ]
+    },
+    {
+      "pair": [
+        "G4",
+        "612",
+        "1068",
+        "1069"
+      ],
+      "reasons": [
+        "all:p100"
+      ]
+    },
+    {
+      "pair": [
+        "G4",
+        "623",
+        "652",
+        "653"
+      ],
+      "reasons": [
+        "both_angles_le_25:p05",
+        "planned_K2_three_consecutive"
+      ]
+    },
+    {
+      "pair": [
+        "G4",
+        "623",
+        "653",
+        "656"
+      ],
+      "reasons": [
+        "shallow_both_branch_radii_differ_from_shared",
+        "planned_K2_three_consecutive"
+      ]
+    },
+    {
+      "pair": [
+        "G4",
+        "648",
+        "1251",
+        "1246"
+      ],
+      "reasons": [
+        "all:p95"
+      ]
+    },
+    {
+      "pair": [
+        "G4",
+        "666",
+        "960",
+        "963"
+      ],
+      "reasons": [
+        "all:p25"
+      ]
+    },
+    {
+      "pair": [
+        "G4",
+        "671",
+        "679",
+        "667"
+      ],
+      "reasons": [
+        "both_angles_le_25:p10"
+      ]
+    },
+    {
+      "pair": [
+        "G4",
+        "725",
+        "500",
+        "499"
+      ],
+      "reasons": [
+        "all:p10"
+      ]
+    },
+    {
+      "pair": [
+        "G4",
+        "743",
+        "579",
+        "581"
+      ],
+      "reasons": [
+        "smallest_event_angle_then_shortest_spacing"
+      ]
+    },
+    {
+      "pair": [
+        "G4",
+        "759",
+        "591",
+        "592"
+      ],
+      "reasons": [
+        "both_angles_le_25:p90"
+      ]
+    },
+    {
+      "pair": [
+        "G4",
+        "787",
+        "539",
+        "532"
+      ],
+      "reasons": [
+        "all:p90"
+      ]
+    },
+    {
+      "pair": [
+        "G4",
+        "973",
+        "685",
+        "642"
+      ],
+      "reasons": [
+        "both_angles_le_25:p25"
+      ]
+    },
+    {
+      "pair": [
+        "variable_radius",
+        "228",
+        "50",
+        "41"
+      ],
+      "reasons": [
+        "both_angles_le_25:p75"
+      ]
+    },
+    {
+      "pair": [
+        "variable_radius",
+        "230",
+        "659",
+        "652"
+      ],
+      "reasons": [
+        "shortest_shallow_branch_order_CW_then_CCW"
+      ]
+    },
+    {
+      "pair": [
+        "variable_radius",
+        "28",
+        "101",
+        "89"
+      ],
+      "reasons": [
+        "both_angles_le_25:p100"
+      ]
+    },
+    {
+      "pair": [
+        "variable_radius",
+        "411",
+        "7",
+        "33"
+      ],
+      "reasons": [
+        "all:p95"
+      ]
+    },
+    {
+      "pair": [
+        "variable_radius",
+        "421",
+        "201",
+        "202"
+      ],
+      "reasons": [
+        "both_angles_le_25:p90"
+      ]
+    },
+    {
+      "pair": [
+        "variable_radius",
+        "436",
+        "510",
+        "509"
+      ],
+      "reasons": [
+        "shortest_same_branch"
+      ]
+    },
+    {
+      "pair": [
+        "variable_radius",
+        "442",
+        "213",
+        "212"
+      ],
+      "reasons": [
+        "both_angles_le_25:p05",
+        "shortest_shallow_branch_order_CW_then_CW"
+      ]
+    },
+    {
+      "pair": [
+        "variable_radius",
+        "519",
+        "983",
+        "982"
+      ],
+      "reasons": [
+        "all:p50"
+      ]
+    },
+    {
+      "pair": [
+        "variable_radius",
+        "527",
+        "200",
+        "213"
+      ],
+      "reasons": [
+        "both_angles_le_25:p50"
+      ]
+    },
+    {
+      "pair": [
+        "variable_radius",
+        "559",
+        "690",
+        "684"
+      ],
+      "reasons": [
+        "all:p00",
+        "minimum_t14_edge_gap"
+      ]
+    },
+    {
+      "pair": [
+        "variable_radius",
+        "612",
+        "768",
+        "772"
+      ],
+      "reasons": [
+        "all:p100"
+      ]
+    },
+    {
+      "pair": [
+        "variable_radius",
+        "623",
+        "193",
+        "195"
+      ],
+      "reasons": [
+        "shallow_shared_curvature_change"
+      ]
+    },
+    {
+      "pair": [
+        "variable_radius",
+        "623",
+        "197",
+        "202"
+      ],
+      "reasons": [
+        "both_angles_le_25:p00",
+        "both_angles_le_25:p01",
+        "shallow_both_branch_radii_differ_from_shared",
+        "shortest_shallow_branch_order_CCW_then_CCW"
+      ]
+    },
+    {
+      "pair": [
+        "variable_radius",
+        "669",
+        "1246",
+        "1247"
+      ],
+      "reasons": [
+        "both_angles_le_25:p25"
+      ]
+    },
+    {
+      "pair": [
+        "variable_radius",
+        "669",
+        "1247",
+        "1250"
+      ],
+      "reasons": [
+        "both_angles_le_25:p95"
+      ]
+    },
+    {
+      "pair": [
+        "variable_radius",
+        "691",
+        "365",
+        "368"
+      ],
+      "reasons": [
+        "both_angles_le_25:p10"
+      ]
+    },
+    {
+      "pair": [
+        "variable_radius",
+        "712",
+        "1100",
+        "1098"
+      ],
+      "reasons": [
+        "all:p75"
+      ]
+    },
+    {
+      "pair": [
+        "variable_radius",
+        "742",
+        "355",
+        "364"
+      ],
+      "reasons": [
+        "all:p25"
+      ]
+    },
+    {
+      "pair": [
+        "variable_radius",
+        "747",
+        "409",
+        "410"
+      ],
+      "reasons": [
+        "shortest_shallow_branch_order_CCW_then_CW"
+      ]
+    },
+    {
+      "pair": [
+        "variable_radius",
+        "788",
+        "219",
+        "222"
+      ],
+      "reasons": [
+        "all:p05"
+      ]
+    },
+    {
+      "pair": [
+        "variable_radius",
+        "836",
+        "1209",
+        "1191"
+      ],
+      "reasons": [
+        "all:p01"
+      ]
+    },
+    {
+      "pair": [
+        "variable_radius",
+        "952",
+        "1142",
+        "1146"
+      ],
+      "reasons": [
+        "all:p10"
+      ]
+    },
+    {
+      "pair": [
+        "variable_radius",
+        "976",
+        "406",
+        "415"
+      ],
+      "reasons": [
+        "all:p90"
+      ]
+    },
+    {
+      "pair": [
+        "variable_radius",
+        "976",
+        "417",
+        "406"
+      ],
+      "reasons": [
+        "smallest_event_angle_then_shortest_spacing"
+      ]
+    }
+  ],
+  "k2_real_geometry": {
+    "G4": {
+      "three_consecutive": {
+        "count": 1391,
+        "shortest_max_gap": {
+          "route": "627",
+          "events": [
+            "1110",
+            "1161",
+            "1160"
+          ],
+          "other_routes": [
+            "515",
+            "679",
+            "675"
+          ],
+          "center_gaps_um": [
+            250.0,
+            249.9999999999858
+          ],
+          "angles_deg": [
+            90.0,
+            90.0,
+            90.0
+          ],
+          "maximum_gap_um": 250.0,
+          "span_um": 499.9999999999858
+        },
+        "all_angles_le_25_count": 28,
+        "shallow_shortest_max_gap": {
+          "route": "623",
+          "events": [
+            "652",
+            "653",
+            "656"
+          ],
+          "other_routes": [
+            "415",
+            "418",
+            "421"
+          ],
+          "center_gaps_um": [
+            744.7138689947366,
+            658.947626467679
+          ],
+          "angles_deg": [
+            18.194872338766768,
+            21.03946978131722,
+            23.556464309101298
+          ],
+          "maximum_gap_um": 744.7138689947366,
+          "span_um": 1403.6614954624156
+        }
+      },
+      "same_two_routes_adjacent_crossings": {
+        "count_oriented_route_occurrences": 37,
+        "count_unique_event_pairs": 23,
+        "shortest": {
+          "scheme": "G4",
+          "shared_route": "448",
+          "event_1": "124",
+          "event_2": "125",
+          "shared_arm_1": "b",
+          "shared_arm_2": "b",
+          "event_1_station_mm": "105.73441997089401",
+          "event_2_station_mm": "114.60026817650055",
+          "center_spacing_um": "8865.84820560654",
+          "other_route_1": "217",
+          "angle_deg_1": "9.41895885953608",
+          "signed_branch_1": "P4",
+          "native_kappa_shared_mm_inv_1": "0.06666666666666667",
+          "native_kappa_other_mm_inv_1": "-0.06666666666666667",
+          "nearest_joint_shared_um_1": "4237.909895461925",
+          "nearest_joint_other_um_1": "3408.170041415886",
+          "nearest_lift_shared_um_1": "50946.53699158613",
+          "nearest_lift_other_um_1": "80767.963953431",
+          "crossing_residual_um_1": "1.4210854715202004e-11",
+          "other_route_2": "217",
+          "angle_deg_2": "26.318949808230766",
+          "signed_branch_2": "P4",
+          "native_kappa_shared_mm_inv_2": "-0.06666666666666667",
+          "native_kappa_other_mm_inv_2": "-0.06666666666666667",
+          "nearest_joint_shared_um_2": "4627.938310144615",
+          "nearest_joint_other_um_2": "11187.64066474698",
+          "nearest_lift_shared_um_2": "42080.68878597959",
+          "nearest_lift_other_um_2": "71801.82975767042",
+          "crossing_residual_um_2": "7.105427357601002e-12",
+          "t7_event_1_start_mm": "105.69164136066452",
+          "t7_event_1_start_status": "threshold_exit",
+          "t7_event_1_end_mm": "105.77718866291062",
+          "t7_event_1_end_status": "threshold_exit",
+          "t7_event_2_start_mm": "114.58444790977691",
+          "t7_event_2_start_status": "threshold_exit",
+          "t7_event_2_end_mm": "114.61602472252106",
+          "t7_event_2_end_status": "threshold_exit",
+          "t7_edge_gap_um": "8807.259246866295",
+          "t14_event_1_start_mm": "105.64885251178757",
+          "t14_event_1_start_status": "threshold_exit",
+          "t14_event_1_end_mm": "105.8199477571489",
+          "t14_event_1_end_status": "threshold_exit",
+          "t14_event_2_start_mm": "114.56856308311676",
+          "t14_event_2_start_status": "threshold_exit",
+          "t14_event_2_end_mm": "114.63171841758941",
+          "t14_event_2_end_status": "threshold_exit",
+          "t14_edge_gap_um": "8748.615325967861"
+        }
+      },
+      "three_route_triangle_with_at_least_one_adjacent_leg": {
+        "count": 336,
+        "shortest_max_leg": {
+          "routes": [
+            "542",
+            "562",
+            "698"
+          ],
+          "events": [
+            "868",
+            "872",
+            "877"
+          ],
+          "route_leg_gaps_um": {
+            "562": 244.8498028877708,
+            "698": 139.60109847218405,
+            "542": 224.3208740663647
+          },
+          "maximum_leg_gap_um": 244.8498028877708,
+          "angles_deg_by_event": {
+            "877": 64.32071138054314,
+            "868": 34.22780044617607,
+            "872": 81.3730734413214
+          }
+        },
+        "all_angles_le_25_count": 9,
+        "shallow_shortest_max_leg": {
+          "routes": [
+            "417",
+            "432",
+            "435"
+          ],
+          "events": [
+            "341",
+            "342",
+            "347"
+          ],
+          "route_leg_gaps_um": {
+            "432": 793.8665950743733,
+            "417": 402.709911585049,
+            "435": 402.709911585049
+          },
+          "maximum_leg_gap_um": 793.8665950743733,
+          "angles_deg_by_event": {
+            "341": 10.475313843229488,
+            "347": 10.475313843229628,
+            "342": 17.874150579537787
+          }
+        },
+        "max_leg_le_1000_um_count": 6
+      },
+      "four_consecutive_distinct_branches": {
+        "count": 856,
+        "shortest_max_gap": {
+          "route": "495",
+          "events": [
+            "354",
+            "351",
+            "344",
+            "335"
+          ],
+          "other_routes": [
+            "441",
+            "438",
+            "417",
+            "228"
+          ],
+          "center_gaps_um": [
+            250.0,
+            250.0,
+            250.0
+          ],
+          "angles_deg": [
+            90.0,
+            90.0,
+            90.0,
+            90.0
+          ],
+          "maximum_gap_um": 250.0,
+          "span_um": 750.0
+        }
+      },
+      "crossing_then_arc_from_line": {
+        "within_1000_um_count_route_occurrences": 11,
+        "shortest": {
+          "route": "121",
+          "event": "54",
+          "angle_deg": 84.14549287706153,
+          "crossing_primitive": "2:2",
+          "crossing_primitive_kind": "line",
+          "downstream_primitive": "2:3",
+          "downstream_primitive_kind": "arc",
+          "intervening_piece_count": 0,
+          "distance_um_along_increasing_route": 140.7381867299904
+        },
+        "shortest_angle_le_25": {
+          "route": "535",
+          "event": "679",
+          "angle_deg": 10.475313843229419,
+          "crossing_primitive": "2:0",
+          "crossing_primitive_kind": "line",
+          "downstream_primitive": "2:1",
+          "downstream_primitive_kind": "arc",
+          "intervening_piece_count": 0,
+          "distance_um_along_increasing_route": 539.90802334107
+        }
+      },
+      "crossing_then_lift": {
+        "within_1000_um_count_route_occurrences": 2,
+        "shortest": {
+          "route": "947",
+          "event": "558",
+          "angle_deg": 40.25322479663493,
+          "crossing_primitive": "2:6",
+          "crossing_primitive_kind": "arc",
+          "downstream_primitive": "3:0",
+          "downstream_primitive_kind": "transition",
+          "intervening_piece_count": 0,
+          "distance_um_along_increasing_route": 492.67892834365057
+        },
+        "shortest_angle_le_25": {
+          "route": "672",
+          "event": "710",
+          "angle_deg": 10.475313843229138,
+          "crossing_primitive": "2:6",
+          "crossing_primitive_kind": "line",
+          "downstream_primitive": "3:0",
+          "downstream_primitive_kind": "transition",
+          "intervening_piece_count": 0,
+          "distance_um_along_increasing_route": 2727.178028658841
+        }
+      }
+    },
+    "variable_radius": {
+      "three_consecutive": {
+        "count": 1355,
+        "shortest_max_gap": {
+          "route": "5",
+          "events": [
+            "159",
+            "158",
+            "157"
+          ],
+          "other_routes": [
+            "667",
+            "663",
+            "659"
+          ],
+          "center_gaps_um": [
+            250.0,
+            250.0
+          ],
+          "angles_deg": [
+            90.0,
+            90.0,
+            90.0
+          ],
+          "maximum_gap_um": 250.0,
+          "span_um": 500.0
+        },
+        "all_angles_le_25_count": 10,
+        "shallow_shortest_max_gap": {
+          "route": "623",
+          "events": [
+            "196",
+            "197",
+            "202"
+          ],
+          "other_routes": [
+            "415",
+            "418",
+            "421"
+          ],
+          "center_gaps_um": [
+            744.7138689947366,
+            658.947626467679
+          ],
+          "angles_deg": [
+            18.194872338766768,
+            21.03946978131722,
+            23.556464309101298
+          ],
+          "maximum_gap_um": 744.7138689947366,
+          "span_um": 1403.6614954624156
+        }
+      },
+      "same_two_routes_adjacent_crossings": {
+        "count_oriented_route_occurrences": 39,
+        "count_unique_event_pairs": 25,
+        "shortest": {
+          "scheme": "variable_radius",
+          "shared_route": "436",
+          "event_1": "510",
+          "event_2": "509",
+          "shared_arm_1": "b",
+          "shared_arm_2": "b",
+          "event_1_station_mm": "10.496569779511175",
+          "event_2_station_mm": "21.317000433165774",
+          "center_spacing_um": "10820.4306536546",
+          "other_route_1": "338",
+          "angle_deg_1": "29.61922404020902",
+          "signed_branch_1": "P4",
+          "native_kappa_shared_mm_inv_1": "-0.06666666666666667",
+          "native_kappa_other_mm_inv_1": "-0.06666666666666667",
+          "nearest_joint_shared_um_1": "4974.3899609829095",
+          "nearest_joint_other_um_1": "9027.109410126826",
+          "nearest_lift_shared_um_1": "6780.540770984057",
+          "nearest_lift_other_um_1": "31958.39413312683",
+          "crossing_residual_um_1": "0.0",
+          "other_route_2": "338",
+          "angle_deg_2": "9.086389407432629",
+          "signed_branch_2": "P4",
+          "native_kappa_shared_mm_inv_2": "0.06666666666666667",
+          "native_kappa_other_mm_inv_2": "-0.06666666666666667",
+          "nearest_joint_shared_um_2": "5846.04069267169",
+          "nearest_joint_other_um_2": "3530.078855124728",
+          "nearest_lift_shared_um_2": "17600.971424638657",
+          "nearest_lift_other_um_2": "42963.15076979873",
+          "crossing_residual_um_2": "0.0",
+          "t7_event_1_start_mm": "10.482428345795354",
+          "t7_event_1_start_status": "threshold_exit",
+          "t7_event_1_end_mm": "10.510755189057074",
+          "t7_event_1_end_status": "threshold_exit",
+          "t7_event_2_start_mm": "21.272680257994875",
+          "t7_event_2_start_status": "threshold_exit",
+          "t7_event_2_end_mm": "21.3613308927605",
+          "t7_event_2_end_status": "threshold_exit",
+          "t7_edge_gap_um": "10761.9250689378",
+          "t14_event_1_start_mm": "10.468330384369573",
+          "t14_event_1_start_status": "threshold_exit",
+          "t14_event_1_end_mm": "10.52498504745551",
+          "t14_event_1_end_status": "threshold_exit",
+          "t14_event_2_start_mm": "21.2283699552605",
+          "t14_event_2_start_status": "threshold_exit",
+          "t14_event_2_end_mm": "21.405672018248783",
+          "t14_event_2_end_status": "threshold_exit",
+          "t14_edge_gap_um": "10703.38490780499"
+        }
+      },
+      "three_route_triangle_with_at_least_one_adjacent_leg": {
+        "count": 278,
+        "shortest_max_leg": {
+          "routes": [
+            "559",
+            "744",
+            "980"
+          ],
+          "events": [
+            "684",
+            "690",
+            "720"
+          ],
+          "route_leg_gaps_um": {
+            "744": 87.05859216874501,
+            "980": 67.65096683182037,
+            "559": 52.04985026898612
+          },
+          "maximum_leg_gap_um": 87.05859216874501,
+          "angles_deg_by_event": {
+            "720": 36.64349781051104,
+            "684": 50.86527067621415,
+            "690": 87.38408437189027
+          }
+        },
+        "all_angles_le_25_count": 0,
+        "shallow_shortest_max_leg": null,
+        "max_leg_le_1000_um_count": 4
+      },
+      "four_consecutive_distinct_branches": {
+        "count": 838,
+        "shortest_max_gap": {
+          "route": "5",
+          "events": [
+            "160",
+            "159",
+            "158",
+            "157"
+          ],
+          "other_routes": [
+            "671",
+            "667",
+            "663",
+            "659"
+          ],
+          "center_gaps_um": [
+            250.0,
+            250.0,
+            250.0
+          ],
+          "angles_deg": [
+            90.0,
+            90.0,
+            90.0,
+            90.0
+          ],
+          "maximum_gap_um": 250.0,
+          "span_um": 750.0
+        }
+      },
+      "crossing_then_arc_from_line": {
+        "within_1000_um_count_route_occurrences": 22,
+        "shortest": {
+          "route": "527",
+          "event": "210",
+          "angle_deg": 87.54371427641804,
+          "crossing_primitive": "2:0",
+          "crossing_primitive_kind": "line",
+          "downstream_primitive": "2:1",
+          "downstream_primitive_kind": "arc",
+          "intervening_piece_count": 0,
+          "distance_um_along_increasing_route": 108.92118490588132
+        },
+        "shortest_angle_le_25": {
+          "route": "499",
+          "event": "145",
+          "angle_deg": 9.068721546032688,
+          "crossing_primitive": "2:0",
+          "crossing_primitive_kind": "line",
+          "downstream_primitive": "2:1",
+          "downstream_primitive_kind": "arc",
+          "intervening_piece_count": 0,
+          "distance_um_along_increasing_route": 2724.804802770394
+        }
+      },
+      "crossing_then_lift": {
+        "within_1000_um_count_route_occurrences": 2,
+        "shortest": {
+          "route": "947",
+          "event": "380",
+          "angle_deg": 40.25322479663482,
+          "crossing_primitive": "2:6",
+          "crossing_primitive_kind": "arc",
+          "downstream_primitive": "3:0",
+          "downstream_primitive_kind": "transition",
+          "intervening_piece_count": 0,
+          "distance_um_along_increasing_route": 492.67892834365057
+        },
+        "shortest_angle_le_25": {
+          "route": "230",
+          "event": "652",
+          "angle_deg": 10.475313843229419,
+          "crossing_primitive": "2:5",
+          "crossing_primitive_kind": "line",
+          "downstream_primitive": "3:0",
+          "downstream_primitive_kind": "transition",
+          "intervening_piece_count": 0,
+          "distance_um_along_increasing_route": 2727.178028658898
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "method": "private_console_ctrl_c",
+  "request_utc": "2026-12-04T04:58:11.928339+00:00",
+  "verified_utc": "2026-12-04T05:01:35.001704+00:00",
+  "coordinator_pid": 32148,
+  "before": {
+    "timestamp_utc": "2026-12-04T04:58:11.094328+00:00",
+    "native_processes": [],
+    "p1_processes": [
+      {
+        "pid": 32148,
+        "created": 1796353909.81513,
+        "script": "p1_dispatch.py"
+      }
+    ],
+    "locks": {
+      "global_coordinator": true,
+      "p1_queue": true,
+      "p1_native": false
+    },
+    "shared_services": [
+      [
+        "lmgrd.exe",
+        6812,
+        1796230666.6061532
+      ],
+      [
+        "lmgrd.exe",
+        8988,
+        1796230666.8066847
+      ],
+      [
+        "rslmd.exe",
+        7136,
+        1796230666.6172795
+      ],
+      [
+        "smpd.exe",
+        6980,
+        1796230666.6112733
+      ],
+      [
+        "snpslmd.exe",
+        24276,
+        1796360006.5922034
+      ]
+    ]
+  },
+  "after": {
+    "timestamp_utc": "2026-12-04T05:01:34.264772+00:00",
+    "native_processes": [],
+    "p1_processes": [],
+    "locks": {
+      "global_coordinator": false,
+      "p1_queue": false,
+      "p1_native": false
+    },
+    "shared_services": [
+      [
+        "lmgrd.exe",
+        6812,
+        1796230666.6061532
+      ],
+      [
+        "lmgrd.exe",
+        8988,
+        1796230666.8066847
+      ],
+      [
+        "rslmd.exe",
+        7136,
+        1796230666.6172795
+      ],
+      [
+        "smpd.exe",
+        6980,
+        1796230666.6112733
+      ],
+      [
+        "snpslmd.exe",
+        24276,
+        1796360006.5922034
+      ]
+    ]
+  },
+  "python_interrupt_seen": true,
+  "python_exit_evidence": [
+    "    for row in plan[:6]]",
+    "  File \"<recovery-root>\\rsoft-crossing-p1\\experiments\\RSoft_CROSSING_ANGLE_CONVERGENCE\\03_fullwave_angle_sweep\\p1_dispatch.py\", line 231, in main",
+    "    ap.add_argument(\"--commit\", action=\"store_true\")",
+    "  File \"<recovery-root>\\rsoft-crossing-p1\\experiments\\RSoft_CROSSING_ANGLE_CONVERGENCE\\03_fullwave_angle_sweep\\p1_dispatch.py\", line 174, in run",
+    "    config = read(HERE / \"p1_config_lock.json\")",
+    "  File \"<recovery-root>\\rsoft-crossing-p1\\experiments\\RSoft_CROSSING_ANGLE_CONVERGENCE\\03_fullwave_angle_sweep\\p1_dispatch.py\", line 211, in ready_for_cases",
+    "    if not args.watch:",
+    "  File \"<recovery-root>\\AppData\\Local\\Programs\\Python\\Python310\\lib\\threading.py\", line 607, in wait",
+    "    signaled = self._cond.wait(timeout)",
+    "  File \"<recovery-root>\\AppData\\Local\\Programs\\Python\\Python310\\lib\\threading.py\", line 324, in wait",
+    "    gotit = waiter.acquire(True, timeout)",
+    "KeyboardInterrupt"
+  ],
+  "no_new_native": true,
+  "persistent_pause": true
+}

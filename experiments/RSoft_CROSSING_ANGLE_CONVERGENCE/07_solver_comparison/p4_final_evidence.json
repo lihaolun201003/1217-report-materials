@@ -1,0 +1,2971 @@
+{
+  "pins": {
+    "p0": "a126185ffbc610d494368a7a914739bc673230d7",
+    "p1": "0329abf1a87cae074d8155a4e7ea8a9b3c942fd0",
+    "p2": "db049187d471e78d94a993780cc4e890180a6260",
+    "previous_p4_plan": "a4ce7897e00c131f89647658a4ec8a0934ed9784"
+  },
+  "exact_turn_angle_count": 7,
+  "exact_angle_beamprop_archive_count": 7,
+  "exact_angle_fullwave_qualified_relative_count": 2,
+  "aligned_cross_solver_accepted_count": 0,
+  "all_native_dispatch_disabled": true,
+  "beamprop": [
+    {
+      "angle_deg": "5",
+      "stage": "baseline",
+      "grid_um": "0.25",
+      "step_um": "0.35",
+      "pad_um": "24",
+      "pade_order": "2",
+      "boundary": "BC_STBC",
+      "grid_shift_fraction_xy": "0",
+      "evidence_commit": "a126185ffbc610d494368a7a914739bc673230d7",
+      "p4_status": "unavailable_forward_BPM",
+      "reflection_status": "unavailable_forward_BPM",
+      "pair_evidence": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a5_g0.25_z0.35_p24_pa2_pair/faff68b6bd852d43/attempt-1796053323710182000",
+      "pair_design_sha256": "1d73de06c2a52db79e5c45ec37e136f39605159134fad2033b75676033020598",
+      "pair_monitor_sha256": "836190ea1b5fad8a443dc29fa0da405cb894a0228639c3c59b201ef65da7866a",
+      "pair_log_sha256": "676243eef5ba0d51053276bda4c79a449e7348726c995f9fe0b8d4ddb24b35b4",
+      "pair_basis_sha256": "{\"basis0.dat\": \"9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a\", \"basis1.dat\": \"db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83\", \"basis2.dat\": \"7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d\"}",
+      "pair_solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+      "pair_options": "{\"monitor_step_size\": 4, \"num_threads\": 2}",
+      "control_evidence": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a5_g0.25_z0.35_p24_pa2_control/3bb9bb92f3e96363/attempt-1796053256690979500",
+      "control_design_sha256": "a31c381b56a24c28c19f3a620124f82ea0f6ab7f13fd0983f7b02c03bbe0f57d",
+      "control_monitor_sha256": "2a8d46d2e9fef0426095424f1ca6763b2538e18ff4ca8a54c6d612d195471951",
+      "control_log_sha256": "8db470dce2ff35fe5b2964663c0259010ab0b302c127bb8000459f4b38788088",
+      "control_basis_sha256": "{\"basis0.dat\": \"9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a\", \"basis1.dat\": \"db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83\", \"basis2.dat\": \"7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d\"}",
+      "control_solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+      "control_options": "{\"monitor_step_size\": 4, \"num_threads\": 2}",
+      "separated_tail_samples": 4,
+      "length_um": 594.3627197435899,
+      "source_z_centered_um": -297.18135987179494,
+      "output_z_native_um": 591.85,
+      "output_z_centered_um": 294.6686401282051,
+      "output_center_separation_x_um": 25.780165507818122,
+      "tilted_endpoint_arclength_um": 295.7942264626139,
+      "pair_input_fund_overlap": 0.9963838,
+      "control_input_fund_overlap": 0.9963838,
+      "pair_input_oblique_overlap": 8.283063213191542e-12,
+      "p2_mode0_power_per_input": 0.8835486887683239,
+      "p2_mode1_power_per_input": 0.06278702042325458,
+      "p2_mode2_power_per_input": 3.3555593738075627e-31,
+      "fund_il_db": 0.5381475431820271,
+      "fund_p3_blank_power": 4.168664725379918e-06,
+      "fund_p3_floor_power": 2.4809716898248e-05,
+      "fund_p3_threshold_db": -36.05378191400108,
+      "fund_p3_candidate_db": -18.277815826928027,
+      "fund_p3_status": "candidate_above_background",
+      "scalar3_il_db": 0.24000012878132096,
+      "scalar3_p3_blank_power": 2.7726906037613216e-05,
+      "scalar3_p3_floor_power": 8.55875015230087e-05,
+      "scalar3_p3_threshold_db": -30.675896513964602,
+      "scalar3_p3_candidate_db": -17.350077197373167,
+      "scalar3_p3_status": "candidate_above_background",
+      "domain_xyz_um": [
+        [
+          -50.0,
+          50.0
+        ],
+        [
+          -24.0,
+          24.0
+        ],
+        [
+          0,
+          594.3627197435899
+        ]
+      ],
+      "mode_scope": "forward scalar fundamental and summed three spatial modes",
+      "monitor_plane": "native BPM P2 z; P3 angle-tilt requested on same exit slice",
+      "valid_backwards_channels": false
+    },
+    {
+      "angle_deg": "5",
+      "stage": "fine_grid_and_step",
+      "grid_um": "0.0875",
+      "step_um": "0.125",
+      "pad_um": "24",
+      "pade_order": "2",
+      "boundary": "BC_STBC",
+      "grid_shift_fraction_xy": "0",
+      "evidence_commit": "db049187d471e78d94a993780cc4e890180a6260",
+      "p4_status": "unavailable_forward_BPM",
+      "reflection_status": "unavailable_forward_BPM",
+      "pair_evidence": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/02_beamprop_angle_sweep/native_local/a5_g0.0875_z0.125_p24_pa2_pair/attempt-1796307881093427100",
+      "pair_design_sha256": "9a128052da2d0bec43f0a2e361f5e03cdb88246c46c2d7c58b61d3c880d84c78",
+      "pair_monitor_sha256": "988c9a7ce9e917991b131ef9f13f062b662a3aca9fcde290f78f6693ec5bf58e",
+      "pair_log_sha256": "a8f50a03f5758cd67f35d5471a45009de4a65e7aa0ff561ba4ad6488f4f5efe3",
+      "pair_basis_sha256": "{\"basis0.dat\": \"9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a\", \"basis1.dat\": \"db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83\", \"basis2.dat\": \"7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d\"}",
+      "pair_solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+      "pair_options": "{\"monitor_step_size\": 4, \"num_threads\": 2}",
+      "control_evidence": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/02_beamprop_angle_sweep/native_local/a5_g0.0875_z0.125_p24_pa2_control/attempt-1796307589695952600",
+      "control_design_sha256": "47686d45d73553844bf89609bce5b8f5f362a50a0a8c012a00f2fb8b2beb87a4",
+      "control_monitor_sha256": "222f3c3bac99d7a24cdda4b6c27e7abb5ad5cea3a3224fdf520425fbf7633213",
+      "control_log_sha256": "01b89439c8f4167481d4db192409e9cc2aa97aad58bdc8731b265898b2beb35a",
+      "control_basis_sha256": "{\"basis0.dat\": \"9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a\", \"basis1.dat\": \"db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83\", \"basis2.dat\": \"7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d\"}",
+      "control_solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+      "control_options": "{\"monitor_step_size\": 4, \"num_threads\": 2}",
+      "separated_tail_samples": 4,
+      "length_um": 594.3627197435899,
+      "source_z_centered_um": -297.18135987179494,
+      "output_z_native_um": 592.0,
+      "output_z_centered_um": 294.81864012820506,
+      "output_center_separation_x_um": 25.79328880734701,
+      "tilted_endpoint_arclength_um": 295.9447994382454,
+      "pair_input_fund_overlap": 0.9963372,
+      "control_input_fund_overlap": 0.9963372,
+      "pair_input_oblique_overlap": 8.259578182968577e-12,
+      "p2_mode0_power_per_input": 0.8833549525200906,
+      "p2_mode1_power_per_input": 0.06288905001238536,
+      "p2_mode2_power_per_input": 1.1505713126038053e-10,
+      "fund_il_db": 0.5390284695856846,
+      "fund_p3_blank_power": 5.257977921530983e-06,
+      "fund_p3_floor_power": 5.257977921530983e-06,
+      "fund_p3_threshold_db": -42.79181241846506,
+      "fund_p3_candidate_db": -18.321076947309013,
+      "fund_p3_status": "candidate_above_background",
+      "scalar3_il_db": 0.24034955306935357,
+      "scalar3_p3_blank_power": 2.7834879906120135e-05,
+      "scalar3_p3_floor_power": 9.318033334465917e-05,
+      "scalar3_p3_threshold_db": -30.306757402337187,
+      "scalar3_p3_candidate_db": -17.382179028495482,
+      "scalar3_p3_status": "candidate_above_background",
+      "domain_xyz_um": [
+        [
+          -50.0,
+          50.0
+        ],
+        [
+          -24.0,
+          24.0
+        ],
+        [
+          0,
+          594.3627197435899
+        ]
+      ],
+      "mode_scope": "forward scalar fundamental and summed three spatial modes",
+      "monitor_plane": "native BPM P2 z; P3 angle-tilt requested on same exit slice",
+      "valid_backwards_channels": false
+    },
+    {
+      "angle_deg": "10",
+      "stage": "baseline",
+      "grid_um": "0.25",
+      "step_um": "0.35",
+      "pad_um": "24",
+      "pade_order": "2",
+      "boundary": "BC_STBC",
+      "grid_shift_fraction_xy": "0",
+      "evidence_commit": "a126185ffbc610d494368a7a914739bc673230d7",
+      "p4_status": "unavailable_forward_BPM",
+      "reflection_status": "unavailable_forward_BPM",
+      "pair_evidence": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a10_g0.25_z0.35_p24_pa2_pair/f1d1570c4b3b2c24/attempt-1796054127036344400",
+      "pair_design_sha256": "0f272f98039fed120ffc9daf442eb7b7ecd79d0ccf3ad83e5943defbc7e2a15d",
+      "pair_monitor_sha256": "3227d2edabaf1a6ba347cca96b7465b0d40e57147d591cd37878ea56855ad755",
+      "pair_log_sha256": "b98c761ad5eb15aad503843c0a7efee1899260709f3f5440659ff9bada350fa2",
+      "pair_basis_sha256": "{\"basis0.dat\": \"9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a\", \"basis1.dat\": \"db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83\", \"basis2.dat\": \"7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d\"}",
+      "pair_solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+      "pair_options": "{\"monitor_step_size\": 4, \"num_threads\": 2}",
+      "control_evidence": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a10_g0.25_z0.35_p24_pa2_control/ec29ac26b72ee418/attempt-1796054105729710500",
+      "control_design_sha256": "d87f9e9fcd12afb9dce79c0a97485b46f9f38eb6125915d8c49413452e328bc2",
+      "control_monitor_sha256": "bc63aa73ae6beda40e6a199c3286531b71a5f94ac6931e2d78a79b7a436e5d1d",
+      "control_log_sha256": "dc088708f7bf87e01511e00bc6d7cad59ab1b66a2e71509f1acd8df08a74cfa4",
+      "control_basis_sha256": "{\"basis0.dat\": \"9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a\", \"basis1.dat\": \"db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83\", \"basis2.dat\": \"7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d\"}",
+      "control_solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+      "control_options": "{\"monitor_step_size\": 4, \"num_threads\": 2}",
+      "separated_tail_samples": 4,
+      "length_um": 294.9066546201209,
+      "source_z_centered_um": -147.45332731006044,
+      "output_z_native_um": 291.9,
+      "output_z_centered_um": 144.44667268993953,
+      "output_center_separation_x_um": 25.46984566880092,
+      "tilted_endpoint_arclength_um": 146.67499544771448,
+      "pair_input_fund_overlap": 0.9963838,
+      "control_input_fund_overlap": 0.9963838,
+      "pair_input_oblique_overlap": 1.3648475617528103e-12,
+      "p2_mode0_power_per_input": 0.9367641264340106,
+      "p2_mode1_power_per_input": 0.00805646880248354,
+      "p2_mode2_power_per_input": 9.981715880968758e-31,
+      "fund_il_db": 0.2841516435953555,
+      "fund_p3_blank_power": 4.700260080503115e-06,
+      "fund_p3_floor_power": 0.0001565922689630234,
+      "fund_p3_threshold_db": -28.052296830799833,
+      "fund_p3_candidate_db": -22.87959204554673,
+      "fund_p3_status": "candidate_above_background",
+      "scalar3_il_db": 0.24696063873068747,
+      "scalar3_p3_blank_power": 2.3541242842366567e-05,
+      "scalar3_p3_floor_power": 3.616678633273224e-05,
+      "scalar3_p3_threshold_db": -34.41690079570341,
+      "scalar3_p3_candidate_db": -17.65171394131205,
+      "scalar3_p3_status": "candidate_above_background",
+      "domain_xyz_um": [
+        [
+          -50.0,
+          50.0
+        ],
+        [
+          -24.0,
+          24.0
+        ],
+        [
+          0,
+          294.9066546201209
+        ]
+      ],
+      "mode_scope": "forward scalar fundamental and summed three spatial modes",
+      "monitor_plane": "native BPM P2 z; P3 angle-tilt requested on same exit slice",
+      "valid_backwards_channels": false
+    },
+    {
+      "angle_deg": "10",
+      "stage": "fine_grid_and_step",
+      "grid_um": "0.0875",
+      "step_um": "0.125",
+      "pad_um": "24",
+      "pade_order": "2",
+      "boundary": "BC_STBC",
+      "grid_shift_fraction_xy": "0",
+      "evidence_commit": "db049187d471e78d94a993780cc4e890180a6260",
+      "p4_status": "unavailable_forward_BPM",
+      "reflection_status": "unavailable_forward_BPM",
+      "pair_evidence": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/02_beamprop_angle_sweep/native_local/a10_g0.0875_z0.125_p24_pa2_pair/attempt-1796305982009879400",
+      "pair_design_sha256": "6399e007864208a3ec17608597b49cb53f3992e18055c9064758c01801517257",
+      "pair_monitor_sha256": "2f898acbcf0a0bb2554f8b818151c199249484251f0947c37f0cde073bcac287",
+      "pair_log_sha256": "115dcca9d40115f9cac2ab2580e99252c16824ceec5d55d3b3884be68f5f8399",
+      "pair_basis_sha256": "{\"basis0.dat\": \"9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a\", \"basis1.dat\": \"db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83\", \"basis2.dat\": \"7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d\"}",
+      "pair_solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+      "pair_options": "{\"monitor_step_size\": 4, \"num_threads\": 2}",
+      "control_evidence": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/02_beamprop_angle_sweep/native_local/a10_g0.0875_z0.125_p24_pa2_control/attempt-1796305839518606700",
+      "control_design_sha256": "d8c448dccd5091db5369c2b7f28397229ae5c07abf98016c58b0b2e5c0ef5994",
+      "control_monitor_sha256": "76d5ffe0198f1939a907bbd263e23d5cb0ea211f4140ade8ca2ce0aeed5f41cf",
+      "control_log_sha256": "a3aeed7cf3ed317f0c044da270aec9e847543b3bd5f8325d2c3e7405343b5c5c",
+      "control_basis_sha256": "{\"basis0.dat\": \"9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a\", \"basis1.dat\": \"db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83\", \"basis2.dat\": \"7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d\"}",
+      "control_solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+      "control_options": "{\"monitor_step_size\": 4, \"num_threads\": 2}",
+      "separated_tail_samples": 4,
+      "length_um": 294.9066546201209,
+      "source_z_centered_um": -147.45332731006044,
+      "output_z_native_um": 292.0,
+      "output_z_centered_um": 144.54667268993956,
+      "output_center_separation_x_um": 25.487478366871773,
+      "tilted_endpoint_arclength_um": 146.77653810890308,
+      "pair_input_fund_overlap": 0.9963372,
+      "control_input_fund_overlap": 0.9963372,
+      "pair_input_oblique_overlap": 1.3719582085261897e-12,
+      "p2_mode0_power_per_input": 0.9367015504389476,
+      "p2_mode1_power_per_input": 0.008049172509066206,
+      "p2_mode2_power_per_input": 2.1168746886094386e-11,
+      "fund_il_db": 0.2843419741794074,
+      "fund_p3_blank_power": 4.741999997591177e-06,
+      "fund_p3_floor_power": 2.5705152833799434e-05,
+      "fund_p3_threshold_db": -35.899798096270025,
+      "fund_p3_candidate_db": -22.06876534758598,
+      "fund_p3_status": "candidate_above_background",
+      "scalar3_il_db": 0.2471820357110402,
+      "scalar3_p3_blank_power": 2.4070688805369304e-05,
+      "scalar3_p3_floor_power": 2.4070688805369304e-05,
+      "scalar3_p3_threshold_db": -36.185114818026264,
+      "scalar3_p3_candidate_db": -17.462497630966492,
+      "scalar3_p3_status": "candidate_above_background",
+      "domain_xyz_um": [
+        [
+          -50.0,
+          50.0
+        ],
+        [
+          -24.0,
+          24.0
+        ],
+        [
+          0,
+          294.9066546201209
+        ]
+      ],
+      "mode_scope": "forward scalar fundamental and summed three spatial modes",
+      "monitor_plane": "native BPM P2 z; P3 angle-tilt requested on same exit slice",
+      "valid_backwards_channels": false
+    },
+    {
+      "angle_deg": "15",
+      "stage": "baseline",
+      "grid_um": "0.25",
+      "step_um": "0.35",
+      "pad_um": "24",
+      "pade_order": "2",
+      "boundary": "BC_STBC",
+      "grid_shift_fraction_xy": "0",
+      "evidence_commit": "a126185ffbc610d494368a7a914739bc673230d7",
+      "p4_status": "unavailable_forward_BPM",
+      "reflection_status": "unavailable_forward_BPM",
+      "pair_evidence": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a15_g0.25_z0.35_p24_pa2_pair/6f0ccf6c6c4d439f/attempt-1796054607003142900",
+      "pair_design_sha256": "1880b65deb8e7bd146fcfe2fd49084da86d0884a191660886fe7639ed6c8e0d2",
+      "pair_monitor_sha256": "8b5b21ec76ef3696dc18f77d5510391bd27f798c01302bcdb3dfff95bde47d53",
+      "pair_log_sha256": "679888816217293bfd23ac468c563f9cf3a1a7d1cdee4b822077b5a6c4dd0974",
+      "pair_basis_sha256": "{\"basis0.dat\": \"9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a\", \"basis1.dat\": \"db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83\", \"basis2.dat\": \"7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d\"}",
+      "pair_solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+      "pair_options": "{\"monitor_step_size\": 4, \"num_threads\": 2}",
+      "control_evidence": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a15_g0.25_z0.35_p24_pa2_control/f3bf6d8e7e11e44b/attempt-1796054561553094600",
+      "control_design_sha256": "e0cd9da6627c82fd5e9a1ab405af3095a1aa9fe5cb660b143ecce5d51a919c47",
+      "control_monitor_sha256": "ab295d8983d4d2e38710e44a2df65dfd93376829025f4584b9053332400df9d1",
+      "control_log_sha256": "7d03fc2f04a5c048bed946bb34002274420c21da137c18fb3afd744f4a8d716d",
+      "control_basis_sha256": "{\"basis0.dat\": \"9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a\", \"basis1.dat\": \"db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83\", \"basis2.dat\": \"7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d\"}",
+      "control_solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+      "control_options": "{\"monitor_step_size\": 4, \"num_threads\": 2}",
+      "separated_tail_samples": 4,
+      "length_um": 194.06664199358164,
+      "source_z_centered_um": -97.03332099679082,
+      "output_z_native_um": 192.15,
+      "output_z_centered_um": 95.11667900320919,
+      "output_center_separation_x_um": 25.486437325640225,
+      "tilted_endpoint_arclength_um": 98.47203213173435,
+      "pair_input_fund_overlap": 0.9963838,
+      "control_input_fund_overlap": 0.9963838,
+      "pair_input_oblique_overlap": 3.8319169781764817e-13,
+      "p2_mode0_power_per_input": 0.9690943389485055,
+      "p2_mode1_power_per_input": 0.0013182520631106207,
+      "p2_mode2_power_per_input": 6.346450032607916e-31,
+      "fund_il_db": 0.1367234190159791,
+      "fund_p3_blank_power": 6.5199966117474e-08,
+      "fund_p3_floor_power": 5.0382894623537665e-06,
+      "fund_p3_threshold_db": -42.97716884814949,
+      "fund_p3_candidate_db": null,
+      "fund_p3_status": "conditional_floor",
+      "scalar3_il_db": 0.13081975684201408,
+      "scalar3_p3_blank_power": 2.121357442784598e-06,
+      "scalar3_p3_floor_power": 1.0711404581246732e-05,
+      "scalar3_p3_threshold_db": -39.70153576610865,
+      "scalar3_p3_candidate_db": -36.750755580405475,
+      "scalar3_p3_status": "candidate_above_background",
+      "domain_xyz_um": [
+        [
+          -50.0,
+          50.0
+        ],
+        [
+          -24.0,
+          24.0
+        ],
+        [
+          0,
+          194.06664199358164
+        ]
+      ],
+      "mode_scope": "forward scalar fundamental and summed three spatial modes",
+      "monitor_plane": "native BPM P2 z; P3 angle-tilt requested on same exit slice",
+      "valid_backwards_channels": false
+    },
+    {
+      "angle_deg": "20",
+      "stage": "baseline",
+      "grid_um": "0.25",
+      "step_um": "0.35",
+      "pad_um": "24",
+      "pade_order": "2",
+      "boundary": "BC_STBC",
+      "grid_shift_fraction_xy": "0",
+      "evidence_commit": "a126185ffbc610d494368a7a914739bc673230d7",
+      "p4_status": "unavailable_forward_BPM",
+      "reflection_status": "unavailable_forward_BPM",
+      "pair_evidence": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a20_g0.25_z0.35_p24_pa2_pair/3cc680255b03acfa/attempt-1796054720287018100",
+      "pair_design_sha256": "d573ede5b01f8950f045dd520bf507b1cbb8a3c2c6ed3921b38b9b9907233888",
+      "pair_monitor_sha256": "23fa0f334a29e550663ad0c52ef2b1bf0eaff62b8f6082ef8d2a58122d510ace",
+      "pair_log_sha256": "e85b836e9104c490c8cd29dfc070838c660f01919fa7fae2980464a62fb09f5c",
+      "pair_basis_sha256": "{\"basis0.dat\": \"9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a\", \"basis1.dat\": \"db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83\", \"basis2.dat\": \"7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d\"}",
+      "pair_solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+      "pair_options": "{\"monitor_step_size\": 4, \"num_threads\": 2}",
+      "control_evidence": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a20_g0.25_z0.35_p24_pa2_control/63b7b96a373c2894/attempt-1796054696820011400",
+      "control_design_sha256": "6708b44861fa92c003002beefc0ada77a5130f55a1476a50a213190a96d3d566",
+      "control_monitor_sha256": "12de7f17b55393efecbe2ce884ac129bc30c58c19f0f79b89b8902d9cec2f862",
+      "control_log_sha256": "587a29c7780c1a93392457fcc3c58803e00665cbeedccd16258cce4796c3cb30",
+      "control_basis_sha256": "{\"basis0.dat\": \"9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a\", \"basis1.dat\": \"db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83\", \"basis2.dat\": \"7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d\"}",
+      "control_solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+      "control_options": "{\"monitor_step_size\": 4, \"num_threads\": 2}",
+      "separated_tail_samples": 4,
+      "length_um": 142.86882581164036,
+      "source_z_centered_um": -71.43441290582018,
+      "output_z_native_um": 140.0,
+      "output_z_centered_um": 68.56558709417982,
+      "output_center_separation_x_um": 24.95583279726833,
+      "tilted_endpoint_arclength_um": 72.96597374238742,
+      "pair_input_fund_overlap": 0.9963838,
+      "control_input_fund_overlap": 0.9963838,
+      "pair_input_oblique_overlap": 5.276172695702198e-14,
+      "p2_mode0_power_per_input": 0.9793448066899522,
+      "p2_mode1_power_per_input": 0.00036176431210543567,
+      "p2_mode2_power_per_input": 2.3265532819782897e-31,
+      "fund_il_db": 0.09107175719880163,
+      "fund_p3_blank_power": 5.276850145496143e-09,
+      "fund_p3_floor_power": 1.059772348767608e-06,
+      "fund_p3_threshold_db": -49.74787416142985,
+      "fund_p3_candidate_db": -42.17540022596972,
+      "fund_p3_status": "candidate_above_background",
+      "scalar3_il_db": 0.08946779470887573,
+      "scalar3_p3_blank_power": 1.3818507286047807e-07,
+      "scalar3_p3_floor_power": 5.768669663236176e-07,
+      "scalar3_p3_threshold_db": -52.389243297437574,
+      "scalar3_p3_candidate_db": -42.04826922764728,
+      "scalar3_p3_status": "candidate_above_background",
+      "domain_xyz_um": [
+        [
+          -50.0,
+          50.0
+        ],
+        [
+          -24.0,
+          24.0
+        ],
+        [
+          0,
+          142.86882581164036
+        ]
+      ],
+      "mode_scope": "forward scalar fundamental and summed three spatial modes",
+      "monitor_plane": "native BPM P2 z; P3 angle-tilt requested on same exit slice",
+      "valid_backwards_channels": false
+    },
+    {
+      "angle_deg": "20",
+      "stage": "fine_grid_and_step",
+      "grid_um": "0.0875",
+      "step_um": "0.125",
+      "pad_um": "24",
+      "pade_order": "2",
+      "boundary": "BC_STBC",
+      "grid_shift_fraction_xy": "0",
+      "evidence_commit": "db049187d471e78d94a993780cc4e890180a6260",
+      "p4_status": "unavailable_forward_BPM",
+      "reflection_status": "unavailable_forward_BPM",
+      "pair_evidence": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/02_beamprop_angle_sweep/native_local/a20_g0.0875_z0.125_p24_pa2_pair/attempt-1796307352229776100",
+      "pair_design_sha256": "73238e0518bd2ef129e9cc3923c3770328b40d5ce173de401c64e09f2cd81efa",
+      "pair_monitor_sha256": "47c1ea560862f9771c0f5f3572269a03d79444cc5b4f91e21ea573e363f56cbc",
+      "pair_log_sha256": "67038209dfa41233b4a67c4c3b196e5398cf3e0b98abdd0605fb27c52ba1c78b",
+      "pair_basis_sha256": "{\"basis0.dat\": \"9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a\", \"basis1.dat\": \"db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83\", \"basis2.dat\": \"7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d\"}",
+      "pair_solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+      "pair_options": "{\"monitor_step_size\": 4, \"num_threads\": 2}",
+      "control_evidence": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/02_beamprop_angle_sweep/native_local/a20_g0.0875_z0.125_p24_pa2_control/attempt-1796307280554858800",
+      "control_design_sha256": "0d927c8bc7e5dfe7ccd96bfb1cf887a08889d89cb2aeb99591a0beda7e340521",
+      "control_monitor_sha256": "be58c6c2f64791d933b3f9caa606da264b1c7fb49e219633bfddda741cc03647",
+      "control_log_sha256": "31f3dec4074ddcb6cd12328eadfa21bb8b6fdf5aee424c9f3be480602bdccf2f",
+      "control_basis_sha256": "{\"basis0.dat\": \"9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a\", \"basis1.dat\": \"db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83\", \"basis2.dat\": \"7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d\"}",
+      "control_solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+      "control_options": "{\"monitor_step_size\": 4, \"num_threads\": 2}",
+      "separated_tail_samples": 4,
+      "length_um": 142.86882581164036,
+      "source_z_centered_um": -71.43441290582018,
+      "output_z_native_um": 140.0,
+      "output_z_centered_um": 68.56558709417982,
+      "output_center_separation_x_um": 24.95583279726833,
+      "tilted_endpoint_arclength_um": 72.96597374238742,
+      "pair_input_fund_overlap": 0.9963372,
+      "control_input_fund_overlap": 0.9963372,
+      "pair_input_oblique_overlap": 5.223952292456811e-14,
+      "p2_mode0_power_per_input": 0.9794037600924667,
+      "p2_mode1_power_per_input": 0.0003584117907070016,
+      "p2_mode2_power_per_input": 3.065340730025939e-11,
+      "fund_il_db": 0.09076633291485062,
+      "fund_p3_blank_power": 7.900206877751829e-09,
+      "fund_p3_floor_power": 1.476909624572914e-07,
+      "fund_p3_threshold_db": -58.30646079332696,
+      "fund_p3_candidate_db": -42.28991426779946,
+      "fund_p3_status": "candidate_above_background",
+      "scalar3_il_db": 0.08917732754590206,
+      "scalar3_p3_blank_power": 9.378934437436443e-08,
+      "scalar3_p3_floor_power": 4.0735829716114413e-07,
+      "scalar3_p3_threshold_db": -53.900234334601194,
+      "scalar3_p3_candidate_db": -42.2372641184854,
+      "scalar3_p3_status": "candidate_above_background",
+      "domain_xyz_um": [
+        [
+          -50.0,
+          50.0
+        ],
+        [
+          -24.0,
+          24.0
+        ],
+        [
+          0,
+          142.86882581164036
+        ]
+      ],
+      "mode_scope": "forward scalar fundamental and summed three spatial modes",
+      "monitor_plane": "native BPM P2 z; P3 angle-tilt requested on same exit slice",
+      "valid_backwards_channels": false
+    },
+    {
+      "angle_deg": "30",
+      "stage": "baseline",
+      "grid_um": "0.25",
+      "step_um": "0.35",
+      "pad_um": "24",
+      "pade_order": "2",
+      "boundary": "BC_STBC",
+      "grid_shift_fraction_xy": "0",
+      "evidence_commit": "a126185ffbc610d494368a7a914739bc673230d7",
+      "p4_status": "unavailable_forward_BPM",
+      "reflection_status": "unavailable_forward_BPM",
+      "pair_evidence": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a30_g0.25_z0.35_p24_pa2_pair/1fd2f887399224ef/attempt-1796054960131606900",
+      "pair_design_sha256": "0813558ee215d5f2b8215ab55eaa8cc0b82d71d72660f3d8d5a3c3c01d032b46",
+      "pair_monitor_sha256": "bf73a52455051d5ff675f3a4dca5f872a4d739317e1868b2328312d8ec174ecb",
+      "pair_log_sha256": "e2c3c2c715e1620fd08eafb252bf728be1df7338a342abace1ca1e1b34d3cb2c",
+      "pair_basis_sha256": "{\"basis0.dat\": \"9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a\", \"basis1.dat\": \"db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83\", \"basis2.dat\": \"7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d\"}",
+      "pair_solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+      "pair_options": "{\"monitor_step_size\": 4, \"num_threads\": 2}",
+      "control_evidence": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a30_g0.25_z0.35_p24_pa2_control/597d464c7c81117b/attempt-1796054936292340600",
+      "control_design_sha256": "4ff333802c949a95b5cd56545dcd498bb1177be48f49a72d933c7c2d00f5b2ac",
+      "control_monitor_sha256": "14bb4f73c9c40d529fe2802fa502990f5ce138ffa7bd213624731e71ccd991b5",
+      "control_log_sha256": "949a95c94ced8d52acbb90a91c24637c4417fbb76e48a4a1b02aace0cf1e9453",
+      "control_basis_sha256": "{\"basis0.dat\": \"9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a\", \"basis1.dat\": \"db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83\", \"basis2.dat\": \"7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d\"}",
+      "control_solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+      "control_options": "{\"monitor_step_size\": 4, \"num_threads\": 2}",
+      "separated_tail_samples": 3,
+      "length_um": 90.06664199358163,
+      "source_z_centered_um": -45.03332099679081,
+      "output_z_native_um": 87.85,
+      "output_z_centered_um": 42.81667900320918,
+      "output_center_separation_x_um": 24.720221148308617,
+      "tilted_endpoint_arclength_um": 49.440442296617235,
+      "pair_input_fund_overlap": 0.9963838,
+      "control_input_fund_overlap": 0.9963838,
+      "pair_input_oblique_overlap": 1.3995460383840041e-14,
+      "p2_mode0_power_per_input": 0.986831580360901,
+      "p2_mode1_power_per_input": 7.774147873540296e-05,
+      "p2_mode2_power_per_input": 2.9639943965367565e-32,
+      "fund_il_db": 0.058343209210101436,
+      "fund_p3_blank_power": 2.0126461309387004e-10,
+      "fund_p3_floor_power": 4.378011766148751e-07,
+      "fund_p3_threshold_db": -53.5872307557608,
+      "fund_p3_candidate_db": null,
+      "fund_p3_status": "conditional_floor",
+      "scalar3_il_db": 0.05800109039187603,
+      "scalar3_p3_blank_power": 6.599744797135401e-09,
+      "scalar3_p3_floor_power": 3.444753919122329e-07,
+      "scalar3_p3_threshold_db": -54.62841797090011,
+      "scalar3_p3_candidate_db": null,
+      "scalar3_p3_status": "conditional_floor",
+      "domain_xyz_um": [
+        [
+          -50.0,
+          50.0
+        ],
+        [
+          -24.0,
+          24.0
+        ],
+        [
+          0,
+          90.06664199358163
+        ]
+      ],
+      "mode_scope": "forward scalar fundamental and summed three spatial modes",
+      "monitor_plane": "native BPM P2 z; P3 angle-tilt requested on same exit slice",
+      "valid_backwards_channels": false
+    },
+    {
+      "angle_deg": "30",
+      "stage": "fine_grid_and_step",
+      "grid_um": "0.0875",
+      "step_um": "0.125",
+      "pad_um": "24",
+      "pade_order": "2",
+      "boundary": "BC_STBC",
+      "grid_shift_fraction_xy": "0",
+      "evidence_commit": "db049187d471e78d94a993780cc4e890180a6260",
+      "p4_status": "unavailable_forward_BPM",
+      "reflection_status": "unavailable_forward_BPM",
+      "pair_evidence": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/02_beamprop_angle_sweep/native_local/a30_g0.0875_z0.125_p24_pa2_pair/attempt-1796306689665067400",
+      "pair_design_sha256": "99eb2385a10e390e511b24a8d855ed0c8287c42259ae20231c0fd613028e47bb",
+      "pair_monitor_sha256": "e0e9d0d14cb153f7c1ff2cddb87206032a4c8b24cae2e9f70b2ccc85b261887d",
+      "pair_log_sha256": "00234e921d968b15c4a66422193eceba9d9094e479983ec861b2edf001086ccf",
+      "pair_basis_sha256": "{\"basis0.dat\": \"9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a\", \"basis1.dat\": \"db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83\", \"basis2.dat\": \"7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d\"}",
+      "pair_solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+      "pair_options": "{\"monitor_step_size\": 4, \"num_threads\": 2}",
+      "control_evidence": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/02_beamprop_angle_sweep/native_local/a30_g0.0875_z0.125_p24_pa2_control/attempt-1796306643832744700",
+      "control_design_sha256": "7564435b9168444992fd7580f8ff0552ef91f1c364fd3adb7d7d12f61fd945d8",
+      "control_monitor_sha256": "d4f34c58bd36cbffd294f838f6fcc1901d8ae5a6fbb0aab6b2775305c80413bf",
+      "control_log_sha256": "2f1c53b462b542c10c12896ea86b3a11d509d0c85f545d1cfca69a4b1dc82758",
+      "control_basis_sha256": "{\"basis0.dat\": \"9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a\", \"basis1.dat\": \"db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83\", \"basis2.dat\": \"7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d\"}",
+      "control_solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+      "control_options": "{\"monitor_step_size\": 4, \"num_threads\": 2}",
+      "separated_tail_samples": 3,
+      "length_um": 90.06664199358163,
+      "source_z_centered_um": -45.03332099679081,
+      "output_z_native_um": 88.0,
+      "output_z_centered_um": 42.96667900320919,
+      "output_center_separation_x_um": 24.806823688687064,
+      "tilted_endpoint_arclength_um": 49.61364737737413,
+      "pair_input_fund_overlap": 0.9963372,
+      "control_input_fund_overlap": 0.9963372,
+      "pair_input_oblique_overlap": 1.1944761271585563e-14,
+      "p2_mode0_power_per_input": 0.9868073780643742,
+      "p2_mode1_power_per_input": 7.713366518885373e-05,
+      "p2_mode2_power_per_input": 2.5369914924385037e-11,
+      "fund_il_db": 0.05847285657613519,
+      "fund_p3_blank_power": 1.1441257036272459e-10,
+      "fund_p3_floor_power": 1.5793849712727824e-09,
+      "fund_p3_threshold_db": -78.01511998857053,
+      "fund_p3_candidate_db": -69.25494662739501,
+      "fund_p3_status": "candidate_above_background",
+      "scalar3_il_db": 0.05813340416101403,
+      "scalar3_p3_blank_power": 6.517877355367239e-10,
+      "scalar3_p3_floor_power": 7.658742314923963e-08,
+      "scalar3_p3_threshold_db": -61.158425424475254,
+      "scalar3_p3_candidate_db": -59.46525935651337,
+      "scalar3_p3_status": "candidate_above_background",
+      "domain_xyz_um": [
+        [
+          -50.0,
+          50.0
+        ],
+        [
+          -24.0,
+          24.0
+        ],
+        [
+          0,
+          90.06664199358163
+        ]
+      ],
+      "mode_scope": "forward scalar fundamental and summed three spatial modes",
+      "monitor_plane": "native BPM P2 z; P3 angle-tilt requested on same exit slice",
+      "valid_backwards_channels": false
+    },
+    {
+      "angle_deg": "40",
+      "stage": "baseline",
+      "grid_um": "0.25",
+      "step_um": "0.35",
+      "pad_um": "24",
+      "pade_order": "2",
+      "boundary": "BC_STBC",
+      "grid_shift_fraction_xy": "0",
+      "evidence_commit": "a126185ffbc610d494368a7a914739bc673230d7",
+      "p4_status": "unavailable_forward_BPM",
+      "reflection_status": "unavailable_forward_BPM",
+      "pair_evidence": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a40_g0.25_z0.35_p24_pa2_pair/5d25c1408e72a1b4/attempt-1796055048128575800",
+      "pair_design_sha256": "644df47506b003751d12b3660facf67ea99b54cc3fa5c510f70c706c3e7120d7",
+      "pair_monitor_sha256": "5e50b8a9681df3bb4f8839f910e59368d84c740f25092292cfc7cd5296fe1f64",
+      "pair_log_sha256": "45ddc36f483d65f361410fc51add6354eb28491ab7d135a2857a0f23318db22a",
+      "pair_basis_sha256": "{\"basis0.dat\": \"9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a\", \"basis1.dat\": \"db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83\", \"basis2.dat\": \"7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d\"}",
+      "pair_solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+      "pair_options": "{\"monitor_step_size\": 4, \"num_threads\": 2}",
+      "control_evidence": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a40_g0.25_z0.35_p24_pa2_control/a6276af678c2825d/attempt-1796055030084879800",
+      "control_design_sha256": "a5ef807e397e42c7203440a18de8e0cd6476e6de45308dd7c05c3a1ad549dca7",
+      "control_monitor_sha256": "a49a522ddc7e601fe844e0d43a5489c7a65ae9394dd58bf2b9e422caa66e23bb",
+      "control_log_sha256": "b18c268db073f3591560441ed1440da3e277864a2f9d4986492c08fd8954e5c3",
+      "control_basis_sha256": "{\"basis0.dat\": \"9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a\", \"basis1.dat\": \"db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83\", \"basis2.dat\": \"7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d\"}",
+      "control_solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+      "control_options": "{\"monitor_step_size\": 4, \"num_threads\": 2}",
+      "separated_tail_samples": 2,
+      "length_um": 61.97118681489892,
+      "source_z_centered_um": -30.98559340744946,
+      "output_z_native_um": 59.85,
+      "output_z_centered_um": 28.86440659255054,
+      "output_center_separation_x_um": 24.220112925960205,
+      "tilted_endpoint_arclength_um": 37.67980676816615,
+      "pair_input_fund_overlap": 0.9963838,
+      "control_input_fund_overlap": 0.9963838,
+      "pair_input_oblique_overlap": 7.021020414021184e-16,
+      "p2_mode0_power_per_input": 0.9916532163610047,
+      "p2_mode1_power_per_input": 2.4101224849300036e-05,
+      "p2_mode2_power_per_input": 7.444782823646872e-32,
+      "fund_il_db": 0.03718450495158011,
+      "fund_p3_blank_power": 9.48961635064721e-10,
+      "fund_p3_floor_power": 4.6077324822021395e-08,
+      "fund_p3_threshold_db": -63.36512743316619,
+      "fund_p3_candidate_db": null,
+      "fund_p3_status": "conditional_floor",
+      "scalar3_il_db": 0.03707895493073821,
+      "scalar3_p3_blank_power": 1.166610697604678e-08,
+      "scalar3_p3_floor_power": 1.166610697604678e-08,
+      "scalar3_p3_threshold_db": -69.3307404548754,
+      "scalar3_p3_candidate_db": -63.653177044255045,
+      "scalar3_p3_status": "candidate_above_background",
+      "domain_xyz_um": [
+        [
+          -50.0,
+          50.0
+        ],
+        [
+          -24.0,
+          24.0
+        ],
+        [
+          0,
+          61.97118681489892
+        ]
+      ],
+      "mode_scope": "forward scalar fundamental and summed three spatial modes",
+      "monitor_plane": "native BPM P2 z; P3 angle-tilt requested on same exit slice",
+      "valid_backwards_channels": false
+    },
+    {
+      "angle_deg": "40",
+      "stage": "fine_grid_and_step",
+      "grid_um": "0.0875",
+      "step_um": "0.125",
+      "pad_um": "24",
+      "pade_order": "2",
+      "boundary": "BC_STBC",
+      "grid_shift_fraction_xy": "0",
+      "evidence_commit": "db049187d471e78d94a993780cc4e890180a6260",
+      "p4_status": "unavailable_forward_BPM",
+      "reflection_status": "unavailable_forward_BPM",
+      "pair_evidence": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/02_beamprop_angle_sweep/native_local/a40_g0.0875_z0.125_p24_pa2_pair/attempt-1796304186706871800",
+      "pair_design_sha256": "4b623190858f6b4e0f39f1a76c81d08545869be66e4404781aedbf8adbc353e9",
+      "pair_monitor_sha256": "98690fea96bd8403067d72ab02d29765964bcbdcd98c20813572295e877e2c27",
+      "pair_log_sha256": "b7ba91c68ca239547e044050d30271b521e6253a62063e3847dddda3223ab321",
+      "pair_basis_sha256": "{\"basis0.dat\": \"9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a\", \"basis1.dat\": \"db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83\", \"basis2.dat\": \"7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d\"}",
+      "pair_solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+      "pair_options": "{\"monitor_step_size\": 4, \"num_threads\": 2}",
+      "control_evidence": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/02_beamprop_angle_sweep/native_local/a40_g0.0875_z0.125_p24_pa2_control/attempt-1796304157678924500",
+      "control_design_sha256": "9105d67656837e1c39e45eaaee10d11c03eba2920336742cc006d051ff95c139",
+      "control_monitor_sha256": "ea04e680892676e6d02c86864471922981a0ff17dfe17c48a291f45aae8a56da",
+      "control_log_sha256": "fe08a3d28755f7fc404e219889f9c4a5871b30b4febef3ecc8e3a426ae479ed0",
+      "control_basis_sha256": "{\"basis0.dat\": \"9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a\", \"basis1.dat\": \"db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83\", \"basis2.dat\": \"7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d\"}",
+      "control_solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+      "control_options": "{\"monitor_step_size\": 4, \"num_threads\": 2}",
+      "separated_tail_samples": 2,
+      "length_um": 61.97118681489892,
+      "source_z_centered_um": -30.98559340744946,
+      "output_z_native_um": 60.0,
+      "output_z_centered_um": 29.01440659255054,
+      "output_center_separation_x_um": 24.345977870636798,
+      "tilted_endpoint_arclength_um": 37.87561786156599,
+      "pair_input_fund_overlap": 0.9963372,
+      "control_input_fund_overlap": 0.9963372,
+      "pair_input_oblique_overlap": 6.576634898305513e-16,
+      "p2_mode0_power_per_input": 0.9915764462071676,
+      "p2_mode1_power_per_input": 2.427293691332613e-05,
+      "p2_mode2_power_per_input": 1.8380122713474916e-11,
+      "fund_il_db": 0.037441450828062425,
+      "fund_p3_blank_power": 1.7261154155440547e-11,
+      "fund_p3_floor_power": 1.2900351407134028e-09,
+      "fund_p3_threshold_db": -78.89398459305357,
+      "fund_p3_candidate_db": -72.06357814400923,
+      "fund_p3_status": "candidate_above_background",
+      "scalar3_il_db": 0.03733514060792668,
+      "scalar3_p3_blank_power": 2.921453708403139e-10,
+      "scalar3_p3_floor_power": 4.4846151085029715e-09,
+      "scalar3_p3_threshold_db": -73.48274824286815,
+      "scalar3_p3_candidate_db": -66.21340204998245,
+      "scalar3_p3_status": "candidate_above_background",
+      "domain_xyz_um": [
+        [
+          -50.0,
+          50.0
+        ],
+        [
+          -24.0,
+          24.0
+        ],
+        [
+          0,
+          61.97118681489892
+        ]
+      ],
+      "mode_scope": "forward scalar fundamental and summed three spatial modes",
+      "monitor_plane": "native BPM P2 z; P3 angle-tilt requested on same exit slice",
+      "valid_backwards_channels": false
+    },
+    {
+      "angle_deg": "45",
+      "stage": "phase3_corrected_45_context",
+      "grid_um": "0.125",
+      "step_um": "0.35",
+      "pad_um": "24",
+      "pade_order": "2",
+      "boundary": "BC_STBC",
+      "grid_shift_fraction_xy": "0",
+      "evidence_commit": "a126185ffbc610d494368a7a914739bc673230d7",
+      "p4_status": "unavailable_forward_BPM",
+      "reflection_status": "unavailable_forward_BPM",
+      "pair_evidence": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a45_g0.125_z0.35_p24_pa2_pair/e9c67495bcd053a4/attempt-1796052322389342500",
+      "pair_design_sha256": "ceaa6749b2bc69fc89ecd911ca5cd2a56d2c2bfdc884ea8b92c32e072b49515e",
+      "pair_monitor_sha256": "ff6443ac11f56bb3a13f000bc65a638bf0c110e211f0e78efce72ea08c51fa6a",
+      "pair_log_sha256": "078f5f447eb2f02dac7e0354417392dab842e0c895c4ff7f95be6720cdcf717a",
+      "pair_basis_sha256": "{\"basis0.dat\": \"9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a\", \"basis1.dat\": \"db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83\", \"basis2.dat\": \"7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d\"}",
+      "pair_solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+      "pair_options": "{\"monitor_step_size\": 4, \"num_threads\": 2}",
+      "control_evidence": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a45_g0.125_z0.35_p24_pa2_control/d065bfc272911ac9/attempt-1796052304878575700",
+      "control_design_sha256": "40164a6ae0d55579678bfe81478ae893cd10c4f4946dc57188edf1a1258242a6",
+      "control_monitor_sha256": "a43438fa498f7ae93af41e7f2b6b49fcbdaeabf5e1e736288e182353b4e7bc42",
+      "control_log_sha256": "70518928910519a0b8911e7508a2bc8da6a039730c614d71e0e2df3a4295ead6",
+      "control_basis_sha256": "{\"basis0.dat\": \"9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a\", \"basis1.dat\": \"db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83\", \"basis2.dat\": \"7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d\"}",
+      "control_solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+      "control_options": "{\"monitor_step_size\": 4, \"num_threads\": 2}",
+      "separated_tail_samples": 1,
+      "length_um": 52.0,
+      "source_z_centered_um": -26.0,
+      "output_z_native_um": 47.95,
+      "output_z_centered_um": 21.950000000000003,
+      "output_center_separation_x_um": 21.95,
+      "tilted_endpoint_arclength_um": 31.04198769408944,
+      "pair_input_fund_overlap": 0.9963488,
+      "control_input_fund_overlap": 0.9963488,
+      "pair_input_oblique_overlap": 2.3336827424291575e-15,
+      "p2_mode0_power_per_input": 0.9932362040281476,
+      "p2_mode1_power_per_input": 1.3732078565257468e-05,
+      "p2_mode2_power_per_input": 5.395287272890779e-17,
+      "fund_il_db": 0.029943137626542077,
+      "fund_p3_blank_power": 1.0296474487649305e-11,
+      "fund_p3_floor_power": null,
+      "fund_p3_threshold_db": null,
+      "fund_p3_candidate_db": null,
+      "fund_p3_status": "insufficient_tail",
+      "scalar3_il_db": 0.029883094258249327,
+      "scalar3_p3_blank_power": 1.170940529834532e-09,
+      "scalar3_p3_floor_power": null,
+      "scalar3_p3_threshold_db": null,
+      "scalar3_p3_candidate_db": null,
+      "scalar3_p3_status": "insufficient_tail",
+      "domain_xyz_um": [
+        [
+          -50.0,
+          50.0
+        ],
+        [
+          -24.0,
+          24.0
+        ],
+        [
+          0,
+          52.0
+        ]
+      ],
+      "mode_scope": "forward scalar fundamental and summed three spatial modes",
+      "monitor_plane": "native BPM P2 z; P3 angle-tilt requested on same exit slice",
+      "valid_backwards_channels": false
+    }
+  ],
+  "fullwave_native_center": [
+    {
+      "case_id": "a40_g0.24",
+      "angle_deg": 40,
+      "grid_um": 0.24,
+      "source_commit": "0329abf1a87cae074d8155a4e7ea8a9b3c942fd0",
+      "source_table": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/03_fullwave_angle_sweep/p1_same_grid_center_observables.csv",
+      "domain_and_ports": {
+        "wavelength_um": 1.31,
+        "core_index": 1.5065,
+        "cladding_index": 1.5,
+        "width_normal_um": 7,
+        "height_um": 7,
+        "pml_width_um": 2,
+        "domain_xyz_um": [
+          [
+            -18,
+            18
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            -18,
+            18
+          ]
+        ],
+        "symmetry": "y-even TM fundamental",
+        "launch": "Phase 3 native TM waveguide mode",
+        "launch_z_um": -14,
+        "port_distances_um": [
+          8,
+          10,
+          12
+        ],
+        "aperture_um": 16,
+        "maximum_ct_um": 150,
+        "time_step": "FullWAVE automatic; realized cdt is in native evidence"
+      },
+      "mode_scope": "P2 native TM fundamental and separate six-vector-mode relative sum",
+      "role_evidence": {
+        "control": {
+          "evidence_path": "a40_g0.24_control/f780de5cff45637c/attempt-1796345942669531300",
+          "monitor_sha256": "5b34fc422c822cb906f97cfad4cf193f95732331ce0f5da28df30c6ac1fd9bb9",
+          "design_sha256": "579b1627be11b4ef096e254397dbd89e91c6a687635e5b3d39d7b0d8134efa8b",
+          "on_disk_monitor_verified": true,
+          "cdt_um": 0.109167,
+          "native_grid": [
+            167,
+            51,
+            167,
+            1374
+          ],
+          "realized_ct_um": 149.995
+        },
+        "pair": {
+          "evidence_path": "a40_g0.24_pair/6f4b6bd13cad7908/attempt-1796346077501937200",
+          "monitor_sha256": "a59f4848caffd9ac08149f117c78664283b02cfe0c1e5b3fda1e7ddd5ab6063a",
+          "design_sha256": "c8a1e27a252d97be8fab710f24229ad86f63b899db4442d650499ee3ee5c3976",
+          "on_disk_monitor_verified": true,
+          "cdt_um": 0.109167,
+          "native_grid": [
+            167,
+            51,
+            167,
+            1374
+          ],
+          "realized_ct_um": 149.995
+        }
+      },
+      "center_rows": [
+        {
+          "case_id": "a40_g0.24",
+          "series": "fullwave_g0.24_p0_auto_ct150_center10",
+          "angle_deg": "40",
+          "grid_um": "0.24",
+          "source": "P1_native",
+          "port": "P2",
+          "distance_um": "10.0",
+          "scope": "fund",
+          "status": "relative_candidate",
+          "excess_il_db": "0.11376878573098356",
+          "tail_delta_db": "0.002539599883010446",
+          "xt_candidate_db": "",
+          "conditional_xt_threshold_db": "",
+          "native_input_overlap_min": "0.56268983157289"
+        },
+        {
+          "case_id": "a40_g0.24",
+          "series": "fullwave_g0.24_p0_auto_ct150_center10",
+          "angle_deg": "40",
+          "grid_um": "0.24",
+          "source": "P1_native",
+          "port": "P2",
+          "distance_um": "10.0",
+          "scope": "guided_relative_only",
+          "status": "relative_candidate",
+          "excess_il_db": "0.10674192801306194",
+          "tail_delta_db": "0.002440030236049856",
+          "xt_candidate_db": "",
+          "conditional_xt_threshold_db": "",
+          "native_input_overlap_min": "0.56268983157289"
+        },
+        {
+          "case_id": "a40_g0.24",
+          "series": "fullwave_g0.24_p0_auto_ct150_center10",
+          "angle_deg": "40",
+          "grid_um": "0.24",
+          "source": "P1_native",
+          "port": "P3",
+          "distance_um": "10.0",
+          "scope": "fund",
+          "status": "below_resolution",
+          "excess_il_db": "",
+          "tail_delta_db": "",
+          "xt_candidate_db": "",
+          "conditional_xt_threshold_db": "-62.295515631871076",
+          "native_input_overlap_min": "0.56268983157289"
+        },
+        {
+          "case_id": "a40_g0.24",
+          "series": "fullwave_g0.24_p0_auto_ct150_center10",
+          "angle_deg": "40",
+          "grid_um": "0.24",
+          "source": "P1_native",
+          "port": "P4",
+          "distance_um": "10.0",
+          "scope": "fund",
+          "status": "below_resolution",
+          "excess_il_db": "",
+          "tail_delta_db": "",
+          "xt_candidate_db": "",
+          "conditional_xt_threshold_db": "-51.271476279477824",
+          "native_input_overlap_min": "0.56268983157289"
+        }
+      ]
+    },
+    {
+      "case_id": "a40_g0.18",
+      "angle_deg": 40,
+      "grid_um": 0.18,
+      "source_commit": "0329abf1a87cae074d8155a4e7ea8a9b3c942fd0",
+      "source_table": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/03_fullwave_angle_sweep/p1_same_grid_center_observables.csv",
+      "domain_and_ports": {
+        "wavelength_um": 1.31,
+        "core_index": 1.5065,
+        "cladding_index": 1.5,
+        "width_normal_um": 7,
+        "height_um": 7,
+        "pml_width_um": 2,
+        "domain_xyz_um": [
+          [
+            -18,
+            18
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            -18,
+            18
+          ]
+        ],
+        "symmetry": "y-even TM fundamental",
+        "launch": "Phase 3 native TM waveguide mode",
+        "launch_z_um": -14,
+        "port_distances_um": [
+          8,
+          10,
+          12
+        ],
+        "aperture_um": 16,
+        "maximum_ct_um": 150,
+        "time_step": "FullWAVE automatic; realized cdt is in native evidence"
+      },
+      "mode_scope": "P2 native TM fundamental and separate six-vector-mode relative sum",
+      "role_evidence": {
+        "control": {
+          "evidence_path": "a40_g0.18_control/10f01f445c4752dd/attempt-1796350053850976400",
+          "monitor_sha256": "b0788d12d0d5d42b80645f32a985fffabd671722a0c805118d06848fe054e4f8",
+          "design_sha256": "b0807e5fe3fd30ea7bb1c7825eb24a367a03c2e915c51c056d17bdfb6847ec4e",
+          "on_disk_monitor_verified": true,
+          "cdt_um": 0.081875,
+          "native_grid": [
+            223,
+            68,
+            223,
+            1832
+          ],
+          "realized_ct_um": 149.8313
+        },
+        "pair": {
+          "evidence_path": "a40_g0.18_pair/af405b8b22ada8b7/attempt-1796350303949115400",
+          "monitor_sha256": "500b577ae2c74ea3add38152de80c8bbab7ad8a2890bcea32a68675d4a456081",
+          "design_sha256": "3186f2419065959cbe8e8a3ed876b8fc235d717f2129007d71afd01ff05e0018",
+          "on_disk_monitor_verified": true,
+          "cdt_um": 0.081875,
+          "native_grid": [
+            223,
+            68,
+            223,
+            1832
+          ],
+          "realized_ct_um": 149.8313
+        }
+      },
+      "center_rows": [
+        {
+          "case_id": "a40_g0.18",
+          "series": "fullwave_g0.18_p0_auto_ct150_center10",
+          "angle_deg": "40",
+          "grid_um": "0.18",
+          "source": "P1_native",
+          "port": "P2",
+          "distance_um": "10.0",
+          "scope": "fund",
+          "status": "relative_candidate",
+          "excess_il_db": "0.0537316913936632",
+          "tail_delta_db": "7.692054228677914e-05",
+          "xt_candidate_db": "",
+          "conditional_xt_threshold_db": "",
+          "native_input_overlap_min": "0.7563703980751073"
+        },
+        {
+          "case_id": "a40_g0.18",
+          "series": "fullwave_g0.18_p0_auto_ct150_center10",
+          "angle_deg": "40",
+          "grid_um": "0.18",
+          "source": "P1_native",
+          "port": "P2",
+          "distance_um": "10.0",
+          "scope": "guided_relative_only",
+          "status": "relative_candidate",
+          "excess_il_db": "0.0518115652941807",
+          "tail_delta_db": "8.463511080596814e-05",
+          "xt_candidate_db": "",
+          "conditional_xt_threshold_db": "",
+          "native_input_overlap_min": "0.7563703980751073"
+        },
+        {
+          "case_id": "a40_g0.18",
+          "series": "fullwave_g0.18_p0_auto_ct150_center10",
+          "angle_deg": "40",
+          "grid_um": "0.18",
+          "source": "P1_native",
+          "port": "P3",
+          "distance_um": "10.0",
+          "scope": "fund",
+          "status": "below_resolution",
+          "excess_il_db": "",
+          "tail_delta_db": "",
+          "xt_candidate_db": "",
+          "conditional_xt_threshold_db": "-57.553621438165976",
+          "native_input_overlap_min": "0.7563703980751073"
+        },
+        {
+          "case_id": "a40_g0.18",
+          "series": "fullwave_g0.18_p0_auto_ct150_center10",
+          "angle_deg": "40",
+          "grid_um": "0.18",
+          "source": "P1_native",
+          "port": "P4",
+          "distance_um": "10.0",
+          "scope": "fund",
+          "status": "below_resolution",
+          "excess_il_db": "",
+          "tail_delta_db": "",
+          "xt_candidate_db": "",
+          "conditional_xt_threshold_db": "-73.92448361486694",
+          "native_input_overlap_min": "0.7563703980751073"
+        }
+      ]
+    },
+    {
+      "case_id": "a40_g0.12",
+      "angle_deg": 40,
+      "grid_um": 0.12,
+      "source_commit": "0329abf1a87cae074d8155a4e7ea8a9b3c942fd0",
+      "source_table": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/03_fullwave_angle_sweep/p1_same_grid_center_observables.csv",
+      "domain_and_ports": {
+        "wavelength_um": 1.31,
+        "core_index": 1.5065,
+        "cladding_index": 1.5,
+        "width_normal_um": 7,
+        "height_um": 7,
+        "pml_width_um": 2,
+        "domain_xyz_um": [
+          [
+            -18,
+            18
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            -18,
+            18
+          ]
+        ],
+        "symmetry": "y-even TM fundamental",
+        "launch": "Phase 3 native TM waveguide mode",
+        "launch_z_um": -14,
+        "port_distances_um": [
+          8,
+          10,
+          12
+        ],
+        "aperture_um": 16,
+        "maximum_ct_um": 150,
+        "time_step": "FullWAVE automatic; realized cdt is in native evidence"
+      },
+      "mode_scope": "P2 native TM fundamental and separate six-vector-mode relative sum",
+      "role_evidence": {
+        "control": {
+          "evidence_path": "a40_g0.12_control/6a3b5a1a7c0c4ca6/attempt-1796358499408381100",
+          "monitor_sha256": "8ff49eeaac2729d484a0fdda49702382d57e99ca4d487f48fc468f5e9137af93",
+          "design_sha256": "232e3c536cc7805a36418a765868681ea7e79b87aa5c0b625c32e94ddca4c265",
+          "on_disk_monitor_verified": true,
+          "cdt_um": 0.0655,
+          "native_grid": [
+            335,
+            102,
+            335,
+            2290
+          ],
+          "realized_ct_um": 149.864
+        },
+        "pair": {
+          "evidence_path": "a40_g0.12_pair/9d87a775510bd9e9/attempt-1796359222181376800",
+          "monitor_sha256": "e0dfb04ae7171cb63f33f7a0a1d49cbf853e9ad5346188e604694c69a2c6d3ab",
+          "design_sha256": "3461155c4fac1887602dc97925403d008388680d40b7403e4f54b2af9524a4d7",
+          "on_disk_monitor_verified": true,
+          "cdt_um": 0.0655,
+          "native_grid": [
+            335,
+            102,
+            335,
+            2290
+          ],
+          "realized_ct_um": 149.864
+        }
+      },
+      "center_rows": [
+        {
+          "case_id": "a40_g0.12",
+          "series": "fullwave_g0.12_p0_auto_ct150_center10",
+          "angle_deg": "40",
+          "grid_um": "0.12",
+          "source": "P1_native",
+          "port": "P2",
+          "distance_um": "10.0",
+          "scope": "fund",
+          "status": "relative_candidate",
+          "excess_il_db": "0.03868794364827896",
+          "tail_delta_db": "1.269815759416537e-07",
+          "xt_candidate_db": "",
+          "conditional_xt_threshold_db": "",
+          "native_input_overlap_min": "0.8587067197016638"
+        },
+        {
+          "case_id": "a40_g0.12",
+          "series": "fullwave_g0.12_p0_auto_ct150_center10",
+          "angle_deg": "40",
+          "grid_um": "0.12",
+          "source": "P1_native",
+          "port": "P2",
+          "distance_um": "10.0",
+          "scope": "guided_relative_only",
+          "status": "relative_candidate",
+          "excess_il_db": "0.037824073782821044",
+          "tail_delta_db": "9.775895888630703e-08",
+          "xt_candidate_db": "",
+          "conditional_xt_threshold_db": "",
+          "native_input_overlap_min": "0.8587067197016638"
+        },
+        {
+          "case_id": "a40_g0.12",
+          "series": "fullwave_g0.12_p0_auto_ct150_center10",
+          "angle_deg": "40",
+          "grid_um": "0.12",
+          "source": "P1_native",
+          "port": "P3",
+          "distance_um": "10.0",
+          "scope": "fund",
+          "status": "below_resolution",
+          "excess_il_db": "",
+          "tail_delta_db": "",
+          "xt_candidate_db": "",
+          "conditional_xt_threshold_db": "-69.2721242306891",
+          "native_input_overlap_min": "0.8587067197016638"
+        },
+        {
+          "case_id": "a40_g0.12",
+          "series": "fullwave_g0.12_p0_auto_ct150_center10",
+          "angle_deg": "40",
+          "grid_um": "0.12",
+          "source": "P1_native",
+          "port": "P4",
+          "distance_um": "10.0",
+          "scope": "fund",
+          "status": "below_resolution",
+          "excess_il_db": "",
+          "tail_delta_db": "",
+          "xt_candidate_db": "",
+          "conditional_xt_threshold_db": "-80.44763072637099",
+          "native_input_overlap_min": "0.8587067197016638"
+        }
+      ]
+    },
+    {
+      "case_id": "a45_g0.24",
+      "angle_deg": 45,
+      "grid_um": 0.24,
+      "source_commit": "a126185ffbc610d494368a7a914739bc673230d7",
+      "source_table": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/04_mesh_convergence/p0_native_observables.csv",
+      "domain_and_ports": {
+        "wavelength_um": 1.31,
+        "core_index": 1.5065,
+        "cladding_index": 1.5,
+        "width_normal_um": 7,
+        "height_um": 7,
+        "pml_width_um": 2,
+        "domain_xyz_um": [
+          [
+            -18,
+            18
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            -18,
+            18
+          ]
+        ],
+        "symmetry": "y-even TM fundamental",
+        "launch": "Phase 3 native TM waveguide mode",
+        "launch_z_um": -14,
+        "port_distances_um": [
+          8,
+          10,
+          12
+        ],
+        "aperture_um": 16,
+        "maximum_ct_um": 150,
+        "time_step": "FullWAVE automatic; realized cdt is in native evidence"
+      },
+      "mode_scope": "P2 native TM fundamental and separate six-vector-mode relative sum",
+      "role_evidence": {
+        "control": {
+          "evidence_path": "a45_g0.24_legacy4_control/9a596dc47f258d7a/attempt-1796296509203641100",
+          "monitor_sha256": "4cf7ac7ba1949df1d4be2a55ae886a8426e32a68cd37e8c4aae16f79e35f7f5d",
+          "design_sha256": "7f61b69d2a1dbd5016a6e28465e70d0352222f35a20d5037d29f1cce592689d8",
+          "on_disk_monitor_verified": true,
+          "cdt_um": 0.109167,
+          "native_grid": [
+            167,
+            51,
+            167,
+            1374
+          ],
+          "realized_ct_um": 149.995
+        },
+        "pair": {
+          "evidence_path": "a45_g0.24_legacy4_pair/6783a6aee305d9dd/attempt-1796296687616442000",
+          "monitor_sha256": "347cf83f5adf4fb083701594f39612fa589475dfc215f2b23486839083737902",
+          "design_sha256": "f2d4feb087cd8ab5450264a330f530e230b3077b570f0b46eed6c77e51e96e9f",
+          "on_disk_monitor_verified": true,
+          "cdt_um": 0.109167,
+          "native_grid": [
+            167,
+            51,
+            167,
+            1374
+          ],
+          "realized_ct_um": 149.995
+        }
+      },
+      "center_rows": [
+        {
+          "case_id": "a45_g0.24",
+          "angle_deg": "45.0",
+          "grid_um": "0.24",
+          "case_status": "new_native",
+          "port": "P2",
+          "distance_um": "10.0",
+          "scope": "fund",
+          "native_input_overlap_min": "0.5627761123940517",
+          "status": "relative_candidate",
+          "pair_tail_ratio": "0.9904038976624647",
+          "control_tail_ratio": "1.0146266990361732",
+          "observed_floor": "",
+          "excess_il_db": "0.10493945406879471",
+          "tail_delta_db": "0.002565841731031651",
+          "conditional_xt_threshold_db": "",
+          "xt_candidate_db": "",
+          "absolute_calibration_state": ""
+        },
+        {
+          "case_id": "a45_g0.24",
+          "angle_deg": "45.0",
+          "grid_um": "0.24",
+          "case_status": "new_native",
+          "port": "P2",
+          "distance_um": "10.0",
+          "scope": "guided_relative_only",
+          "native_input_overlap_min": "0.5627761123940517",
+          "status": "relative_candidate",
+          "pair_tail_ratio": "1.0216623011739026",
+          "control_tail_ratio": "1.0452046570418934",
+          "observed_floor": "",
+          "excess_il_db": "0.09893967685459923",
+          "tail_delta_db": "0.0025147625549700597",
+          "conditional_xt_threshold_db": "",
+          "xt_candidate_db": "",
+          "absolute_calibration_state": "straight_power_over_unity"
+        },
+        {
+          "case_id": "a45_g0.24",
+          "angle_deg": "45.0",
+          "grid_um": "0.24",
+          "case_status": "new_native",
+          "port": "P3",
+          "distance_um": "10.0",
+          "scope": "fund",
+          "native_input_overlap_min": "0.5627761123940517",
+          "status": "below_resolution",
+          "pair_tail_ratio": "6.650946103333544e-08",
+          "control_tail_ratio": "1.4062900281977483e-07",
+          "observed_floor": "1.4062900281977483e-07",
+          "excess_il_db": "",
+          "tail_delta_db": "",
+          "conditional_xt_threshold_db": "-58.51925102746878",
+          "xt_candidate_db": "",
+          "absolute_calibration_state": ""
+        },
+        {
+          "case_id": "a45_g0.24",
+          "angle_deg": "45.0",
+          "grid_um": "0.24",
+          "case_status": "new_native",
+          "port": "P4",
+          "distance_um": "10.0",
+          "scope": "fund",
+          "native_input_overlap_min": "0.5627761123940517",
+          "status": "below_resolution",
+          "pair_tail_ratio": "1.2288917894402338e-08",
+          "control_tail_ratio": "1.6346596512030465e-08",
+          "observed_floor": "1.6346596512030465e-08",
+          "excess_il_db": "",
+          "tail_delta_db": "",
+          "conditional_xt_threshold_db": "-67.8657265706555",
+          "xt_candidate_db": "",
+          "absolute_calibration_state": ""
+        }
+      ]
+    },
+    {
+      "case_id": "a45_g0.18",
+      "angle_deg": 45,
+      "grid_um": 0.18,
+      "source_commit": "a126185ffbc610d494368a7a914739bc673230d7",
+      "source_table": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/04_mesh_convergence/p0_native_observables.csv",
+      "domain_and_ports": {
+        "wavelength_um": 1.31,
+        "core_index": 1.5065,
+        "cladding_index": 1.5,
+        "width_normal_um": 7,
+        "height_um": 7,
+        "pml_width_um": 2,
+        "domain_xyz_um": [
+          [
+            -18,
+            18
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            -18,
+            18
+          ]
+        ],
+        "symmetry": "y-even TM fundamental",
+        "launch": "Phase 3 native TM waveguide mode",
+        "launch_z_um": -14,
+        "port_distances_um": [
+          8,
+          10,
+          12
+        ],
+        "aperture_um": 16,
+        "maximum_ct_um": 150,
+        "time_step": "FullWAVE automatic; realized cdt is in native evidence"
+      },
+      "mode_scope": "P2 native TM fundamental and separate six-vector-mode relative sum",
+      "role_evidence": {
+        "control": {
+          "evidence_path": "a45_g0.18_control/3542fb6de90c956e/attempt-1796304667107753200",
+          "monitor_sha256": "80efb70b9151867556270903cb2b033c11a4c7d601db62a50aa0d1b3a0b7bbb9",
+          "design_sha256": "1091e7332220ddaba773c8114a6234c299f2e7fd97fecd58d5d945487e377795",
+          "on_disk_monitor_verified": true,
+          "cdt_um": 0.081875,
+          "native_grid": [
+            223,
+            68,
+            223,
+            1832
+          ],
+          "realized_ct_um": 149.8313
+        },
+        "pair": {
+          "evidence_path": "a45_g0.18_pair/1fd50a2ba5551bbe/attempt-1796304925829522000",
+          "monitor_sha256": "cfc6d531a8238bc4d43eb2f0d3bc9187bd40f6af51ca13b623d8120412a1f25b",
+          "design_sha256": "2e63151e6b6ae54c3b2b86e02a5574e5bd5e4dfb3cf4dc261b921dd97ee507bd",
+          "on_disk_monitor_verified": true,
+          "cdt_um": 0.081875,
+          "native_grid": [
+            223,
+            68,
+            223,
+            1832
+          ],
+          "realized_ct_um": 149.8313
+        }
+      },
+      "center_rows": [
+        {
+          "case_id": "a45_g0.18",
+          "angle_deg": "45.0",
+          "grid_um": "0.18",
+          "case_status": "new_native",
+          "port": "P2",
+          "distance_um": "10.0",
+          "scope": "fund",
+          "native_input_overlap_min": "0.7564109961035325",
+          "status": "relative_candidate",
+          "pair_tail_ratio": "0.9825066996225748",
+          "control_tail_ratio": "0.9936597377372536",
+          "observed_floor": "",
+          "excess_il_db": "0.04902172455307251",
+          "tail_delta_db": "6.906984618451628e-05",
+          "conditional_xt_threshold_db": "",
+          "xt_candidate_db": "",
+          "absolute_calibration_state": ""
+        },
+        {
+          "case_id": "a45_g0.18",
+          "angle_deg": "45.0",
+          "grid_um": "0.18",
+          "case_status": "new_native",
+          "port": "P2",
+          "distance_um": "10.0",
+          "scope": "guided_relative_only",
+          "native_input_overlap_min": "0.7564109961035325",
+          "status": "relative_candidate",
+          "pair_tail_ratio": "1.0056889777714564",
+          "control_tail_ratio": "1.0167135924076236",
+          "observed_floor": "",
+          "excess_il_db": "0.047349393233743",
+          "tail_delta_db": "7.594292941102976e-05",
+          "conditional_xt_threshold_db": "",
+          "xt_candidate_db": "",
+          "absolute_calibration_state": "straight_power_over_unity"
+        },
+        {
+          "case_id": "a45_g0.18",
+          "angle_deg": "45.0",
+          "grid_um": "0.18",
+          "case_status": "new_native",
+          "port": "P3",
+          "distance_um": "10.0",
+          "scope": "fund",
+          "native_input_overlap_min": "0.7564109961035325",
+          "status": "below_resolution",
+          "pair_tail_ratio": "2.694854204839989e-08",
+          "control_tail_ratio": "1.4927614363158993e-08",
+          "observed_floor": "1.4927614363158993e-08",
+          "excess_il_db": "",
+          "tail_delta_db": "",
+          "conditional_xt_threshold_db": "-68.26009592924704",
+          "xt_candidate_db": "",
+          "absolute_calibration_state": ""
+        },
+        {
+          "case_id": "a45_g0.18",
+          "angle_deg": "45.0",
+          "grid_um": "0.18",
+          "case_status": "new_native",
+          "port": "P4",
+          "distance_um": "10.0",
+          "scope": "fund",
+          "native_input_overlap_min": "0.7564109961035325",
+          "status": "below_resolution",
+          "pair_tail_ratio": "4.28663960373955e-09",
+          "control_tail_ratio": "2.01230688748919e-09",
+          "observed_floor": "2.01230688748919e-09",
+          "excess_il_db": "",
+          "tail_delta_db": "",
+          "conditional_xt_threshold_db": "-76.96305786349866",
+          "xt_candidate_db": "",
+          "absolute_calibration_state": ""
+        }
+      ]
+    },
+    {
+      "case_id": "a45_g0.15",
+      "angle_deg": 45,
+      "grid_um": 0.15,
+      "source_commit": "a126185ffbc610d494368a7a914739bc673230d7",
+      "source_table": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/04_mesh_convergence/p0_native_observables.csv",
+      "domain_and_ports": {
+        "wavelength_um": 1.31,
+        "core_index": 1.5065,
+        "cladding_index": 1.5,
+        "width_normal_um": 7,
+        "height_um": 7,
+        "pml_width_um": 2,
+        "domain_xyz_um": [
+          [
+            -18,
+            18
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            -18,
+            18
+          ]
+        ],
+        "symmetry": "y-even TM fundamental",
+        "launch": "Phase 3 native TM waveguide mode",
+        "launch_z_um": -14,
+        "port_distances_um": [
+          8,
+          10,
+          12
+        ],
+        "aperture_um": 16,
+        "maximum_ct_um": 150,
+        "time_step": "FullWAVE automatic; realized cdt is in native evidence"
+      },
+      "mode_scope": "P2 native TM fundamental and separate six-vector-mode relative sum",
+      "role_evidence": {
+        "control": {
+          "evidence_path": "a45_g0.15_control/be6f2b797f67ec9a/attempt-1796305674519916900",
+          "monitor_sha256": "dd95f306c846d2e13bd61593107ee461fbf22dd06fac18c767055d5e99930cf6",
+          "design_sha256": "c9cf20feade45d6fb1dcd849ce675f424affc6b34be22796e9e40471682fefd9",
+          "on_disk_monitor_verified": true,
+          "cdt_um": 0.081875,
+          "native_grid": [
+            267,
+            81,
+            267,
+            1832
+          ],
+          "realized_ct_um": 149.8313
+        },
+        "pair": {
+          "evidence_path": "a45_g0.15_pair/49caa2ae67813dcb/attempt-1796306070651241500",
+          "monitor_sha256": "3b9abbfce7e104e48292a7ad4e2b1400b7bd3e60fc4d688356c08531534a63db",
+          "design_sha256": "d2a063accafb9f9732e73b830418318d8d98f267cff5d6256cd3a19802de2da8",
+          "on_disk_monitor_verified": true,
+          "cdt_um": 0.081875,
+          "native_grid": [
+            267,
+            81,
+            267,
+            1832
+          ],
+          "realized_ct_um": 149.8313
+        }
+      },
+      "center_rows": [
+        {
+          "case_id": "a45_g0.15",
+          "angle_deg": "45.0",
+          "grid_um": "0.15",
+          "case_status": "new_native",
+          "port": "P2",
+          "distance_um": "10.0",
+          "scope": "fund",
+          "native_input_overlap_min": "0.7865593420424102",
+          "status": "relative_candidate",
+          "pair_tail_ratio": "0.9846861863464164",
+          "control_tail_ratio": "0.9938911126209516",
+          "observed_floor": "",
+          "excess_il_db": "0.04040961686283716",
+          "tail_delta_db": "8.397030861542754e-06",
+          "conditional_xt_threshold_db": "",
+          "xt_candidate_db": "",
+          "absolute_calibration_state": ""
+        },
+        {
+          "case_id": "a45_g0.15",
+          "angle_deg": "45.0",
+          "grid_um": "0.15",
+          "case_status": "new_native",
+          "port": "P2",
+          "distance_um": "10.0",
+          "scope": "guided_relative_only",
+          "native_input_overlap_min": "0.7865593420424102",
+          "status": "relative_candidate",
+          "pair_tail_ratio": "1.0057914905720653",
+          "control_tail_ratio": "1.014945565228298",
+          "observed_floor": "",
+          "excess_il_db": "0.039347932913027614",
+          "tail_delta_db": "8.611938327143798e-06",
+          "conditional_xt_threshold_db": "",
+          "xt_candidate_db": "",
+          "absolute_calibration_state": "straight_power_over_unity"
+        },
+        {
+          "case_id": "a45_g0.15",
+          "angle_deg": "45.0",
+          "grid_um": "0.15",
+          "case_status": "new_native",
+          "port": "P3",
+          "distance_um": "10.0",
+          "scope": "fund",
+          "native_input_overlap_min": "0.7865593420424102",
+          "status": "below_resolution",
+          "pair_tail_ratio": "2.9293140120783217e-08",
+          "control_tail_ratio": "1.2070751794704917e-08",
+          "observed_floor": "1.2070751794704917e-08",
+          "excess_il_db": "",
+          "tail_delta_db": "",
+          "conditional_xt_threshold_db": "-69.18265680182347",
+          "xt_candidate_db": "",
+          "absolute_calibration_state": ""
+        },
+        {
+          "case_id": "a45_g0.15",
+          "angle_deg": "45.0",
+          "grid_um": "0.15",
+          "case_status": "new_native",
+          "port": "P4",
+          "distance_um": "10.0",
+          "scope": "fund",
+          "native_input_overlap_min": "0.7865593420424102",
+          "status": "below_resolution",
+          "pair_tail_ratio": "1.5244960204281463e-07",
+          "control_tail_ratio": "1.7821130224683714e-07",
+          "observed_floor": "1.7821130224683714e-07",
+          "excess_il_db": "",
+          "tail_delta_db": "",
+          "conditional_xt_threshold_db": "-57.490647562599676",
+          "xt_candidate_db": "",
+          "absolute_calibration_state": ""
+        }
+      ]
+    },
+    {
+      "case_id": "a45_g0.12",
+      "angle_deg": 45,
+      "grid_um": 0.12,
+      "source_commit": "a126185ffbc610d494368a7a914739bc673230d7",
+      "source_table": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/04_mesh_convergence/p0_native_observables.csv",
+      "domain_and_ports": {
+        "wavelength_um": 1.31,
+        "core_index": 1.5065,
+        "cladding_index": 1.5,
+        "width_normal_um": 7,
+        "height_um": 7,
+        "pml_width_um": 2,
+        "domain_xyz_um": [
+          [
+            -18,
+            18
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            -18,
+            18
+          ]
+        ],
+        "symmetry": "y-even TM fundamental",
+        "launch": "Phase 3 native TM waveguide mode",
+        "launch_z_um": -14,
+        "port_distances_um": [
+          8,
+          10,
+          12
+        ],
+        "aperture_um": 16,
+        "maximum_ct_um": 150,
+        "time_step": "FullWAVE automatic; realized cdt is in native evidence"
+      },
+      "mode_scope": "P2 native TM fundamental and separate six-vector-mode relative sum",
+      "role_evidence": {
+        "control": {
+          "evidence_path": "a45_g0.12_control/bac410dc9a5a11b9/attempt-1796307176635157500",
+          "monitor_sha256": "60cc6f605cbb556aef9cdd9b3ce3563bcd94e2aac9ca32cf287744131887c76e",
+          "design_sha256": "997bcc3c5b7f3be63801d5aab3c46e257a5a3556bde59ba9817493ad0c69f5cc",
+          "on_disk_monitor_verified": true,
+          "cdt_um": 0.0655,
+          "native_grid": [
+            335,
+            102,
+            335,
+            2290
+          ],
+          "realized_ct_um": 149.864
+        },
+        "pair": {
+          "evidence_path": "a45_g0.12_pair/2344e318c21fca97/attempt-1796307897302974400",
+          "monitor_sha256": "417ea34679823075e349059df1c814a782989f0c8d99ae60f682d1d87a8f41f5",
+          "design_sha256": "6da77089a3761aec6e3975f1600b43ea686222ed8bdf66f288ea8d7de2d480a3",
+          "on_disk_monitor_verified": true,
+          "cdt_um": 0.0655,
+          "native_grid": [
+            335,
+            102,
+            335,
+            2290
+          ],
+          "realized_ct_um": 149.864
+        }
+      },
+      "center_rows": [
+        {
+          "case_id": "a45_g0.12",
+          "angle_deg": "45.0",
+          "grid_um": "0.12",
+          "case_status": "new_native",
+          "port": "P2",
+          "distance_um": "10.0",
+          "scope": "fund",
+          "native_input_overlap_min": "0.8587467862541547",
+          "status": "relative_candidate",
+          "pair_tail_ratio": "0.986255552206313",
+          "control_tail_ratio": "0.994246128781489",
+          "observed_floor": "",
+          "excess_il_db": "0.035044475621273",
+          "tail_delta_db": "1.1911935115377359e-07",
+          "conditional_xt_threshold_db": "",
+          "xt_candidate_db": "",
+          "absolute_calibration_state": ""
+        },
+        {
+          "case_id": "a45_g0.12",
+          "angle_deg": "45.0",
+          "grid_um": "0.12",
+          "case_status": "new_native",
+          "port": "P2",
+          "distance_um": "10.0",
+          "scope": "guided_relative_only",
+          "native_input_overlap_min": "0.8587467862541547",
+          "status": "relative_candidate",
+          "pair_tail_ratio": "1.0056540734631485",
+          "control_tail_ratio": "1.013629906166635",
+          "observed_floor": "",
+          "excess_il_db": "0.034307984218636074",
+          "tail_delta_db": "2.2983790426422956e-09",
+          "conditional_xt_threshold_db": "",
+          "xt_candidate_db": "",
+          "absolute_calibration_state": "straight_power_over_unity"
+        },
+        {
+          "case_id": "a45_g0.12",
+          "angle_deg": "45.0",
+          "grid_um": "0.12",
+          "case_status": "new_native",
+          "port": "P3",
+          "distance_um": "10.0",
+          "scope": "fund",
+          "native_input_overlap_min": "0.8587467862541547",
+          "status": "resolved_in_configuration",
+          "pair_tail_ratio": "1.468744221526523e-07",
+          "control_tail_ratio": "1.135583747809611e-09",
+          "observed_floor": "1.135583747809611e-09",
+          "excess_il_db": "",
+          "tail_delta_db": "",
+          "conditional_xt_threshold_db": "-79.44780831615634",
+          "xt_candidate_db": "-68.33053829023564",
+          "absolute_calibration_state": ""
+        },
+        {
+          "case_id": "a45_g0.12",
+          "angle_deg": "45.0",
+          "grid_um": "0.12",
+          "case_status": "new_native",
+          "port": "P4",
+          "distance_um": "10.0",
+          "scope": "fund",
+          "native_input_overlap_min": "0.8587467862541547",
+          "status": "below_resolution",
+          "pair_tail_ratio": "1.1926963806641797e-09",
+          "control_tail_ratio": "1.0489861600622097e-09",
+          "observed_floor": "1.0489861600622097e-09",
+          "excess_il_db": "",
+          "tail_delta_db": "",
+          "conditional_xt_threshold_db": "-79.79230241690391",
+          "xt_candidate_db": "",
+          "absolute_calibration_state": ""
+        }
+      ]
+    },
+    {
+      "case_id": "a45_g0.10",
+      "angle_deg": 45,
+      "grid_um": 0.1,
+      "source_commit": "a126185ffbc610d494368a7a914739bc673230d7",
+      "source_table": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/04_mesh_convergence/p0_native_observables.csv",
+      "domain_and_ports": {
+        "wavelength_um": 1.31,
+        "core_index": 1.5065,
+        "cladding_index": 1.5,
+        "width_normal_um": 7,
+        "height_um": 7,
+        "pml_width_um": 2,
+        "domain_xyz_um": [
+          [
+            -18,
+            18
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            -18,
+            18
+          ]
+        ],
+        "symmetry": "y-even TM fundamental",
+        "launch": "Phase 3 native TM waveguide mode",
+        "launch_z_um": -14,
+        "port_distances_um": [
+          8,
+          10,
+          12
+        ],
+        "aperture_um": 16,
+        "maximum_ct_um": 150,
+        "time_step": "FullWAVE automatic; realized cdt is in native evidence"
+      },
+      "mode_scope": "P2 native TM fundamental and separate six-vector-mode relative sum",
+      "role_evidence": {
+        "control": {
+          "evidence_path": "a45_g0.10_control/4e244e02ab168083/attempt-1796309924158518200",
+          "monitor_sha256": "2072d6744df75a5478fb82f398a1565dfdfe15ff9d6042b67fc0c58415b8b8ad",
+          "design_sha256": "b44e254220cb556dc0168c8fe5c0c0ea4e9bfa9f9e4dec3ab5239a36f06beb17",
+          "on_disk_monitor_verified": true,
+          "cdt_um": 0.0545833,
+          "native_grid": [
+            401,
+            122,
+            401,
+            2748
+          ],
+          "realized_ct_um": 149.8313
+        },
+        "pair": {
+          "evidence_path": "a45_g0.10_pair/a30cdd5b9a730fea/attempt-1796311142623347900",
+          "monitor_sha256": "21b17c015211bb2c9633e63da03d53aefa6d390025d7809c9d8ea7b9a928c600",
+          "design_sha256": "42f4273cc5e9c1249fa77958b41efea32bc249028ed268c69f7977c08db9f3a7",
+          "on_disk_monitor_verified": true,
+          "cdt_um": 0.0545833,
+          "native_grid": [
+            401,
+            122,
+            401,
+            2748
+          ],
+          "realized_ct_um": 149.8313
+        }
+      },
+      "center_rows": [
+        {
+          "case_id": "a45_g0.10",
+          "angle_deg": "45.0",
+          "grid_um": "0.1",
+          "case_status": "new_native",
+          "port": "P2",
+          "distance_um": "10.0",
+          "scope": "fund",
+          "native_input_overlap_min": "0.927951036036856",
+          "status": "relative_candidate",
+          "pair_tail_ratio": "0.9869352497617625",
+          "control_tail_ratio": "0.9943752914261885",
+          "observed_floor": "",
+          "excess_il_db": "0.03261663591214335",
+          "tail_delta_db": "2.728047946911477e-05",
+          "conditional_xt_threshold_db": "",
+          "xt_candidate_db": "",
+          "absolute_calibration_state": ""
+        },
+        {
+          "case_id": "a45_g0.10",
+          "angle_deg": "45.0",
+          "grid_um": "0.1",
+          "case_status": "new_native",
+          "port": "P2",
+          "distance_um": "10.0",
+          "scope": "guided_relative_only",
+          "native_input_overlap_min": "0.927951036036856",
+          "status": "relative_candidate",
+          "pair_tail_ratio": "1.0054913816106938",
+          "control_tail_ratio": "1.0129358109837059",
+          "observed_floor": "",
+          "excess_il_db": "0.03203572830868807",
+          "tail_delta_db": "2.9382769214540694e-05",
+          "conditional_xt_threshold_db": "",
+          "xt_candidate_db": "",
+          "absolute_calibration_state": "straight_power_over_unity"
+        },
+        {
+          "case_id": "a45_g0.10",
+          "angle_deg": "45.0",
+          "grid_um": "0.1",
+          "case_status": "new_native",
+          "port": "P3",
+          "distance_um": "10.0",
+          "scope": "fund",
+          "native_input_overlap_min": "0.927951036036856",
+          "status": "resolved_in_configuration",
+          "pair_tail_ratio": "2.061461595147592e-07",
+          "control_tail_ratio": "1.9883154014600972e-09",
+          "observed_floor": "1.9883154014600972e-09",
+          "excess_il_db": "",
+          "tail_delta_db": "",
+          "conditional_xt_threshold_db": "-77.01514723435203",
+          "xt_candidate_db": "-66.85824751656143",
+          "absolute_calibration_state": ""
+        },
+        {
+          "case_id": "a45_g0.10",
+          "angle_deg": "45.0",
+          "grid_um": "0.1",
+          "case_status": "new_native",
+          "port": "P4",
+          "distance_um": "10.0",
+          "scope": "fund",
+          "native_input_overlap_min": "0.927951036036856",
+          "status": "below_resolution",
+          "pair_tail_ratio": "8.048961482795285e-10",
+          "control_tail_ratio": "9.5240365106211e-10",
+          "observed_floor": "9.5240365106211e-10",
+          "excess_il_db": "",
+          "tail_delta_db": "",
+          "conditional_xt_threshold_db": "-80.21178948385712",
+          "xt_candidate_db": "",
+          "absolute_calibration_state": ""
+        }
+      ]
+    },
+    {
+      "case_id": "a45_g0.20",
+      "angle_deg": 45,
+      "grid_um": 0.2,
+      "source_commit": "a126185ffbc610d494368a7a914739bc673230d7",
+      "source_table": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/04_mesh_convergence/p0_native_observables.csv",
+      "domain_and_ports": {
+        "wavelength_um": 1.31,
+        "core_index": 1.5065,
+        "cladding_index": 1.5,
+        "width_normal_um": 7,
+        "height_um": 7,
+        "pml_width_um": 2,
+        "domain_xyz_um": [
+          [
+            -18,
+            18
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            -18,
+            18
+          ]
+        ],
+        "symmetry": "y-even TM fundamental",
+        "launch": "Phase 3 native TM waveguide mode",
+        "launch_z_um": -14,
+        "port_distances_um": [
+          8,
+          10,
+          12
+        ],
+        "aperture_um": 16,
+        "maximum_ct_um": 150,
+        "time_step": "FullWAVE automatic; realized cdt is in native evidence"
+      },
+      "mode_scope": "P2 native TM fundamental and separate six-vector-mode relative sum",
+      "role_evidence": {
+        "control": {
+          "evidence_path": "a45_g0.20_control/66888f209f88c38a/attempt-1796316896711305100",
+          "monitor_sha256": "f07c905ac305a8733d557bd006deecc038856afb909a021d2af1a271c2dde893",
+          "design_sha256": "88556911b9dca41c3f7da92f30d2c1cf6aef28082bf9380de3a8d8dd02966023",
+          "on_disk_monitor_verified": true,
+          "cdt_um": 0.109167,
+          "native_grid": [
+            201,
+            62,
+            201,
+            1374
+          ],
+          "realized_ct_um": 149.995
+        },
+        "pair": {
+          "evidence_path": "a45_g0.20_pair/36c923344ec3b4d8/attempt-1796317152469421100",
+          "monitor_sha256": "120a06f14e312ec6be8ad32f58b467df6f1858924bc5e4f21e9e87c5bd0868fd",
+          "design_sha256": "b84310ed695dde6bc7e4faa4aaaf70c33e9acf31ccb00070c74f6bd1589f40b1",
+          "on_disk_monitor_verified": true,
+          "cdt_um": 0.109167,
+          "native_grid": [
+            201,
+            62,
+            201,
+            1374
+          ],
+          "realized_ct_um": 149.995
+        }
+      },
+      "center_rows": [
+        {
+          "case_id": "a45_g0.20",
+          "angle_deg": "45.0",
+          "grid_um": "0.2",
+          "case_status": "new_native",
+          "port": "P2",
+          "distance_um": "10.0",
+          "scope": "fund",
+          "native_input_overlap_min": "0.7538342098465171",
+          "status": "relative_candidate",
+          "pair_tail_ratio": "0.9783421625066291",
+          "control_tail_ratio": "0.991740825504063",
+          "observed_floor": "",
+          "excess_il_db": "0.059074213221743464",
+          "tail_delta_db": "4.819095507867244e-05",
+          "conditional_xt_threshold_db": "",
+          "xt_candidate_db": "",
+          "absolute_calibration_state": ""
+        },
+        {
+          "case_id": "a45_g0.20",
+          "angle_deg": "45.0",
+          "grid_um": "0.2",
+          "case_status": "new_native",
+          "port": "P2",
+          "distance_um": "10.0",
+          "scope": "guided_relative_only",
+          "native_input_overlap_min": "0.7538342098465171",
+          "status": "relative_candidate",
+          "pair_tail_ratio": "1.0041066765105688",
+          "control_tail_ratio": "1.017295305052911",
+          "observed_floor": "",
+          "excess_il_db": "0.056671853783227366",
+          "tail_delta_db": "2.9147676786231425e-05",
+          "conditional_xt_threshold_db": "",
+          "xt_candidate_db": "",
+          "absolute_calibration_state": "straight_power_over_unity"
+        },
+        {
+          "case_id": "a45_g0.20",
+          "angle_deg": "45.0",
+          "grid_um": "0.2",
+          "case_status": "new_native",
+          "port": "P3",
+          "distance_um": "10.0",
+          "scope": "fund",
+          "native_input_overlap_min": "0.7538342098465171",
+          "status": "below_resolution",
+          "pair_tail_ratio": "8.196637641815148e-08",
+          "control_tail_ratio": "1.319427952257394e-07",
+          "observed_floor": "1.319427952257394e-07",
+          "excess_il_db": "",
+          "tail_delta_db": "",
+          "conditional_xt_threshold_db": "-58.796143195715025",
+          "xt_candidate_db": "",
+          "absolute_calibration_state": ""
+        },
+        {
+          "case_id": "a45_g0.20",
+          "angle_deg": "45.0",
+          "grid_um": "0.2",
+          "case_status": "new_native",
+          "port": "P4",
+          "distance_um": "10.0",
+          "scope": "fund",
+          "native_input_overlap_min": "0.7538342098465171",
+          "status": "below_resolution",
+          "pair_tail_ratio": "3.808720791531648e-09",
+          "control_tail_ratio": "4.64546976989369e-09",
+          "observed_floor": "4.64546976989369e-09",
+          "excess_il_db": "",
+          "tail_delta_db": "",
+          "conditional_xt_threshold_db": "-73.32970361722732",
+          "xt_candidate_db": "",
+          "absolute_calibration_state": ""
+        }
+      ]
+    },
+    {
+      "case_id": "a45_g0.25",
+      "angle_deg": 45,
+      "grid_um": 0.25,
+      "source_commit": "a126185ffbc610d494368a7a914739bc673230d7",
+      "source_table": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/04_mesh_convergence/p0_native_observables.csv",
+      "domain_and_ports": {
+        "wavelength_um": 1.31,
+        "core_index": 1.5065,
+        "cladding_index": 1.5,
+        "width_normal_um": 7,
+        "height_um": 7,
+        "pml_width_um": 2,
+        "domain_xyz_um": [
+          [
+            -18,
+            18
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            -18,
+            18
+          ]
+        ],
+        "symmetry": "y-even TM fundamental",
+        "launch": "Phase 3 native TM waveguide mode",
+        "launch_z_um": -14,
+        "port_distances_um": [
+          8,
+          10,
+          12
+        ],
+        "aperture_um": 16,
+        "maximum_ct_um": 150,
+        "time_step": "FullWAVE automatic; realized cdt is in native evidence"
+      },
+      "mode_scope": "P2 native TM fundamental and separate six-vector-mode relative sum",
+      "role_evidence": {
+        "control": {
+          "evidence_path": "a45_g0.25_control/fcdd43de7eb5350c/attempt-1796320806945920400",
+          "monitor_sha256": "b34a82163be56bdcaec4bf44dbaaf4a71a80f6457ec98467aaa96113d63da0da",
+          "design_sha256": "e66a9c791e2df839fd4da896b8595db57fb1ffde5fc695a0d73a1271aa59ab72",
+          "on_disk_monitor_verified": true,
+          "cdt_um": 0.109167,
+          "native_grid": [
+            161,
+            50,
+            161,
+            1374
+          ],
+          "realized_ct_um": 149.995
+        },
+        "pair": {
+          "evidence_path": "a45_g0.25_pair/1e3a6ac6ef385f3f/attempt-1796320944696539900",
+          "monitor_sha256": "a8937521a34b84ca777d44555e190a39ce3020ec9f14991bacd7d4fdd0e890c8",
+          "design_sha256": "989ecd74923052c90e8308c9e4f40dabd7e15e8fc1ba6223e759449545a5e9ef",
+          "on_disk_monitor_verified": true,
+          "cdt_um": 0.109167,
+          "native_grid": null,
+          "realized_ct_um": 149.995
+        }
+      },
+      "center_rows": [
+        {
+          "case_id": "a45_g0.25",
+          "angle_deg": "45.0",
+          "grid_um": "0.25",
+          "case_status": "new_native",
+          "port": "P2",
+          "distance_um": "10.0",
+          "scope": "fund",
+          "native_input_overlap_min": "0.7257941359969828",
+          "status": "relative_candidate",
+          "pair_tail_ratio": "0.9569090156130728",
+          "control_tail_ratio": "0.9873370189333103",
+          "observed_floor": "",
+          "excess_il_db": "0.1359477428322805",
+          "tail_delta_db": "0.0017393362457602535",
+          "conditional_xt_threshold_db": "",
+          "xt_candidate_db": "",
+          "absolute_calibration_state": ""
+        },
+        {
+          "case_id": "a45_g0.25",
+          "angle_deg": "45.0",
+          "grid_um": "0.25",
+          "case_status": "new_native",
+          "port": "P2",
+          "distance_um": "10.0",
+          "scope": "guided_relative_only",
+          "native_input_overlap_min": "0.7257941359969828",
+          "status": "relative_candidate",
+          "pair_tail_ratio": "0.9891316522441151",
+          "control_tail_ratio": "1.0188499146414254",
+          "observed_floor": "",
+          "excess_il_db": "0.12856113881864173",
+          "tail_delta_db": "0.0021375805184914443",
+          "conditional_xt_threshold_db": "",
+          "xt_candidate_db": "",
+          "absolute_calibration_state": "straight_power_over_unity"
+        },
+        {
+          "case_id": "a45_g0.25",
+          "angle_deg": "45.0",
+          "grid_um": "0.25",
+          "case_status": "new_native",
+          "port": "P3",
+          "distance_um": "10.0",
+          "scope": "fund",
+          "native_input_overlap_min": "0.7257941359969828",
+          "status": "below_resolution",
+          "pair_tail_ratio": "4.1645319536352647e-07",
+          "control_tail_ratio": "1.9152247193067533e-07",
+          "observed_floor": "1.9152247193067533e-07",
+          "excess_il_db": "",
+          "tail_delta_db": "",
+          "conditional_xt_threshold_db": "-57.177802615756974",
+          "xt_candidate_db": "",
+          "absolute_calibration_state": ""
+        },
+        {
+          "case_id": "a45_g0.25",
+          "angle_deg": "45.0",
+          "grid_um": "0.25",
+          "case_status": "new_native",
+          "port": "P4",
+          "distance_um": "10.0",
+          "scope": "fund",
+          "native_input_overlap_min": "0.7257941359969828",
+          "status": "below_resolution",
+          "pair_tail_ratio": "1.787614278421422e-09",
+          "control_tail_ratio": "1.5538097708454335e-08",
+          "observed_floor": "1.5538097708454335e-08",
+          "excess_il_db": "",
+          "tail_delta_db": "",
+          "conditional_xt_threshold_db": "-68.08602151898762",
+          "xt_candidate_db": "",
+          "absolute_calibration_state": ""
+        }
+      ]
+    }
+  ],
+  "historical_fullwave_rejection_rows": [
+    {
+      "angle_deg": 15.0,
+      "grid_um": 0.3,
+      "p2_distance_um": 27.0,
+      "port": "through",
+      "incident_power": 0.000637538289850355,
+      "control_incident_power": 0.0006682195655754407,
+      "status": "invalid_incident_below_0p01",
+      "pair_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a15_g0.3_b45d6284c776_pair/b9a7b3614cff0c4c/attempt-1796055801882552200",
+      "control_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a15_g0.3_b45d6284c776_control/a6f54d8cd99fb46f/attempt-1796055436361069400"
+    },
+    {
+      "angle_deg": 15.0,
+      "grid_um": 0.3,
+      "p2_distance_um": 27.0,
+      "port": "cross_plus",
+      "incident_power": 0.000637538289850355,
+      "control_incident_power": 0.0006682195655754407,
+      "status": "invalid_incident_below_0p01",
+      "pair_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a15_g0.3_b45d6284c776_pair/b9a7b3614cff0c4c/attempt-1796055801882552200",
+      "control_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a15_g0.3_b45d6284c776_control/a6f54d8cd99fb46f/attempt-1796055436361069400"
+    },
+    {
+      "angle_deg": 15.0,
+      "grid_um": 0.3,
+      "p2_distance_um": 27.0,
+      "port": "cross_minus",
+      "incident_power": 0.000637538289850355,
+      "control_incident_power": 0.0006682195655754407,
+      "status": "invalid_incident_below_0p01",
+      "pair_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a15_g0.3_b45d6284c776_pair/b9a7b3614cff0c4c/attempt-1796055801882552200",
+      "control_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a15_g0.3_b45d6284c776_control/a6f54d8cd99fb46f/attempt-1796055436361069400"
+    },
+    {
+      "angle_deg": 15.0,
+      "grid_um": 0.3,
+      "p2_distance_um": 27.0,
+      "port": "reflection",
+      "incident_power": 0.000637538289850355,
+      "control_incident_power": 0.0006682195655754407,
+      "status": "invalid_incident_below_0p01",
+      "pair_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a15_g0.3_b45d6284c776_pair/b9a7b3614cff0c4c/attempt-1796055801882552200",
+      "control_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a15_g0.3_b45d6284c776_control/a6f54d8cd99fb46f/attempt-1796055436361069400"
+    },
+    {
+      "angle_deg": 15.0,
+      "grid_um": 0.3,
+      "p2_distance_um": 27.0,
+      "port": "incident",
+      "incident_power": 0.000637538289850355,
+      "control_incident_power": 0.0006682195655754407,
+      "status": "invalid_incident_below_0p01",
+      "pair_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a15_g0.3_b45d6284c776_pair/b9a7b3614cff0c4c/attempt-1796055801882552200",
+      "control_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a15_g0.3_b45d6284c776_control/a6f54d8cd99fb46f/attempt-1796055436361069400"
+    },
+    {
+      "angle_deg": 15.0,
+      "grid_um": 0.3,
+      "p2_distance_um": 34.0,
+      "port": "through",
+      "incident_power": 0.0007642857663904037,
+      "control_incident_power": 0.0007743997585050038,
+      "status": "invalid_incident_below_0p01",
+      "pair_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a15_g0.3_b45d6284c776_pair/b9a7b3614cff0c4c/attempt-1796055801882552200",
+      "control_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a15_g0.3_b45d6284c776_control/a6f54d8cd99fb46f/attempt-1796055436361069400"
+    },
+    {
+      "angle_deg": 15.0,
+      "grid_um": 0.3,
+      "p2_distance_um": 34.0,
+      "port": "cross_plus",
+      "incident_power": 0.0007642857663904037,
+      "control_incident_power": 0.0007743997585050038,
+      "status": "invalid_incident_below_0p01",
+      "pair_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a15_g0.3_b45d6284c776_pair/b9a7b3614cff0c4c/attempt-1796055801882552200",
+      "control_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a15_g0.3_b45d6284c776_control/a6f54d8cd99fb46f/attempt-1796055436361069400"
+    },
+    {
+      "angle_deg": 15.0,
+      "grid_um": 0.3,
+      "p2_distance_um": 34.0,
+      "port": "cross_minus",
+      "incident_power": 0.0007642857663904037,
+      "control_incident_power": 0.0007743997585050038,
+      "status": "invalid_incident_below_0p01",
+      "pair_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a15_g0.3_b45d6284c776_pair/b9a7b3614cff0c4c/attempt-1796055801882552200",
+      "control_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a15_g0.3_b45d6284c776_control/a6f54d8cd99fb46f/attempt-1796055436361069400"
+    },
+    {
+      "angle_deg": 15.0,
+      "grid_um": 0.3,
+      "p2_distance_um": 34.0,
+      "port": "reflection",
+      "incident_power": 0.0007642857663904037,
+      "control_incident_power": 0.0007743997585050038,
+      "status": "invalid_incident_below_0p01",
+      "pair_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a15_g0.3_b45d6284c776_pair/b9a7b3614cff0c4c/attempt-1796055801882552200",
+      "control_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a15_g0.3_b45d6284c776_control/a6f54d8cd99fb46f/attempt-1796055436361069400"
+    },
+    {
+      "angle_deg": 15.0,
+      "grid_um": 0.3,
+      "p2_distance_um": 34.0,
+      "port": "incident",
+      "incident_power": 0.0007642857663904037,
+      "control_incident_power": 0.0007743997585050038,
+      "status": "invalid_incident_below_0p01",
+      "pair_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a15_g0.3_b45d6284c776_pair/b9a7b3614cff0c4c/attempt-1796055801882552200",
+      "control_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a15_g0.3_b45d6284c776_control/a6f54d8cd99fb46f/attempt-1796055436361069400"
+    },
+    {
+      "angle_deg": 15.0,
+      "grid_um": 0.3,
+      "p2_distance_um": 40.0,
+      "port": "through",
+      "incident_power": 0.00035817922727400065,
+      "control_incident_power": 0.0003592514217773462,
+      "status": "invalid_incident_below_0p01",
+      "pair_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a15_g0.3_b45d6284c776_pair/b9a7b3614cff0c4c/attempt-1796055801882552200",
+      "control_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a15_g0.3_b45d6284c776_control/a6f54d8cd99fb46f/attempt-1796055436361069400"
+    },
+    {
+      "angle_deg": 15.0,
+      "grid_um": 0.3,
+      "p2_distance_um": 40.0,
+      "port": "cross_plus",
+      "incident_power": 0.00035817922727400065,
+      "control_incident_power": 0.0003592514217773462,
+      "status": "invalid_incident_below_0p01",
+      "pair_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a15_g0.3_b45d6284c776_pair/b9a7b3614cff0c4c/attempt-1796055801882552200",
+      "control_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a15_g0.3_b45d6284c776_control/a6f54d8cd99fb46f/attempt-1796055436361069400"
+    },
+    {
+      "angle_deg": 15.0,
+      "grid_um": 0.3,
+      "p2_distance_um": 40.0,
+      "port": "cross_minus",
+      "incident_power": 0.00035817922727400065,
+      "control_incident_power": 0.0003592514217773462,
+      "status": "invalid_incident_below_0p01",
+      "pair_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a15_g0.3_b45d6284c776_pair/b9a7b3614cff0c4c/attempt-1796055801882552200",
+      "control_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a15_g0.3_b45d6284c776_control/a6f54d8cd99fb46f/attempt-1796055436361069400"
+    },
+    {
+      "angle_deg": 15.0,
+      "grid_um": 0.3,
+      "p2_distance_um": 40.0,
+      "port": "reflection",
+      "incident_power": 0.00035817922727400065,
+      "control_incident_power": 0.0003592514217773462,
+      "status": "invalid_incident_below_0p01",
+      "pair_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a15_g0.3_b45d6284c776_pair/b9a7b3614cff0c4c/attempt-1796055801882552200",
+      "control_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a15_g0.3_b45d6284c776_control/a6f54d8cd99fb46f/attempt-1796055436361069400"
+    },
+    {
+      "angle_deg": 15.0,
+      "grid_um": 0.3,
+      "p2_distance_um": 40.0,
+      "port": "incident",
+      "incident_power": 0.00035817922727400065,
+      "control_incident_power": 0.0003592514217773462,
+      "status": "invalid_incident_below_0p01",
+      "pair_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a15_g0.3_b45d6284c776_pair/b9a7b3614cff0c4c/attempt-1796055801882552200",
+      "control_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a15_g0.3_b45d6284c776_control/a6f54d8cd99fb46f/attempt-1796055436361069400"
+    },
+    {
+      "angle_deg": 20.0,
+      "grid_um": 0.32,
+      "p2_distance_um": 26.0,
+      "port": "through",
+      "incident_power": 0.0001515388153651979,
+      "control_incident_power": 0.00015236012134803566,
+      "status": "invalid_incident_below_0p01",
+      "pair_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.32_57f264cd93aa_pair/fb925bb457f56d52/attempt-1796056174446610600",
+      "control_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.32_57f264cd93aa_control/59d4d262fb91ec54/attempt-1796056087787375100"
+    },
+    {
+      "angle_deg": 20.0,
+      "grid_um": 0.32,
+      "p2_distance_um": 26.0,
+      "port": "cross_plus",
+      "incident_power": 0.0001515388153651979,
+      "control_incident_power": 0.00015236012134803566,
+      "status": "invalid_incident_below_0p01",
+      "pair_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.32_57f264cd93aa_pair/fb925bb457f56d52/attempt-1796056174446610600",
+      "control_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.32_57f264cd93aa_control/59d4d262fb91ec54/attempt-1796056087787375100"
+    },
+    {
+      "angle_deg": 20.0,
+      "grid_um": 0.32,
+      "p2_distance_um": 26.0,
+      "port": "cross_minus",
+      "incident_power": 0.0001515388153651979,
+      "control_incident_power": 0.00015236012134803566,
+      "status": "invalid_incident_below_0p01",
+      "pair_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.32_57f264cd93aa_pair/fb925bb457f56d52/attempt-1796056174446610600",
+      "control_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.32_57f264cd93aa_control/59d4d262fb91ec54/attempt-1796056087787375100"
+    },
+    {
+      "angle_deg": 20.0,
+      "grid_um": 0.32,
+      "p2_distance_um": 26.0,
+      "port": "reflection",
+      "incident_power": 0.0001515388153651979,
+      "control_incident_power": 0.00015236012134803566,
+      "status": "invalid_incident_below_0p01",
+      "pair_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.32_57f264cd93aa_pair/fb925bb457f56d52/attempt-1796056174446610600",
+      "control_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.32_57f264cd93aa_control/59d4d262fb91ec54/attempt-1796056087787375100"
+    },
+    {
+      "angle_deg": 20.0,
+      "grid_um": 0.32,
+      "p2_distance_um": 26.0,
+      "port": "incident",
+      "incident_power": 0.0001515388153651979,
+      "control_incident_power": 0.00015236012134803566,
+      "status": "invalid_incident_below_0p01",
+      "pair_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.32_57f264cd93aa_pair/fb925bb457f56d52/attempt-1796056174446610600",
+      "control_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.32_57f264cd93aa_control/59d4d262fb91ec54/attempt-1796056087787375100"
+    },
+    {
+      "angle_deg": 20.0,
+      "grid_um": 0.3,
+      "p2_distance_um": 21.0,
+      "port": "through",
+      "incident_power": 0.00137417260469944,
+      "control_incident_power": 0.0013924107924527624,
+      "status": "invalid_incident_below_0p01",
+      "pair_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.3_f0f0a6fdcd04_pair/a334ec7bad7edf05/attempt-1796055120503695700",
+      "control_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.3_f0f0a6fdcd04_control/fc350ec8f6dd8fe7/attempt-1796054785817855600"
+    },
+    {
+      "angle_deg": 20.0,
+      "grid_um": 0.3,
+      "p2_distance_um": 21.0,
+      "port": "cross_plus",
+      "incident_power": 0.00137417260469944,
+      "control_incident_power": 0.0013924107924527624,
+      "status": "invalid_incident_below_0p01",
+      "pair_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.3_f0f0a6fdcd04_pair/a334ec7bad7edf05/attempt-1796055120503695700",
+      "control_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.3_f0f0a6fdcd04_control/fc350ec8f6dd8fe7/attempt-1796054785817855600"
+    },
+    {
+      "angle_deg": 20.0,
+      "grid_um": 0.3,
+      "p2_distance_um": 21.0,
+      "port": "cross_minus",
+      "incident_power": 0.00137417260469944,
+      "control_incident_power": 0.0013924107924527624,
+      "status": "invalid_incident_below_0p01",
+      "pair_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.3_f0f0a6fdcd04_pair/a334ec7bad7edf05/attempt-1796055120503695700",
+      "control_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.3_f0f0a6fdcd04_control/fc350ec8f6dd8fe7/attempt-1796054785817855600"
+    },
+    {
+      "angle_deg": 20.0,
+      "grid_um": 0.3,
+      "p2_distance_um": 21.0,
+      "port": "reflection",
+      "incident_power": 0.00137417260469944,
+      "control_incident_power": 0.0013924107924527624,
+      "status": "invalid_incident_below_0p01",
+      "pair_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.3_f0f0a6fdcd04_pair/a334ec7bad7edf05/attempt-1796055120503695700",
+      "control_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.3_f0f0a6fdcd04_control/fc350ec8f6dd8fe7/attempt-1796054785817855600"
+    },
+    {
+      "angle_deg": 20.0,
+      "grid_um": 0.3,
+      "p2_distance_um": 21.0,
+      "port": "incident",
+      "incident_power": 0.00137417260469944,
+      "control_incident_power": 0.0013924107924527624,
+      "status": "invalid_incident_below_0p01",
+      "pair_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.3_f0f0a6fdcd04_pair/a334ec7bad7edf05/attempt-1796055120503695700",
+      "control_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.3_f0f0a6fdcd04_control/fc350ec8f6dd8fe7/attempt-1796054785817855600"
+    },
+    {
+      "angle_deg": 20.0,
+      "grid_um": 0.3,
+      "p2_distance_um": 26.0,
+      "port": "through",
+      "incident_power": 0.0005888334671485784,
+      "control_incident_power": 0.000591469344425149,
+      "status": "invalid_incident_below_0p01",
+      "pair_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.3_f0f0a6fdcd04_pair/a334ec7bad7edf05/attempt-1796055120503695700",
+      "control_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.3_f0f0a6fdcd04_control/fc350ec8f6dd8fe7/attempt-1796054785817855600"
+    },
+    {
+      "angle_deg": 20.0,
+      "grid_um": 0.3,
+      "p2_distance_um": 26.0,
+      "port": "cross_plus",
+      "incident_power": 0.0005888334671485784,
+      "control_incident_power": 0.000591469344425149,
+      "status": "invalid_incident_below_0p01",
+      "pair_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.3_f0f0a6fdcd04_pair/a334ec7bad7edf05/attempt-1796055120503695700",
+      "control_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.3_f0f0a6fdcd04_control/fc350ec8f6dd8fe7/attempt-1796054785817855600"
+    },
+    {
+      "angle_deg": 20.0,
+      "grid_um": 0.3,
+      "p2_distance_um": 26.0,
+      "port": "cross_minus",
+      "incident_power": 0.0005888334671485784,
+      "control_incident_power": 0.000591469344425149,
+      "status": "invalid_incident_below_0p01",
+      "pair_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.3_f0f0a6fdcd04_pair/a334ec7bad7edf05/attempt-1796055120503695700",
+      "control_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.3_f0f0a6fdcd04_control/fc350ec8f6dd8fe7/attempt-1796054785817855600"
+    },
+    {
+      "angle_deg": 20.0,
+      "grid_um": 0.3,
+      "p2_distance_um": 26.0,
+      "port": "reflection",
+      "incident_power": 0.0005888334671485784,
+      "control_incident_power": 0.000591469344425149,
+      "status": "invalid_incident_below_0p01",
+      "pair_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.3_f0f0a6fdcd04_pair/a334ec7bad7edf05/attempt-1796055120503695700",
+      "control_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.3_f0f0a6fdcd04_control/fc350ec8f6dd8fe7/attempt-1796054785817855600"
+    },
+    {
+      "angle_deg": 20.0,
+      "grid_um": 0.3,
+      "p2_distance_um": 26.0,
+      "port": "incident",
+      "incident_power": 0.0005888334671485784,
+      "control_incident_power": 0.000591469344425149,
+      "status": "invalid_incident_below_0p01",
+      "pair_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.3_f0f0a6fdcd04_pair/a334ec7bad7edf05/attempt-1796055120503695700",
+      "control_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.3_f0f0a6fdcd04_control/fc350ec8f6dd8fe7/attempt-1796054785817855600"
+    },
+    {
+      "angle_deg": 20.0,
+      "grid_um": 0.3,
+      "p2_distance_um": 32.0,
+      "port": "through",
+      "incident_power": 0.0003005236889276098,
+      "control_incident_power": 0.0003006747320261091,
+      "status": "invalid_incident_below_0p01",
+      "pair_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.3_f0f0a6fdcd04_pair/a334ec7bad7edf05/attempt-1796055120503695700",
+      "control_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.3_f0f0a6fdcd04_control/fc350ec8f6dd8fe7/attempt-1796054785817855600"
+    },
+    {
+      "angle_deg": 20.0,
+      "grid_um": 0.3,
+      "p2_distance_um": 32.0,
+      "port": "cross_plus",
+      "incident_power": 0.0003005236889276098,
+      "control_incident_power": 0.0003006747320261091,
+      "status": "invalid_incident_below_0p01",
+      "pair_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.3_f0f0a6fdcd04_pair/a334ec7bad7edf05/attempt-1796055120503695700",
+      "control_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.3_f0f0a6fdcd04_control/fc350ec8f6dd8fe7/attempt-1796054785817855600"
+    },
+    {
+      "angle_deg": 20.0,
+      "grid_um": 0.3,
+      "p2_distance_um": 32.0,
+      "port": "cross_minus",
+      "incident_power": 0.0003005236889276098,
+      "control_incident_power": 0.0003006747320261091,
+      "status": "invalid_incident_below_0p01",
+      "pair_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.3_f0f0a6fdcd04_pair/a334ec7bad7edf05/attempt-1796055120503695700",
+      "control_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.3_f0f0a6fdcd04_control/fc350ec8f6dd8fe7/attempt-1796054785817855600"
+    },
+    {
+      "angle_deg": 20.0,
+      "grid_um": 0.3,
+      "p2_distance_um": 32.0,
+      "port": "reflection",
+      "incident_power": 0.0003005236889276098,
+      "control_incident_power": 0.0003006747320261091,
+      "status": "invalid_incident_below_0p01",
+      "pair_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.3_f0f0a6fdcd04_pair/a334ec7bad7edf05/attempt-1796055120503695700",
+      "control_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.3_f0f0a6fdcd04_control/fc350ec8f6dd8fe7/attempt-1796054785817855600"
+    },
+    {
+      "angle_deg": 20.0,
+      "grid_um": 0.3,
+      "p2_distance_um": 32.0,
+      "port": "incident",
+      "incident_power": 0.0003005236889276098,
+      "control_incident_power": 0.0003006747320261091,
+      "status": "invalid_incident_below_0p01",
+      "pair_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.3_f0f0a6fdcd04_pair/a334ec7bad7edf05/attempt-1796055120503695700",
+      "control_path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.3_f0f0a6fdcd04_control/fc350ec8f6dd8fe7/attempt-1796054785817855600"
+    }
+  ],
+  "historical_fullwave_attempts": {
+    "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a15_g0.3_b45d6284c776_pair/b9a7b3614cff0c4c/attempt-1796055801882552200": {
+      "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a15_g0.3_b45d6284c776_pair/b9a7b3614cff0c4c/attempt-1796055801882552200",
+      "design_sha256": "7c8cc14ccc6c83787806e50b895bc6fbae4de02944e889336887b1aea6695742",
+      "log_blob_sha256": "922b5e3efc8a3b9b6e6611d5764ff01890a39009115570f41a89d0ecc8255912",
+      "native_monitor_sha256": "53728db140cdb3887ed55a6da5ac6544f778968f0327347a05767b2f86d7ebf1",
+      "finished_trace_verified": true,
+      "domain_xyz_um": [
+        [
+          -18.0,
+          18.0
+        ],
+        [
+          0.0,
+          9.0
+        ],
+        [
+          -49.0,
+          49.0
+        ]
+      ],
+      "grid_um": 0.3,
+      "cdt_um": 0.16375,
+      "requested_p2_planes_um": [
+        27.0,
+        34.0,
+        40.0
+      ],
+      "expected_p2_normal": "+Z",
+      "expected_aperture_um": 16,
+      "requested_ct_um": 290.0
+    },
+    "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a15_g0.3_b45d6284c776_control/a6f54d8cd99fb46f/attempt-1796055436361069400": {
+      "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a15_g0.3_b45d6284c776_control/a6f54d8cd99fb46f/attempt-1796055436361069400",
+      "design_sha256": "39dfcffd8c64f7adc64fa25827b1d1345e8b1cc18ba7591c75533668f02e13a1",
+      "log_blob_sha256": "e06a55f46c7baf6ed90351ac64b25877ddb11f4d697fe0e3ed90595d3b9f756a",
+      "native_monitor_sha256": "7689681584dd20767e65257d965e6c95d2020c5e9eaaf2a936886103772d6f46",
+      "finished_trace_verified": true,
+      "domain_xyz_um": [
+        [
+          -18.0,
+          18.0
+        ],
+        [
+          0.0,
+          9.0
+        ],
+        [
+          -49.0,
+          49.0
+        ]
+      ],
+      "grid_um": 0.3,
+      "cdt_um": 0.16375,
+      "requested_p2_planes_um": [
+        27.0,
+        34.0,
+        40.0
+      ],
+      "expected_p2_normal": "+Z",
+      "expected_aperture_um": 16,
+      "requested_ct_um": 290.0
+    },
+    "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.32_57f264cd93aa_pair/fb925bb457f56d52/attempt-1796056174446610600": {
+      "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.32_57f264cd93aa_pair/fb925bb457f56d52/attempt-1796056174446610600",
+      "design_sha256": "bb302b9604015770c654cb6d79a03cdf9fd20b558efd5880db9047fd820913f3",
+      "log_blob_sha256": "6bcf891a9bafeb8c314277e359524f323b8cbfa75550908debf22d4271693b29",
+      "native_monitor_sha256": "a5fa0cd1727a4bc4f67057da54e2b8fd4ff3a18ed3b6de068f206e920685975d",
+      "finished_trace_verified": true,
+      "domain_xyz_um": [
+        [
+          -18.0,
+          18.0
+        ],
+        [
+          0.0,
+          9.0
+        ],
+        [
+          -42.0,
+          42.0
+        ]
+      ],
+      "grid_um": 0.32,
+      "cdt_um": 0.16375,
+      "requested_p2_planes_um": [
+        26.0
+      ],
+      "expected_p2_normal": "+Z",
+      "expected_aperture_um": 16,
+      "requested_ct_um": 260.0
+    },
+    "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.32_57f264cd93aa_control/59d4d262fb91ec54/attempt-1796056087787375100": {
+      "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.32_57f264cd93aa_control/59d4d262fb91ec54/attempt-1796056087787375100",
+      "design_sha256": "75d0c4dfa023b93ae0ca8cfb3bb5add81e911158e8ed378b905e220ce4d0dd7b",
+      "log_blob_sha256": "c8d1ef49cb323d814a3174d1866c2a5201e934ff1b072771bfb54c4efa99a7ce",
+      "native_monitor_sha256": "8ab00e5d43e2d9cfcdb061920254823da0b7acdcfa825493fd15870f9ced0d09",
+      "finished_trace_verified": true,
+      "domain_xyz_um": [
+        [
+          -18.0,
+          18.0
+        ],
+        [
+          0.0,
+          9.0
+        ],
+        [
+          -42.0,
+          42.0
+        ]
+      ],
+      "grid_um": 0.32,
+      "cdt_um": 0.16375,
+      "requested_p2_planes_um": [
+        26.0
+      ],
+      "expected_p2_normal": "+Z",
+      "expected_aperture_um": 16,
+      "requested_ct_um": 260.0
+    },
+    "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.3_f0f0a6fdcd04_pair/a334ec7bad7edf05/attempt-1796055120503695700": {
+      "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.3_f0f0a6fdcd04_pair/a334ec7bad7edf05/attempt-1796055120503695700",
+      "design_sha256": "91312a0c66aed727adac2cb24cc77566fed905fd00ed960d09b810eb9bf3522d",
+      "log_blob_sha256": "bf8a2241099879f41f8451c7657a08310605aad0300ecc7690e67b3e6e0b9d47",
+      "native_monitor_sha256": "246df2379beb7d21ba81f2ce937a145ca5b96835c410d13363a0c7b58c5abd06",
+      "finished_trace_verified": true,
+      "domain_xyz_um": [
+        [
+          -18.0,
+          18.0
+        ],
+        [
+          0.0,
+          9.0
+        ],
+        [
+          -42.0,
+          42.0
+        ]
+      ],
+      "grid_um": 0.3,
+      "cdt_um": 0.16375,
+      "requested_p2_planes_um": [
+        21.0,
+        26.0,
+        32.0
+      ],
+      "expected_p2_normal": "+Z",
+      "expected_aperture_um": 16,
+      "requested_ct_um": 260.0
+    },
+    "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.3_f0f0a6fdcd04_control/fc350ec8f6dd8fe7/attempt-1796054785817855600": {
+      "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.3_f0f0a6fdcd04_control/fc350ec8f6dd8fe7/attempt-1796054785817855600",
+      "design_sha256": "c9e428b3b87ede23d76bac116ed82d1bdb39e4948ba7053c12b8a38db29ff7d2",
+      "log_blob_sha256": "4b1710006f94878078741fcc08b50961277c69f5acc9cb0159cd126490cd11d8",
+      "native_monitor_sha256": "400e1a3daadcf8a23196d3adeebc83d006720acd75aa188f0cf81b3c7029052e",
+      "finished_trace_verified": true,
+      "domain_xyz_um": [
+        [
+          -18.0,
+          18.0
+        ],
+        [
+          0.0,
+          9.0
+        ],
+        [
+          -42.0,
+          42.0
+        ]
+      ],
+      "grid_um": 0.3,
+      "cdt_um": 0.16375,
+      "requested_p2_planes_um": [
+        21.0,
+        26.0,
+        32.0
+      ],
+      "expected_p2_normal": "+Z",
+      "expected_aperture_um": 16,
+      "requested_ct_um": 260.0
+    },
+    "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.24_6eb19a9836ae_control/8e0d83758c4ba36a/attempt-1796057429193731400": {
+      "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a20_g0.24_6eb19a9836ae_control/8e0d83758c4ba36a/attempt-1796057429193731400",
+      "design_sha256": "2fb0c173ca243e5522483c931cf2e8d563ebc8508abc3a10b773b7d010bfeb84",
+      "log_blob_sha256": "885a269faf8773074c5a5b2d9b7ec973dd6dc59ed7de35899b67217178c34ee0",
+      "native_monitor_sha256": null,
+      "finished_trace_verified": false,
+      "domain_xyz_um": [
+        [
+          -18.0,
+          18.0
+        ],
+        [
+          0.0,
+          9.0
+        ],
+        [
+          -42.0,
+          42.0
+        ]
+      ],
+      "grid_um": 0.24,
+      "cdt_um": 0.109167,
+      "requested_p2_planes_um": [
+        21.0,
+        26.0,
+        32.0
+      ],
+      "expected_p2_normal": "+Z",
+      "expected_aperture_um": 16,
+      "requested_ct_um": 260.0
+    },
+    "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a30_g0.3_add2dd6acad0_control/f7af399549a98d91/attempt-1796051827861009700": {
+      "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/02_fullwave_convergence/a30_g0.3_add2dd6acad0_control/f7af399549a98d91/attempt-1796051827861009700",
+      "design_sha256": "628994f027285da1d530b3ce0305677093215ffea2a74c6181e50a816166daef",
+      "log_blob_sha256": "696e19398cfdb80a93fd05ccff6389e06cdb55e3bc6672acc92e31c0a9107afe",
+      "native_monitor_sha256": "4989ceed200e891bdbab27b0d04622804024fc0ae77baa158eb5e5ee623c36e8",
+      "finished_trace_verified": true,
+      "domain_xyz_um": [
+        [
+          -19.0,
+          19.0
+        ],
+        [
+          -9.0,
+          9.0
+        ],
+        [
+          -36.0,
+          36.0
+        ]
+      ],
+      "grid_um": 0.3,
+      "cdt_um": 0.16375,
+      "requested_p2_planes_um": [
+        16.0,
+        21.0,
+        26.0
+      ],
+      "expected_p2_normal": "+Z",
+      "expected_aperture_um": 16,
+      "requested_ct_um": 230.0
+    }
+  },
+  "historical_45_axial_diagnostic": {
+    "source_table": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/04_cross_solver_validation/same_axial_port_il.csv",
+    "source_commit": "a126185ffbc610d494368a7a914739bc673230d7",
+    "qualification": "interpolated_one_axial_coordinate_only",
+    "reason": "BeamPROP sample interpolated in linear power; shared realized aperture and polarization power not established",
+    "rows": [
+      {
+        "angle_deg": "45.0",
+        "distance_from_crossing_um": "12.0",
+        "fullwave_mesh_um": "0.1",
+        "beamprop_mesh_um": "0.125",
+        "fullwave_il_db": "0.0339339329893866",
+        "beamprop_same_port_il_db": "0.029838651180358455",
+        "beamprop_end_port_il_db": "0.029943137626542077",
+        "same_port_delta_db": "0.004095281809028146",
+        "fullwave_source": "02_fullwave_convergence/a45_g0.1_4cdfa237d83f_pair/5dcb825739cacbe3/attempt-1796103940066034800",
+        "beamprop_source": "05_crossing_database/a45_g0.125_z0.35_p24_pa2_pair/e9c67495bcd053a4/attempt-1796052322389342500"
+      },
+      {
+        "angle_deg": "45.0",
+        "distance_from_crossing_um": "12.0",
+        "fullwave_mesh_um": "0.18",
+        "beamprop_mesh_um": "0.18",
+        "fullwave_il_db": "0.052639429409478376",
+        "beamprop_same_port_il_db": "0.029753303178110625",
+        "beamprop_end_port_il_db": "0.02985179972535172",
+        "same_port_delta_db": "0.02288612623136775",
+        "fullwave_source": "02_fullwave_convergence/a45_g0.18_10b06f082d9d_pair/cca8934245edab49/attempt-1796051388833932700",
+        "beamprop_source": "05_crossing_database/a45_g0.18_z0.35_p24_pa2_pair/1900279e5eb7a2dd/attempt-1796051900513456300"
+      },
+      {
+        "angle_deg": "45.0",
+        "distance_from_crossing_um": "12.0",
+        "fullwave_mesh_um": "0.18",
+        "beamprop_mesh_um": "0.18",
+        "fullwave_il_db": "0.05263917397006753",
+        "beamprop_same_port_il_db": "0.029753303178110625",
+        "beamprop_end_port_il_db": "0.02985179972535172",
+        "same_port_delta_db": "0.022885870791956905",
+        "fullwave_source": "02_fullwave_convergence/a45_g0.18_18f7456a7feb_pair/a36697fb543a389e/attempt-1796119583769005600",
+        "beamprop_source": "05_crossing_database/a45_g0.18_z0.35_p24_pa2_pair/1900279e5eb7a2dd/attempt-1796051900513456300"
+      }
+    ]
+  }
+}

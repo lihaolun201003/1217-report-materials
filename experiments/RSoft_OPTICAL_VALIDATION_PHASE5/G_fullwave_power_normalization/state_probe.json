@@ -1,0 +1,132 @@
+{
+  "covered_raw_nodes": false,
+  "covered_component_timestamps": false,
+  "commands": [
+    {
+      "args": [
+        "-a",
+        "out.fst",
+        "design.ind"
+      ],
+      "returncode": 0,
+      "log": "state_probe/relative_paths/analyze.log"
+    },
+    {
+      "args": [
+        "-q",
+        "-s",
+        "-z",
+        "2",
+        "--prefix",
+        "ey",
+        "ey",
+        "out.fst",
+        "design.ind"
+      ],
+      "returncode": 0,
+      "log": "state_probe/relative_paths/ey.log"
+    },
+    {
+      "args": [
+        "-q",
+        "-s",
+        "-z",
+        "2",
+        "--prefix",
+        "hx",
+        "hx",
+        "out.fst",
+        "design.ind"
+      ],
+      "returncode": 0,
+      "log": "state_probe/relative_paths/hx.log"
+    }
+  ],
+  "source": "native/official_raw_power1/b27d6fc87d204240/attempt-1796213438591039900/out.fst",
+  "source_sha256": "d69144d6326181e8b03ca1aef4cb8603ba383088c6e76834007cc5a8919a1aa9",
+  "release_utility_sha256": "90f1af05db0ee5d9137bcd1c7646b5e64ebc1bbf05b06387d6fb17a81b423683",
+  "exports": {
+    "analyze.log": {
+      "bytes": 252,
+      "sha256": "476bef98cbd2c844a68ff7e1c5c8ffb27208e8468ff236a9e7152a8f7253bd8e",
+      "first_lines": [
+        "Fst file summary:",
+        " Name: out.fst",
+        " Dimensions: 3D, (xpts, ypts, zpts)= (31, 31, 51)",
+        " (dx, dy, dz, dt): (0.1, 0.1, 0.1, 0.055357143)",
+        " PML pts : (xlo, xhi, ylo, yhi, zlo, zhi): (5, 5, 5, 5, 5, 5)"
+      ]
+    },
+    "ey.log": {
+      "bytes": 127,
+      "sha256": "5aafc4e20458f869f88b8a6b4b8d6931a6070ca7bb47abf50abc7d4b8f8786f3",
+      "first_lines": [
+        "Warning: The .fst file was created with a CW simulation. ",
+        "Should you set the --cw option to continue the CW driving source? "
+      ]
+    },
+    "ey_ey_z_2.dat": {
+      "bytes": 7232,
+      "sha256": "3f5ddcfc54733ed2538f4d5851055c76adc0b8004c62fbd3e7e3469685b0193d",
+      "first_lines": [
+        "/rn,a,b/nx0/ls1",
+        "/r,qa,qb",
+        "21 -1.00000000e+000 1.00000000e+000 0 OUTPUT_REAL_3D 0.00000000e+000",
+        "21 -1.00000000e+000 1.00000000e+000",
+        "2.78055000e-002 2.98399000e-002 3.23891000e-002 3.53834000e-002 3.86652000e-002 4.20482000e-002 4.53927000e-002 4.85396000e-002 5.11832000e-002 5.29596000e-002 5.35866000e-002 5.29596000e-002 5.11831000e-002 4.85396000e-002 4.53926000e-002 4.20482000e-002 3.86652000e-002 3.53835000e-002 3.23891000e-002 2.98399000e-002 2.78054000e-002 "
+      ]
+    },
+    "ey_ey_z_2.pcs": {
+      "bytes": 101,
+      "sha256": "103c04c200133ef4db0ece21671076af701e75de85366613c0f6afba3fc0f165",
+      "first_lines": [
+        "/zw",
+        "/cscl\"fireice_white\"",
+        "/aspect1",
+        "/cont",
+        "/xl\"x\""
+      ]
+    },
+    "hx.log": {
+      "bytes": 127,
+      "sha256": "5aafc4e20458f869f88b8a6b4b8d6931a6070ca7bb47abf50abc7d4b8f8786f3",
+      "first_lines": [
+        "Warning: The .fst file was created with a CW simulation. ",
+        "Should you set the --cw option to continue the CW driving source? "
+      ]
+    },
+    "hx_hx_z_2.dat": {
+      "bytes": 7673,
+      "sha256": "6dc75d20e12edd46259e1a2ed0fa7b98c58f3a4a932c665e398ec38807a0082c",
+      "first_lines": [
+        "/rn,a,b/nx0/ls1",
+        "/r,qa,qb",
+        "21 -1.00000000e+000 1.00000000e+000 0 OUTPUT_REAL_3D 0.00000000e+000",
+        "21 -1.00000000e+000 1.00000000e+000",
+        "-2.70171000e-002 -2.92582000e-002 -3.25498000e-002 -3.70395000e-002 -4.27376000e-002 -4.94344000e-002 -5.66242000e-002 -6.35132000e-002 -6.92203000e-002 -7.29829000e-002 -7.42957000e-002 -7.29829000e-002 -6.92203000e-002 -6.35131000e-002 -5.66241000e-002 -4.94344000e-002 -4.27376000e-002 -3.70396000e-002 -3.25498000e-002 -2.92583000e-002 -2.70171000e-002 "
+      ]
+    },
+    "hx_hx_z_2.pcs": {
+      "bytes": 101,
+      "sha256": "dbd82191e3ed35499ca28165a2562b44b555263e647e767288b8785598a88793",
+      "first_lines": [
+        "/zw",
+        "/cscl\"fireice_white\"",
+        "/aspect1",
+        "/cont",
+        "/xl\"x\""
+      ]
+    },
+    "log.txt": {
+      "bytes": 1364,
+      "sha256": "985f9b4345a14e77224d19e645ec195e322c2254b843b8f29c01021127e20275",
+      "first_lines": [
+        "Using MPI Enabled Code",
+        "FDTD Auto Time Step = 0.0553571, Stability Limit = 0.057735",
+        "FDTD grid info: NX=31 NY=31 NZ=51, NT=1",
+        "FDTD estimated simulation memory usage: 3.77486 MB",
+        "Rank 0: NX=31"
+      ]
+    }
+  }
+}

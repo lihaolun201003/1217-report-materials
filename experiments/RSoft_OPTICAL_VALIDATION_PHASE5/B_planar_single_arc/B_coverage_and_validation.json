@@ -1,0 +1,204 @@
+{
+  "total_planned_geometries": 68,
+  "standard_grid_count": 60,
+  "evidence_counts": {
+    "D": 65,
+    "B": 3
+  },
+  "numerical_A_release_count": 0,
+  "local_pairs_with_level": 104,
+  "native_pairs_with_level": 12,
+  "native_completed_members": 24,
+  "official_smoke_runs": 1,
+  "actual_geometry_exact_coverage": {
+    "G4": {
+      "total": 1275,
+      "computed": 1275,
+      "both_B_or_better": 1275,
+      "both_A": 0
+    },
+    "variable_radius": {
+      "total": 1275,
+      "computed": 1275,
+      "both_B_or_better": 937,
+      "both_A": 0
+    },
+    "G5": {
+      "total": 1277,
+      "computed": 1277,
+      "both_B_or_better": 1277,
+      "both_A": 0
+    },
+    "G6": {
+      "total": 1312,
+      "computed": 1312,
+      "both_B_or_better": 1312,
+      "both_A": 0
+    },
+    "G7": {
+      "total": 1248,
+      "computed": 1248,
+      "both_B_or_better": 1248,
+      "both_A": 0
+    },
+    "512_E1": {
+      "total": 1050,
+      "computed": 27,
+      "both_B_or_better": 17,
+      "both_A": 0
+    },
+    "512_E2": {
+      "total": 1024,
+      "computed": 12,
+      "both_B_or_better": 0,
+      "both_A": 0
+    },
+    "512_E3": {
+      "total": 1024,
+      "computed": 12,
+      "both_B_or_better": 0,
+      "both_A": 0
+    },
+    "512_E4": {
+      "total": 1292,
+      "computed": 12,
+      "both_B_or_better": 0,
+      "both_A": 0
+    }
+  },
+  "acceptance_budget_db": {
+    "fundamental": 0.002,
+    "guided": 0.001,
+    "window": 0.002
+  },
+  "structural_checks": {
+    "2": {
+      "segment_field_l2_error": 2.37701353945942e-15,
+      "reflection_field_l2_error": 2.8962317878546567e-15,
+      "straight_identity_contrast_db": {
+        "fundamental": -0.0,
+        "guided": -0.0,
+        "window": -0.0,
+        "window_fixed_36um": -0.0
+      }
+    },
+    "90": {
+      "segment_field_l2_error": 2.8358976782815787e-15,
+      "reflection_field_l2_error": 8.600059627046074e-15,
+      "straight_identity_contrast_db": {
+        "fundamental": -0.0,
+        "guided": -0.0,
+        "window": -0.0,
+        "window_fixed_36um": -0.0
+      }
+    }
+  },
+  "R15": {
+    "2": {
+      "radius_mm": 15,
+      "angle_deg": 2,
+      "arc_length_mm": 0.5235987755982988,
+      "fundamental_loss_db": 0.04580850668508586,
+      "guided_loss_db": 0.007000586824159391,
+      "modal_conversion": "{\"odd_x\": 0.00888171841123209, \"odd_y\": 5.009557207748622e-29}",
+      "uncertainty_db": 0.0008684398938472985,
+      "convergence_status": "scalar_converged",
+      "source": "local/273e13b5ede1febf75db02dd4afd1e6cc01e16934d4806290715f04f48d5d14b/R15_2deg_resolved_fine.json",
+      "validity": "isolated weak-guidance scalar forward ports; excluded from v2 release",
+      "evidence_grade": "B",
+      "fundamental_grade": "B",
+      "guided_grade": "B",
+      "reason": "numerical gates passed for scalar estimate; transfer/operator and vector port validation pending",
+      "native_pair_source": "native_pair_02_wide.json",
+      "native_case_status": "native_pair_available",
+      "diagnostic_fundamental_db": 0.04580850668508586,
+      "diagnostic_guided_db": 0.007000586824159391,
+      "diagnostic_window_db": 0.0011695033285608319,
+      "diagnostic_fixed_36um_window_db": 0.00389055414690113,
+      "higher_order_power": 0.00888171841123209,
+      "uncertainty_fundamental_db": 0.00015368253577948549,
+      "uncertainty_guided_db": 0.00038637021869448573,
+      "uncertainty_window_db": 0.0008684398938472985,
+      "local_native_fundamental_difference_db": 0.002382390549758223,
+      "local_native_guided_difference_db": 0.0008689421514318021
+    },
+    "5": {
+      "radius_mm": 15,
+      "angle_deg": 5,
+      "arc_length_mm": 1.3089969389957472,
+      "fundamental_loss_db": 0.03965066235574427,
+      "guided_loss_db": 0.012794146196671645,
+      "modal_conversion": "{\"odd_x\": 0.006146724866319475, \"odd_y\": 4.2212695579230346e-29}",
+      "uncertainty_db": 0.0015287288466806787,
+      "convergence_status": "scalar_converged",
+      "source": "local/273e13b5ede1febf75db02dd4afd1e6cc01e16934d4806290715f04f48d5d14b/R15_5deg_resolved_fine.json",
+      "validity": "isolated weak-guidance scalar forward ports; excluded from v2 release",
+      "evidence_grade": "B",
+      "fundamental_grade": "B",
+      "guided_grade": "B",
+      "reason": "numerical gates passed for scalar estimate; transfer/operator and vector port validation pending",
+      "native_pair_source": "native_pair_05_wide.json",
+      "native_case_status": "native_pair_available",
+      "diagnostic_fundamental_db": 0.03965066235574427,
+      "diagnostic_guided_db": 0.012794146196671645,
+      "diagnostic_window_db": 0.00863552102308822,
+      "diagnostic_fixed_36um_window_db": 0.010741479852787759,
+      "higher_order_power": 0.006146724866319475,
+      "uncertainty_fundamental_db": 0.0004440633932438903,
+      "uncertainty_guided_db": 0.0004377704910314261,
+      "uncertainty_window_db": 0.0015287288466806787,
+      "local_native_fundamental_difference_db": 0.004403734567134478,
+      "local_native_guided_difference_db": 0.011046935932670842
+    },
+    "90": {
+      "radius_mm": 15,
+      "angle_deg": 90,
+      "arc_length_mm": 23.561944901923447,
+      "fundamental_loss_db": 0.031947105230756015,
+      "guided_loss_db": 0.01649368718962391,
+      "modal_conversion": "{\"odd_x\": 0.0035384933855491674, \"odd_y\": 2.2935860407733577e-29}",
+      "uncertainty_db": 0.00010528848412457575,
+      "convergence_status": "scalar_converged",
+      "source": "local/273e13b5ede1febf75db02dd4afd1e6cc01e16934d4806290715f04f48d5d14b/R15_90deg_resolved_fine.json",
+      "validity": "isolated weak-guidance scalar forward ports; excluded from v2 release",
+      "evidence_grade": "B",
+      "fundamental_grade": "B",
+      "guided_grade": "B",
+      "reason": "numerical gates passed for scalar estimate; transfer/operator and vector port validation pending",
+      "native_pair_source": "",
+      "native_case_status": "fixed_axis_unqualified_for_angle",
+      "diagnostic_fundamental_db": 0.031947105230756015,
+      "diagnostic_guided_db": 0.01649368718962391,
+      "diagnostic_window_db": 0.015973716422530072,
+      "diagnostic_fixed_36um_window_db": 0.016009069949246467,
+      "higher_order_power": 0.0035384933855491674,
+      "uncertainty_fundamental_db": 0.00010528848412457575,
+      "uncertainty_guided_db": 5.036499535031325e-06,
+      "uncertainty_window_db": 5.201813400097094e-05,
+      "local_native_fundamental_difference_db": "",
+      "local_native_guided_difference_db": ""
+    }
+  },
+  "scientific_status": "incomplete_qualified_full_arc_database",
+  "diagnostic_files": {
+    "native_field_checks.json": "dbc24324078826f6b0abe5a904f93aba4918b4be7ca174a365475e11995367d9",
+    "native_oblique_straight_calibration.json": "201a72fb75428ebc4e5c556df014a96cf43a3ba16b0d41cb269d3b1701efc01c",
+    "historical_inputs_audit.json": "e7702c191e577a043e60daa3569a6999a5645e99670cde02f9eedf823a5efd8b"
+  },
+  "native_oblique_calibration": {
+    "completed": 6,
+    "launch_passes": 0,
+    "status": "launch_gate_failed"
+  },
+  "actual_geometry_exact_totals": {
+    "total": 10777,
+    "computed": 6450,
+    "both_B_or_better": 6066,
+    "both_A": 0
+  },
+  "data_files": {
+    "planar_single_arc_loss.csv": "4b7e39e70173adc7438ad2af1c19dfe99cef4418157ce39dfb469b838eefb597",
+    "paired_convergence.csv": "4ab225b2b0e042a6346a7b4f086f7408897fcf61d02911c62d16282851395a36",
+    "real_geometry_samples.json": "089f79bd7881c9f8e2eda557140722a6e6a3f10cdc0393517f35fc7b739c50e1"
+  }
+}

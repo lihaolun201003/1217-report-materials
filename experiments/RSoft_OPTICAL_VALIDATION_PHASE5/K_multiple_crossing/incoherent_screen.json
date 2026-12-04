@@ -1,0 +1,707 @@
+{
+  "status": "complete_tracked_through_screen",
+  "evidence_grade": "B",
+  "scheme": "G4",
+  "main_route": 417,
+  "event_order": [
+    341,
+    342
+  ],
+  "tracked_basis": [
+    "m0",
+    "m1",
+    "m2"
+  ],
+  "launch_mode_dominance_min": 0.9,
+  "units": "RSoft BeamPROP linear monitor power, matched launch normalization",
+  "ordered_native_inputs": [
+    {
+      "job": "splitA417_base_fwd_m0_R0",
+      "queue_status": "completed",
+      "evidence_ready": true,
+      "reason": null,
+      "attempt": "native/splitA417_base_fwd_m0_R0/3994f1f54ea4e032/attempt-1796221322362862100",
+      "input_key": "3994f1f54ea4e0323a9eec1bab2773d45eccacb0fe6ed3222b5e9db97f2b0db6",
+      "native_monitor_sha256": "be2bc43b0d70bb80a3b6985b0d4102d84fda5f03fc5d1a567d1e6ccc5b25f678",
+      "launch_mode": "m0",
+      "launch_mode_fraction_of_window_total": 0.9963373,
+      "launch": {
+        "z_um": 0.0,
+        "modal_power": [
+          0.9963373,
+          4.205373e-11,
+          2.822028e-11
+        ],
+        "tracked_sum": 0.996337300070274,
+        "computational_window_total": 1.0,
+        "window_total_minus_tracked": 0.00366269992972601
+      },
+      "endpoint": {
+        "z_um": 392.0,
+        "modal_power": [
+          0.9956856,
+          1.06455e-05,
+          1.315029e-10
+        ],
+        "tracked_sum": 0.9956962456315028,
+        "computational_window_total": 0.9986679,
+        "window_total_minus_tracked": 0.002971654368497223
+      },
+      "end_sample_minus_nominal_um": -0.34027682136922976,
+      "output_by_input_window_total": [
+        0.9956856,
+        1.06455e-05,
+        1.315029e-10
+      ],
+      "output_by_requested_input_mode": [
+        0.9993459042434726,
+        1.0684634611190407e-05,
+        1.3198632631740276e-10
+      ]
+    },
+    {
+      "job": "splitA417_base_fwd_m0_A",
+      "queue_status": "completed",
+      "evidence_ready": true,
+      "reason": null,
+      "attempt": "native/splitA417_base_fwd_m0_A/3327563b97df2206/attempt-1796221340290883200",
+      "input_key": "3327563b97df22068b433c516ee8726a4bf2ef39ad250fb085fd3b11817d83d1",
+      "native_monitor_sha256": "e9d5d0a57cd745aeca2c9a768a9f6cdfbf220b175b2a8b7657d2944c691ad1e7",
+      "launch_mode": "m0",
+      "launch_mode_fraction_of_window_total": 0.9963373,
+      "launch": {
+        "z_um": 0.0,
+        "modal_power": [
+          0.9963373,
+          4.205373e-11,
+          2.822028e-11
+        ],
+        "tracked_sum": 0.996337300070274,
+        "computational_window_total": 1.0,
+        "window_total_minus_tracked": 0.00366269992972601
+      },
+      "endpoint": {
+        "z_um": 392.0,
+        "modal_power": [
+          0.9278772,
+          0.007423776,
+          2.877653e-11
+        ],
+        "tracked_sum": 0.9353009760287765,
+        "computational_window_total": 0.9978037,
+        "window_total_minus_tracked": 0.06250272397122347
+      },
+      "end_sample_minus_nominal_um": -0.34027682136922976,
+      "output_by_input_window_total": [
+        0.9278772,
+        0.007423776,
+        2.877653e-11
+      ],
+      "output_by_requested_input_mode": [
+        0.9312882293978153,
+        0.007451067023185823,
+        2.8882317263440806e-11
+      ]
+    },
+    {
+      "job": "splitB417_base_fwd_m0_R0",
+      "queue_status": "completed",
+      "evidence_ready": true,
+      "reason": null,
+      "attempt": "native/splitB417_base_fwd_m0_R0/0f12d0d63d6221a1/attempt-1796221340705147400",
+      "input_key": "0f12d0d63d6221a1bdce7f229f331444982f0b775848b915df0cd8857669221a",
+      "native_monitor_sha256": "9404c7aa1b1e271414630b2fc8622a65b2c56699f186d89128ab009cf38cf43c",
+      "launch_mode": "m0",
+      "launch_mode_fraction_of_window_total": 0.9963374,
+      "launch": {
+        "z_um": 0.0,
+        "modal_power": [
+          0.9963374,
+          1.222153e-11,
+          2.773571e-11
+        ],
+        "tracked_sum": 0.9963374000399573,
+        "computational_window_total": 1.0,
+        "window_total_minus_tracked": 0.0036625999600427006
+      },
+      "endpoint": {
+        "z_um": 330.05,
+        "modal_power": [
+          0.9926274,
+          0.003387085,
+          1.840954e-11
+        ],
+        "tracked_sum": 0.9960144850184095,
+        "computational_window_total": 0.9988421,
+        "window_total_minus_tracked": 0.002827614981590454
+      },
+      "end_sample_minus_nominal_um": -0.001052599459967496,
+      "output_by_input_window_total": [
+        0.9926274,
+        0.003387085,
+        1.840954e-11
+      ],
+      "output_by_requested_input_mode": [
+        0.9962763618027387,
+        0.0033995361410702842,
+        1.8477214646363772e-11
+      ]
+    },
+    {
+      "job": "splitB417_base_fwd_m0_A",
+      "queue_status": "completed",
+      "evidence_ready": true,
+      "reason": null,
+      "attempt": "native/splitB417_base_fwd_m0_A/bd05f36dcb4bcf73/attempt-1796221356653316600",
+      "input_key": "bd05f36dcb4bcf73c55e9d2550fc63724d74af2097d436bd9e979f0d0c6ac87a",
+      "native_monitor_sha256": "c2f7ed253e1af9ee9cd8272fc84506363ea7442095d4df9065f795a47b680486",
+      "launch_mode": "m0",
+      "launch_mode_fraction_of_window_total": 0.9963374,
+      "launch": {
+        "z_um": 0.0,
+        "modal_power": [
+          0.9963374,
+          1.222153e-11,
+          2.773571e-11
+        ],
+        "tracked_sum": 0.9963374000399573,
+        "computational_window_total": 1.0,
+        "window_total_minus_tracked": 0.0036625999600427006
+      },
+      "endpoint": {
+        "z_um": 330.05,
+        "modal_power": [
+          0.9587328,
+          0.009154235,
+          1.145019e-10
+        ],
+        "tracked_sum": 0.9678870351145019,
+        "computational_window_total": 0.9985433,
+        "window_total_minus_tracked": 0.030656264885498108
+      },
+      "end_sample_minus_nominal_um": -0.001052599459967496,
+      "output_by_input_window_total": [
+        0.9587328,
+        0.009154235,
+        1.145019e-10
+      ],
+      "output_by_requested_input_mode": [
+        0.962257163085517,
+        0.00918788655329008,
+        1.1492281630700604e-10
+      ]
+    },
+    {
+      "job": "splitB417_base_fwd_m1_R0",
+      "queue_status": "completed",
+      "evidence_ready": true,
+      "reason": null,
+      "attempt": "native/splitB417_base_fwd_m1_R0/c1ca87793d51ab49/attempt-1796221359125058800",
+      "input_key": "c1ca87793d51ab49d90adc9184300307dd8e55cc4169ebc8c215507c82ee9a0f",
+      "native_monitor_sha256": "b479ea25efee1fa4ba207032650611866c26364f627ab89b483c48a50e4ebd27",
+      "launch_mode": "m1",
+      "launch_mode_fraction_of_window_total": 1.0,
+      "launch": {
+        "z_um": 0.0,
+        "modal_power": [
+          4.950795e-11,
+          1.0,
+          1.018433e-17
+        ],
+        "tracked_sum": 1.000000000049508,
+        "computational_window_total": 1.0,
+        "window_total_minus_tracked": -4.950795329250468e-11
+      },
+      "endpoint": {
+        "z_um": 330.05,
+        "modal_power": [
+          0.002968926,
+          0.7561815,
+          3.342142e-11
+        ],
+        "tracked_sum": 0.7591504260334213,
+        "computational_window_total": 1.000139,
+        "window_total_minus_tracked": 0.24098857396657858
+      },
+      "end_sample_minus_nominal_um": -0.001052599459967496,
+      "output_by_input_window_total": [
+        0.002968926,
+        0.7561815,
+        3.342142e-11
+      ],
+      "output_by_requested_input_mode": [
+        0.002968926,
+        0.7561815,
+        3.342142e-11
+      ]
+    },
+    {
+      "job": "splitB417_base_fwd_m1_A",
+      "queue_status": "completed",
+      "evidence_ready": true,
+      "reason": null,
+      "attempt": "native/splitB417_base_fwd_m1_A/e2bc3c20324e0b22/attempt-1796221372625346300",
+      "input_key": "e2bc3c20324e0b22a1078300f2b1b966ce5d243691e8b01600596a2d4e18c150",
+      "native_monitor_sha256": "77f841a88030b1efff2d4efc306133e86ec6fbe3a1093eb0796555c8b1498876",
+      "launch_mode": "m1",
+      "launch_mode_fraction_of_window_total": 1.0,
+      "launch": {
+        "z_um": 0.0,
+        "modal_power": [
+          4.950795e-11,
+          1.0,
+          1.018433e-17
+        ],
+        "tracked_sum": 1.000000000049508,
+        "computational_window_total": 1.0,
+        "window_total_minus_tracked": -4.950795329250468e-11
+      },
+      "endpoint": {
+        "z_um": 330.05,
+        "modal_power": [
+          0.01126587,
+          0.6497902,
+          3.968242e-11
+        ],
+        "tracked_sum": 0.6610560700396824,
+        "computational_window_total": 0.9986423,
+        "window_total_minus_tracked": 0.3375862299603176
+      },
+      "end_sample_minus_nominal_um": -0.001052599459967496,
+      "output_by_input_window_total": [
+        0.01126587,
+        0.6497902,
+        3.968242e-11
+      ],
+      "output_by_requested_input_mode": [
+        0.01126587,
+        0.6497902,
+        3.968242e-11
+      ]
+    },
+    {
+      "job": "splitB417_base_fwd_m2_R0",
+      "queue_status": "completed",
+      "evidence_ready": true,
+      "reason": null,
+      "attempt": "native/splitB417_base_fwd_m2_R0/3cc1a8d31c09dced/attempt-1796221374276208300",
+      "input_key": "3cc1a8d31c09dced32332781ed1278c3c89fa6e99c3d43365dd398961f184a19",
+      "native_monitor_sha256": "07675f56613b77f646dc973b0b85fa2404d706d7e39ad1691e535c6d9540581d",
+      "launch_mode": "m2",
+      "launch_mode_fraction_of_window_total": 1.0,
+      "launch": {
+        "z_um": 0.0,
+        "modal_power": [
+          1.446027e-10,
+          1.018433e-17,
+          1.0
+        ],
+        "tracked_sum": 1.0000000001446028,
+        "computational_window_total": 1.0,
+        "window_total_minus_tracked": -1.4460277419914291e-10
+      },
+      "endpoint": {
+        "z_um": 330.05,
+        "modal_power": [
+          1.171969e-10,
+          6.352275e-12,
+          0.8908032
+        ],
+        "tracked_sum": 0.8908032001235492,
+        "computational_window_total": 0.9993842,
+        "window_total_minus_tracked": 0.10858099987645076
+      },
+      "end_sample_minus_nominal_um": -0.001052599459967496,
+      "output_by_input_window_total": [
+        1.171969e-10,
+        6.352275e-12,
+        0.8908032
+      ],
+      "output_by_requested_input_mode": [
+        1.171969e-10,
+        6.352275e-12,
+        0.8908032
+      ]
+    },
+    {
+      "job": "splitB417_base_fwd_m2_A",
+      "queue_status": "completed",
+      "evidence_ready": true,
+      "reason": null,
+      "attempt": "native/splitB417_base_fwd_m2_A/14cb84be2126d974/attempt-1796221388591524300",
+      "input_key": "14cb84be2126d974ee30e205eeeabd95a3159f9e655ec0e8906a2cb4c39bc950",
+      "native_monitor_sha256": "cefba04070156ea543b1528fded2e8181e95b09392dd4e2ec81a48911f893752",
+      "launch_mode": "m2",
+      "launch_mode_fraction_of_window_total": 1.0,
+      "launch": {
+        "z_um": 0.0,
+        "modal_power": [
+          1.446027e-10,
+          1.018433e-17,
+          1.0
+        ],
+        "tracked_sum": 1.0000000001446028,
+        "computational_window_total": 1.0,
+        "window_total_minus_tracked": -1.4460277419914291e-10
+      },
+      "endpoint": {
+        "z_um": 330.05,
+        "modal_power": [
+          1.145354e-10,
+          4.967199e-11,
+          0.8637094
+        ],
+        "tracked_sum": 0.8637094001642074,
+        "computational_window_total": 0.9991464,
+        "window_total_minus_tracked": 0.1354369998357926
+      },
+      "end_sample_minus_nominal_um": -0.001052599459967496,
+      "output_by_input_window_total": [
+        1.145354e-10,
+        4.967199e-11,
+        0.8637094
+      ],
+      "output_by_requested_input_mode": [
+        1.145354e-10,
+        4.967199e-11,
+        0.8637094
+      ]
+    },
+    {
+      "job": "pair417_base_fwd_m0_R0",
+      "queue_status": "cache_hit",
+      "evidence_ready": true,
+      "reason": null,
+      "attempt": "native/pair417_base_fwd_m0_R0/bac3494d1ae57fe5/attempt-1796220891244936300",
+      "input_key": "bac3494d1ae57fe52205bff25764d2600e314c860696537ec0c0a7fa23a12c32",
+      "native_monitor_sha256": "b11d4a01bd34023079a265890e62fda0cf7f2b72519d3422b2b61cc00abe91a6",
+      "launch_mode": "m0",
+      "launch_mode_fraction_of_window_total": 0.9963374,
+      "launch": {
+        "z_um": 0.0,
+        "modal_power": [
+          0.9963374,
+          1.924333e-11,
+          2.779897e-11
+        ],
+        "tracked_sum": 0.9963374000470424,
+        "computational_window_total": 1.0,
+        "window_total_minus_tracked": 0.0036625999529575903
+      },
+      "endpoint": {
+        "z_um": 722.05,
+        "modal_power": [
+          0.9912271,
+          0.003179015,
+          1.968975e-10
+        ],
+        "tracked_sum": 0.9944061151968975,
+        "computational_window_total": 0.9972215,
+        "window_total_minus_tracked": 0.0028153848031025053
+      },
+      "end_sample_minus_nominal_um": -0.13342276121397845,
+      "output_by_input_window_total": [
+        0.9912271,
+        0.003179015,
+        1.968975e-10
+      ],
+      "output_by_requested_input_mode": [
+        0.994870914210387,
+        0.0031907012624438264,
+        1.9762130780195543e-10
+      ]
+    },
+    {
+      "job": "pair417_base_fwd_m0_AB",
+      "queue_status": "cache_hit",
+      "evidence_ready": true,
+      "reason": null,
+      "attempt": "native/pair417_base_fwd_m0_AB/c2985ef7d0952ab4/attempt-1796220938999313400",
+      "input_key": "c2985ef7d0952ab4da5b852851c260f032322e50f962d8f89c480c763047cae7",
+      "native_monitor_sha256": "bde8fb9b4f0126875142e10ab47c4ba8b404636a1ea96a4782ac33ac65c91b80",
+      "launch_mode": "m0",
+      "launch_mode_fraction_of_window_total": 0.9963374,
+      "launch": {
+        "z_um": 0.0,
+        "modal_power": [
+          0.9963374,
+          1.924333e-11,
+          2.779897e-11
+        ],
+        "tracked_sum": 0.9963374000470424,
+        "computational_window_total": 1.0,
+        "window_total_minus_tracked": 0.0036625999529575903
+      },
+      "endpoint": {
+        "z_um": 722.05,
+        "modal_power": [
+          0.8760288,
+          0.02566692,
+          8.747091e-10
+        ],
+        "tracked_sum": 0.9016957208747092,
+        "computational_window_total": 0.9724337,
+        "window_total_minus_tracked": 0.07073797912529078
+      },
+      "end_sample_minus_nominal_um": -0.13342276121397845,
+      "output_by_input_window_total": [
+        0.8760288,
+        0.02566692,
+        8.747091e-10
+      ],
+      "output_by_requested_input_mode": [
+        0.8792491378924449,
+        0.025761273239366504,
+        8.779245865908476e-10
+      ]
+    }
+  ],
+  "unresolved_jobs": [],
+  "numerical_scope": "3D scalar unidirectional BeamPROP, local exact frozen planar route slices",
+  "data_kind": "derived candidate from native linear monitor power",
+  "A_normalization": "A endpoint modal power divided by computational window total at A launch",
+  "B_normalization": "B endpoint modal power divided by its selected launch-mode projection",
+  "B_alternative_normalization": "B endpoint modal power divided by computational window total at B launch",
+  "direct_normalization": "Direct endpoint modal power divided by computational window total at direct launch",
+  "baseline_definition": "Cascade debranch reference is M_B0 @ p_A0; direct denominator is its independently simulated R0",
+  "loss_residual_definition": "Joint normalized loss minus cascade normalized loss, -10 log10(T_joint/T_cascade)",
+  "phase_and_ports_scope": "Dephase at the nominal split, retain the main arm and m0/m1/m2 only; omit other modes, radiation, side ports, reflection, backward propagation, and re-entry from these channels. FILE_POWER uses a moving tilted modal monitor in a solver-axis propagation slice. Alignment verifies nominal center/tangent and matched basis, not an independent numerical cross-plane field transport calibration.",
+  "endpoint_sampling": "Use last outbound monitor point, preserving its z offset from the nominal port. Differences in computational windows, termination, truncation, and endpoint sampling contribute alongside phase removal.",
+  "coherent_cascade": null,
+  "directional_crosstalk": null,
+  "coordinates": {
+    "nominal_matching": true,
+    "paired_templates_match": true,
+    "ordered_split_branch_station_extents_match_joint": true,
+    "frozen_geometry_basis_and_settings_match": true,
+    "nominal_port_alignment": {
+      "split_A_output_to_B_input": {
+        "station_difference_um": 0.0,
+        "center_difference_um": 0.0,
+        "tangent_vector_l2_difference": 0.0
+      },
+      "split_A_input_to_joint_input": {
+        "station_difference_um": 0.0,
+        "center_difference_um": 0.0,
+        "tangent_vector_l2_difference": 0.0
+      },
+      "split_B_output_to_joint_output": {
+        "station_difference_um": 0.0,
+        "center_difference_um": 0.0,
+        "tangent_vector_l2_difference": 0.0
+      }
+    },
+    "split_station_mm": 20.96878566856502,
+    "split_world_center_mm": [
+      18.647403705369914,
+      42.160278705011514,
+      0.025
+    ],
+    "split_world_tangent": [
+      0.9856852470007672,
+      0.1685959484834571,
+      -0.0
+    ],
+    "split_to_upstream_branch_endpoint_normal_distance_um": 47.65059968467759,
+    "split_to_downstream_branch_endpoint_normal_distance_um": 113.73814773580992
+  },
+  "primary": {
+    "B_matrix_out_row_input_column": [
+      [
+        0.962257163085517,
+        0.01126587,
+        1.145354e-10
+      ],
+      [
+        0.00918788655329008,
+        0.6497902,
+        4.967199e-11
+      ],
+      [
+        1.1492281630700604e-10,
+        3.968242e-11,
+        0.8637094
+      ]
+    ],
+    "B0_matrix_out_row_input_column": [
+      [
+        0.9962763618027387,
+        0.002968926,
+        1.171969e-10
+      ],
+      [
+        0.0033995361410702842,
+        0.7561815,
+        6.352275e-12
+      ],
+      [
+        1.8477214646363772e-11,
+        3.342142e-11,
+        0.8908032
+      ]
+    ],
+    "final_comparison": {
+      "m0": {
+        "predicted_power": 0.892940117459058,
+        "split_reference_power": 0.9919780586730786,
+        "joint_power": 0.8760288,
+        "joint_reference_power": 0.9912271,
+        "normalized_prediction": 0.9001611574488866,
+        "normalized_joint": 0.8837821322681755,
+        "normalized_prediction_loss_db": 0.45679731088234093,
+        "normalized_joint_loss_db": 0.5365478296808714,
+        "joint_minus_prediction_db": 0.0797505187985305,
+        "joint_minus_prediction_linear": -0.016379025180711104,
+        "absolute_db_change_by_B_normalization": 1.4948127552844026e-06
+      },
+      "m1": {
+        "predicted_power": 0.01334912734077965,
+        "split_reference_power": 0.0033929191125015006,
+        "joint_power": 0.02566692,
+        "joint_reference_power": 0.003179015,
+        "normalized_prediction": null,
+        "normalized_joint": null,
+        "normalized_prediction_loss_db": null,
+        "normalized_joint_loss_db": null,
+        "joint_minus_prediction_db": null,
+        "joint_minus_prediction_linear": null
+      },
+      "m2": {
+        "predicted_power": 1.3178341386865902e-10,
+        "split_reference_power": 1.3554105646850013e-10,
+        "joint_power": 8.747091e-10,
+        "joint_reference_power": 1.968975e-10,
+        "normalized_prediction": null,
+        "normalized_joint": null,
+        "normalized_prediction_loss_db": null,
+        "normalized_joint_loss_db": null,
+        "joint_minus_prediction_db": null,
+        "joint_minus_prediction_linear": null
+      },
+      "tracked_sum_m0_m2": {
+        "predicted_power": 0.906289244931621,
+        "split_reference_power": 0.9953709779211212,
+        "joint_power": 0.9016957208747092,
+        "joint_reference_power": 0.9944061151968975,
+        "normalized_prediction": 0.9105039879949569,
+        "normalized_joint": 0.9067680770408062,
+        "normalized_prediction_loss_db": 0.40718147661031906,
+        "normalized_joint_loss_db": 0.4250377770416922,
+        "joint_minus_prediction_db": 0.017856300431373325,
+        "joint_minus_prediction_linear": -0.003735910954150712,
+        "absolute_db_change_by_B_normalization": 8.63192585605771e-05
+      }
+    }
+  },
+  "normalization_diagnostic": {
+    "B_matrix_out_row_input_column": [
+      [
+        0.9587328,
+        0.01126587,
+        1.145354e-10
+      ],
+      [
+        0.009154235,
+        0.6497902,
+        4.967199e-11
+      ],
+      [
+        1.145019e-10,
+        3.968242e-11,
+        0.8637094
+      ]
+    ],
+    "B0_matrix_out_row_input_column": [
+      [
+        0.9926274,
+        0.002968926,
+        1.171969e-10
+      ],
+      [
+        0.003387085,
+        0.7561815,
+        6.352275e-12
+      ],
+      [
+        1.840954e-11,
+        3.342142e-11,
+        0.8908032
+      ]
+    ],
+    "final_comparison": {
+      "m0": {
+        "predicted_power": 0.8896699413074851,
+        "split_reference_power": 0.9883448399511418,
+        "joint_power": 0.8760288,
+        "joint_reference_power": 0.9912271,
+        "normalized_prediction": 0.9001614672784303,
+        "normalized_joint": 0.8837821322681755,
+        "normalized_prediction_loss_db": 0.4567958160695857,
+        "normalized_joint_loss_db": 0.5365478296808714,
+        "joint_minus_prediction_db": 0.07975201361128578,
+        "joint_minus_prediction_linear": -0.016379335010254792
+      },
+      "m1": {
+        "predicted_power": 0.0133179028317372,
+        "split_reference_power": 0.00338052169063425,
+        "joint_power": 0.02566692,
+        "joint_reference_power": 0.003179015,
+        "normalized_prediction": null,
+        "normalized_joint": null,
+        "normalized_prediction_loss_db": null,
+        "normalized_joint_loss_db": null,
+        "joint_minus_prediction_db": null,
+        "joint_minus_prediction_linear": null
+      },
+      "m2": {
+        "predicted_power": 1.3139285522427991e-10,
+        "split_reference_power": 1.354736737976306e-10,
+        "joint_power": 8.747091e-10,
+        "joint_reference_power": 1.968975e-10,
+        "normalized_prediction": null,
+        "normalized_joint": null,
+        "normalized_prediction_loss_db": null,
+        "normalized_joint_loss_db": null,
+        "joint_minus_prediction_db": null,
+        "joint_minus_prediction_linear": null
+      },
+      "tracked_sum_m0_m2": {
+        "predicted_power": 0.9029878442706152,
+        "split_reference_power": 0.9917253617772497,
+        "joint_power": 0.9016957208747092,
+        "joint_reference_power": 0.9944061151968975,
+        "normalized_prediction": 0.9105220851187975,
+        "normalized_joint": 0.9067680770408062,
+        "normalized_prediction_loss_db": 0.40709515735175833,
+        "normalized_joint_loss_db": 0.4250377770416922,
+        "joint_minus_prediction_db": 0.0179426196899339,
+        "joint_minus_prediction_linear": -0.003754008077991311
+      }
+    }
+  },
+  "modal_ratio_scope": "m0 and tracked sum engineering candidates. Weak-reference individual-mode dB values withheld.",
+  "rerun_commands": [
+    "python -B -u native_k.py run split --width 2",
+    "python -B cascade_k.py"
+  ],
+  "A_end_input_vector": [
+    0.9278772,
+    0.007423776,
+    2.877653e-11
+  ],
+  "A0_end_input_vector": [
+    0.9956856,
+    1.06455e-05,
+    1.315029e-10
+  ],
+  "joint_end_output_vector": [
+    0.8760288,
+    0.02566692,
+    8.747091e-10
+  ],
+  "joint_R0_end_output_vector": [
+    0.9912271,
+    0.003179015,
+    1.968975e-10
+  ]
+}

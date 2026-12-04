@@ -1,0 +1,78 @@
+{
+  "scope": "Local indexed native execution.json records including recorded failed attempts and benchmarks",
+  "elapsed_semantics": "Solver elapsed time summed per logged attempt. Parallel jobs overlap; the sum is not calendar duration.",
+  "window_semantics": "First attempt directory timestamp to last attempt timestamp plus recorded solver wall time. Scheduling, idle time and concurrency are included.",
+  "cpu_semantics": "Only resource records with an explicit cpu_s field contribute; aggregate MPI CPU time is unavailable.",
+  "identity_semantics": "Solver, native role, input-deck SHA256 and native monitor SHA256. Distinct attempts, such as repeat trials, retain runtime even when their successful data hashes coincide.",
+  "current_study": {
+    "execution_records": 604,
+    "completed_attempts": 593,
+    "failed_or_interrupted_attempts": 11,
+    "records_with_elapsed_seconds": 599,
+    "attempt_elapsed_seconds": 81752.179,
+    "unique_successful_native_variant_identities": 585,
+    "recorded_attempt_window_elapsed_hours": 18.648132
+  },
+  "stages": {
+    "P0": {
+      "execution_records": 83,
+      "completed_attempts": 78,
+      "failed_or_interrupted_attempts": 5,
+      "records_with_elapsed_seconds": 80,
+      "sum_attempt_elapsed_seconds": 25569.713,
+      "elapsed_for_completed_attempts_seconds": 24665.807,
+      "elapsed_for_failed_or_interrupted_attempts_seconds": 903.906,
+      "records_with_process_cpu_seconds": 0,
+      "sum_recorded_process_cpu_seconds": null,
+      "recorded_attempt_window_start_unix_ns": 1796292863640201000,
+      "recorded_attempt_window_end_unix_ns": 1796322906774430000,
+      "unique_successful_native_identities": 71,
+      "recorded_attempt_window_elapsed_hours": 8.345315
+    },
+    "P1": {
+      "execution_records": 104,
+      "completed_attempts": 102,
+      "failed_or_interrupted_attempts": 2,
+      "records_with_elapsed_seconds": 102,
+      "sum_attempt_elapsed_seconds": 34240.409,
+      "elapsed_for_completed_attempts_seconds": 34240.409,
+      "elapsed_for_failed_or_interrupted_attempts_seconds": 0.0,
+      "records_with_process_cpu_seconds": 0,
+      "sum_recorded_process_cpu_seconds": null,
+      "recorded_attempt_window_start_unix_ns": 1796324370846286600,
+      "recorded_attempt_window_end_unix_ns": 1796359996915376800,
+      "unique_successful_native_identities": 102,
+      "recorded_attempt_window_elapsed_hours": 9.89613
+    },
+    "P2": {
+      "execution_records": 415,
+      "completed_attempts": 411,
+      "failed_or_interrupted_attempts": 4,
+      "records_with_elapsed_seconds": 415,
+      "sum_attempt_elapsed_seconds": 21560.714,
+      "elapsed_for_completed_attempts_seconds": 20134.012,
+      "elapsed_for_failed_or_interrupted_attempts_seconds": 1426.702,
+      "records_with_process_cpu_seconds": 415,
+      "sum_recorded_process_cpu_seconds": 27721.516,
+      "recorded_attempt_window_start_unix_ns": 1796301624352086000,
+      "recorded_attempt_window_end_unix_ns": 1796324186005898000,
+      "unique_successful_native_identities": 410,
+      "recorded_attempt_window_elapsed_hours": 6.267126
+    },
+    "P3": {
+      "execution_records": 2,
+      "completed_attempts": 2,
+      "failed_or_interrupted_attempts": 0,
+      "records_with_elapsed_seconds": 2,
+      "sum_attempt_elapsed_seconds": 381.343,
+      "elapsed_for_completed_attempts_seconds": 381.343,
+      "elapsed_for_failed_or_interrupted_attempts_seconds": 0.0,
+      "records_with_process_cpu_seconds": 0,
+      "sum_recorded_process_cpu_seconds": null,
+      "recorded_attempt_window_start_unix_ns": 1796354374151814100,
+      "recorded_attempt_window_end_unix_ns": 1796354760276581200,
+      "unique_successful_native_identities": 2,
+      "recorded_attempt_window_elapsed_hours": 0.107257
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "sampling_seconds": 0.7,
+  "samples": 1545,
+  "active_samples": 1436,
+  "first_active_utc": "2026-12-02T16:01:20.114870+00:00",
+  "last_active_utc": "2026-12-02T16:19:34.740183+00:00",
+  "wall_active_span_s": 1094.625313,
+  "total_logical_cpus": 32,
+  "total_memory_bytes": 16858472448,
+  "peak_native_workers": 2,
+  "active_host_cpu_mean_pct": 38.96065459610028,
+  "active_host_cpu_median_pct": 21.4,
+  "active_host_cpu_p95_pct": 99.7,
+  "active_host_cpu_peak_pct": 100.0,
+  "mean_cpu_pct_by_native_concurrency": {
+    "1": 23.235071090047395,
+    "2": 41.66930612244898
+  },
+  "count_by_native_concurrency": {
+    "1": 211,
+    "2": 1225
+  },
+  "min_available_memory_bytes": 2647613440,
+  "min_disk_free_bytes": 599430152192,
+  "peak_native_rss_bytes": 3010195456,
+  "host_monitor_peak_ms": 32.0,
+  "observed_native_return_records": 96,
+  "native_attempt_records": 96,
+  "successful_attempts_with_native_postsolve_exception": 96,
+  "successful_native_cases": 96,
+  "planned_native_cases": 96,
+  "prelaunch_paths_affected": 14,
+  "prelaunch_native_started": 0,
+  "remaining_case_ids": [],
+  "native_exit_status": "queue_finished",
+  "execution_status_counts": {
+    "reused": 49,
+    "completed": 47
+  },
+  "license_log_indicators": [],
+  "FullWAVE_launches": 0,
+  "native_solver_pids_at_closeout": [],
+  "Q_started": false
+}

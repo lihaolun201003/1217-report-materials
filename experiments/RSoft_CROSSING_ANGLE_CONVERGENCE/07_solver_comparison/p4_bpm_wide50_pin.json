@@ -1,0 +1,70 @@
+{
+  "audit_source": "rsoft-crossing-p2/experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/02_beamprop_angle_sweep/native_local/p2_reuse_audit.local.json",
+  "audit_sha256": "03abd53fab4bc02cac1a8a8b6df1705f5812bae780ee940731857564442c4ea3",
+  "angle_deg": 50,
+  "configuration": [
+    0.25,
+    0.35,
+    24,
+    2,
+    "BC_STBC",
+    0
+  ],
+  "members": {
+    "control": {
+      "source": "phase3_native",
+      "role": "control",
+      "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a50_g0.25_z0.35_p24_pa2_control/bccf06eabf664cb5/attempt-1796055319778371400",
+      "solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+      "input_sha256": "db8e30f3875962b759f5c9a18e7df2973d2c9831a9c494ae39f8630a9ef52faa",
+      "auxiliary_sha256": {
+        "basis0.dat": "9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a",
+        "basis1.dat": "db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83",
+        "basis2.dat": "7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d"
+      },
+      "options": {
+        "monitor_step_size": 4,
+        "num_threads": 2
+      },
+      "fingerprint": "f03d0c4ae80694222aeb3a28dbb2bb5aa5281044fd7cb9a686605d5c94d816c7",
+      "out_mon_sha256": "838278f7128a6b6b05ac50f18a0e7a235263737045debaa8289efd4135b7fb77",
+      "log_sha256": "983b0f7250ab2d6764588fabab0a2d5702d67ef93acbb54729810905fe413bf8",
+      "basis_files_verified_in_attempt": 0,
+      "wall_s": 15.906,
+      "cpu_s": null,
+      "attempt_ns": 1796055319778371300
+    },
+    "pair": {
+      "source": "phase3_native",
+      "role": "pair",
+      "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/05_crossing_database/a50_g0.25_z0.35_p24_pa2_pair/f83a3c8e7d4e4506/attempt-1796055335775509900",
+      "solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+      "input_sha256": "9d79719ff7656db11a0de748ecdbfa9b9b7822986a833a3225b98bec24dfcacc",
+      "auxiliary_sha256": {
+        "basis0.dat": "9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a",
+        "basis1.dat": "db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83",
+        "basis2.dat": "7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d"
+      },
+      "options": {
+        "monitor_step_size": 4,
+        "num_threads": 2
+      },
+      "fingerprint": "2f76c14cd4c937a3bd3f763efb6d2318c996c0a8858f6c46de275b4ef5dcba55",
+      "out_mon_sha256": "b1fdf2eb04bc8b630e05847e9359a1a6d9e4220652320d14a4ec8796747e9378",
+      "log_sha256": "1193e6d7b6c5b02a6f8c798df66be78e49d7324de6e1d02442643b69fa5e055a",
+      "basis_files_verified_in_attempt": 0,
+      "wall_s": 16.219,
+      "cpu_s": null,
+      "attempt_ns": 1796055335775510000
+    }
+  },
+  "matched_native": true,
+  "metrics": {
+    "fund_extra_il_db": 0.02448185266596136,
+    "guided_extra_il_db": 0.02444766062433535,
+    "separated_tail_samples": 1,
+    "output_monitor_separation_um": 21.550968344508977,
+    "fund_p3_status": "insufficient_tail",
+    "guided_p3_status": "insufficient_tail"
+  }
+}

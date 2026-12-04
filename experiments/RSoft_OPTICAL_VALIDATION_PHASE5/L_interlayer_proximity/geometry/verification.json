@@ -1,0 +1,2128 @@
+{
+  "main_scheme_names": [
+    "G4",
+    "variable_radius",
+    "G5",
+    "G6",
+    "G7",
+    "512_E4"
+  ],
+  "additional_migration_comparators": [
+    "512_E1",
+    "512_E2",
+    "512_E3"
+  ],
+  "main_counts": {
+    "primitives": 47123,
+    "routes": 5632,
+    "expanded_xy_pairs": 1625909,
+    "xy_and_height_candidates": 328461,
+    "confirmed_or_grazing_primitive_pairs": 323923,
+    "events": 328404
+  },
+  "main_event_classes": {
+    "projected_crossing": 306191,
+    "transition_line": 884,
+    "parallel": 997,
+    "projected_tangency_or_coincidence": 1732,
+    "nonparallel": 2276,
+    "same_layer_crossing": 16034,
+    "transition_arc": 231,
+    "end_to_end": 2,
+    "transition_transition": 57
+  },
+  "per_scheme": {
+    "G4": {
+      "primitives": 8065,
+      "routes": 1024,
+      "expanded_xy_pairs": 311020,
+      "xy_and_height_candidates": 61903,
+      "confirmed_or_grazing_primitive_pairs": 61223,
+      "events": 62213,
+      "by_class": {
+        "projected_crossing": 59844,
+        "transition_line": 42,
+        "parallel": 207,
+        "projected_tangency_or_coincidence": 371,
+        "nonparallel": 416,
+        "same_layer_crossing": 1302,
+        "transition_arc": 26,
+        "end_to_end": 1,
+        "transition_transition": 4
+      },
+      "methods": {
+        "analytic_finite_tube": 62141,
+        "3d_circular_arc_enclosure": 72
+      },
+      "event_routes": 1024,
+      "max_witness_residual_um": 7.358262009563743e-08,
+      "source_evidence": {
+        "source": "experiments\\variable_bend_radius_1024\\00_baseline_frozen\\routes_l3d.json",
+        "sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753",
+        "all_primitive_dict_and_z_matches": 8065
+      }
+    },
+    "variable_radius": {
+      "primitives": 7945,
+      "routes": 1024,
+      "expanded_xy_pairs": 307769,
+      "xy_and_height_candidates": 61303,
+      "confirmed_or_grazing_primitive_pairs": 60630,
+      "events": 61531,
+      "by_class": {
+        "projected_crossing": 59258,
+        "transition_line": 35,
+        "parallel": 200,
+        "projected_tangency_or_coincidence": 357,
+        "nonparallel": 357,
+        "same_layer_crossing": 1281,
+        "transition_arc": 39,
+        "transition_transition": 4
+      },
+      "methods": {
+        "analytic_finite_tube": 61453,
+        "3d_circular_arc_enclosure": 78
+      },
+      "event_routes": 1024,
+      "max_witness_residual_um": 8.901026571287231e-08,
+      "source_evidence": {
+        "source": "experiments\\variable_bend_radius_1024\\routes_l3d.json",
+        "sha256": "1cc5ba38a8479a860252b2e3d14f54d366cb6c6feee177208f5d0297bb001510",
+        "all_primitive_dict_and_z_matches": 7945
+      }
+    },
+    "G5": {
+      "primitives": 8070,
+      "routes": 1024,
+      "expanded_xy_pairs": 310931,
+      "xy_and_height_candidates": 63138,
+      "confirmed_or_grazing_primitive_pairs": 62355,
+      "events": 63218,
+      "by_class": {
+        "projected_crossing": 58053,
+        "transition_line": 63,
+        "same_layer_crossing": 4160,
+        "parallel": 185,
+        "projected_tangency_or_coincidence": 325,
+        "nonparallel": 388,
+        "transition_arc": 40,
+        "end_to_end": 1,
+        "transition_transition": 3
+      },
+      "methods": {
+        "analytic_finite_tube": 63112,
+        "3d_circular_arc_enclosure": 106
+      },
+      "event_routes": 1024,
+      "max_witness_residual_um": 7.358262009563743e-08,
+      "source_evidence": {
+        "physical_source": "frozen typed archive in A",
+        "archived_route_source_sha256": "1bd4bdc2ca1e5bcbdcfeae929e2e29d92efe0a44543c12d179d8d217c105191d"
+      }
+    },
+    "G6": {
+      "primitives": 8132,
+      "routes": 1024,
+      "expanded_xy_pairs": 313599,
+      "xy_and_height_candidates": 64206,
+      "confirmed_or_grazing_primitive_pairs": 63417,
+      "events": 64274,
+      "by_class": {
+        "projected_crossing": 58701,
+        "transition_line": 62,
+        "same_layer_crossing": 4600,
+        "parallel": 184,
+        "projected_tangency_or_coincidence": 310,
+        "nonparallel": 374,
+        "transition_arc": 40,
+        "transition_transition": 3
+      },
+      "methods": {
+        "analytic_finite_tube": 64169,
+        "3d_circular_arc_enclosure": 105
+      },
+      "event_routes": 1024,
+      "max_witness_residual_um": 7.956076942141689e-08,
+      "source_evidence": {
+        "physical_source": "frozen typed archive in A",
+        "archived_route_source_sha256": "39a02c9ec9a598d95bb2a6ef6695ab18a849c037fa9ca24c2a76581c55bc57b2"
+      }
+    },
+    "G7": {
+      "primitives": 8239,
+      "routes": 1024,
+      "expanded_xy_pairs": 313095,
+      "xy_and_height_candidates": 63837,
+      "confirmed_or_grazing_primitive_pairs": 63041,
+      "events": 63894,
+      "by_class": {
+        "projected_crossing": 58495,
+        "transition_line": 60,
+        "same_layer_crossing": 4375,
+        "parallel": 179,
+        "projected_tangency_or_coincidence": 312,
+        "nonparallel": 423,
+        "transition_arc": 47,
+        "transition_transition": 3
+      },
+      "methods": {
+        "analytic_finite_tube": 63784,
+        "3d_circular_arc_enclosure": 110
+      },
+      "event_routes": 1024,
+      "max_witness_residual_um": 7.806418955679785e-08,
+      "source_evidence": {
+        "physical_source": "frozen typed archive in A",
+        "archived_route_source_sha256": "2fac046c06a3e6decf3fe2ee965a21482fb724c13751673b8475969aa488e696"
+      }
+    },
+    "512_E4": {
+      "primitives": 6672,
+      "routes": 512,
+      "expanded_xy_pairs": 69495,
+      "xy_and_height_candidates": 14074,
+      "confirmed_or_grazing_primitive_pairs": 13257,
+      "events": 13274,
+      "by_class": {
+        "projected_crossing": 11840,
+        "transition_line": 622,
+        "nonparallel": 318,
+        "same_layer_crossing": 316,
+        "transition_transition": 40,
+        "parallel": 42,
+        "projected_tangency_or_coincidence": 57,
+        "transition_arc": 39
+      },
+      "methods": {
+        "analytic_finite_tube": 12573,
+        "3d_circular_arc_enclosure": 701
+      },
+      "event_routes": 512,
+      "max_witness_residual_um": 9.411594603207478e-08,
+      "source_evidence": {
+        "source": "REAL512_TOPOLOGY_MIGRATION_20H_R15\\03_experiments\\E4_MULTIARC_OPTIMIZATION\\routes_l3d.json",
+        "sha256": "79528cf8f0fddb53439b7c27ce225f647ce1c96393b8cbc52fce7632db800f33",
+        "all_primitive_dict_and_z_matches": 6672
+      }
+    },
+    "512_E1": {
+      "primitives": 2641,
+      "routes": 512,
+      "expanded_xy_pairs": 63420,
+      "xy_and_height_candidates": 30510,
+      "confirmed_or_grazing_primitive_pairs": 30493,
+      "events": 30497,
+      "by_class": {
+        "same_layer_crossing": 30268,
+        "nonparallel": 229
+      },
+      "methods": {
+        "analytic_finite_tube": 30497
+      },
+      "event_routes": 512,
+      "max_witness_residual_um": 9.816891763181583e-08,
+      "source_evidence": {
+        "source": "REAL512_TOPOLOGY_MIGRATION_20H_R15\\03_experiments\\E1_FIXED_TWO_LAYER_R15\\routes_l3d.json",
+        "sha256": "f0889bcd27e00e3fb858ff22c81126e10922621f8a8028bdd83886ad46a1cd4c",
+        "all_primitive_dict_and_z_matches": 2641
+      }
+    },
+    "512_E2": {
+      "primitives": 4336,
+      "routes": 512,
+      "expanded_xy_pairs": 64199,
+      "xy_and_height_candidates": 13048,
+      "confirmed_or_grazing_primitive_pairs": 12901,
+      "events": 12901,
+      "by_class": {
+        "projected_crossing": 11632,
+        "nonparallel": 140,
+        "same_layer_crossing": 977,
+        "transition_line": 32,
+        "transition_transition": 16,
+        "parallel": 24,
+        "projected_tangency_or_coincidence": 80
+      },
+      "methods": {
+        "analytic_finite_tube": 12853,
+        "3d_circular_arc_enclosure": 48
+      },
+      "event_routes": 512,
+      "max_witness_residual_um": 9.117895652195179e-08,
+      "source_evidence": {
+        "source": "REAL512_TOPOLOGY_MIGRATION_20H_R15\\03_experiments\\E2_NATIVE_3D_20_HEIGHT\\routes_l3d.json",
+        "sha256": "ceeac480c89f02a83f89e7808ab8e9e4f7fdd44c0fe339a9d30d57c94572ab3e",
+        "all_primitive_dict_and_z_matches": 4336
+      }
+    },
+    "512_E3": {
+      "primitives": 6128,
+      "routes": 512,
+      "expanded_xy_pairs": 68609,
+      "xy_and_height_candidates": 13801,
+      "confirmed_or_grazing_primitive_pairs": 13068,
+      "events": 13068,
+      "by_class": {
+        "projected_crossing": 11763,
+        "transition_line": 632,
+        "nonparallel": 194,
+        "same_layer_crossing": 317,
+        "transition_transition": 40,
+        "parallel": 40,
+        "projected_tangency_or_coincidence": 75,
+        "transition_arc": 7
+      },
+      "methods": {
+        "analytic_finite_tube": 12389,
+        "3d_circular_arc_enclosure": 679
+      },
+      "event_routes": 512,
+      "max_witness_residual_um": 8.792019382566869e-08,
+      "source_evidence": {
+        "source": "REAL512_TOPOLOGY_MIGRATION_20H_R15\\03_experiments\\E3_LOCAL_3D_JOINT_OPTIMIZATION\\routes_l3d.json",
+        "sha256": "837c1bc623f43ebb0cd6b63f7975d017b98b81010e6185e37d8bd122f9037253",
+        "all_primitive_dict_and_z_matches": 6128
+      }
+    }
+  },
+  "closest_transition_nominal_um_and_id": [
+    59.4441346563,
+    "512_E4.43.5:0.205.3:0.0",
+    59.39511892773
+  ],
+  "worst_sample_external_residual_um": 2.1650606640832848e-08,
+  "independent_sample_count": 197,
+  "independent_samples": [
+    {
+      "scheme": "G4",
+      "event_id": "G4.13.2:4.162.2:0.0",
+      "event_class": "projected_crossing",
+      "independent_um": 49.99999999999999,
+      "interval_low_um": 50.0,
+      "interval_high_um": 50.0,
+      "distance_outside_interval_um": 7.105427357601002e-15
+    },
+    {
+      "scheme": "G4",
+      "event_id": "G4.579.2:1.756.2:0.0",
+      "event_class": "projected_crossing",
+      "independent_um": 50.00000000000004,
+      "interval_low_um": 50.0,
+      "interval_high_um": 50.0,
+      "distance_outside_interval_um": 4.263256414560601e-14
+    },
+    {
+      "scheme": "G4",
+      "event_id": "G4.346.2:2.383.2:2.0",
+      "event_class": "projected_crossing",
+      "independent_um": 100.00000000000003,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 2.842170943040401e-14
+    },
+    {
+      "scheme": "G4",
+      "event_id": "G4.167.5:0.689.2:0.0",
+      "event_class": "transition_line",
+      "independent_um": 100.0,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 0.0
+    },
+    {
+      "scheme": "G4",
+      "event_id": "G4.407.3:0.829.2:0.0",
+      "event_class": "transition_line",
+      "independent_um": 100.0,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 0.0
+    },
+    {
+      "scheme": "G4",
+      "event_id": "G4.163.3:0.673.2:0.0",
+      "event_class": "transition_line",
+      "independent_um": 99.99999999999883,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 1.1652900866465643e-12
+    },
+    {
+      "scheme": "G4",
+      "event_id": "G4.521.2:2.562.2:2.0",
+      "event_class": "parallel",
+      "independent_um": 49.999999999999986,
+      "interval_low_um": 50.0,
+      "interval_high_um": 50.0,
+      "distance_outside_interval_um": 1.4210854715202004e-14
+    },
+    {
+      "scheme": "G4",
+      "event_id": "G4.545.2:2.566.2:2.0",
+      "event_class": "parallel",
+      "independent_um": 49.999999999999986,
+      "interval_low_um": 50.0,
+      "interval_high_um": 50.0,
+      "distance_outside_interval_um": 1.4210854715202004e-14
+    },
+    {
+      "scheme": "G4",
+      "event_id": "G4.423.2:2.477.2:2.0",
+      "event_class": "parallel",
+      "independent_um": 100.0,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 0.0
+    },
+    {
+      "scheme": "G4",
+      "event_id": "G4.5.2:6.689.2:1.0",
+      "event_class": "projected_tangency_or_coincidence",
+      "independent_um": 100.00000000000078,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 7.815970093361102e-13
+    },
+    {
+      "scheme": "G4",
+      "event_id": "G4.231.2:1.585.2:0.0",
+      "event_class": "projected_tangency_or_coincidence",
+      "independent_um": 50.00000000000141,
+      "interval_low_um": 50.0,
+      "interval_high_um": 50.0,
+      "distance_outside_interval_um": 1.4068746168049984e-12
+    },
+    {
+      "scheme": "G4",
+      "event_id": "G4.444.2:1.480.2:0.0",
+      "event_class": "projected_tangency_or_coincidence",
+      "independent_um": 100.00000000000058,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 5.826450433232822e-13
+    },
+    {
+      "scheme": "G4",
+      "event_id": "G4.155.2:4.245.2:4.0",
+      "event_class": "nonparallel",
+      "independent_um": 104.9031341835487,
+      "interval_low_um": 104.9031341845,
+      "interval_high_um": 104.9031341845,
+      "distance_outside_interval_um": 9.513030363450525e-10
+    },
+    {
+      "scheme": "G4",
+      "event_id": "G4.553.2:1.718.2:2.0",
+      "event_class": "nonparallel",
+      "independent_um": 53.39591493973438,
+      "interval_low_um": 53.39591494039,
+      "interval_high_um": 53.39591494039,
+      "distance_outside_interval_um": 6.556177822858444e-10
+    },
+    {
+      "scheme": "G4",
+      "event_id": "G4.79.2:1.174.2:4.0",
+      "event_class": "nonparallel",
+      "independent_um": 50.17769691849686,
+      "interval_low_um": 50.17769691873,
+      "interval_high_um": 50.17769691873,
+      "distance_outside_interval_um": 2.3313617703024647e-10
+    },
+    {
+      "scheme": "G4",
+      "event_id": "G4.586.2:1.710.2:1.0",
+      "event_class": "same_layer_crossing",
+      "independent_um": 3.552713678800501e-12,
+      "interval_low_um": 0.0,
+      "interval_high_um": 0.0,
+      "distance_outside_interval_um": 3.552713678800501e-12
+    },
+    {
+      "scheme": "G4",
+      "event_id": "G4.414.0:0.495.0:3.0",
+      "event_class": "same_layer_crossing",
+      "independent_um": 0.0,
+      "interval_low_um": 0.0,
+      "interval_high_um": 0.0,
+      "distance_outside_interval_um": 0.0
+    },
+    {
+      "scheme": "G4",
+      "event_id": "G4.16.2:2.742.2:3.0",
+      "event_class": "same_layer_crossing",
+      "independent_um": 0.0,
+      "interval_low_um": 0.0,
+      "interval_high_um": 0.0,
+      "distance_outside_interval_um": 0.0
+    },
+    {
+      "scheme": "G4",
+      "event_id": "G4.422.3:0.452.2:2.0",
+      "event_class": "transition_arc",
+      "independent_um": 98.71715618274506,
+      "interval_low_um": 98.69191064766,
+      "interval_high_um": 98.71715810662,
+      "distance_outside_interval_um": 0
+    },
+    {
+      "scheme": "G4",
+      "event_id": "G4.449.0:5.458.9:0.0",
+      "event_class": "transition_arc",
+      "independent_um": 97.36080496910212,
+      "interval_low_um": 97.32755906721,
+      "interval_high_um": 97.36080947211,
+      "distance_outside_interval_um": 0
+    },
+    {
+      "scheme": "G4",
+      "event_id": "G4.429.2:2.439.5:0.0",
+      "event_class": "transition_arc",
+      "independent_um": 68.4715819813063,
+      "interval_low_um": 68.44489262913,
+      "interval_high_um": 68.47158198658,
+      "distance_outside_interval_um": 0
+    },
+    {
+      "scheme": "G4",
+      "event_id": "G4.148.0:0.689.2:0.0",
+      "event_class": "end_to_end",
+      "independent_um": 101.95750162768816,
+      "interval_low_um": 101.9575016275,
+      "interval_high_um": 101.9575016275,
+      "distance_outside_interval_um": 1.8816592728398973e-10
+    },
+    {
+      "scheme": "G4",
+      "event_id": "G4.335.1:0.829.3:0.0",
+      "event_class": "transition_transition",
+      "independent_um": 99.99999999999874,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 1.2647660696529783e-12
+    },
+    {
+      "scheme": "G4",
+      "event_id": "G4.406.3:0.831.1:0.0",
+      "event_class": "transition_transition",
+      "independent_um": 104.46202679395661,
+      "interval_low_um": 104.4571109476,
+      "interval_high_um": 104.462026794,
+      "distance_outside_interval_um": 0
+    },
+    {
+      "scheme": "G4",
+      "event_id": "G4.407.3:0.829.1:0.0",
+      "event_class": "transition_transition",
+      "independent_um": 99.99999999999874,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 1.2647660696529783e-12
+    },
+    {
+      "scheme": "variable_radius",
+      "event_id": "variable_radius.23.2:2.188.2:2.0",
+      "event_class": "projected_crossing",
+      "independent_um": 100.0,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 0.0
+    },
+    {
+      "scheme": "variable_radius",
+      "event_id": "variable_radius.16.2:4.623.2:3.0",
+      "event_class": "projected_crossing",
+      "independent_um": 50.000000000000014,
+      "interval_low_um": 50.0,
+      "interval_high_um": 50.0,
+      "distance_outside_interval_um": 1.4210854715202004e-14
+    },
+    {
+      "scheme": "variable_radius",
+      "event_id": "variable_radius.992.2:4.1006.2:0.0",
+      "event_class": "projected_crossing",
+      "independent_um": 49.999999999999986,
+      "interval_low_um": 50.0,
+      "interval_high_um": 50.0,
+      "distance_outside_interval_um": 1.4210854715202004e-14
+    },
+    {
+      "scheme": "variable_radius",
+      "event_id": "variable_radius.99.5:0.198.0:0.0",
+      "event_class": "transition_line",
+      "independent_um": 100.77499944087556,
+      "interval_low_um": 100.7718239108,
+      "interval_high_um": 100.7749994355,
+      "distance_outside_interval_um": 5.375554223974177e-09
+    },
+    {
+      "scheme": "variable_radius",
+      "event_id": "variable_radius.459.0:3.593.1:0.0",
+      "event_class": "transition_line",
+      "independent_um": 100.00000000000078,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 7.815970093361102e-13
+    },
+    {
+      "scheme": "variable_radius",
+      "event_id": "variable_radius.150.0:0.778.3:0.0",
+      "event_class": "transition_line",
+      "independent_um": 78.29955199915192,
+      "interval_low_um": 78.29955160468,
+      "interval_high_um": 78.29955199915,
+      "distance_outside_interval_um": 1.9184653865522705e-12
+    },
+    {
+      "scheme": "variable_radius",
+      "event_id": "variable_radius.551.2:0.592.2:0.0",
+      "event_class": "parallel",
+      "independent_um": 50.00000000000004,
+      "interval_low_um": 50.0,
+      "interval_high_um": 50.0,
+      "distance_outside_interval_um": 4.263256414560601e-14
+    },
+    {
+      "scheme": "variable_radius",
+      "event_id": "variable_radius.555.2:0.720.2:0.0",
+      "event_class": "parallel",
+      "independent_um": 50.00000000000004,
+      "interval_low_um": 50.0,
+      "interval_high_um": 50.0,
+      "distance_outside_interval_um": 4.263256414560601e-14
+    },
+    {
+      "scheme": "variable_radius",
+      "event_id": "variable_radius.32.2:5.130.2:3.0",
+      "event_class": "parallel",
+      "independent_um": 50.0,
+      "interval_low_um": 50.0,
+      "interval_high_um": 50.0,
+      "distance_outside_interval_um": 0.0
+    },
+    {
+      "scheme": "variable_radius",
+      "event_id": "variable_radius.151.2:0.492.2:1.0",
+      "event_class": "projected_tangency_or_coincidence",
+      "independent_um": 100.00000000000055,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 5.542233338928781e-13
+    },
+    {
+      "scheme": "variable_radius",
+      "event_id": "variable_radius.2.2:1.25.2:2.0",
+      "event_class": "projected_tangency_or_coincidence",
+      "independent_um": 50.00000000000073,
+      "interval_low_um": 50.0,
+      "interval_high_um": 50.0,
+      "distance_outside_interval_um": 7.318590178329032e-13
+    },
+    {
+      "scheme": "variable_radius",
+      "event_id": "variable_radius.156.0:3.170.2:4.0",
+      "event_class": "projected_tangency_or_coincidence",
+      "independent_um": 50.00000000000026,
+      "interval_low_um": 50.0,
+      "interval_high_um": 50.0,
+      "distance_outside_interval_um": 2.6290081223123707e-13
+    },
+    {
+      "scheme": "variable_radius",
+      "event_id": "variable_radius.733.2:0.769.2:2.0",
+      "event_class": "nonparallel",
+      "independent_um": 58.676030560755734,
+      "interval_low_um": 58.6760305605,
+      "interval_high_um": 58.6760305605,
+      "distance_outside_interval_um": 2.5573143602741766e-10
+    },
+    {
+      "scheme": "variable_radius",
+      "event_id": "variable_radius.420.2:1.453.2:3.0",
+      "event_class": "nonparallel",
+      "independent_um": 100.078970109829,
+      "interval_low_um": 100.0789701097,
+      "interval_high_um": 100.0789701097,
+      "distance_outside_interval_um": 1.290061391046038e-10
+    },
+    {
+      "scheme": "variable_radius",
+      "event_id": "variable_radius.49.2:2.186.2:2.0",
+      "event_class": "nonparallel",
+      "independent_um": 59.10491403733537,
+      "interval_low_um": 59.1049140368,
+      "interval_high_um": 59.1049140368,
+      "distance_outside_interval_um": 5.353726351131627e-10
+    },
+    {
+      "scheme": "variable_radius",
+      "event_id": "variable_radius.842.2:2.874.2:1.0",
+      "event_class": "same_layer_crossing",
+      "independent_um": 0.0,
+      "interval_low_um": 0.0,
+      "interval_high_um": 0.0,
+      "distance_outside_interval_um": 0.0
+    },
+    {
+      "scheme": "variable_radius",
+      "event_id": "variable_radius.891.2:1.943.2:1.0",
+      "event_class": "same_layer_crossing",
+      "independent_um": 0.0,
+      "interval_low_um": 7.105427357601e-12,
+      "interval_high_um": 7.105427357601e-12,
+      "distance_outside_interval_um": 7.105427357601e-12
+    },
+    {
+      "scheme": "variable_radius",
+      "event_id": "variable_radius.570.2:1.714.2:1.0",
+      "event_class": "same_layer_crossing",
+      "independent_um": 1.4210854715202004e-11,
+      "interval_low_um": 0.0,
+      "interval_high_um": 0.0,
+      "distance_outside_interval_um": 1.4210854715202004e-11
+    },
+    {
+      "scheme": "variable_radius",
+      "event_id": "variable_radius.161.0:0.673.1:0.0",
+      "event_class": "transition_arc",
+      "independent_um": 100.3865555315855,
+      "interval_low_um": 100.3554358547,
+      "interval_high_um": 100.3872543837,
+      "distance_outside_interval_um": 0
+    },
+    {
+      "scheme": "variable_radius",
+      "event_id": "variable_radius.407.3:0.829.2:0.0",
+      "event_class": "transition_arc",
+      "independent_um": 100.0,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 0.0
+    },
+    {
+      "scheme": "variable_radius",
+      "event_id": "variable_radius.422.3:0.452.2:2.0",
+      "event_class": "transition_arc",
+      "independent_um": 98.71715618274506,
+      "interval_low_um": 98.69191064766,
+      "interval_high_um": 98.71715810662,
+      "distance_outside_interval_um": 0
+    },
+    {
+      "scheme": "variable_radius",
+      "event_id": "variable_radius.335.1:0.829.3:0.0",
+      "event_class": "transition_transition",
+      "independent_um": 99.99999999999874,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 1.2647660696529783e-12
+    },
+    {
+      "scheme": "variable_radius",
+      "event_id": "variable_radius.406.3:0.831.1:0.0",
+      "event_class": "transition_transition",
+      "independent_um": 104.46202679395661,
+      "interval_low_um": 104.4571109476,
+      "interval_high_um": 104.462026794,
+      "distance_outside_interval_um": 0
+    },
+    {
+      "scheme": "variable_radius",
+      "event_id": "variable_radius.407.3:0.829.1:0.0",
+      "event_class": "transition_transition",
+      "independent_um": 99.99999999999874,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 1.2647660696529783e-12
+    },
+    {
+      "scheme": "G5",
+      "event_id": "G5.357.2:3.391.2:1.1",
+      "event_class": "projected_crossing",
+      "independent_um": 100.00000000000003,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 2.842170943040401e-14
+    },
+    {
+      "scheme": "G5",
+      "event_id": "G5.541.2:2.686.2:0.0",
+      "event_class": "projected_crossing",
+      "independent_um": 49.999999999999986,
+      "interval_low_um": 50.0,
+      "interval_high_um": 50.0,
+      "distance_outside_interval_um": 1.4210854715202004e-14
+    },
+    {
+      "scheme": "G5",
+      "event_id": "G5.530.2:0.579.2:0.0",
+      "event_class": "projected_crossing",
+      "independent_um": 99.99999999999997,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 2.842170943040401e-14
+    },
+    {
+      "scheme": "G5",
+      "event_id": "G5.1.2:0.154.5:0.0",
+      "event_class": "transition_line",
+      "independent_um": 100.0607020865766,
+      "interval_low_um": 100.0607019739,
+      "interval_high_um": 100.0607020866,
+      "distance_outside_interval_um": 0
+    },
+    {
+      "scheme": "G5",
+      "event_id": "G5.617.2:2.784.3:0.0",
+      "event_class": "transition_line",
+      "independent_um": 75.33347320945168,
+      "interval_low_um": 75.28842273866,
+      "interval_high_um": 75.33347320945,
+      "distance_outside_interval_um": 1.6768808563938364e-12
+    },
+    {
+      "scheme": "G5",
+      "event_id": "G5.376.2:0.999.1:0.0",
+      "event_class": "transition_line",
+      "independent_um": 99.99999999999962,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 3.836930773104541e-13
+    },
+    {
+      "scheme": "G5",
+      "event_id": "G5.613.2:2.732.2:2.0",
+      "event_class": "same_layer_crossing",
+      "independent_um": 0.0,
+      "interval_low_um": 0.0,
+      "interval_high_um": 0.0,
+      "distance_outside_interval_um": 0.0
+    },
+    {
+      "scheme": "G5",
+      "event_id": "G5.22.2:2.338.2:1.0",
+      "event_class": "same_layer_crossing",
+      "independent_um": 0.0,
+      "interval_low_um": 0.0,
+      "interval_high_um": 0.0,
+      "distance_outside_interval_um": 0.0
+    },
+    {
+      "scheme": "G5",
+      "event_id": "G5.933.2:0.973.2:1.0",
+      "event_class": "same_layer_crossing",
+      "independent_um": 0.0,
+      "interval_low_um": 0.0,
+      "interval_high_um": 0.0,
+      "distance_outside_interval_um": 0.0
+    },
+    {
+      "scheme": "G5",
+      "event_id": "G5.532.0:2.714.2:0.0",
+      "event_class": "parallel",
+      "independent_um": 100.00000000000003,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 2.842170943040401e-14
+    },
+    {
+      "scheme": "G5",
+      "event_id": "G5.667.2:3.713.2:2.0",
+      "event_class": "parallel",
+      "independent_um": 100.0,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 0.0
+    },
+    {
+      "scheme": "G5",
+      "event_id": "G5.524.0:2.562.2:0.0",
+      "event_class": "parallel",
+      "independent_um": 100.00000000000003,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 2.842170943040401e-14
+    },
+    {
+      "scheme": "G5",
+      "event_id": "G5.655.2:1.688.2:0.0",
+      "event_class": "projected_tangency_or_coincidence",
+      "independent_um": 50.000000000000796,
+      "interval_low_um": 50.0,
+      "interval_high_um": 50.0,
+      "distance_outside_interval_um": 7.958078640513122e-13
+    },
+    {
+      "scheme": "G5",
+      "event_id": "G5.521.2:1.562.2:2.0",
+      "event_class": "projected_tangency_or_coincidence",
+      "independent_um": 50.00000000000022,
+      "interval_low_um": 50.0,
+      "interval_high_um": 50.0,
+      "distance_outside_interval_um": 2.2026824808563106e-13
+    },
+    {
+      "scheme": "G5",
+      "event_id": "G5.110.2:0.593.2:1.0",
+      "event_class": "projected_tangency_or_coincidence",
+      "independent_um": 50.000000000000036,
+      "interval_low_um": 50.0,
+      "interval_high_um": 50.0,
+      "distance_outside_interval_um": 3.552713678800501e-14
+    },
+    {
+      "scheme": "G5",
+      "event_id": "G5.14.2:1.82.2:1.0",
+      "event_class": "nonparallel",
+      "independent_um": 50.43749315218406,
+      "interval_low_um": 50.43749315217,
+      "interval_high_um": 50.43749315217,
+      "distance_outside_interval_um": 1.4061640740692383e-11
+    },
+    {
+      "scheme": "G5",
+      "event_id": "G5.148.0:1.689.2:0.0",
+      "event_class": "nonparallel",
+      "independent_um": 100.00000086826313,
+      "interval_low_um": 100.0000008683,
+      "interval_high_um": 100.0000008683,
+      "distance_outside_interval_um": 3.68771679859492e-11
+    },
+    {
+      "scheme": "G5",
+      "event_id": "G5.268.2:1.391.2:3.0",
+      "event_class": "nonparallel",
+      "independent_um": 104.04453111758318,
+      "interval_low_um": 104.0445311167,
+      "interval_high_um": 104.0445311167,
+      "distance_outside_interval_um": 8.831761988403741e-10
+    },
+    {
+      "scheme": "G5",
+      "event_id": "G5.50.2:3.118.7:0.0",
+      "event_class": "transition_arc",
+      "independent_um": 93.18442583272748,
+      "interval_low_um": 93.14923428387,
+      "interval_high_um": 93.18443981828,
+      "distance_outside_interval_um": 0
+    },
+    {
+      "scheme": "G5",
+      "event_id": "G5.464.3:0.789.2:0.0",
+      "event_class": "transition_arc",
+      "independent_um": 102.27685725814065,
+      "interval_low_um": 102.2563897178,
+      "interval_high_um": 102.2768573864,
+      "distance_outside_interval_um": 0
+    },
+    {
+      "scheme": "G5",
+      "event_id": "G5.35.9:0.203.2:1.0",
+      "event_class": "transition_arc",
+      "independent_um": 64.03543379098204,
+      "interval_low_um": 64.0063825046,
+      "interval_high_um": 64.0354337912,
+      "distance_outside_interval_um": 0
+    },
+    {
+      "scheme": "G5",
+      "event_id": "G5.148.0:0.689.2:0.0",
+      "event_class": "end_to_end",
+      "independent_um": 101.95750162768816,
+      "interval_low_um": 101.9575016275,
+      "interval_high_um": 101.9575016275,
+      "distance_outside_interval_um": 1.8816592728398973e-10
+    },
+    {
+      "scheme": "G5",
+      "event_id": "G5.335.1:0.829.3:0.0",
+      "event_class": "transition_transition",
+      "independent_um": 99.99999999999874,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 1.2647660696529783e-12
+    },
+    {
+      "scheme": "G5",
+      "event_id": "G5.406.3:0.831.1:0.0",
+      "event_class": "transition_transition",
+      "independent_um": 104.46202679395661,
+      "interval_low_um": 104.4571109476,
+      "interval_high_um": 104.462026794,
+      "distance_outside_interval_um": 0
+    },
+    {
+      "scheme": "G5",
+      "event_id": "G5.407.3:0.829.1:0.0",
+      "event_class": "transition_transition",
+      "independent_um": 99.99999999999874,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 1.2647660696529783e-12
+    },
+    {
+      "scheme": "G6",
+      "event_id": "G6.945.2:2.997.2:1.0",
+      "event_class": "projected_crossing",
+      "independent_um": 99.99999999999997,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 2.842170943040401e-14
+    },
+    {
+      "scheme": "G6",
+      "event_id": "G6.253.2:2.263.2:2.0",
+      "event_class": "projected_crossing",
+      "independent_um": 100.0,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 0.0
+    },
+    {
+      "scheme": "G6",
+      "event_id": "G6.160.2:0.232.2:3.0",
+      "event_class": "projected_crossing",
+      "independent_um": 100.0,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 0.0
+    },
+    {
+      "scheme": "G6",
+      "event_id": "G6.458.3:0.633.2:4.0",
+      "event_class": "transition_line",
+      "independent_um": 100.76613244857677,
+      "interval_low_um": 100.7494451793,
+      "interval_high_um": 100.7661324486,
+      "distance_outside_interval_um": 0
+    },
+    {
+      "scheme": "G6",
+      "event_id": "G6.107.5:0.161.0:2.0",
+      "event_class": "transition_line",
+      "independent_um": 104.35907491871346,
+      "interval_low_um": 104.3590748184,
+      "interval_high_um": 104.3590749187,
+      "distance_outside_interval_um": 1.3457679415296298e-11
+    },
+    {
+      "scheme": "G6",
+      "event_id": "G6.172.2:0.778.3:0.0",
+      "event_class": "transition_line",
+      "independent_um": 100.99526976783446,
+      "interval_low_um": 100.9952696594,
+      "interval_high_um": 100.9952697678,
+      "distance_outside_interval_um": 3.446132268436486e-11
+    },
+    {
+      "scheme": "G6",
+      "event_id": "G6.859.2:3.967.2:4.0",
+      "event_class": "same_layer_crossing",
+      "independent_um": 0.0,
+      "interval_low_um": 7.105427357601e-12,
+      "interval_high_um": 7.105427357601e-12,
+      "distance_outside_interval_um": 7.105427357601e-12
+    },
+    {
+      "scheme": "G6",
+      "event_id": "G6.207.2:1.392.2:1.0",
+      "event_class": "same_layer_crossing",
+      "independent_um": 0.0,
+      "interval_low_um": 3.552713678801e-12,
+      "interval_high_um": 3.552713678801e-12,
+      "distance_outside_interval_um": 3.552713678801e-12
+    },
+    {
+      "scheme": "G6",
+      "event_id": "G6.203.2:2.366.2:3.0",
+      "event_class": "same_layer_crossing",
+      "independent_um": 0.0,
+      "interval_low_um": 0.0,
+      "interval_high_um": 0.0,
+      "distance_outside_interval_um": 0.0
+    },
+    {
+      "scheme": "G6",
+      "event_id": "G6.549.2:2.590.2:2.0",
+      "event_class": "parallel",
+      "independent_um": 49.999999999999986,
+      "interval_low_um": 50.0,
+      "interval_high_um": 50.0,
+      "distance_outside_interval_um": 1.4210854715202004e-14
+    },
+    {
+      "scheme": "G6",
+      "event_id": "G6.569.2:2.570.2:2.0",
+      "event_class": "parallel",
+      "independent_um": 49.999999999999986,
+      "interval_low_um": 50.0,
+      "interval_high_um": 50.0,
+      "distance_outside_interval_um": 1.4210854715202004e-14
+    },
+    {
+      "scheme": "G6",
+      "event_id": "G6.423.2:2.719.2:5.0",
+      "event_class": "parallel",
+      "independent_um": 99.99999999999999,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 1.4210854715202004e-14
+    },
+    {
+      "scheme": "G6",
+      "event_id": "G6.210.2:0.701.2:1.0",
+      "event_class": "projected_tangency_or_coincidence",
+      "independent_um": 50.00000000000027,
+      "interval_low_um": 50.0,
+      "interval_high_um": 50.0,
+      "distance_outside_interval_um": 2.7000623958883807e-13
+    },
+    {
+      "scheme": "G6",
+      "event_id": "G6.102.2:0.116.2:5.0",
+      "event_class": "projected_tangency_or_coincidence",
+      "independent_um": 50.00000000000005,
+      "interval_low_um": 50.0,
+      "interval_high_um": 50.0,
+      "distance_outside_interval_um": 4.973799150320701e-14
+    },
+    {
+      "scheme": "G6",
+      "event_id": "G6.665.2:2.710.2:1.0",
+      "event_class": "projected_tangency_or_coincidence",
+      "independent_um": 50.00000000000006,
+      "interval_low_um": 50.0,
+      "interval_high_um": 50.0,
+      "distance_outside_interval_um": 5.684341886080802e-14
+    },
+    {
+      "scheme": "G6",
+      "event_id": "G6.669.2:0.805.2:2.0",
+      "event_class": "nonparallel",
+      "independent_um": 70.05581933647487,
+      "interval_low_um": 70.05581933656,
+      "interval_high_um": 70.05581933656,
+      "distance_outside_interval_um": 8.51372305987752e-11
+    },
+    {
+      "scheme": "G6",
+      "event_id": "G6.715.2:2.894.2:1.0",
+      "event_class": "nonparallel",
+      "independent_um": 72.76378119051225,
+      "interval_low_um": 72.76378118754,
+      "interval_high_um": 72.76378118754,
+      "distance_outside_interval_um": 2.9722428962486447e-09
+    },
+    {
+      "scheme": "G6",
+      "event_id": "G6.87.2:1.188.2:2.0",
+      "event_class": "nonparallel",
+      "independent_um": 51.97795655688933,
+      "interval_low_um": 51.97795655969,
+      "interval_high_um": 51.97795655969,
+      "distance_outside_interval_um": 2.8006681418446533e-09
+    },
+    {
+      "scheme": "G6",
+      "event_id": "G6.292.2:3.487.3:0.0",
+      "event_class": "transition_arc",
+      "independent_um": 100.01019248093272,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0102155591,
+      "distance_outside_interval_um": 0
+    },
+    {
+      "scheme": "G6",
+      "event_id": "G6.107.3:0.225.0:1.0",
+      "event_class": "transition_arc",
+      "independent_um": 100.0057053757717,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0057054187,
+      "distance_outside_interval_um": 0
+    },
+    {
+      "scheme": "G6",
+      "event_id": "G6.449.0:5.461.3:0.0",
+      "event_class": "transition_arc",
+      "independent_um": 95.61653909520527,
+      "interval_low_um": 95.5768385336,
+      "interval_high_um": 95.6165453297,
+      "distance_outside_interval_um": 0
+    },
+    {
+      "scheme": "G6",
+      "event_id": "G6.335.1:0.829.3:0.0",
+      "event_class": "transition_transition",
+      "independent_um": 99.99999999999874,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 1.2647660696529783e-12
+    },
+    {
+      "scheme": "G6",
+      "event_id": "G6.406.3:0.831.1:0.0",
+      "event_class": "transition_transition",
+      "independent_um": 104.46202679395661,
+      "interval_low_um": 104.4571109476,
+      "interval_high_um": 104.462026794,
+      "distance_outside_interval_um": 0
+    },
+    {
+      "scheme": "G6",
+      "event_id": "G6.407.3:0.829.1:0.0",
+      "event_class": "transition_transition",
+      "independent_um": 99.99999999999874,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 1.2647660696529783e-12
+    },
+    {
+      "scheme": "G7",
+      "event_id": "G7.649.2:2.947.2:4.0",
+      "event_class": "projected_crossing",
+      "independent_um": 49.999999999999986,
+      "interval_low_um": 50.0,
+      "interval_high_um": 50.0,
+      "distance_outside_interval_um": 1.4210854715202004e-14
+    },
+    {
+      "scheme": "G7",
+      "event_id": "G7.86.2:1.332.2:3.1",
+      "event_class": "projected_crossing",
+      "independent_um": 100.00000000000003,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 2.842170943040401e-14
+    },
+    {
+      "scheme": "G7",
+      "event_id": "G7.42.2:4.65.2:3.0",
+      "event_class": "projected_crossing",
+      "independent_um": 49.999999999999986,
+      "interval_low_um": 50.0,
+      "interval_high_um": 50.0,
+      "distance_outside_interval_um": 1.4210854715202004e-14
+    },
+    {
+      "scheme": "G7",
+      "event_id": "G7.335.1:0.829.2:4.0",
+      "event_class": "transition_line",
+      "independent_um": 99.99999999999874,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 1.2647660696529783e-12
+    },
+    {
+      "scheme": "G7",
+      "event_id": "G7.167.3:0.689.2:0.0",
+      "event_class": "transition_line",
+      "independent_um": 99.99999999999883,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 1.1652900866465643e-12
+    },
+    {
+      "scheme": "G7",
+      "event_id": "G7.35.5:0.234.2:6.0",
+      "event_class": "transition_line",
+      "independent_um": 77.04919077743448,
+      "interval_low_um": 77.00465440514,
+      "interval_high_um": 77.04919077743,
+      "distance_outside_interval_um": 4.476419235288631e-12
+    },
+    {
+      "scheme": "G7",
+      "event_id": "G7.900.2:1.976.2:4.0",
+      "event_class": "same_layer_crossing",
+      "independent_um": 0.0,
+      "interval_low_um": 0.0,
+      "interval_high_um": 0.0,
+      "distance_outside_interval_um": 0.0
+    },
+    {
+      "scheme": "G7",
+      "event_id": "G7.200.2:0.894.2:2.0",
+      "event_class": "same_layer_crossing",
+      "independent_um": 0.0,
+      "interval_low_um": 0.0,
+      "interval_high_um": 0.0,
+      "distance_outside_interval_um": 0.0
+    },
+    {
+      "scheme": "G7",
+      "event_id": "G7.668.0:2.737.0:6.0",
+      "event_class": "same_layer_crossing",
+      "independent_um": 0.0,
+      "interval_low_um": 0.0,
+      "interval_high_um": 0.0,
+      "distance_outside_interval_um": 0.0
+    },
+    {
+      "scheme": "G7",
+      "event_id": "G7.531.2:2.709.2:2.0",
+      "event_class": "parallel",
+      "independent_um": 100.0,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 0.0
+    },
+    {
+      "scheme": "G7",
+      "event_id": "G7.747.2:4.753.2:2.0",
+      "event_class": "parallel",
+      "independent_um": 81.79233366281268,
+      "interval_low_um": 81.79233366281,
+      "interval_high_um": 81.79233366281,
+      "distance_outside_interval_um": 2.6858515411731787e-12
+    },
+    {
+      "scheme": "G7",
+      "event_id": "G7.604.0:2.726.2:0.0",
+      "event_class": "parallel",
+      "independent_um": 100.00000000000003,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 2.842170943040401e-14
+    },
+    {
+      "scheme": "G7",
+      "event_id": "G7.102.2:0.116.2:2.0",
+      "event_class": "projected_tangency_or_coincidence",
+      "independent_um": 50.00000000000006,
+      "interval_low_um": 50.0,
+      "interval_high_um": 50.0,
+      "distance_outside_interval_um": 5.684341886080802e-14
+    },
+    {
+      "scheme": "G7",
+      "event_id": "G7.624.0:1.682.2:0.0",
+      "event_class": "projected_tangency_or_coincidence",
+      "independent_um": 100.00000000000041,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 4.121147867408581e-13
+    },
+    {
+      "scheme": "G7",
+      "event_id": "G7.548.0:2.566.2:1.0",
+      "event_class": "projected_tangency_or_coincidence",
+      "independent_um": 100.00000000000112,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 1.1226575225009583e-12
+    },
+    {
+      "scheme": "G7",
+      "event_id": "G7.3.2:3.219.0:0.0",
+      "event_class": "nonparallel",
+      "independent_um": 100.00731318934777,
+      "interval_low_um": 100.0073131888,
+      "interval_high_um": 100.0073131888,
+      "distance_outside_interval_um": 5.477716058521764e-10
+    },
+    {
+      "scheme": "G7",
+      "event_id": "G7.460.2:0.822.2:2.0",
+      "event_class": "nonparallel",
+      "independent_um": 66.48637020315061,
+      "interval_low_um": 66.4863701815,
+      "interval_high_um": 66.4863701815,
+      "distance_outside_interval_um": 2.1650606640832848e-08
+    },
+    {
+      "scheme": "G7",
+      "event_id": "G7.14.2:2.211.2:1.0",
+      "event_class": "nonparallel",
+      "independent_um": 50.828275903986224,
+      "interval_low_um": 50.82827590386,
+      "interval_high_um": 50.82827590386,
+      "distance_outside_interval_um": 1.262208115804242e-10
+    },
+    {
+      "scheme": "G7",
+      "event_id": "G7.35.7:0.79.2:1.0",
+      "event_class": "transition_arc",
+      "independent_um": 81.9275172814006,
+      "interval_low_um": 81.88244886684,
+      "interval_high_um": 81.9275172814,
+      "distance_outside_interval_um": 5.968558980384842e-13
+    },
+    {
+      "scheme": "G7",
+      "event_id": "G7.437.3:0.452.2:2.0",
+      "event_class": "transition_arc",
+      "independent_um": 95.14558156585912,
+      "interval_low_um": 95.10609702745,
+      "interval_high_um": 95.145587021,
+      "distance_outside_interval_um": 0
+    },
+    {
+      "scheme": "G7",
+      "event_id": "G7.36.5:0.342.2:1.0",
+      "event_class": "transition_arc",
+      "independent_um": 100.12572467070137,
+      "interval_low_um": 100.1119207599,
+      "interval_high_um": 100.1257246713,
+      "distance_outside_interval_um": 0
+    },
+    {
+      "scheme": "G7",
+      "event_id": "G7.335.1:0.829.3:0.0",
+      "event_class": "transition_transition",
+      "independent_um": 99.99999999999874,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 1.2647660696529783e-12
+    },
+    {
+      "scheme": "G7",
+      "event_id": "G7.406.3:0.831.1:0.0",
+      "event_class": "transition_transition",
+      "independent_um": 104.46202679395661,
+      "interval_low_um": 104.4571109476,
+      "interval_high_um": 104.462026794,
+      "distance_outside_interval_um": 0
+    },
+    {
+      "scheme": "G7",
+      "event_id": "G7.407.3:0.829.1:0.0",
+      "event_class": "transition_transition",
+      "independent_um": 99.99999999999874,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 1.2647660696529783e-12
+    },
+    {
+      "scheme": "512_E4",
+      "event_id": "512_E4.432.2:2.485.6:0.0",
+      "event_class": "projected_crossing",
+      "independent_um": 49.999999999999986,
+      "interval_low_um": 50.0,
+      "interval_high_um": 50.0,
+      "distance_outside_interval_um": 1.4210854715202004e-14
+    },
+    {
+      "scheme": "512_E4",
+      "event_id": "512_E4.356.10:0.386.2:2.0",
+      "event_class": "projected_crossing",
+      "independent_um": 49.999999999999986,
+      "interval_low_um": 50.0,
+      "interval_high_um": 50.0,
+      "distance_outside_interval_um": 1.4210854715202004e-14
+    },
+    {
+      "scheme": "512_E4",
+      "event_id": "512_E4.35.2:2.232.2:2.0",
+      "event_class": "projected_crossing",
+      "independent_um": 49.999999999999986,
+      "interval_low_um": 50.0,
+      "interval_high_um": 50.0,
+      "distance_outside_interval_um": 1.4210854715202004e-14
+    },
+    {
+      "scheme": "512_E4",
+      "event_id": "512_E4.94.2:2.315.5:0.0",
+      "event_class": "transition_line",
+      "independent_um": 99.94675866319906,
+      "interval_low_um": 99.93399349528,
+      "interval_high_um": 99.94676354092,
+      "distance_outside_interval_um": 0
+    },
+    {
+      "scheme": "512_E4",
+      "event_id": "512_E4.65.5:0.141.6:0.0",
+      "event_class": "transition_line",
+      "independent_um": 72.45473306626786,
+      "interval_low_um": 72.45330002135,
+      "interval_high_um": 72.45474737859,
+      "distance_outside_interval_um": 0
+    },
+    {
+      "scheme": "512_E4",
+      "event_id": "512_E4.199.10:0.255.3:0.0",
+      "event_class": "transition_line",
+      "independent_um": 76.09264525566324,
+      "interval_low_um": 76.06947190282,
+      "interval_high_um": 76.09264523546,
+      "distance_outside_interval_um": 2.020324529894424e-08
+    },
+    {
+      "scheme": "512_E4",
+      "event_id": "512_E4.48.2:6.94.2:2.0",
+      "event_class": "nonparallel",
+      "independent_um": 62.802635102786844,
+      "interval_low_um": 62.8026351011,
+      "interval_high_um": 62.8026351011,
+      "distance_outside_interval_um": 1.686842665549193e-09
+    },
+    {
+      "scheme": "512_E4",
+      "event_id": "512_E4.30.2:2.130.6:0.0",
+      "event_class": "nonparallel",
+      "independent_um": 100.1026202753932,
+      "interval_low_um": 100.1026202753,
+      "interval_high_um": 100.1026202753,
+      "distance_outside_interval_um": 9.320899607700994e-11
+    },
+    {
+      "scheme": "512_E4",
+      "event_id": "512_E4.8.2:1.311.2:1.1",
+      "event_class": "nonparallel",
+      "independent_um": 100.19839578303946,
+      "interval_low_um": 100.198395783,
+      "interval_high_um": 100.198395783,
+      "distance_outside_interval_um": 3.9463543544115964e-11
+    },
+    {
+      "scheme": "512_E4",
+      "event_id": "512_E4.423.2:2.444.6:0.0",
+      "event_class": "same_layer_crossing",
+      "independent_um": 0.0,
+      "interval_low_um": 0.0,
+      "interval_high_um": 0.0,
+      "distance_outside_interval_um": 0.0
+    },
+    {
+      "scheme": "512_E4",
+      "event_id": "512_E4.280.12:0.398.6:0.0",
+      "event_class": "same_layer_crossing",
+      "independent_um": 0.0,
+      "interval_low_um": 0.0,
+      "interval_high_um": 0.0,
+      "distance_outside_interval_um": 0.0
+    },
+    {
+      "scheme": "512_E4",
+      "event_id": "512_E4.188.6:0.204.10:0.0",
+      "event_class": "same_layer_crossing",
+      "independent_um": 0.0,
+      "interval_low_um": 0.0,
+      "interval_high_um": 0.0,
+      "distance_outside_interval_um": 0.0
+    },
+    {
+      "scheme": "512_E4",
+      "event_id": "512_E4.134.9:0.148.9:0.0",
+      "event_class": "transition_transition",
+      "independent_um": 70.96510946936111,
+      "interval_low_um": 70.92651604474,
+      "interval_high_um": 70.96510946859,
+      "distance_outside_interval_um": 7.711093985562911e-10
+    },
+    {
+      "scheme": "512_E4",
+      "event_id": "512_E4.123.3:0.129.3:0.0",
+      "event_class": "transition_transition",
+      "independent_um": 74.06171239774575,
+      "interval_low_um": 74.01540891869,
+      "interval_high_um": 74.06171386205,
+      "distance_outside_interval_um": 0
+    },
+    {
+      "scheme": "512_E4",
+      "event_id": "512_E4.96.5:0.106.9:0.0",
+      "event_class": "transition_transition",
+      "independent_um": 87.88304950503881,
+      "interval_low_um": 87.8373301952,
+      "interval_high_um": 87.88304950101,
+      "distance_outside_interval_um": 4.0288057334691985e-09
+    },
+    {
+      "scheme": "512_E4",
+      "event_id": "512_E4.43.6:0.299.2:2.0",
+      "event_class": "parallel",
+      "independent_um": 99.99999999999999,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 1.4210854715202004e-14
+    },
+    {
+      "scheme": "512_E4",
+      "event_id": "512_E4.129.6:0.482.2:0.0",
+      "event_class": "parallel",
+      "independent_um": 99.99999999999999,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 1.4210854715202004e-14
+    },
+    {
+      "scheme": "512_E4",
+      "event_id": "512_E4.135.2:2.346.6:0.0",
+      "event_class": "parallel",
+      "independent_um": 99.99999999999999,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 1.4210854715202004e-14
+    },
+    {
+      "scheme": "512_E4",
+      "event_id": "512_E4.182.2:1.288.6:2.0",
+      "event_class": "projected_tangency_or_coincidence",
+      "independent_um": 100.00000000001407,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 1.4068746168049984e-11
+    },
+    {
+      "scheme": "512_E4",
+      "event_id": "512_E4.234.2:11.431.2:1.0",
+      "event_class": "projected_tangency_or_coincidence",
+      "independent_um": 100.0,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 0.0
+    },
+    {
+      "scheme": "512_E4",
+      "event_id": "512_E4.244.4:0.360.4:1.0",
+      "event_class": "projected_tangency_or_coincidence",
+      "independent_um": 100.0,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 0.0
+    },
+    {
+      "scheme": "512_E4",
+      "event_id": "512_E4.280.14:9.311.5:0.0",
+      "event_class": "transition_arc",
+      "independent_um": 87.36632743075737,
+      "interval_low_um": 87.33592595255,
+      "interval_high_um": 87.36632743645,
+      "distance_outside_interval_um": 0
+    },
+    {
+      "scheme": "512_E4",
+      "event_id": "512_E4.270.6:1.408.11:0.0",
+      "event_class": "transition_arc",
+      "independent_um": 95.10145712189305,
+      "interval_low_um": 95.06388613516,
+      "interval_high_um": 95.10145778784,
+      "distance_outside_interval_um": 0
+    },
+    {
+      "scheme": "512_E4",
+      "event_id": "512_E4.244.4:1.360.3:0.0",
+      "event_class": "transition_arc",
+      "independent_um": 101.98039027289548,
+      "interval_low_um": 101.9779764956,
+      "interval_high_um": 101.9803902719,
+      "distance_outside_interval_um": 9.954703727999004e-10
+    },
+    {
+      "scheme": "512_E1",
+      "event_id": "512_E1.271.0:3.369.0:4.0",
+      "event_class": "same_layer_crossing",
+      "independent_um": 1.4210854715202004e-11,
+      "interval_low_um": 0.0,
+      "interval_high_um": 0.0,
+      "distance_outside_interval_um": 1.4210854715202004e-11
+    },
+    {
+      "scheme": "512_E1",
+      "event_id": "512_E1.16.0:2.111.0:2.0",
+      "event_class": "same_layer_crossing",
+      "independent_um": 0.0,
+      "interval_low_um": 1.42108547152e-11,
+      "interval_high_um": 1.42108547152e-11,
+      "distance_outside_interval_um": 1.42108547152e-11
+    },
+    {
+      "scheme": "512_E1",
+      "event_id": "512_E1.359.0:2.504.0:2.0",
+      "event_class": "same_layer_crossing",
+      "independent_um": 1.4210854715202004e-11,
+      "interval_low_um": 1.7763568394e-11,
+      "interval_high_um": 1.7763568394e-11,
+      "distance_outside_interval_um": 3.5527136787979968e-12
+    },
+    {
+      "scheme": "512_E1",
+      "event_id": "512_E1.182.0:2.184.0:0.0",
+      "event_class": "nonparallel",
+      "independent_um": 101.32853399630397,
+      "interval_low_um": 101.3285339964,
+      "interval_high_um": 101.3285339964,
+      "distance_outside_interval_um": 9.602274531061994e-11
+    },
+    {
+      "scheme": "512_E1",
+      "event_id": "512_E1.287.0:4.421.0:4.0",
+      "event_class": "nonparallel",
+      "independent_um": 83.32036558330458,
+      "interval_low_um": 83.32036559343,
+      "interval_high_um": 83.32036559343,
+      "distance_outside_interval_um": 1.0125418725692725e-08
+    },
+    {
+      "scheme": "512_E1",
+      "event_id": "512_E1.371.0:1.372.0:0.0",
+      "event_class": "nonparallel",
+      "independent_um": 85.20912313791486,
+      "interval_low_um": 85.20912313808,
+      "interval_high_um": 85.20912313808,
+      "distance_outside_interval_um": 1.6514434264536249e-10
+    },
+    {
+      "scheme": "512_E2",
+      "event_id": "512_E2.259.2:2.352.0:2.0",
+      "event_class": "projected_crossing",
+      "independent_um": 99.99999999999997,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 2.842170943040401e-14
+    },
+    {
+      "scheme": "512_E2",
+      "event_id": "512_E2.340.0:2.424.2:2.0",
+      "event_class": "projected_crossing",
+      "independent_um": 49.999999999999936,
+      "interval_low_um": 50.0,
+      "interval_high_um": 50.0,
+      "distance_outside_interval_um": 6.394884621840902e-14
+    },
+    {
+      "scheme": "512_E2",
+      "event_id": "512_E2.277.2:2.461.2:2.0",
+      "event_class": "projected_crossing",
+      "independent_um": 49.999999999999986,
+      "interval_low_um": 50.0,
+      "interval_high_um": 50.0,
+      "distance_outside_interval_um": 1.4210854715202004e-14
+    },
+    {
+      "scheme": "512_E2",
+      "event_id": "512_E2.411.2:3.417.2:2.0",
+      "event_class": "nonparallel",
+      "independent_um": 101.34185873652477,
+      "interval_low_um": 101.3418587366,
+      "interval_high_um": 101.3418587366,
+      "distance_outside_interval_um": 7.523226486227941e-11
+    },
+    {
+      "scheme": "512_E2",
+      "event_id": "512_E2.408.2:2.409.2:2.0",
+      "event_class": "nonparallel",
+      "independent_um": 50.330220778206574,
+      "interval_low_um": 50.33022077821,
+      "interval_high_um": 50.33022077821,
+      "distance_outside_interval_um": 3.424815986363683e-12
+    },
+    {
+      "scheme": "512_E2",
+      "event_id": "512_E2.395.2:3.456.2:3.0",
+      "event_class": "nonparallel",
+      "independent_um": 100.53959420860087,
+      "interval_low_um": 100.5395942088,
+      "interval_high_um": 100.5395942088,
+      "distance_outside_interval_um": 1.9912249626941048e-10
+    },
+    {
+      "scheme": "512_E2",
+      "event_id": "512_E2.279.2:2.491.2:2.0",
+      "event_class": "same_layer_crossing",
+      "independent_um": 1.4210854715202004e-11,
+      "interval_low_um": 0.0,
+      "interval_high_um": 0.0,
+      "distance_outside_interval_um": 1.4210854715202004e-11
+    },
+    {
+      "scheme": "512_E2",
+      "event_id": "512_E2.50.2:2.215.2:2.0",
+      "event_class": "same_layer_crossing",
+      "independent_um": 0.0,
+      "interval_low_um": 2.009718347115e-11,
+      "interval_high_um": 2.009718347115e-11,
+      "distance_outside_interval_um": 2.009718347115e-11
+    },
+    {
+      "scheme": "512_E2",
+      "event_id": "512_E2.52.2:2.58.2:2.0",
+      "event_class": "same_layer_crossing",
+      "independent_um": 0.0,
+      "interval_low_um": 0.0,
+      "interval_high_um": 0.0,
+      "distance_outside_interval_um": 0.0
+    },
+    {
+      "scheme": "512_E2",
+      "event_id": "512_E2.190.3:0.289.2:0.0",
+      "event_class": "transition_line",
+      "independent_um": 99.99999999999999,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 1.4210854715202004e-14
+    },
+    {
+      "scheme": "512_E2",
+      "event_id": "512_E2.129.3:0.482.2:0.0",
+      "event_class": "transition_line",
+      "independent_um": 99.99999999999999,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 1.4210854715202004e-14
+    },
+    {
+      "scheme": "512_E2",
+      "event_id": "512_E2.129.2:4.482.1:0.0",
+      "event_class": "transition_line",
+      "independent_um": 99.99999999999862,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 1.3784529073745944e-12
+    },
+    {
+      "scheme": "512_E2",
+      "event_id": "512_E2.234.3:0.431.1:0.0",
+      "event_class": "transition_transition",
+      "independent_um": 99.99999999999976,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 2.4158453015843406e-13
+    },
+    {
+      "scheme": "512_E2",
+      "event_id": "512_E2.8.3:0.311.3:0.0",
+      "event_class": "transition_transition",
+      "independent_um": 99.99999999999999,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 1.4210854715202004e-14
+    },
+    {
+      "scheme": "512_E2",
+      "event_id": "512_E2.190.1:0.289.3:0.0",
+      "event_class": "transition_transition",
+      "independent_um": 99.99999999999883,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 1.1652900866465643e-12
+    },
+    {
+      "scheme": "512_E2",
+      "event_id": "512_E2.135.2:0.346.2:4.0",
+      "event_class": "parallel",
+      "independent_um": 99.99999999999999,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 1.4210854715202004e-14
+    },
+    {
+      "scheme": "512_E2",
+      "event_id": "512_E2.226.2:4.396.2:0.0",
+      "event_class": "parallel",
+      "independent_um": 100.0,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 0.0
+    },
+    {
+      "scheme": "512_E2",
+      "event_id": "512_E2.129.2:2.482.2:2.0",
+      "event_class": "parallel",
+      "independent_um": 99.99999999999999,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 1.4210854715202004e-14
+    },
+    {
+      "scheme": "512_E2",
+      "event_id": "512_E2.234.2:3.431.2:1.0",
+      "event_class": "projected_tangency_or_coincidence",
+      "independent_um": 100.0,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 0.0
+    },
+    {
+      "scheme": "512_E2",
+      "event_id": "512_E2.234.2:1.431.2:2.0",
+      "event_class": "projected_tangency_or_coincidence",
+      "independent_um": 100.00000000000085,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 8.526512829121202e-13
+    },
+    {
+      "scheme": "512_E2",
+      "event_id": "512_E2.234.2:1.431.2:3.0",
+      "event_class": "projected_tangency_or_coincidence",
+      "independent_um": 100.0,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 0.0
+    },
+    {
+      "scheme": "512_E3",
+      "event_id": "512_E3.47.2:2.165.6:0.0",
+      "event_class": "projected_crossing",
+      "independent_um": 49.99999999999999,
+      "interval_low_um": 50.0,
+      "interval_high_um": 50.0,
+      "distance_outside_interval_um": 7.105427357601002e-15
+    },
+    {
+      "scheme": "512_E3",
+      "event_id": "512_E3.74.2:2.184.0:2.0",
+      "event_class": "projected_crossing",
+      "independent_um": 50.0,
+      "interval_low_um": 50.0,
+      "interval_high_um": 50.0,
+      "distance_outside_interval_um": 0.0
+    },
+    {
+      "scheme": "512_E3",
+      "event_id": "512_E3.129.4:0.246.2:2.0",
+      "event_class": "projected_crossing",
+      "independent_um": 100.0,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 0.0
+    },
+    {
+      "scheme": "512_E3",
+      "event_id": "512_E3.21.5:0.248.2:2.0",
+      "event_class": "transition_line",
+      "independent_um": 99.4697004332442,
+      "interval_low_um": 99.44766391545,
+      "interval_high_um": 99.46981508214,
+      "distance_outside_interval_um": 0
+    },
+    {
+      "scheme": "512_E3",
+      "event_id": "512_E3.14.2:2.201.9:0.0",
+      "event_class": "transition_line",
+      "independent_um": 67.73448719540917,
+      "interval_low_um": 67.73440534444,
+      "interval_high_um": 67.73448726029,
+      "distance_outside_interval_um": 0
+    },
+    {
+      "scheme": "512_E3",
+      "event_id": "512_E3.372.5:0.377.6:0.0",
+      "event_class": "transition_line",
+      "independent_um": 86.41390936376806,
+      "interval_low_um": 86.39798809698,
+      "interval_high_um": 86.41390936334,
+      "distance_outside_interval_um": 4.2805936573131476e-10
+    },
+    {
+      "scheme": "512_E3",
+      "event_id": "512_E3.103.2:0.104.2:1.0",
+      "event_class": "nonparallel",
+      "independent_um": 70.39095474838135,
+      "interval_low_um": 70.39095474849,
+      "interval_high_um": 70.39095474849,
+      "distance_outside_interval_um": 1.0865619515243452e-10
+    },
+    {
+      "scheme": "512_E3",
+      "event_id": "512_E3.75.2:2.493.6:1.0",
+      "event_class": "nonparallel",
+      "independent_um": 89.85615616528086,
+      "interval_low_um": 89.85615616428,
+      "interval_high_um": 89.85615616428,
+      "distance_outside_interval_um": 1.0008704975916771e-09
+    },
+    {
+      "scheme": "512_E3",
+      "event_id": "512_E3.3.2:2.46.4:0.0",
+      "event_class": "nonparallel",
+      "independent_um": 101.07477214753378,
+      "interval_low_um": 101.0747721509,
+      "interval_high_um": 101.0747721509,
+      "distance_outside_interval_um": 3.366224632372905e-09
+    },
+    {
+      "scheme": "512_E3",
+      "event_id": "512_E3.188.6:0.204.10:0.0",
+      "event_class": "same_layer_crossing",
+      "independent_um": 0.0,
+      "interval_low_um": 0.0,
+      "interval_high_um": 0.0,
+      "distance_outside_interval_um": 0.0
+    },
+    {
+      "scheme": "512_E3",
+      "event_id": "512_E3.359.2:2.407.2:2.0",
+      "event_class": "same_layer_crossing",
+      "independent_um": 0.0,
+      "interval_low_um": 0.0,
+      "interval_high_um": 0.0,
+      "distance_outside_interval_um": 0.0
+    },
+    {
+      "scheme": "512_E3",
+      "event_id": "512_E3.77.6:0.89.10:0.0",
+      "event_class": "same_layer_crossing",
+      "independent_um": 0.0,
+      "interval_low_um": 7.105427357601e-12,
+      "interval_high_um": 7.105427357601e-12,
+      "distance_outside_interval_um": 7.105427357601e-12
+    },
+    {
+      "scheme": "512_E3",
+      "event_id": "512_E3.234.1:0.431.7:0.0",
+      "event_class": "transition_transition",
+      "independent_um": 100.00000000000104,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 1.0373923942097463e-12
+    },
+    {
+      "scheme": "512_E3",
+      "event_id": "512_E3.8.5:0.311.5:0.0",
+      "event_class": "transition_transition",
+      "independent_um": 99.8338865848224,
+      "interval_low_um": 99.78835299936,
+      "interval_high_um": 99.83388659312,
+      "distance_outside_interval_um": 0
+    },
+    {
+      "scheme": "512_E3",
+      "event_id": "512_E3.129.1:0.482.11:0.0",
+      "event_class": "transition_transition",
+      "independent_um": 99.99999999999883,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 1.1652900866465643e-12
+    },
+    {
+      "scheme": "512_E3",
+      "event_id": "512_E3.43.6:2.299.2:4.0",
+      "event_class": "parallel",
+      "independent_um": 99.99999999999999,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 1.4210854715202004e-14
+    },
+    {
+      "scheme": "512_E3",
+      "event_id": "512_E3.25.8:0.328.8:0.0",
+      "event_class": "parallel",
+      "independent_um": 100.00000000000003,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 2.842170943040401e-14
+    },
+    {
+      "scheme": "512_E3",
+      "event_id": "512_E3.43.6:0.299.2:2.0",
+      "event_class": "parallel",
+      "independent_um": 99.99999999999999,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 1.4210854715202004e-14
+    },
+    {
+      "scheme": "512_E3",
+      "event_id": "512_E3.182.2:1.288.6:0.0",
+      "event_class": "projected_tangency_or_coincidence",
+      "independent_um": 100.0000000000003,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 2.984279490192421e-13
+    },
+    {
+      "scheme": "512_E3",
+      "event_id": "512_E3.226.10:1.396.2:0.0",
+      "event_class": "projected_tangency_or_coincidence",
+      "independent_um": 100.00000000000003,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 2.842170943040401e-14
+    },
+    {
+      "scheme": "512_E3",
+      "event_id": "512_E3.43.2:0.299.2:1.0",
+      "event_class": "projected_tangency_or_coincidence",
+      "independent_um": 100.0,
+      "interval_low_um": 100.0,
+      "interval_high_um": 100.0,
+      "distance_outside_interval_um": 0.0
+    },
+    {
+      "scheme": "512_E3",
+      "event_id": "512_E3.53.2:1.54.3:0.0",
+      "event_class": "transition_arc",
+      "independent_um": 101.46535027501395,
+      "interval_low_um": 101.424123558,
+      "interval_high_um": 101.4653534763,
+      "distance_outside_interval_um": 0
+    },
+    {
+      "scheme": "512_E3",
+      "event_id": "512_E3.296.5:0.431.6:1.0",
+      "event_class": "transition_arc",
+      "independent_um": 100.11591358698948,
+      "interval_low_um": 100.0869384551,
+      "interval_high_um": 100.1159135869,
+      "distance_outside_interval_um": 8.947154128691182e-11
+    },
+    {
+      "scheme": "512_E3",
+      "event_id": "512_E3.8.5:0.311.4:1.0",
+      "event_class": "transition_arc",
+      "independent_um": 101.98039026923796,
+      "interval_low_um": 101.9779715766,
+      "interval_high_um": 101.9803902719,
+      "distance_outside_interval_um": 0
+    }
+  ],
+  "analytic_roundoff_check_tolerance_um": 0.005,
+  "validated": true,
+  "physical_z_unavailable": {
+    "scheme": "512_E0",
+    "source": "REAL512_TOPOLOGY_MIGRATION_20H_R15\\03_experiments\\E0_ORIGINAL_ENGINEERING_BASELINE\\routes_l3d.json",
+    "sha256": "ac5ce12831a68343957627d7d40b3e82add509fe8bd408361627c8c128a4214d",
+    "physical_z_known": false
+  },
+  "migration_best_alias": {
+    "scheme": "512_best",
+    "identical_to": "512_E4",
+    "sha256": "79528cf8f0fddb53439b7c27ce225f647ce1c96393b8cbc52fce7632db800f33"
+  },
+  "raw_G4_anchors": {
+    "G4_three_guides": {
+      "routes_segments": [
+        [
+          165,
+          "2:0"
+        ],
+        [
+          145,
+          "2:2"
+        ],
+        [
+          681,
+          "2:0"
+        ]
+      ],
+      "x_extent_mm": [
+        47.625,
+        118.25396878120526
+      ],
+      "z_um": [
+        -25.0,
+        75.0,
+        125.0
+      ],
+      "direction": "-x",
+      "y_mm": 6.375
+    },
+    "((610, '2:0'), (612, '0:2'))": {
+      "overlap_mm": 108.75,
+      "dz_um": 50.00000000000004,
+      "projected_transverse_offset_um": 0.0
+    },
+    "((145, '2:2'), (681, '2:0'))": {
+      "overlap_mm": 70.62896878120526,
+      "dz_um": 50.0,
+      "projected_transverse_offset_um": 3.552713678800501e-12
+    }
+  },
+  "board_csv_sha256": "a3f43b6f1077fcd23438922f625b424cd595d2425667b889527812ba2359e0a6",
+  "inventory_sha256": "1e953f6fdaa940b15e70693625e14a47572b0fea1c4c0510b8218fb59a28813b",
+  "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "scipy": "1.15.3",
+  "numpy": "2.2.6",
+  "shapely": "2.1.2"
+}

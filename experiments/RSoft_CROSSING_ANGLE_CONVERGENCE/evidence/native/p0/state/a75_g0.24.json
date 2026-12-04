@@ -1,0 +1,172 @@
+{
+  "case_id": "a75_g0.24",
+  "angle_deg": 75.0,
+  "grid_um": 0.24,
+  "status": "strict_history",
+  "variants": {
+    "control": {
+      "source": "strict_history",
+      "evidence_path": "a75_g0.24_98a600ce6022_control/b81d5d5a324d5cf2/attempt-1796056848333330200",
+      "input_sha256": "58b0a45debdc1b0251eb11e8a5ec356defc1485d496f3c604f480bec5e8ba87d",
+      "output_sha256": {
+        "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+        "out.ptm": "b40454df1a2730444c5aa89ed899ef5b125a5e92c758d2f673183ccde07001b6",
+        "out.tmn": "42d2e2a43c549f0b2dd46c28506c2f7159dcb48b9eca2269a184d829a2835e6e",
+        "out.txt": "bdc4b4fe89bc67be671185b14e1c1e98401a0ad950e91625b4f4cfbcc83c1111"
+      },
+      "execution_seconds": 268.063,
+      "sampled_rank_rss_bytes": 718172160,
+      "job_peak_commit_bytes": null,
+      "final_ct_um": 149.995,
+      "time_step_ct_um": 0.109167,
+      "nx_ny_nz_nt": [
+        167,
+        51,
+        167,
+        1374
+      ],
+      "native_log_sha256": "7bc15d7a85b559006a7fa17089a3dc9e2ca77d180fcfb85793ba3e699960d933"
+    },
+    "pair": {
+      "source": "strict_history",
+      "evidence_path": "a75_g0.24_98a600ce6022_pair/8149c3810630f998/attempt-1796057116575751900",
+      "input_sha256": "7e3a86f42efd0afafb47d0cb01ac796e851b310ac1e86469ed71963cd916b2b6",
+      "output_sha256": {
+        "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+        "out.ptm": "ba576448c710fe52b0f4fe7d5dc5f300d86021477523f89a8c859993a341ccf1",
+        "out.tmn": "8432b48cd7407d2d69eb40f653d0b8fc1994b199a4a834e1af7d7c3db815701a",
+        "out.txt": "2477f16a81fd54d25db11aec78f00137437cca4a68ba35c017d989095757ee27"
+      },
+      "execution_seconds": 306.578,
+      "sampled_rank_rss_bytes": 718938112,
+      "job_peak_commit_bytes": null,
+      "final_ct_um": 149.995,
+      "time_step_ct_um": 0.109167,
+      "nx_ny_nz_nt": [
+        167,
+        51,
+        167,
+        1374
+      ],
+      "native_log_sha256": "a88823a5f66c61cdeafd5a4428f56a213e83d0600942255d5b86754e4c280a31"
+    }
+  },
+  "attempt_history": [],
+  "observables": [
+    {
+      "port": "P2",
+      "distance_um": 8.0,
+      "scope": "fund",
+      "native_input_overlap_min": 0.5611143131774375,
+      "status": "relative_candidate",
+      "pair_tail_ratio": 0.9876373445990956,
+      "control_tail_ratio": 1.0026893960620942,
+      "observed_floor": 1.0026893960620942,
+      "excess_il_db": 0.0656891894817471,
+      "tail_delta_db": 0.0005963402379972615
+    },
+    {
+      "port": "P3",
+      "distance_um": 8.0,
+      "scope": "fund",
+      "native_input_overlap_min": 0.5611143131774375,
+      "status": "below_resolution",
+      "pair_tail_ratio": 5.197019084369383e-11,
+      "control_tail_ratio": 5.869795251933336e-10,
+      "observed_floor": 5.869795251933336e-10,
+      "conditional_xt_threshold_db": -82.31377047390609
+    },
+    {
+      "port": "P4",
+      "distance_um": 8.0,
+      "scope": "fund",
+      "native_input_overlap_min": 0.5611143131774375,
+      "status": "below_resolution",
+      "pair_tail_ratio": 1.8314955608187332e-09,
+      "control_tail_ratio": 1.2830316163015608e-09,
+      "observed_floor": 1.2830316163015608e-09,
+      "conditional_xt_threshold_db": -78.91762641663942
+    },
+    {
+      "port": "P2",
+      "distance_um": 10.0,
+      "scope": "fund",
+      "native_input_overlap_min": 0.5627486690741276,
+      "status": "relative_candidate",
+      "pair_tail_ratio": 0.9990931766423914,
+      "control_tail_ratio": 1.0146266990361732,
+      "observed_floor": 1.0146266990361732,
+      "excess_il_db": 0.06700293275297005,
+      "tail_delta_db": 0.0016884053714332214
+    },
+    {
+      "port": "P2",
+      "distance_um": 10.0,
+      "scope": "guided_relative_only",
+      "native_input_overlap_min": 0.5627486690741276,
+      "status": "relative_candidate",
+      "pair_tail_ratio": 1.030188273629466,
+      "control_tail_ratio": 1.0452046570418934,
+      "observed_floor": 1.0452046570418934,
+      "excess_il_db": 0.06284734004431712,
+      "tail_delta_db": 0.0016913007637896077
+    },
+    {
+      "port": "P3",
+      "distance_um": 10.0,
+      "scope": "fund",
+      "native_input_overlap_min": 0.5627486690741276,
+      "status": "below_resolution",
+      "pair_tail_ratio": 1.4486712064306455e-09,
+      "control_tail_ratio": 3.708936971571326e-10,
+      "observed_floor": 3.708936971571326e-10,
+      "conditional_xt_threshold_db": -84.30750546863182
+    },
+    {
+      "port": "P4",
+      "distance_um": 10.0,
+      "scope": "fund",
+      "native_input_overlap_min": 0.5627486690741276,
+      "status": "below_resolution",
+      "pair_tail_ratio": 3.4078556826019824e-10,
+      "control_tail_ratio": 2.708807806791306e-10,
+      "observed_floor": 2.708807806791306e-10,
+      "conditional_xt_threshold_db": -85.67221807595485
+    },
+    {
+      "port": "P2",
+      "distance_um": 12.0,
+      "scope": "fund",
+      "native_input_overlap_min": 0.7274451454133327,
+      "status": "relative_candidate",
+      "pair_tail_ratio": 0.9493752948756283,
+      "control_tail_ratio": 0.9641734527543204,
+      "observed_floor": 0.9641734527543204,
+      "excess_il_db": 0.06717243486654773,
+      "tail_delta_db": 0.0015217843571758843
+    },
+    {
+      "port": "P3",
+      "distance_um": 12.0,
+      "scope": "fund",
+      "native_input_overlap_min": 0.7274451454133327,
+      "status": "resolved_in_configuration",
+      "pair_tail_ratio": 9.052814160459001e-10,
+      "control_tail_ratio": 6.834915453304194e-12,
+      "observed_floor": 1.2685583514145974e-11,
+      "conditional_xt_threshold_db": -98.96689551213613,
+      "xt_candidate_db": -90.43216394896885
+    },
+    {
+      "port": "P4",
+      "distance_um": 12.0,
+      "scope": "fund",
+      "native_input_overlap_min": 0.7274451454133327,
+      "status": "below_resolution",
+      "pair_tail_ratio": 8.804359773892975e-11,
+      "control_tail_ratio": 6.380042839590895e-11,
+      "observed_floor": 3.4949846036661296e-10,
+      "conditional_xt_threshold_db": -84.56554733096432
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "case": "forward_port_backwards_receiver",
+  "edges": [
+    [
+      "As",
+      "At",
+      0.9
+    ],
+    [
+      "As",
+      "Ba-1",
+      0.1
+    ],
+    [
+      "Ba-1",
+      "Bt-1",
+      0.8
+    ],
+    [
+      "As-1",
+      "Bt",
+      null
+    ]
+  ],
+  "input": "As",
+  "outputs": [
+    "At",
+    "Bt-1",
+    "Bt"
+  ],
+  "expected": [
+    [
+      0.9,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.08,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "observed": [
+    [
+      0.9,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.08000000000000002,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "mask": [
+    [
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true
+    ]
+  ],
+  "accepted_only": [
+    [
+      0.9,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.08000000000000002,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "coverage": "analytic_synthetic",
+  "iterations": 3,
+  "tail_bound": 0
+}

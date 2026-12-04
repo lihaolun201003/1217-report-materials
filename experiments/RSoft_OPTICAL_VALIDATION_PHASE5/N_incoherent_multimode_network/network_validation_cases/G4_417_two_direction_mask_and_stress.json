@@ -1,0 +1,127 @@
+{
+  "historical_geometric_anchors": {
+    "341": {
+      "locations": [
+        {
+          "route": 417,
+          "s_mm": 20.767430712772494,
+          "positive_tangent": [
+            0.9833333333333331,
+            0.1818118685772631,
+            0.0
+          ],
+          "station_index": 150702
+        },
+        {
+          "route": 432,
+          "s_mm": 18.449164903962824,
+          "positive_tangent": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "station_index": 155981
+        }
+      ],
+      "branch_aligned_to_main": 1,
+      "J_signed_native_angle_deg": -10.4753138432295
+    },
+    "342": {
+      "locations": [
+        {
+          "route": 417,
+          "s_mm": 21.170140624357543,
+          "positive_tangent": [
+            0.9878595480309476,
+            0.15534964874145055,
+            0.0
+          ],
+          "station_index": 150707
+        },
+        {
+          "route": 435,
+          "s_mm": 133.47794422135752,
+          "positive_tangent": [
+            -0.9878595480309473,
+            0.155349648741452,
+            0.0
+          ],
+          "station_index": 157279
+        }
+      ],
+      "branch_aligned_to_main": -1,
+      "J_signed_native_angle_deg": 162.12584942046223
+    }
+  },
+  "main_span_mm": 0.402709911585049,
+  "nominal_span_factor": 0.9995364705433797,
+  "board_spans_with_active_unresolved_windows": 5,
+  "basis": "scalar3_fixed_pol, only M0 injects; the scenario assumes no cross-mode transfer",
+  "scope_assumptions": [
+    "Only these two events connect the three local routes",
+    "Assigned p and q exercise direction and order; they are arbitrary stress inputs",
+    "No reflection, external routes, other local interactions or mode conversion",
+    "Power addition assumes incoherence; nominal attenuation only on main span"
+  ],
+  "cases": [
+    {
+      "route_417_direction": 1,
+      "event_order": [
+        "341",
+        "342"
+      ],
+      "source_branch": {
+        "route": "432",
+        "direction": 1
+      },
+      "destination_branch": {
+        "route": "435",
+        "direction": -1
+      },
+      "assumed_crossing_coefficients": [
+        0.1,
+        0.2
+      ],
+      "status": "synthetic_coefficients_on_true_geometry",
+      "receiver_power_linear_under_assumptions": 0.019990729410867596,
+      "receiver_power_db_under_assumptions": -16.991713592918114,
+      "direct_receiver_power_linear_under_assumptions": 0.0,
+      "masked_receiver_power": null,
+      "stress_receiver_exact_with_unresolved_inputs": false,
+      "observed_declared_column_total": 0.999953647054338
+    },
+    {
+      "route_417_direction": -1,
+      "event_order": [
+        "342",
+        "341"
+      ],
+      "source_branch": {
+        "route": "435",
+        "direction": 1
+      },
+      "destination_branch": {
+        "route": "432",
+        "direction": -1
+      },
+      "assumed_crossing_coefficients": [
+        0.08,
+        0.12
+      ],
+      "status": "synthetic_coefficients_on_true_geometry",
+      "receiver_power_linear_under_assumptions": 0.009595550117216446,
+      "receiver_power_db_under_assumptions": -20.17930121916224,
+      "direct_receiver_power_linear_under_assumptions": 0.0,
+      "masked_receiver_power": null,
+      "stress_receiver_exact_with_unresolved_inputs": false,
+      "observed_declared_column_total": 0.9999629176434705
+    }
+  ],
+  "board_eligible": false,
+  "published_export_checks": {
+    "serialized_rows": 71690,
+    "exact_board_results": 0,
+    "physical_rows": 71680,
+    "E0_placeholder_rows": 10
+  }
+}

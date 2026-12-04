@@ -1,0 +1,172 @@
+{
+  "case_id": "a60_g0.15",
+  "angle_deg": 60.0,
+  "grid_um": 0.15,
+  "status": "new_native",
+  "variants": {
+    "control": {
+      "source": "new_native",
+      "evidence_path": "a60_g0.15_control/a62075cb638d9b11/attempt-1796293817757538100",
+      "input_sha256": "4df31c9e283c316bba3ce1d3b341f7d1f04b3b7a6182391cf4405f902f53b449",
+      "output_sha256": {
+        "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+        "out.ptm": "e18d0736ad1b69e7d69f3c27f35286f41bc37b0011b02fe486f8f104770161be",
+        "out.tmn": "0b9bf3fb973342b42618d9ccb575a3003a3d27e2b57485b1103e22ec90ea1d3e",
+        "out.txt": "0a7df3a0fbdb91eb21ae35bea3550060bacad05a8aa136613f174ee1ab00409f"
+      },
+      "execution_seconds": 359.094,
+      "sampled_rank_rss_bytes": 1281835008,
+      "job_peak_commit_bytes": 1268346880,
+      "final_ct_um": 149.8313,
+      "time_step_ct_um": 0.081875,
+      "nx_ny_nz_nt": [
+        267,
+        81,
+        267,
+        1832
+      ],
+      "native_log_sha256": "f2788eaabefdae7dbb8071a7a2653e80de7529dd9434c03a28ab662904cef1d7"
+    },
+    "pair": {
+      "source": "new_native",
+      "evidence_path": "a60_g0.15_pair/efc7c2d576457b45/attempt-1796294178962505100",
+      "input_sha256": "8d77bc88060ec48be1954e5b85f108b4862af4ab43442d1fd2952b9918e88dc1",
+      "output_sha256": {
+        "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+        "out.ptm": "1695f489ccf8de98cdd3b318c4eeedf5d25fa7c23def534c79e9a4c168891fc5",
+        "out.tmn": "65a7edc9b0bd79ee7493f14c531800cf57f01a2a859528ef6d944df67ef178ca",
+        "out.txt": "9a8b4ccbbcc971127710b759440f2ac29a4a91411d97cd5d59bd7c94bfceb4a8"
+      },
+      "execution_seconds": 358.344,
+      "sampled_rank_rss_bytes": 1281355776,
+      "job_peak_commit_bytes": 1268297728,
+      "final_ct_um": 149.8313,
+      "time_step_ct_um": 0.081875,
+      "nx_ny_nz_nt": [
+        267,
+        81,
+        267,
+        1832
+      ],
+      "native_log_sha256": "04428e768f9fe0a3f0e2c88e78b218f159063fb0b6cf7007b98a90304a474760"
+    }
+  },
+  "attempt_history": [],
+  "observables": [
+    {
+      "port": "P2",
+      "distance_um": 8.0,
+      "scope": "fund",
+      "native_input_overlap_min": 0.7859995820442204,
+      "status": "relative_candidate",
+      "pair_tail_ratio": 0.9886022959366138,
+      "control_tail_ratio": 0.9951485279749058,
+      "observed_floor": 0.9951485279749058,
+      "excess_il_db": 0.028662901982351364,
+      "tail_delta_db": 1.4575739720221886e-05
+    },
+    {
+      "port": "P3",
+      "distance_um": 8.0,
+      "scope": "fund",
+      "native_input_overlap_min": 0.7859995820442204,
+      "status": "resolved_in_configuration",
+      "pair_tail_ratio": 1.580079821322488e-08,
+      "control_tail_ratio": 4.163399216650349e-10,
+      "observed_floor": 4.163399216650349e-10,
+      "conditional_xt_threshold_db": -83.80551943839208,
+      "xt_candidate_db": -78.01320973118827
+    },
+    {
+      "port": "P4",
+      "distance_um": 8.0,
+      "scope": "fund",
+      "native_input_overlap_min": 0.7859995820442204,
+      "status": "below_resolution",
+      "pair_tail_ratio": 1.6114848553008905e-08,
+      "control_tail_ratio": 1.6159668902179335e-08,
+      "observed_floor": 1.6159668902179335e-08,
+      "conditional_xt_threshold_db": -67.91567541793461
+    },
+    {
+      "port": "P2",
+      "distance_um": 10.0,
+      "scope": "fund",
+      "native_input_overlap_min": 0.7865664287170439,
+      "status": "relative_candidate",
+      "pair_tail_ratio": 0.9871209674648056,
+      "control_tail_ratio": 0.9938911126209516,
+      "observed_floor": 0.9938911126209516,
+      "excess_il_db": 0.02968430288134098,
+      "tail_delta_db": 7.253478414622622e-06
+    },
+    {
+      "port": "P2",
+      "distance_um": 10.0,
+      "scope": "guided_relative_only",
+      "native_input_overlap_min": 0.7865664287170439,
+      "status": "relative_candidate",
+      "pair_tail_ratio": 1.0082644152473978,
+      "control_tail_ratio": 1.014945565228298,
+      "observed_floor": 1.014945565228298,
+      "excess_il_db": 0.028683104024644475,
+      "tail_delta_db": 7.342693567214537e-06
+    },
+    {
+      "port": "P3",
+      "distance_um": 10.0,
+      "scope": "fund",
+      "native_input_overlap_min": 0.7865664287170439,
+      "status": "below_resolution",
+      "pair_tail_ratio": 1.9786037134717134e-08,
+      "control_tail_ratio": 3.421136346539619e-09,
+      "observed_floor": 3.421136346539619e-09,
+      "conditional_xt_threshold_db": -74.6582961702517
+    },
+    {
+      "port": "P4",
+      "distance_um": 10.0,
+      "scope": "fund",
+      "native_input_overlap_min": 0.7865664287170439,
+      "status": "below_resolution",
+      "pair_tail_ratio": 5.772299991362027e-09,
+      "control_tail_ratio": 4.056965978443009e-09,
+      "observed_floor": 4.056965978443009e-09,
+      "conditional_xt_threshold_db": -73.91798634256833
+    },
+    {
+      "port": "P2",
+      "distance_um": 12.0,
+      "scope": "fund",
+      "native_input_overlap_min": 0.8478380628820906,
+      "status": "relative_candidate",
+      "pair_tail_ratio": 0.9856435994524955,
+      "control_tail_ratio": 0.9926289556472891,
+      "observed_floor": 0.9926289556472891,
+      "excess_il_db": 0.03067033660351382,
+      "tail_delta_db": 1.86467832451985e-05
+    },
+    {
+      "port": "P3",
+      "distance_um": 12.0,
+      "scope": "fund",
+      "native_input_overlap_min": 0.8478380628820906,
+      "status": "below_resolution",
+      "pair_tail_ratio": 1.3986027768059216e-08,
+      "control_tail_ratio": 1.4162827469713303e-09,
+      "observed_floor": 1.4162827469713303e-09,
+      "conditional_xt_threshold_db": -78.48850035353063
+    },
+    {
+      "port": "P4",
+      "distance_um": 12.0,
+      "scope": "fund",
+      "native_input_overlap_min": 0.8478380628820906,
+      "status": "below_resolution",
+      "pair_tail_ratio": 1.2504037631582183e-09,
+      "control_tail_ratio": 1.256946656365062e-09,
+      "observed_floor": 1.256946656365062e-09,
+      "conditional_xt_threshold_db": -79.00683152972658
+    }
+  ]
+}

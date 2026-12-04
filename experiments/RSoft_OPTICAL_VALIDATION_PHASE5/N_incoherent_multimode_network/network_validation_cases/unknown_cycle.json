@@ -1,0 +1,76 @@
+{
+  "case": "unknown_cycle",
+  "edges": [
+    [
+      "As",
+      "Aa",
+      1
+    ],
+    [
+      "Aa",
+      "Ba",
+      null
+    ],
+    [
+      "Ba",
+      "Aa",
+      0.9
+    ],
+    [
+      "Aa",
+      "At",
+      0.5
+    ]
+  ],
+  "input": "As",
+  "outputs": [
+    "At"
+  ],
+  "expected": [
+    [
+      0.5
+    ],
+    [
+      0.0
+    ],
+    [
+      null
+    ]
+  ],
+  "observed": [
+    [
+      0.5
+    ],
+    [
+      0.0
+    ],
+    [
+      null
+    ]
+  ],
+  "mask": [
+    [
+      true
+    ],
+    [
+      true
+    ],
+    [
+      false
+    ]
+  ],
+  "accepted_only": [
+    [
+      0.5
+    ],
+    [
+      0.0
+    ],
+    [
+      0.0
+    ]
+  ],
+  "coverage": "analytic_synthetic",
+  "iterations": 3,
+  "tail_bound": 0
+}

@@ -1,0 +1,78 @@
+{
+  "scope": "Pair identities represent ordered, role-specific native input and monitor hashes. Planning rows and historical pairs may recur across stages.",
+  "phases": {
+    "P0": {
+      "condition_or_planning_rows": 40,
+      "dispositions": {
+        "rejected_incident_overlap": 8,
+        "accepted_matched": 28,
+        "cancelled_scope": 4
+      },
+      "unique_pairs_with_native_hashes": 36,
+      "native_pairs_also_in_prior_accepted_groups": 0,
+      "unique_verified_matched_pairs": 28
+    },
+    "P1": {
+      "condition_or_planning_rows": 445,
+      "dispositions": {
+        "retained_verified": 71,
+        "routine_cancelled_at_closeout": 84,
+        "superseded_unlaunched": 288,
+        "optional_future_unverified_not_run_this_round": 2
+      },
+      "unique_pairs_with_native_hashes": 71,
+      "native_pairs_also_in_prior_accepted_groups": 20,
+      "unique_verified_matched_pairs": 71
+    },
+    "P2": {
+      "condition_or_planning_rows": 243,
+      "dispositions": {
+        "observed_paired_native": 243
+      },
+      "unique_pairs_with_native_hashes": 241,
+      "native_pairs_also_in_prior_accepted_groups": 0,
+      "unique_verified_matched_pairs": 241
+    },
+    "P3": {
+      "condition_or_planning_rows": 371,
+      "dispositions": {
+        "strict_reuse": 28,
+        "closed_unrun": 342,
+        "native_complete_joint_screen_failed": 1
+      },
+      "unique_pairs_with_native_hashes": 21,
+      "native_pairs_also_in_prior_accepted_groups": 20,
+      "unique_verified_matched_pairs": 20
+    },
+    "P4": {
+      "condition_or_planning_rows": 104,
+      "dispositions": {
+        "recommendation_only": 1,
+        "cancelled_no_dispatch": 96,
+        "archive_comparison_only": 7
+      },
+      "unique_pairs_with_native_hashes": 0,
+      "native_pairs_also_in_prior_accepted_groups": 0,
+      "unique_verified_matched_pairs": 0
+    },
+    "P5": {
+      "condition_or_planning_rows": 1,
+      "dispositions": {
+        "closed_evidence_and_hypotheses": 1
+      },
+      "unique_pairs_with_native_hashes": 0,
+      "native_pairs_also_in_prior_accepted_groups": 0,
+      "unique_verified_matched_pairs": 0
+    },
+    "P6": {
+      "condition_or_planning_rows": 6,
+      "dispositions": {
+        "candidate": 6
+      },
+      "unique_pairs_with_native_hashes": 0,
+      "native_pairs_also_in_prior_accepted_groups": 0,
+      "unique_verified_matched_pairs": 0
+    }
+  },
+  "unique_verified_matched_pairs_p0_to_p3": 320
+}

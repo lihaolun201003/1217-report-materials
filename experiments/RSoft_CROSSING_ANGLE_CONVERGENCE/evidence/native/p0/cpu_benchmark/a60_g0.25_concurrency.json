@@ -1,0 +1,75 @@
+{
+  "trial": "coarse_production",
+  "angle_deg": 60.0,
+  "grid_um": 0.25,
+  "serial_configuration": "legacy4",
+  "serial_pair_seconds": 270.266,
+  "ranks_per_native_variant": 4,
+  "concurrent_variants": 2,
+  "initial_available_phys_bytes": 6507593728,
+  "estimated_bytes_per_job": 838860800,
+  "disk_free_before_bytes": 586717999104,
+  "initial_system_commit_headroom_bytes": 9160052736,
+  "wall_seconds": 338.6560000000027,
+  "speedup": null,
+  "mean_host_cpu_percent": 11.306547619047617,
+  "peak_host_cpu_percent": 24.5,
+  "min_available_phys_bytes": 5432954880,
+  "max_system_swap_used_bytes": 383721472,
+  "disk_free_after_bytes": 586654584832,
+  "members": {
+    "control": {
+      "status": "success",
+      "source": "native_cohort_benchmark",
+      "evidence_path": "a60_g0.25/b33a57d22b03aad5/attempt-1796317879738721800",
+      "input_sha256": "a2242206e5b3fb66b20ad64dcb37b52c45c345440a0916e3d13f143bd75d3493",
+      "output_sha256": {
+        "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+        "out.ptm": "e18d0736ad1b69e7d69f3c27f35286f41bc37b0011b02fe486f8f104770161be",
+        "out.tmn": "ee952f0edbde51d97884952251b6dc9292bbe7c72f8ca0d77f0ec085ef33f857",
+        "out.txt": "84c65e5ec24b99e51be7112dbaedf7841a7ee6f662c54860558a8ec930b00074"
+      },
+      "mpi_ranks": 4,
+      "logical_cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "execution_seconds": 90.484,
+      "sampled_rank_rss_bytes": 702857216,
+      "job_peak_commit_bytes": 670593024,
+      "final_ct_um": 149.995,
+      "time_step_ct_um": 0.109167,
+      "nx_ny_nz_nt": [
+        161,
+        50,
+        161,
+        1374
+      ],
+      "native_grid_line_status": "present",
+      "reported_rank_nx": {
+        "0": 39,
+        "1": 43,
+        "2": 43,
+        "3": 39
+      },
+      "native_log_sha256": "416e99a4605af42c38ddff7e241ea9f0fbd32c419122a758b9a7026567307525",
+      "cpu_busy_seconds": 64.546875,
+      "logical_cpu_ids": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "job_read_bytes": 315463085,
+      "job_write_bytes": 257254,
+      "root_relative_attempt": "cpu_benchmark/coarse_pair_concurrency/a60_g0.25/control/runs/a60_g0.25/b33a57d22b03aad5/attempt-1796317879738721800",
+      "output_bytes": 600047
+    },
+    "pair": {
+      "status": "native_or_resource_failure"
+    }
+  },
+  "decision": "native_or_resource_failure"
+}

@@ -1,0 +1,102 @@
+{
+  "06_crossing/bpm_crossing.csv": {
+    "sha256": "2f761ff3789b91d8c550e6dc9f641b2efe83e13220d777148004a13b1ff8999b",
+    "rows": 21,
+    "columns": [
+      "case",
+      "angle_deg",
+      "vertical_gap_um",
+      "p_through_00",
+      "p_through_guided",
+      "p_cross_forward_00",
+      "p_cross_forward_guided",
+      "p_cross_odd_x",
+      "p_cross_odd_y",
+      "control_cross_00",
+      "control_cross_guided",
+      "il00_db",
+      "il_guided_db",
+      "xt_forward_00_db",
+      "xt_forward_guided_db",
+      "xt_00_status",
+      "xt_guided_status",
+      "p_total_window",
+      "p_outside_window",
+      "p_window_minus_modal",
+      "path"
+    ],
+    "applicability": "historical diagnostics with original settings"
+  },
+  "06_crossing/fullwave_pilot.csv": {
+    "sha256": "af4715f0469407f6d04a85ab4571bc5940abcf10c99cc6e7176f290f7f81fc00",
+    "rows": 104,
+    "columns": [
+      "case",
+      "angle_deg",
+      "port",
+      "metric",
+      "raw_pair",
+      "raw_straight",
+      "raw_reference_through",
+      "relative_to_straight_through",
+      "control_floor_relative",
+      "raw_tail_window_difference",
+      "raw_control_tail_window_difference",
+      "terminal_time_in_length_units",
+      "status",
+      "path"
+    ],
+    "applicability": "historical diagnostics with original settings"
+  },
+  "07_interlayer_coupling/parallel_supermodes.csv": {
+    "sha256": "485bbac9ee92d71411f38ca21940c404ebded4c9a159d43f85e86c066cd89907",
+    "rows": 20,
+    "columns": [
+      "case",
+      "center_spacing_um",
+      "neff_high",
+      "neff_low",
+      "raw_splitting",
+      "resolution_heuristic",
+      "kappa_um_inv",
+      "first_complete_transfer_mm",
+      "xt_1mm",
+      "status",
+      "path"
+    ],
+    "applicability": "historical diagnostics with original settings"
+  },
+  "07_interlayer_coupling/parallel_green_overlap.csv": {
+    "sha256": "4413d30c7b255c1a8fc9e11bd5bc2b271cbea1137852e74fd93c7e123da243ac",
+    "rows": 10,
+    "columns": [
+      "spacing_um",
+      "gamma_um_inv",
+      "scalar_kappa_um_inv",
+      "scalar_kappa_envelope_um_inv",
+      "femsim_resolved_kappa_min",
+      "femsim_resolved_kappa_max",
+      "scalar_xt_1mm",
+      "scalar_xt_150mm_envelope",
+      "source"
+    ],
+    "applicability": "historical diagnostics with original settings"
+  },
+  "single_cross_anchor": {
+    "case": "bpm_cross_a10.0_d0_g0.35_z0.5_p27.0_pair",
+    "raw": {
+      "p_through_00": 0.9379254023440895,
+      "p_through_guided": 0.9456870126296323,
+      "p_cross_forward_00": 0.0036065759502931167,
+      "p_cross_forward_guided": 0.014986269878005741,
+      "control_cross_00": 5.1836381374851e-06,
+      "control_cross_guided": 2.3847261805298758e-05,
+      "il00_db": 0.2783170174742612,
+      "il_guided_db": 0.2425257520397389
+    },
+    "native_path_as_indexed": "06_crossing/bpm_cross_a10.0_d0_g0.35_z0.5_p27.0_pair/4acc29ce82ac458f/attempt-1796043894918126900",
+    "geometry": "10 degree coplanar line-line; baseline historical launch and forward projection",
+    "solver": "RSoft 2020.03 BeamPROP; g=0.35 um, dz=0.5 um; p27 configuration",
+    "use": "compare scale and projection scope only; calibrated full directional columns unavailable"
+  }
+}

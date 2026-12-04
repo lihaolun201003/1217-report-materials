@@ -1,0 +1,3063 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-12-04T03:07:43.097955+00:00",
+  "last_published_p0_pin": "a126185ffbc610d494368a7a914739bc673230d7",
+  "scope_policy": {
+    "ordinary_0p08": "superseded; four archival cases remain conditional candidates",
+    "conditional_0p08_gate": "P1 confirms a critical unconverged angle and unchanged memory gates pass",
+    "exploratory_0p06": "cancelled; zero rows existed in the historical P0 denominator",
+    "coarse_quality_failures": "preserved archival evidence; independent diagnostic candidates, not valid curve nodes",
+    "active_legacy_jobs": "allow normal completion and archive; never stop for the scope change"
+  },
+  "dispatch_owner": "P1",
+  "state_semantics": "handoff candidates only; canonical P0 matrix statuses unchanged",
+  "path_roots": {
+    "p0_worktree": {
+      "base": "windows_user_profile",
+      "path": "rsoft-crossing-p0"
+    },
+    "p0_native": {
+      "base": "windows_user_profile",
+      "path": "rsoft-crossing-p0-native"
+    },
+    "phase3_history": {
+      "base": "windows_user_profile",
+      "path": "Desktop/Graduation Project/experiments/RSoft_OPTICAL_VALIDATION_PHASE3"
+    },
+    "p1_worktree": {
+      "base": "windows_user_profile",
+      "path": "rsoft-crossing-p1"
+    },
+    "rsoft_install": {
+      "base": "coordinator_configured_licensed_install",
+      "path": "."
+    }
+  },
+  "denominator": {
+    "archival_original_matrix": {
+      "total": 40,
+      "accepted": 28,
+      "remaining_unaccepted": 12,
+      "new_native": 26,
+      "strict_historical": 2,
+      "resource_deferred_fine": 4,
+      "native_coarse_quality_failures": 8
+    },
+    "current_nonconditional_original_scope": {
+      "total": 36,
+      "accepted": 28,
+      "unresolved": 8,
+      "unresolved_coarse_diagnostics": 8,
+      "unstarted_routine_native_pairs": 0
+    },
+    "excluded_from_routine_denominator": {
+      "conditional_0p08": 4,
+      "cancelled_0p06": 0
+    }
+  },
+  "model": {
+    "wavelength_um": 1.31,
+    "core_index": 1.5065,
+    "cladding_index": 1.5,
+    "width_normal_um": 7,
+    "height_um": 7,
+    "pml_width_um": 2,
+    "domain_xyz_um": [
+      [
+        -18,
+        18
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        -18,
+        18
+      ]
+    ],
+    "symmetry": "y-even TM fundamental",
+    "launch": "Phase 3 native TM waveguide mode",
+    "launch_z_um": -14,
+    "port_distances_um": [
+      8,
+      10,
+      12
+    ],
+    "aperture_um": 16,
+    "maximum_ct_um": 150,
+    "time_step": "FullWAVE automatic; realized cdt is in native evidence"
+  },
+  "governance": {
+    "handoff_is_not_dispatch_authority": true,
+    "no_stopping_active_jobs": true,
+    "one_fullwave_native_variant_at_a_time": true,
+    "before_dispatch": [
+      "P1 validates exclusive solver window and current global leases",
+      "P1 rechecks P0 state and any new matching success markers",
+      "For 0.08, P1 records unresolved metrics and scientific relevance for the specific angle",
+      "P1 validates original P0 and coordinator resource gates before each variant"
+    ],
+    "never_lower_scientific_or_resource_thresholds": true
+  },
+  "threshold_sources": [
+    {
+      "root": "p0_worktree",
+      "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/scripts/windows_budget.py",
+      "sha256": "66f6d474f5d643b7a91635be2e4ab02c9f453a166f85fd76b173b6b6a13e9e44"
+    },
+    {
+      "root": "p1_worktree",
+      "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/03_fullwave_angle_sweep/p1_config_lock.json",
+      "sha256": "0bb08461a242be974c49737a9d682e241b17d8ff6da94e65b14e5f2c65c294c9"
+    },
+    {
+      "root": "p0_worktree",
+      "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/04_mesh_convergence/p0_run.py",
+      "sha256": "4e883d30a5ad20dc0a2bf79ec4dc9fb5f79eb39eccbfef8acf84d8027bc3a516"
+    }
+  ],
+  "critical_fine_thresholds": {
+    "original_p0_physical_floor_bytes": 7364923215,
+    "original_p0_estimated_job_bytes": 3824644000,
+    "original_p0_dispatch_window_s": 600,
+    "host_memory_max_percent": 75,
+    "host_cpu_max_exclusive_percent": 85,
+    "original_p0_in_run_memory_guard": {
+      "physical_available_fraction": 0.15,
+      "duration_seconds": 20
+    },
+    "p1_preflight_estimated_job_bytes": 5315401920,
+    "p1_phys_floor_bytes": 8855681135,
+    "p1_min_commit_headroom_bytes": 5315401920,
+    "disk_free_min_bytes": 1073741824,
+    "require_recheck_before_each_variant": true,
+    "physical_reserve_fraction": 0.21,
+    "p1_formula": "max(130 * estimated_cells + 420 * 2**20, measured same-grid peak when available)",
+    "estimated_cells": 37500000,
+    "actual_0p08_peak_job_commit_bytes": null,
+    "actual_0p08_success_requirement_measured": false
+  },
+  "observed_host_snapshot": {
+    "physical_total_bytes": 16858472448,
+    "physical_available_bytes": 4825382912,
+    "commit_headroom_bytes": 4954558464,
+    "disk_free_bytes": 586911195136,
+    "physical_and_commit_thresholds_met": false,
+    "semantics": "point-in-time snapshot, requires repeat preflight and coordinator clearance"
+  },
+  "original_preflight": {
+    "evidence": {
+      "root": "p0_native",
+      "path": "p0_final_idle_preflight.json",
+      "sha256": "fd1a5ac9d885abae834aaa7834ce152c09ee6a2d27a577cd266f10e0020b6ed7"
+    },
+    "observations": {
+      "timestamp_utc": "2026-12-03T18:35:16.835508+00:00",
+      "idle_locks": [
+        "p0.lock",
+        "logs/slots/native_fullwave.lock",
+        "quality-repeat/p0.lock",
+        "quality-repeat/logs/slots/native_fullwave.lock"
+      ],
+      "active_solver_names": [],
+      "estimated_job_bytes": 3824644000,
+      "native_physical_floor_bytes": 7364923215,
+      "samples": [
+        {
+          "available_bytes": 7362945024,
+          "memory_percent": 56.3,
+          "commit_headroom_bytes": 10602299392,
+          "cpu_percent": 2.3,
+          "pagefile_used_bytes": 452083712,
+          "disk_free_bytes": 589906411520
+        },
+        {
+          "available_bytes": 7375163392,
+          "memory_percent": 56.3,
+          "commit_headroom_bytes": 10619379712,
+          "cpu_percent": 3.0,
+          "pagefile_used_bytes": 452083712,
+          "disk_free_bytes": 589906411520
+        },
+        {
+          "available_bytes": 7375450112,
+          "memory_percent": 56.3,
+          "commit_headroom_bytes": 10625306624,
+          "cpu_percent": 2.4,
+          "pagefile_used_bytes": 452083712,
+          "disk_free_bytes": 589906411520
+        },
+        {
+          "available_bytes": 7374204928,
+          "memory_percent": 56.3,
+          "commit_headroom_bytes": 10624753664,
+          "cpu_percent": 2.7,
+          "pagefile_used_bytes": 452083712,
+          "disk_free_bytes": 589906407424
+        },
+        {
+          "available_bytes": 7376519168,
+          "memory_percent": 56.2,
+          "commit_headroom_bytes": 10630504448,
+          "cpu_percent": 2.3,
+          "pagefile_used_bytes": 452083712,
+          "disk_free_bytes": 589906411520
+        }
+      ],
+      "native_admission_passed": false
+    }
+  },
+  "previous_0p10_memory_protection": {
+    "retry_check": {
+      "root": "p0_native",
+      "path": "p0_90_g0.10_retry_preflight.json",
+      "sha256": "fb4b8361a6b98c57b7174a351c3fdefcd7b5d9f5dac8f4f1f929bcc76e124f88"
+    },
+    "native_attempts": {
+      "root": "p0_worktree",
+      "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/04_mesh_convergence/p0_native_attempts.csv",
+      "sha256": "d55e6b696a8f0d2382ce0f8683368057950ddc7cd0d8d5318159340176c8d87b"
+    },
+    "scope": "90 degrees at 0.10 microns only, not a memory measurement for 0.08"
+  },
+  "reference": {
+    "root": "phase3_history",
+    "directory": "00_baseline_audit/orthogonal_reference_fields",
+    "sha256": {
+      "mode_ex.m00": "39777bf5492c1222cec313791cbc0d09afd1d134359b05bb5dfc48b2e342b6ec",
+      "mode_ex.m01": "f4648db3706264473bc6d3fd0eed298cb9055116d99a8940660bcaac52c4e1f0",
+      "mode_ex.m02": "136299dd007b86fe3cb78c04dca0f3622eb324ffca9d0d52e8d3b9cf5e3d6bea",
+      "mode_ex.m03": "b3fa915064b91464c54363143b2066de908ae9205b0b3f672e248c228226c7c5",
+      "mode_ex.m04": "749e264485f541dde814f6ad1dfef2486ffc6372e8c0150c7a6c11c1120ae4ae",
+      "mode_ex.m05": "47c27c007a8849de222c7c9dd3b0b1172a503401cd5ac637ae1e588568f4861b",
+      "mode_ey.m00": "37a400dccf00606708b76bcf54c80873fe5d68e45b1a302d40fde26008c892dc",
+      "mode_ey.m01": "dcf56cd2db63e4a1ed7a18ef3d93f28abc8295520287e0bdd7def8e878bf91b1",
+      "mode_ey.m02": "394bc1fb484d674ebe285259d12d48ad5a2804165265ebc79fe90fabfbf500d8",
+      "mode_ey.m03": "e1f9f6d78a2999b93bf7957750642043e0cfa4d466d2a9b762cbe28f34f96fea",
+      "mode_ey.m04": "52d82473f747f908e2b64631fbf6568f72c3c24337cb469ea11696a7f18107db",
+      "mode_ey.m05": "446482fee2e32d612595807d2d63c1d9c3f3918f5475def930db617c764f2d80",
+      "mode_ez.m00": "a021f709cba5e519e7baa7e5354c6350428b3b8a87074da4bcbd11c7d0294922",
+      "mode_ez.m01": "2ecf4e27ab1aebaf288d8cf007cb7c6d04334b5ff20eb8101cc5fc096f3a2a6a",
+      "mode_ez.m02": "415a423952e724b18dcbdbe32907545777307c0bd8176084f39c16f8ec32edab",
+      "mode_ez.m03": "796afe0021d1e5b2ad393cb39b7ca9b00d46d745bc814ec4a8e54f11f38574d2",
+      "mode_ez.m04": "caf338c763d393f3de8ff5ccfe874b742c08d568ab0c612d0e50e3beda868e8f",
+      "mode_ez.m05": "2421a1d5195aecc828cec11258bc6abdc20d5ff67e38a8951edc46f49a16443a",
+      "mode_hx.m00": "cfcfba6bf2a4c8e90a9873a1822141045bd0e172f7e3bb1e3c1ac834dd3f9392",
+      "mode_hx.m01": "3c84fc8371f4ea8527ec7298698ac5dee542ac945f7ddc221e2d8f4bb8154071",
+      "mode_hx.m02": "df2c98e3c39e4659de88b796fb7cbc303b6f4e8d0a73af1ba996b1ab15d730a9",
+      "mode_hx.m03": "c3ec98d6c6492c9f92dbf69fe28a3086459f792395578362f1fd8560b440074a",
+      "mode_hx.m04": "9214698a8887fff35a516140267799b526c6fe29ecc29cc1c45ea9f4ef388ec3",
+      "mode_hx.m05": "28f40dce2112816ccafa5f5a1f2b0aa1ffc46d4ae7ef5b77691bbd162d1d09a5",
+      "mode_hy.m00": "16cb8dfe8465cec52567451a9665e7aeb119ae8404238aadddcdb4d237f28255",
+      "mode_hy.m01": "a844ad3e28c320df1f98c1e1382b7f3078a349f66cffdd9a37096de846217b70",
+      "mode_hy.m02": "e987fee0660b4810ab73d8310d51f7fecb4e5336f63de3f35474bba2e0600fce",
+      "mode_hy.m03": "92575cfd2d9ea2f898e4179148f41564206b0d03e56149fe3c77528bc2f2ee74",
+      "mode_hy.m04": "9c10defef0c8bc17ad64a7a3ea635b272b8689c076b57d8e583f0e63eb5bccf2",
+      "mode_hy.m05": "865e108010b450173f865e886ba75910c188df8afe13f14956ec646671856cff",
+      "mode_hz.m00": "79331d6d6cdb1e158714b50e74b5d660b17abb71bac2138c503a9f3f5872e34e",
+      "mode_hz.m01": "5be545f392272a12de5ee95bcef2776387da798083756e9761d092c3ed39c088",
+      "mode_hz.m02": "daa687f9854f144b060f82309ffbd6194516eb0498f938c7fd898a906714a2a9",
+      "mode_hz.m03": "8ea5b0df50852f3e805a2e50fc22e98cd51b99c641fc9c89195785f0f8994f84",
+      "mode_hz.m04": "2388b4eaf91a1668e6a38f1d584996875c67b9502888b936e7ac061980a68482",
+      "mode_hz.m05": "5e1337f16c143441fe63c3a568d8713ba751a9476fdb59c9a881c49701c53bef"
+    }
+  },
+  "solver_fingerprint": {
+    "solver_sha256": "7de27453636534f92fe536b658528ce7815b6b247024b11dff908a59eb83bb6a",
+    "launcher_sha256": "d901c50be6f912327e52c38aabee12b3db8efb589ac55db36d34e9c287d4814b",
+    "mpi": 4,
+    "auxiliary_sha256": {
+      "mode_ex.m00": "39777bf5492c1222cec313791cbc0d09afd1d134359b05bb5dfc48b2e342b6ec",
+      "mode_ex.m01": "f4648db3706264473bc6d3fd0eed298cb9055116d99a8940660bcaac52c4e1f0",
+      "mode_ex.m02": "136299dd007b86fe3cb78c04dca0f3622eb324ffca9d0d52e8d3b9cf5e3d6bea",
+      "mode_ex.m03": "b3fa915064b91464c54363143b2066de908ae9205b0b3f672e248c228226c7c5",
+      "mode_ex.m04": "749e264485f541dde814f6ad1dfef2486ffc6372e8c0150c7a6c11c1120ae4ae",
+      "mode_ex.m05": "47c27c007a8849de222c7c9dd3b0b1172a503401cd5ac637ae1e588568f4861b",
+      "mode_ey.m00": "37a400dccf00606708b76bcf54c80873fe5d68e45b1a302d40fde26008c892dc",
+      "mode_ey.m01": "dcf56cd2db63e4a1ed7a18ef3d93f28abc8295520287e0bdd7def8e878bf91b1",
+      "mode_ey.m02": "394bc1fb484d674ebe285259d12d48ad5a2804165265ebc79fe90fabfbf500d8",
+      "mode_ey.m03": "e1f9f6d78a2999b93bf7957750642043e0cfa4d466d2a9b762cbe28f34f96fea",
+      "mode_ey.m04": "52d82473f747f908e2b64631fbf6568f72c3c24337cb469ea11696a7f18107db",
+      "mode_ey.m05": "446482fee2e32d612595807d2d63c1d9c3f3918f5475def930db617c764f2d80",
+      "mode_ez.m00": "a021f709cba5e519e7baa7e5354c6350428b3b8a87074da4bcbd11c7d0294922",
+      "mode_ez.m01": "2ecf4e27ab1aebaf288d8cf007cb7c6d04334b5ff20eb8101cc5fc096f3a2a6a",
+      "mode_ez.m02": "415a423952e724b18dcbdbe32907545777307c0bd8176084f39c16f8ec32edab",
+      "mode_ez.m03": "796afe0021d1e5b2ad393cb39b7ca9b00d46d745bc814ec4a8e54f11f38574d2",
+      "mode_ez.m04": "caf338c763d393f3de8ff5ccfe874b742c08d568ab0c612d0e50e3beda868e8f",
+      "mode_ez.m05": "2421a1d5195aecc828cec11258bc6abdc20d5ff67e38a8951edc46f49a16443a",
+      "mode_hx.m00": "cfcfba6bf2a4c8e90a9873a1822141045bd0e172f7e3bb1e3c1ac834dd3f9392",
+      "mode_hx.m01": "3c84fc8371f4ea8527ec7298698ac5dee542ac945f7ddc221e2d8f4bb8154071",
+      "mode_hx.m02": "df2c98e3c39e4659de88b796fb7cbc303b6f4e8d0a73af1ba996b1ab15d730a9",
+      "mode_hx.m03": "c3ec98d6c6492c9f92dbf69fe28a3086459f792395578362f1fd8560b440074a",
+      "mode_hx.m04": "9214698a8887fff35a516140267799b526c6fe29ecc29cc1c45ea9f4ef388ec3",
+      "mode_hx.m05": "28f40dce2112816ccafa5f5a1f2b0aa1ffc46d4ae7ef5b77691bbd162d1d09a5",
+      "mode_hy.m00": "16cb8dfe8465cec52567451a9665e7aeb119ae8404238aadddcdb4d237f28255",
+      "mode_hy.m01": "a844ad3e28c320df1f98c1e1382b7f3078a349f66cffdd9a37096de846217b70",
+      "mode_hy.m02": "e987fee0660b4810ab73d8310d51f7fecb4e5336f63de3f35474bba2e0600fce",
+      "mode_hy.m03": "92575cfd2d9ea2f898e4179148f41564206b0d03e56149fe3c77528bc2f2ee74",
+      "mode_hy.m04": "9c10defef0c8bc17ad64a7a3ea635b272b8689c076b57d8e583f0e63eb5bccf2",
+      "mode_hy.m05": "865e108010b450173f865e886ba75910c188df8afe13f14956ec646671856cff",
+      "mode_hz.m00": "79331d6d6cdb1e158714b50e74b5d660b17abb71bac2138c503a9f3f5872e34e",
+      "mode_hz.m01": "5be545f392272a12de5ee95bcef2776387da798083756e9761d092c3ed39c088",
+      "mode_hz.m02": "daa687f9854f144b060f82309ffbd6194516eb0498f938c7fd898a906714a2a9",
+      "mode_hz.m03": "8ea5b0df50852f3e805a2e50fc22e98cd51b99c641fc9c89195785f0f8994f84",
+      "mode_hz.m04": "2388b4eaf91a1668e6a38f1d584996875c67b9502888b936e7ac061980a68482",
+      "mode_hz.m05": "5e1337f16c143441fe63c3a568d8713ba751a9476fdb59c9a881c49701c53bef"
+    },
+    "options": {},
+    "expected": [
+      "out.tmn"
+    ]
+  },
+  "critical_fine_candidates": [
+    {
+      "case_id": "a60_g0.08",
+      "angle_deg": 60.0,
+      "grid_um": 0.08,
+      "canonical_status": "resource_deferred",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a60_g0.08.json",
+        "sha256": "ddcca03ff5916fb4ade88b805901d30511d857cebf79e4241595e9db7c731f0a"
+      },
+      "candidate_state": "conditional_critical_fine_candidate",
+      "existing_queue_disposition": "superseded_as_routine",
+      "in_current_routine_denominator": false,
+      "dispatch_owner": "P1",
+      "required_scientific_trigger": "P1 confirms the angle is critical and relevant metrics remain unconverged",
+      "scientific_trigger_status": "adjacent_comparable_metrics_pass_recheck_after_neighbor_and_independent_controls",
+      "finest_mesh_checks": [
+        {
+          "angle_deg": "60.0",
+          "coarse_grid_um": "0.12",
+          "fine_grid_um": "0.1",
+          "intervening_target_grids": "0",
+          "port": "P2",
+          "scope": "fund",
+          "abs_change_db": "0.0018093475192797852",
+          "threshold_db": "0.005",
+          "screen_status": "within_project_threshold"
+        },
+        {
+          "angle_deg": "60.0",
+          "coarse_grid_um": "0.12",
+          "fine_grid_um": "0.1",
+          "intervening_target_grids": "0",
+          "port": "P2",
+          "scope": "guided_relative_only",
+          "abs_change_db": "0.0016799784976968303",
+          "threshold_db": "0.005",
+          "screen_status": "within_project_threshold"
+        },
+        {
+          "angle_deg": "60.0",
+          "coarse_grid_um": "0.12",
+          "fine_grid_um": "0.1",
+          "intervening_target_grids": "0",
+          "port": "P3",
+          "scope": "fund",
+          "abs_change_db": "0.7414437385964021",
+          "threshold_db": "1.0",
+          "screen_status": "within_project_threshold"
+        },
+        {
+          "angle_deg": "60.0",
+          "coarse_grid_um": "0.12",
+          "fine_grid_um": "0.1",
+          "intervening_target_grids": "0",
+          "port": "P4",
+          "scope": "fund",
+          "abs_change_db": "",
+          "threshold_db": "1.0",
+          "screen_status": "not_comparable_at_observed_resolution"
+        }
+      ],
+      "finest_p2_through_plane_span_db": 0.0016040791047754327,
+      "solver": "FullWAVE 2020.03",
+      "exclusive_solver_window": true,
+      "allow_user_handoff_auto_dispatch": false,
+      "mpi_ranks": 4,
+      "threads_per_rank": 1,
+      "variant_order": [
+        "control",
+        "pair"
+      ],
+      "variants": {
+        "control": {
+          "run_role": "control",
+          "input_sha256": "daee2b212bee08448d1515f97e961dda02d3d7f9f31dc09babfbbc709b442381",
+          "parameter_key": "42b67854ef30c85b",
+          "case_dir": "runs/a60_g0.08_control/42b67854ef30c85b",
+          "evidence_root": "p0_native",
+          "valid_native_output": false,
+          "observed_native_execution_s": null
+        },
+        "pair": {
+          "run_role": "pair",
+          "input_sha256": "9d7be13aa11b219c5111a13e2aacd38263a0aff2335ec59fb0574beb50a35a7f",
+          "parameter_key": "40d475a25769e1ff",
+          "case_dir": "runs/a60_g0.08_pair/40d475a25769e1ff",
+          "evidence_root": "p0_native",
+          "valid_native_output": false,
+          "observed_native_execution_s": null
+        }
+      },
+      "argv": [
+        "python",
+        "-B",
+        "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/04_mesh_convergence/p0_run.py",
+        "--native-root",
+        "{p0_native}",
+        "--history",
+        "{phase3_history}",
+        "--install",
+        "{rsoft_install}",
+        "--measured-cpu-profile",
+        "--cases",
+        "a60_g0.08"
+      ],
+      "workdir": "p0_worktree",
+      "original_deferral": {
+        "evidence": {
+          "root": "p0_native",
+          "path": "runs/a60_g0.08_control/42b67854ef30c85b/deferred.json",
+          "sha256": "f7fc350ba319973f0f9226ca51b5a4da58d62f6d0f615e4432000007e833cde4"
+        },
+        "final_phys_available_bytes": 6082330624,
+        "waited_without_native_execution": true,
+        "detail": "Native dispatch deferred: {'timestamp': '2026-12-03T21:20:55.290534+08:00', 'cpu_percent': 6.0, 'memory_percent': 63.9, 'available_bytes': 6082330624, 'estimated_post_launch_memory_percent': 86.60800003699126, 'single_beamprop_memory_fallback': False}, estimated job bytes 3824644000, consecutive high CPU samples 0"
+      },
+      "timing": {
+        "source_analog_case": "a60_g0.10",
+        "analog_timing": {
+          "control_s": 1081.844,
+          "crossing_s": 1079.14,
+          "native_variant_seconds_sum": 2160.984,
+          "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+        },
+        "rough_pair_planning_s": 5276,
+        "scale": 2.44140625,
+        "semantics": "only a cell-volume times time-step-count planning heuristic; no observed 0.08 timing"
+      }
+    },
+    {
+      "case_id": "a75_g0.08",
+      "angle_deg": 75.0,
+      "grid_um": 0.08,
+      "canonical_status": "resource_deferred",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a75_g0.08.json",
+        "sha256": "71abac4865831fc65f7917e464058e1778e5d1f6d00ad0165fc0be4f7027f346"
+      },
+      "candidate_state": "conditional_critical_fine_candidate",
+      "existing_queue_disposition": "superseded_as_routine",
+      "in_current_routine_denominator": false,
+      "dispatch_owner": "P1",
+      "required_scientific_trigger": "P1 confirms the angle is critical and relevant metrics remain unconverged",
+      "scientific_trigger_status": "unresolved_p3_grid_sensitivity_requires_relevance_review",
+      "finest_mesh_checks": [
+        {
+          "angle_deg": "75.0",
+          "coarse_grid_um": "0.12",
+          "fine_grid_um": "0.1",
+          "intervening_target_grids": "0",
+          "port": "P2",
+          "scope": "fund",
+          "abs_change_db": "0.001537386382021201",
+          "threshold_db": "0.005",
+          "screen_status": "within_project_threshold"
+        },
+        {
+          "angle_deg": "75.0",
+          "coarse_grid_um": "0.12",
+          "fine_grid_um": "0.1",
+          "intervening_target_grids": "0",
+          "port": "P2",
+          "scope": "guided_relative_only",
+          "abs_change_db": "0.0014136849683806796",
+          "threshold_db": "0.005",
+          "screen_status": "within_project_threshold"
+        },
+        {
+          "angle_deg": "75.0",
+          "coarse_grid_um": "0.12",
+          "fine_grid_um": "0.1",
+          "intervening_target_grids": "0",
+          "port": "P3",
+          "scope": "fund",
+          "abs_change_db": "3.0139178427825186",
+          "threshold_db": "1.0",
+          "screen_status": "exceeds_project_threshold"
+        },
+        {
+          "angle_deg": "75.0",
+          "coarse_grid_um": "0.12",
+          "fine_grid_um": "0.1",
+          "intervening_target_grids": "0",
+          "port": "P4",
+          "scope": "fund",
+          "abs_change_db": "",
+          "threshold_db": "1.0",
+          "screen_status": "not_comparable_at_observed_resolution"
+        }
+      ],
+      "finest_p2_through_plane_span_db": 0.00146596884470079,
+      "solver": "FullWAVE 2020.03",
+      "exclusive_solver_window": true,
+      "allow_user_handoff_auto_dispatch": false,
+      "mpi_ranks": 4,
+      "threads_per_rank": 1,
+      "variant_order": [
+        "control",
+        "pair"
+      ],
+      "variants": {
+        "control": {
+          "run_role": "control",
+          "input_sha256": "1e9a782182c2089f2c79edbd790be26adde155434683ebed39054f4f0bdbbe18",
+          "parameter_key": "10f7105635bccaef",
+          "case_dir": "runs/a75_g0.08_control/10f7105635bccaef",
+          "evidence_root": "p0_native",
+          "valid_native_output": false,
+          "observed_native_execution_s": null
+        },
+        "pair": {
+          "run_role": "pair",
+          "input_sha256": "fab23dd106de9f27cc28205347aebbad5917a82bec7d1a90f0d04c812739c840",
+          "parameter_key": "4f8fdd68b57af56a",
+          "case_dir": "runs/a75_g0.08_pair/4f8fdd68b57af56a",
+          "evidence_root": "p0_native",
+          "valid_native_output": false,
+          "observed_native_execution_s": null
+        }
+      },
+      "argv": [
+        "python",
+        "-B",
+        "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/04_mesh_convergence/p0_run.py",
+        "--native-root",
+        "{p0_native}",
+        "--history",
+        "{phase3_history}",
+        "--install",
+        "{rsoft_install}",
+        "--measured-cpu-profile",
+        "--cases",
+        "a75_g0.08"
+      ],
+      "workdir": "p0_worktree",
+      "original_deferral": {
+        "evidence": {
+          "root": "p0_native",
+          "path": "runs/a75_g0.08_control/10f7105635bccaef/deferred.json",
+          "sha256": "d3638979fb014436534cd28e51b113b66e9efef7f23bbf537e2fda5d840facbb"
+        },
+        "final_phys_available_bytes": 5332746240,
+        "waited_without_native_execution": true,
+        "detail": "Native dispatch deferred: {'timestamp': '2026-12-03T21:30:58.341111+08:00', 'cpu_percent': 17.9, 'memory_percent': 68.4, 'available_bytes': 5332746240, 'estimated_post_launch_memory_percent': 91.05433636023818, 'single_beamprop_memory_fallback': False}, estimated job bytes 3824644000, consecutive high CPU samples 0"
+      },
+      "timing": {
+        "source_analog_case": "a75_g0.10",
+        "analog_timing": {
+          "control_s": 1135.985,
+          "crossing_s": 1091.188,
+          "native_variant_seconds_sum": 2227.173,
+          "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+        },
+        "rough_pair_planning_s": 5437,
+        "scale": 2.44140625,
+        "semantics": "only a cell-volume times time-step-count planning heuristic; no observed 0.08 timing"
+      }
+    },
+    {
+      "case_id": "a45_g0.08",
+      "angle_deg": 45.0,
+      "grid_um": 0.08,
+      "canonical_status": "resource_deferred",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a45_g0.08.json",
+        "sha256": "025183671cd48dd0fa22be852a1b37a255c827726523ed33bd0be027a2d5abb7"
+      },
+      "candidate_state": "conditional_critical_fine_candidate",
+      "existing_queue_disposition": "superseded_as_routine",
+      "in_current_routine_denominator": false,
+      "dispatch_owner": "P1",
+      "required_scientific_trigger": "P1 confirms the angle is critical and relevant metrics remain unconverged",
+      "scientific_trigger_status": "unresolved_p3_grid_sensitivity_requires_relevance_review",
+      "finest_mesh_checks": [
+        {
+          "angle_deg": "45.0",
+          "coarse_grid_um": "0.12",
+          "fine_grid_um": "0.1",
+          "intervening_target_grids": "0",
+          "port": "P2",
+          "scope": "fund",
+          "abs_change_db": "0.002427839709129645",
+          "threshold_db": "0.005",
+          "screen_status": "within_project_threshold"
+        },
+        {
+          "angle_deg": "45.0",
+          "coarse_grid_um": "0.12",
+          "fine_grid_um": "0.1",
+          "intervening_target_grids": "0",
+          "port": "P2",
+          "scope": "guided_relative_only",
+          "abs_change_db": "0.0022722559099480066",
+          "threshold_db": "0.005",
+          "screen_status": "within_project_threshold"
+        },
+        {
+          "angle_deg": "45.0",
+          "coarse_grid_um": "0.12",
+          "fine_grid_um": "0.1",
+          "intervening_target_grids": "0",
+          "port": "P3",
+          "scope": "fund",
+          "abs_change_db": "1.472290773674203",
+          "threshold_db": "1.0",
+          "screen_status": "exceeds_project_threshold"
+        },
+        {
+          "angle_deg": "45.0",
+          "coarse_grid_um": "0.12",
+          "fine_grid_um": "0.1",
+          "intervening_target_grids": "0",
+          "port": "P4",
+          "scope": "fund",
+          "abs_change_db": "",
+          "threshold_db": "1.0",
+          "screen_status": "not_comparable_at_observed_resolution"
+        }
+      ],
+      "finest_p2_through_plane_span_db": 0.005747621215948871,
+      "solver": "FullWAVE 2020.03",
+      "exclusive_solver_window": true,
+      "allow_user_handoff_auto_dispatch": false,
+      "mpi_ranks": 4,
+      "threads_per_rank": 1,
+      "variant_order": [
+        "control",
+        "pair"
+      ],
+      "variants": {
+        "control": {
+          "run_role": "control",
+          "input_sha256": "bf4ca3c0558440a6e06a8c28afb88fa8f7c407a71c64b122e91824c9d492fdd3",
+          "parameter_key": "52a02233cbd9e011",
+          "case_dir": "runs/a45_g0.08_control/52a02233cbd9e011",
+          "evidence_root": "p0_native",
+          "valid_native_output": false,
+          "observed_native_execution_s": null
+        },
+        "pair": {
+          "run_role": "pair",
+          "input_sha256": "dc8f0d65874b516df8865a0e940d80573585f68d0bc531d793a02e48aab241b5",
+          "parameter_key": "6a6b0c622ed4b62b",
+          "case_dir": "runs/a45_g0.08_pair/6a6b0c622ed4b62b",
+          "evidence_root": "p0_native",
+          "valid_native_output": false,
+          "observed_native_execution_s": null
+        }
+      },
+      "argv": [
+        "python",
+        "-B",
+        "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/04_mesh_convergence/p0_run.py",
+        "--native-root",
+        "{p0_native}",
+        "--history",
+        "{phase3_history}",
+        "--install",
+        "{rsoft_install}",
+        "--measured-cpu-profile",
+        "--cases",
+        "a45_g0.08"
+      ],
+      "workdir": "p0_worktree",
+      "original_deferral": {
+        "evidence": {
+          "root": "p0_native",
+          "path": "runs/a45_g0.08_control/52a02233cbd9e011/deferred.json",
+          "sha256": "b3a0ff059502605d988dddb91a301ee9e969ea7d560c8e17e4e0d7ecf400aaa0"
+        },
+        "final_phys_available_bytes": 5015285760,
+        "waited_without_native_execution": true,
+        "detail": "Native dispatch deferred: {'timestamp': '2026-12-04T00:28:07.754035+08:00', 'cpu_percent': 12.2, 'memory_percent': 70.3, 'available_bytes': 5015285760, 'estimated_post_launch_memory_percent': 92.93742796880004, 'single_beamprop_memory_fallback': False}, estimated job bytes 3824644000, consecutive high CPU samples 0"
+      },
+      "timing": {
+        "source_analog_case": "a45_g0.10",
+        "analog_timing": {
+          "control_s": 1216.359,
+          "crossing_s": 1175.781,
+          "native_variant_seconds_sum": 2392.14,
+          "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+        },
+        "rough_pair_planning_s": 5840,
+        "scale": 2.44140625,
+        "semantics": "only a cell-volume times time-step-count planning heuristic; no observed 0.08 timing"
+      }
+    },
+    {
+      "case_id": "a90_g0.08",
+      "angle_deg": 90.0,
+      "grid_um": 0.08,
+      "canonical_status": "resource_deferred",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a90_g0.08.json",
+        "sha256": "57eca1deb2113d897f3963a1052716ef2330984719ddd35e4b71d4139c9cb36f"
+      },
+      "candidate_state": "conditional_critical_fine_candidate",
+      "existing_queue_disposition": "superseded_as_routine",
+      "in_current_routine_denominator": false,
+      "dispatch_owner": "P1",
+      "required_scientific_trigger": "P1 confirms the angle is critical and relevant metrics remain unconverged",
+      "scientific_trigger_status": "p3_p4_resolution_limited_requires_relevance_review",
+      "finest_mesh_checks": [
+        {
+          "angle_deg": "90.0",
+          "coarse_grid_um": "0.12",
+          "fine_grid_um": "0.1",
+          "intervening_target_grids": "0",
+          "port": "P2",
+          "scope": "fund",
+          "abs_change_db": "0.0014142209644776374",
+          "threshold_db": "0.005",
+          "screen_status": "within_project_threshold"
+        },
+        {
+          "angle_deg": "90.0",
+          "coarse_grid_um": "0.12",
+          "fine_grid_um": "0.1",
+          "intervening_target_grids": "0",
+          "port": "P2",
+          "scope": "guided_relative_only",
+          "abs_change_db": "0.001292220471330461",
+          "threshold_db": "0.005",
+          "screen_status": "within_project_threshold"
+        },
+        {
+          "angle_deg": "90.0",
+          "coarse_grid_um": "0.12",
+          "fine_grid_um": "0.1",
+          "intervening_target_grids": "0",
+          "port": "P3",
+          "scope": "fund",
+          "abs_change_db": "",
+          "threshold_db": "1.0",
+          "screen_status": "not_comparable_at_observed_resolution"
+        },
+        {
+          "angle_deg": "90.0",
+          "coarse_grid_um": "0.12",
+          "fine_grid_um": "0.1",
+          "intervening_target_grids": "0",
+          "port": "P4",
+          "scope": "fund",
+          "abs_change_db": "",
+          "threshold_db": "1.0",
+          "screen_status": "not_comparable_at_observed_resolution"
+        }
+      ],
+      "finest_p2_through_plane_span_db": 0.001292396360206019,
+      "solver": "FullWAVE 2020.03",
+      "exclusive_solver_window": true,
+      "allow_user_handoff_auto_dispatch": false,
+      "mpi_ranks": 4,
+      "threads_per_rank": 1,
+      "variant_order": [
+        "control",
+        "pair"
+      ],
+      "variants": {
+        "control": {
+          "run_role": "control",
+          "input_sha256": "8b5bd2c8ceca730a4df3bac92ce30f828af23eb1a2788ad976039c4c26a83ed3",
+          "parameter_key": "79272272770cf4b2",
+          "case_dir": "runs/a90_g0.08_control/79272272770cf4b2",
+          "evidence_root": "p0_native",
+          "valid_native_output": false,
+          "observed_native_execution_s": null
+        },
+        "pair": {
+          "run_role": "pair",
+          "input_sha256": "bfc639854065cf041b473b7cef92399db69190224e0726d0f386212ab87a9bd3",
+          "parameter_key": "3785e645c281c197",
+          "case_dir": "runs/a90_g0.08_pair/3785e645c281c197",
+          "evidence_root": "p0_native",
+          "valid_native_output": false,
+          "observed_native_execution_s": null
+        }
+      },
+      "argv": [
+        "python",
+        "-B",
+        "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/04_mesh_convergence/p0_run.py",
+        "--native-root",
+        "{p0_native}",
+        "--history",
+        "{phase3_history}",
+        "--install",
+        "{rsoft_install}",
+        "--measured-cpu-profile",
+        "--cases",
+        "a90_g0.08"
+      ],
+      "workdir": "p0_worktree",
+      "original_deferral": {
+        "evidence": {
+          "root": "p0_native",
+          "path": "runs/a90_g0.08_control/79272272770cf4b2/deferred.json",
+          "sha256": "bc6b94e5253f39690a543afa0f9c1b1ecda2e3704a65aa26d4dd8a7b437247f1"
+        },
+        "final_phys_available_bytes": 4785180672,
+        "waited_without_native_execution": true,
+        "detail": "Native dispatch deferred: {'timestamp': '2026-12-04T00:38:18.010708+08:00', 'cpu_percent': 7.6, 'memory_percent': 71.6, 'available_bytes': 4785180672, 'estimated_post_launch_memory_percent': 94.30235049490528, 'single_beamprop_memory_fallback': False}, estimated job bytes 3824644000, consecutive high CPU samples 0"
+      },
+      "timing": {
+        "source_analog_case": "a90_g0.10",
+        "analog_timing": {
+          "control_s": 1120.782,
+          "crossing_s": 1028.328,
+          "native_variant_seconds_sum": 2149.11,
+          "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+        },
+        "rough_pair_planning_s": 5247,
+        "scale": 2.44140625,
+        "semantics": "only a cell-volume times time-step-count planning heuristic; no observed 0.08 timing"
+      }
+    }
+  ],
+  "coarse_diagnostic_candidates": [
+    {
+      "case_id": "a60_g0.30",
+      "angle_deg": 60.0,
+      "grid_um": 0.3,
+      "canonical_status": "failed_quality",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a60_g0.30.json",
+        "sha256": "25a762acff23c77a3de6aafbdc1bf8776946a0b21df88a152c654ac1e67508e1"
+      },
+      "candidate_state": "independent_diagnostic_pending",
+      "dispatch_owner": "P1",
+      "eligible_for_original_acceptance": false,
+      "preserve_original_files": true,
+      "original_diagnostic_status": "invalid_incident",
+      "center_native_input_overlap_min": 0.0008838882891631409,
+      "required_min_input_overlap": 0.01,
+      "original_variants": {
+        "control": {
+          "root": "p0_native",
+          "path": "runs/a60_g0.30_control/a80edfd0b310c84c/attempt-1796321330035678700",
+          "source": "new_native",
+          "input_sha256": "bceee543e127afc042d976d0ea77943871da56336e56d34594f4e312021765ff",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "e18d0736ad1b69e7d69f3c27f35286f41bc37b0011b02fe486f8f104770161be",
+            "out.tmn": "c017a116dfef77394694107bed13c6965b7d137c91135ba669a38f2f953e0d7d",
+            "out.txt": "3b9752b7be53baad718cb99994051f02382930c6b14479c0979ab9592eed54a5"
+          },
+          "native_execution_s": 71.515,
+          "time_step_ct_um": 0.16375,
+          "peak_job_commit_bytes": 579330048
+        },
+        "pair": {
+          "root": "p0_native",
+          "path": "runs/a60_g0.30_pair/daea739aece6859d/attempt-1796321403631955100",
+          "source": "new_native",
+          "input_sha256": "4e9326e23cec2b8133bb81ebc56dc45d279d292526fa516111923dd3127d4eee",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "1695f489ccf8de98cdd3b318c4eeedf5d25fa7c23def534c79e9a4c168891fc5",
+            "out.tmn": "c1eadee01609abcc7014340f9df7ea74349ec188103a0124893141d74d1b5455",
+            "out.txt": "724236796bdde595c32e19f4c670a8a08c7d1f5721d6352704cf1157ba9a70c1"
+          },
+          "native_execution_s": 71.313,
+          "time_step_ct_um": 0.16375,
+          "peak_job_commit_bytes": 579260416
+        }
+      },
+      "timing": {
+        "control_s": 71.515,
+        "crossing_s": 71.313,
+        "native_variant_seconds_sum": 142.828,
+        "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+      },
+      "identical_native_diagnostic_repeats": [
+        {
+          "status": "native_quality_repeat",
+          "outcome": "failed_quality",
+          "reason": "Central incident or through overlap invalid",
+          "variants": {
+            "control": {
+              "evidence_path": "quality-repeat/runs/a60_g0.30_control/a80edfd0b310c84c/attempt-1796322617875741900",
+              "input_sha256": "bceee543e127afc042d976d0ea77943871da56336e56d34594f4e312021765ff",
+              "output_sha256": {
+                "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+                "out.ptm": "e18d0736ad1b69e7d69f3c27f35286f41bc37b0011b02fe486f8f104770161be",
+                "out.tmn": "c017a116dfef77394694107bed13c6965b7d137c91135ba669a38f2f953e0d7d",
+                "out.txt": "3b9752b7be53baad718cb99994051f02382930c6b14479c0979ab9592eed54a5"
+              },
+              "mpi_ranks": 4,
+              "time_step_ct_um": 0.16375,
+              "final_ct_um": 149.995,
+              "execution_seconds": 71.406,
+              "center_incident_tail_early": [
+                0.0008838882891631409,
+                0.001434366327464233
+              ],
+              "monitor_sha_matches_original": true
+            },
+            "pair": {
+              "evidence_path": "quality-repeat/runs/a60_g0.30_pair/daea739aece6859d/attempt-1796322691363728700",
+              "input_sha256": "4e9326e23cec2b8133bb81ebc56dc45d279d292526fa516111923dd3127d4eee",
+              "output_sha256": {
+                "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+                "out.ptm": "1695f489ccf8de98cdd3b318c4eeedf5d25fa7c23def534c79e9a4c168891fc5",
+                "out.tmn": "c1eadee01609abcc7014340f9df7ea74349ec188103a0124893141d74d1b5455",
+                "out.txt": "724236796bdde595c32e19f4c670a8a08c7d1f5721d6352704cf1157ba9a70c1"
+              },
+              "mpi_ranks": 4,
+              "time_step_ct_um": 0.16375,
+              "final_ct_um": 149.995,
+              "execution_seconds": 80.0,
+              "center_incident_tail_early": [
+                0.0008861661845850651,
+                0.0014358539209559462
+              ],
+              "monitor_sha_matches_original": true
+            }
+          }
+        }
+      ],
+      "independent_candidate": {
+        "isolated_root": {
+          "root": "p0_native",
+          "path": "coordination/diagnostic-native"
+        },
+        "diagnostic_id": "a60_g0.30_fixed_cdt_straight_diagnostic",
+        "changes": {
+          "fdtd_time_step_auto": 0,
+          "fdtd_time_step": 0.109167
+        },
+        "baseline_time_step_ct_um": 0.16375,
+        "only_change": "time-step control; keep the original grid, geometry, domain, cT, ports, source and reference",
+        "expected_variants": {
+          "control": {
+            "input_sha256": "b163e33117366e8d9f5b6ceee54a172f0ed56dfb688b962c310bd99861e7b9a3",
+            "isolated_case_dir": "coarse_dt_fixed/a60_g0.30/control",
+            "roles_in_dispatch_order": 0
+          },
+          "pair": {
+            "input_sha256": "ea0679e79217b7308f858e58a02fbd4c1b61bfe824f2fff9f1ae5a00047285c9",
+            "isolated_case_dir": "coarse_dt_fixed/a60_g0.30/pair",
+            "roles_in_dispatch_order": 1
+          }
+        },
+        "method_status": "deck hashes generated without invoking solver; P1/P3 may plan separate diagnostic invocation",
+        "dependencies": [],
+        "order": [
+          "straight control first; inspect all incident monitors",
+          "matched crossing only after valid control",
+          "if low overlap persists, inspect sampling/source in a distinct diagnostic"
+        ]
+      },
+      "diagnostic_observed_execution_s": null
+    },
+    {
+      "case_id": "a75_g0.30",
+      "angle_deg": 75.0,
+      "grid_um": 0.3,
+      "canonical_status": "failed_quality",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a75_g0.30.json",
+        "sha256": "444a5af1b18b484198c4a7e77e6627085b7ab088bb410378ffe48482b396bbd0"
+      },
+      "candidate_state": "independent_diagnostic_pending",
+      "dispatch_owner": "P1",
+      "eligible_for_original_acceptance": false,
+      "preserve_original_files": true,
+      "original_diagnostic_status": "invalid_incident",
+      "center_native_input_overlap_min": 0.0008810290153255446,
+      "required_min_input_overlap": 0.01,
+      "original_variants": {
+        "control": {
+          "root": "p0_native",
+          "path": "runs/a75_g0.30_control/0104069c3960a0b6/attempt-1796321482483856400",
+          "source": "new_native",
+          "input_sha256": "b6223b950d63d7bf1c8e1b923cfafa0a344f419fe2be519faf530bf180e0747a",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "b40454df1a2730444c5aa89ed899ef5b125a5e92c758d2f673183ccde07001b6",
+            "out.tmn": "c7781c7803a8c336375925b538252de0a5149efdbd8e9219cef4f3a599c16af0",
+            "out.txt": "8788b6cf47393bd630b35bb6e0461d74c3785d162361acfcc09bc4b45d03f9a5"
+          },
+          "native_execution_s": 77.343,
+          "time_step_ct_um": 0.16375,
+          "peak_job_commit_bytes": 575148032
+        },
+        "pair": {
+          "root": "p0_native",
+          "path": "runs/a75_g0.30_pair/4c0daef8e91f25b1/attempt-1796321561937983700",
+          "source": "new_native",
+          "input_sha256": "d5f344a0d7d57e873b00a1d22b4e75a7c8b85e8f573298093ff1e64ef9c30418",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "ba576448c710fe52b0f4fe7d5dc5f300d86021477523f89a8c859993a341ccf1",
+            "out.tmn": "aa512d29d0b6a26eb8ccf568a25c510b0d4e1a5d5f115ada95d7cf1df4b95306",
+            "out.txt": "aeae0520fbd446a2f992f07f4cdeb6b81487fd209f7af406cfd99bedfa508e6c"
+          },
+          "native_execution_s": 70.578,
+          "time_step_ct_um": 0.16375,
+          "peak_job_commit_bytes": 575127552
+        }
+      },
+      "timing": {
+        "control_s": 77.343,
+        "crossing_s": 70.578,
+        "native_variant_seconds_sum": 147.921,
+        "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+      },
+      "identical_native_diagnostic_repeats": [],
+      "independent_candidate": {
+        "isolated_root": {
+          "root": "p0_native",
+          "path": "coordination/diagnostic-native"
+        },
+        "diagnostic_id": "a75_g0.30_fixed_cdt_straight_diagnostic",
+        "changes": {
+          "fdtd_time_step_auto": 0,
+          "fdtd_time_step": 0.109167
+        },
+        "baseline_time_step_ct_um": 0.16375,
+        "only_change": "time-step control; keep the original grid, geometry, domain, cT, ports, source and reference",
+        "expected_variants": {
+          "control": {
+            "input_sha256": "a267a4b425a78b120a43b1a5d4184d172700315ad3b62f6607cf29a05f2ca0c4",
+            "isolated_case_dir": "coarse_dt_fixed/a75_g0.30/control",
+            "roles_in_dispatch_order": 0
+          },
+          "pair": {
+            "input_sha256": "c00cc7f84c9a924e4ab2ee473b33f80042873c3af030bf00fdc7a26fcd834cff",
+            "isolated_case_dir": "coarse_dt_fixed/a75_g0.30/pair",
+            "roles_in_dispatch_order": 1
+          }
+        },
+        "method_status": "deck hashes generated without invoking solver; P1/P3 may plan separate diagnostic invocation",
+        "dependencies": [
+          "a60_g0.30_fixed_cdt_straight_diagnostic"
+        ],
+        "order": [
+          "straight control first; inspect all incident monitors",
+          "matched crossing only after valid control",
+          "if low overlap persists, inspect sampling/source in a distinct diagnostic"
+        ]
+      },
+      "diagnostic_observed_execution_s": null
+    },
+    {
+      "case_id": "a45_g0.30",
+      "angle_deg": 45.0,
+      "grid_um": 0.3,
+      "canonical_status": "failed_quality",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a45_g0.30.json",
+        "sha256": "bc99c066524982e47d9a3840bf5d5b0a99a8067008b3209d9f25da5518eb9e01"
+      },
+      "candidate_state": "independent_diagnostic_pending",
+      "dispatch_owner": "P1",
+      "eligible_for_original_acceptance": false,
+      "preserve_original_files": true,
+      "original_diagnostic_status": "invalid_incident",
+      "center_native_input_overlap_min": 0.0008838882891631409,
+      "required_min_input_overlap": 0.01,
+      "original_variants": {
+        "control": {
+          "root": "p0_native",
+          "path": "runs/a45_g0.30_control/882979582e361013/attempt-1796321640146736700",
+          "source": "new_native",
+          "input_sha256": "72d028f56afd9e6b6418bc2bdedf240227f1ffb875bab7a6d1ea0c086adbfc22",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "f02717db30011bf468839f74cadefe5c0cd23249af219daf8bd8641b36d4da78",
+            "out.tmn": "337aa5294f8fdeeb1ce35ba435d3db06740337f6631bb653c5a202a2f5fb7dab",
+            "out.txt": "e872b41572c11d6e34a62bd385fbce731d42f2500fd932a535902e3cc83b51d7"
+          },
+          "native_execution_s": 72.359,
+          "time_step_ct_um": 0.16375,
+          "peak_job_commit_bytes": 581386240
+        },
+        "pair": {
+          "root": "p0_native",
+          "path": "runs/a45_g0.30_pair/c1e05ced583bd2b2/attempt-1796321714601463600",
+          "source": "new_native",
+          "input_sha256": "785a2bd2c763c827eb153533826d4844b88b31cc5fa1303b20eed1504ab0f532",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "98f9028df71d571007a65991dab668e054d8958c33b22a07cc0191466f615614",
+            "out.tmn": "ed1ae6ba7b3f2b75058e1f94a34adc1e8b4f86800c7dd1895d0bd6b10bbcb717",
+            "out.txt": "503f06cb12fac09e6decb43f3264ba33ec0b37864259c480c3eeca40b4830846"
+          },
+          "native_execution_s": 72.234,
+          "time_step_ct_um": 0.16375,
+          "peak_job_commit_bytes": 580722688
+        }
+      },
+      "timing": {
+        "control_s": 72.359,
+        "crossing_s": 72.234,
+        "native_variant_seconds_sum": 144.593,
+        "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+      },
+      "identical_native_diagnostic_repeats": [],
+      "independent_candidate": {
+        "isolated_root": {
+          "root": "p0_native",
+          "path": "coordination/diagnostic-native"
+        },
+        "diagnostic_id": "a45_g0.30_fixed_cdt_straight_diagnostic",
+        "changes": {
+          "fdtd_time_step_auto": 0,
+          "fdtd_time_step": 0.109167
+        },
+        "baseline_time_step_ct_um": 0.16375,
+        "only_change": "time-step control; keep the original grid, geometry, domain, cT, ports, source and reference",
+        "expected_variants": {
+          "control": {
+            "input_sha256": "47f6cce003a9f2257cb3f2d797ba9316a2a158d15ca8fb9445beacef4a10de52",
+            "isolated_case_dir": "coarse_dt_fixed/a45_g0.30/control",
+            "roles_in_dispatch_order": 0
+          },
+          "pair": {
+            "input_sha256": "3e9de3efd6a9bf39ac7ddae19eaf122dc0a8e5a21b92db940714391047cbf7b0",
+            "isolated_case_dir": "coarse_dt_fixed/a45_g0.30/pair",
+            "roles_in_dispatch_order": 1
+          }
+        },
+        "method_status": "deck hashes generated without invoking solver; P1/P3 may plan separate diagnostic invocation",
+        "dependencies": [
+          "a60_g0.30_fixed_cdt_straight_diagnostic"
+        ],
+        "order": [
+          "straight control first; inspect all incident monitors",
+          "matched crossing only after valid control",
+          "if low overlap persists, inspect sampling/source in a distinct diagnostic"
+        ]
+      },
+      "diagnostic_observed_execution_s": null
+    },
+    {
+      "case_id": "a90_g0.30",
+      "angle_deg": 90.0,
+      "grid_um": 0.3,
+      "canonical_status": "failed_quality",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a90_g0.30.json",
+        "sha256": "bf2aa4468482b694c68a944dd104251bd530b7565b935836fa9464691985b16a"
+      },
+      "candidate_state": "independent_diagnostic_pending",
+      "dispatch_owner": "P1",
+      "eligible_for_original_acceptance": false,
+      "preserve_original_files": true,
+      "original_diagnostic_status": "invalid_incident",
+      "center_native_input_overlap_min": 0.0008838882891631409,
+      "required_min_input_overlap": 0.01,
+      "original_variants": {
+        "control": {
+          "root": "p0_native",
+          "path": "runs/a90_g0.30_control/540291962e6feba6/attempt-1796321794307650000",
+          "source": "new_native",
+          "input_sha256": "592f815c784b013c6eaeab5cb8233fec5ad9ed1b5cd307f6139107ec5e09f465",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "2682a0f963f5b95c151c659261c700984baad28df5ab818d4f98f3a8b1d417ce",
+            "out.tmn": "1d0e46964fc52694eff416d82f46a4add4278d8fc05d706f6675eefec166ee1e",
+            "out.txt": "9a5170f96607a86f9260c663902850744e99564f5681772ab365b2d668677022"
+          },
+          "native_execution_s": 69.094,
+          "time_step_ct_um": 0.16375,
+          "peak_job_commit_bytes": 568934400
+        },
+        "pair": {
+          "root": "p0_native",
+          "path": "runs/a90_g0.30_pair/7d8663f3ce152c06/attempt-1796321865511204700",
+          "source": "new_native",
+          "input_sha256": "3c9636970359c47ffb9feb0fbb88bbc01e3eb013713eec676f7a1bee84f39879",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "c3ec8c5ad7d948436a069e8a113579f71277fc9e805e660bef0767e423ab4acc",
+            "out.tmn": "07bc483542f935d576d410b2ffbb2a9332b3935ddaf4146238b395c8cc011ba2",
+            "out.txt": "3a0fbc2a8a2987b010a30f7e8e58695357659c9f732efe41c623759450bcf960"
+          },
+          "native_execution_s": 68.86,
+          "time_step_ct_um": 0.16375,
+          "peak_job_commit_bytes": 568881152
+        }
+      },
+      "timing": {
+        "control_s": 69.094,
+        "crossing_s": 68.86,
+        "native_variant_seconds_sum": 137.954,
+        "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+      },
+      "identical_native_diagnostic_repeats": [],
+      "independent_candidate": {
+        "isolated_root": {
+          "root": "p0_native",
+          "path": "coordination/diagnostic-native"
+        },
+        "diagnostic_id": "a90_g0.30_fixed_cdt_straight_diagnostic",
+        "changes": {
+          "fdtd_time_step_auto": 0,
+          "fdtd_time_step": 0.109167
+        },
+        "baseline_time_step_ct_um": 0.16375,
+        "only_change": "time-step control; keep the original grid, geometry, domain, cT, ports, source and reference",
+        "expected_variants": {
+          "control": {
+            "input_sha256": "5e992053508e1ac77a256d445df3d548e111f587639a2c8d702c59300244e590",
+            "isolated_case_dir": "coarse_dt_fixed/a90_g0.30/control",
+            "roles_in_dispatch_order": 0
+          },
+          "pair": {
+            "input_sha256": "c5014f81543eb45f8d39b8b9dfc48c0f64d7332bd1b82897d52f33bc7f3e8da6",
+            "isolated_case_dir": "coarse_dt_fixed/a90_g0.30/pair",
+            "roles_in_dispatch_order": 1
+          }
+        },
+        "method_status": "deck hashes generated without invoking solver; P1/P3 may plan separate diagnostic invocation",
+        "dependencies": [
+          "a60_g0.30_fixed_cdt_straight_diagnostic"
+        ],
+        "order": [
+          "straight control first; inspect all incident monitors",
+          "matched crossing only after valid control",
+          "if low overlap persists, inspect sampling/source in a distinct diagnostic"
+        ]
+      },
+      "diagnostic_observed_execution_s": null
+    },
+    {
+      "case_id": "a60_g0.32",
+      "angle_deg": 60.0,
+      "grid_um": 0.32,
+      "canonical_status": "failed_quality",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a60_g0.32.json",
+        "sha256": "13872602244c27d600f7e3a47275c35e942ceace9d1fa3483377d91c47407b6c"
+      },
+      "candidate_state": "independent_diagnostic_pending",
+      "dispatch_owner": "P1",
+      "eligible_for_original_acceptance": false,
+      "preserve_original_files": true,
+      "original_diagnostic_status": "invalid_incident",
+      "center_native_input_overlap_min": 0.0002253756785311542,
+      "required_min_input_overlap": 0.01,
+      "original_variants": {
+        "control": {
+          "root": "p0_native",
+          "path": "runs/a60_g0.32_control/dfa34edbd281e2ff/attempt-1796322049953107100",
+          "source": "new_native",
+          "input_sha256": "28159864fc70497d8913d77ce7a62a11db3278f74d82dde8900bd8c989dd041d",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "e18d0736ad1b69e7d69f3c27f35286f41bc37b0011b02fe486f8f104770161be",
+            "out.tmn": "e2eaecce09002ae07ed6c7a8a9adaedf74a6aa1e480dfbdc5e7c433e9231a571",
+            "out.txt": "9e17908a8fd308ac196f4f717924bfde6edac075fd6d15dc8aa250a9a9a82554"
+          },
+          "native_execution_s": 65.578,
+          "time_step_ct_um": 0.16375,
+          "peak_job_commit_bytes": 552378368
+        },
+        "pair": {
+          "root": "p0_native",
+          "path": "runs/a60_g0.32_pair/32c893688ffbe0b2/attempt-1796322117634607800",
+          "source": "new_native",
+          "input_sha256": "63aec2780aab38251f502d59ad5d67f143ee0021274987b8c96cf48276b36a14",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "1695f489ccf8de98cdd3b318c4eeedf5d25fa7c23def534c79e9a4c168891fc5",
+            "out.tmn": "641729b7f760d46e19c72f5350d41b9260a386e74fd2aa2d45ac74a9c0e7bcf4",
+            "out.txt": "d6b13e197a0e2b33dfa91077b8bd610f9a6dc8162684dc811fc325bae4bd6a2a"
+          },
+          "native_execution_s": 66.031,
+          "time_step_ct_um": 0.16375,
+          "peak_job_commit_bytes": 552509440
+        }
+      },
+      "timing": {
+        "control_s": 65.578,
+        "crossing_s": 66.031,
+        "native_variant_seconds_sum": 131.609,
+        "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+      },
+      "identical_native_diagnostic_repeats": [
+        {
+          "status": "native_quality_repeat",
+          "outcome": "failed_quality",
+          "reason": "Central incident or through overlap invalid",
+          "variants": {
+            "control": {
+              "evidence_path": "quality-repeat/runs/a60_g0.32_control/dfa34edbd281e2ff/attempt-1796322773709596700",
+              "input_sha256": "28159864fc70497d8913d77ce7a62a11db3278f74d82dde8900bd8c989dd041d",
+              "output_sha256": {
+                "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+                "out.ptm": "e18d0736ad1b69e7d69f3c27f35286f41bc37b0011b02fe486f8f104770161be",
+                "out.tmn": "e2eaecce09002ae07ed6c7a8a9adaedf74a6aa1e480dfbdc5e7c433e9231a571",
+                "out.txt": "9e17908a8fd308ac196f4f717924bfde6edac075fd6d15dc8aa250a9a9a82554"
+              },
+              "mpi_ranks": 4,
+              "time_step_ct_um": 0.16375,
+              "final_ct_um": 149.995,
+              "execution_seconds": 65.469,
+              "center_incident_tail_early": [
+                0.0002253756785311542,
+                0.00037707327729005123
+              ],
+              "monitor_sha_matches_original": true
+            },
+            "pair": {
+              "evidence_path": "quality-repeat/runs/a60_g0.32_pair/32c893688ffbe0b2/attempt-1796322841274430000",
+              "input_sha256": "63aec2780aab38251f502d59ad5d67f143ee0021274987b8c96cf48276b36a14",
+              "output_sha256": {
+                "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+                "out.ptm": "1695f489ccf8de98cdd3b318c4eeedf5d25fa7c23def534c79e9a4c168891fc5",
+                "out.tmn": "641729b7f760d46e19c72f5350d41b9260a386e74fd2aa2d45ac74a9c0e7bcf4",
+                "out.txt": "d6b13e197a0e2b33dfa91077b8bd610f9a6dc8162684dc811fc325bae4bd6a2a"
+              },
+              "mpi_ranks": 4,
+              "time_step_ct_um": 0.16375,
+              "final_ct_um": 149.995,
+              "execution_seconds": 65.5,
+              "center_incident_tail_early": [
+                0.0002258097295946518,
+                0.00037772827578907563
+              ],
+              "monitor_sha_matches_original": true
+            }
+          }
+        }
+      ],
+      "independent_candidate": {
+        "isolated_root": {
+          "root": "p0_native",
+          "path": "coordination/diagnostic-native"
+        },
+        "diagnostic_id": "a60_g0.32_fixed_cdt_straight_diagnostic",
+        "changes": {
+          "fdtd_time_step_auto": 0,
+          "fdtd_time_step": 0.109167
+        },
+        "baseline_time_step_ct_um": 0.16375,
+        "only_change": "time-step control; keep the original grid, geometry, domain, cT, ports, source and reference",
+        "expected_variants": {
+          "control": {
+            "input_sha256": "bd5d1f09f9a0a425be6ec75ae93c99d1108962fe37678f008e79eb2d39d7206a",
+            "isolated_case_dir": "coarse_dt_fixed/a60_g0.32/control",
+            "roles_in_dispatch_order": 0
+          },
+          "pair": {
+            "input_sha256": "59c25325f9f1a1e3ff7e01af9667b495965b53c28b9c927621d91ec548bdf8da",
+            "isolated_case_dir": "coarse_dt_fixed/a60_g0.32/pair",
+            "roles_in_dispatch_order": 1
+          }
+        },
+        "method_status": "deck hashes generated without invoking solver; P1/P3 may plan separate diagnostic invocation",
+        "dependencies": [],
+        "order": [
+          "straight control first; inspect all incident monitors",
+          "matched crossing only after valid control",
+          "if low overlap persists, inspect sampling/source in a distinct diagnostic"
+        ]
+      },
+      "diagnostic_observed_execution_s": null
+    },
+    {
+      "case_id": "a75_g0.32",
+      "angle_deg": 75.0,
+      "grid_um": 0.32,
+      "canonical_status": "failed_quality",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a75_g0.32.json",
+        "sha256": "1ab6628f9ab509d57ac3b646f2be05fb890f690e482df3e4691b806da8934b45"
+      },
+      "candidate_state": "independent_diagnostic_pending",
+      "dispatch_owner": "P1",
+      "eligible_for_original_acceptance": false,
+      "preserve_original_files": true,
+      "original_diagnostic_status": "invalid_incident",
+      "center_native_input_overlap_min": 0.0002242613210432566,
+      "required_min_input_overlap": 0.01,
+      "original_variants": {
+        "control": {
+          "root": "p0_native",
+          "path": "runs/a75_g0.32_control/51a0032abf0b7ed1/attempt-1796322191073494300",
+          "source": "new_native",
+          "input_sha256": "d33ef359d1f8ed2e15004bef17f2f95543270ff098223649f77e54eefa305af3",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "b40454df1a2730444c5aa89ed899ef5b125a5e92c758d2f673183ccde07001b6",
+            "out.tmn": "7dd2ac1005a9e3d39fab1072761d5ffee786b490e2c6ba5edbdddca1f3292bef",
+            "out.txt": "7137248b83d322b1a460146b531dba5f81ecd3bd670d72ac3bf3974146180b11"
+          },
+          "native_execution_s": 64.344,
+          "time_step_ct_um": 0.16375,
+          "peak_job_commit_bytes": 548610048
+        },
+        "pair": {
+          "root": "p0_native",
+          "path": "runs/a75_g0.32_pair/cf582451faab4908/attempt-1796322257534787700",
+          "source": "new_native",
+          "input_sha256": "1abbab47768fde3acfc75ce04429a04a2cb38b43270ab241347860226168713b",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "ba576448c710fe52b0f4fe7d5dc5f300d86021477523f89a8c859993a341ccf1",
+            "out.tmn": "f416abe99c1defc31568118c9b576d993edd94f58d837f9c87360203ee295343",
+            "out.txt": "4d23c981c0d2d9664f6a260441faaf05dceaf5537d2549f0f01ad5993dbce077"
+          },
+          "native_execution_s": 64.156,
+          "time_step_ct_um": 0.16375,
+          "peak_job_commit_bytes": 548945920
+        }
+      },
+      "timing": {
+        "control_s": 64.344,
+        "crossing_s": 64.156,
+        "native_variant_seconds_sum": 128.5,
+        "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+      },
+      "identical_native_diagnostic_repeats": [],
+      "independent_candidate": {
+        "isolated_root": {
+          "root": "p0_native",
+          "path": "coordination/diagnostic-native"
+        },
+        "diagnostic_id": "a75_g0.32_fixed_cdt_straight_diagnostic",
+        "changes": {
+          "fdtd_time_step_auto": 0,
+          "fdtd_time_step": 0.109167
+        },
+        "baseline_time_step_ct_um": 0.16375,
+        "only_change": "time-step control; keep the original grid, geometry, domain, cT, ports, source and reference",
+        "expected_variants": {
+          "control": {
+            "input_sha256": "974aaca15ef0946bd9e1bc631e24c7ff264c00d815b01f448c97accc988c075f",
+            "isolated_case_dir": "coarse_dt_fixed/a75_g0.32/control",
+            "roles_in_dispatch_order": 0
+          },
+          "pair": {
+            "input_sha256": "6b03370aae1c9152957bc19f9889fec923f6129a8970ba9a054e8e464a0be8ec",
+            "isolated_case_dir": "coarse_dt_fixed/a75_g0.32/pair",
+            "roles_in_dispatch_order": 1
+          }
+        },
+        "method_status": "deck hashes generated without invoking solver; P1/P3 may plan separate diagnostic invocation",
+        "dependencies": [
+          "a60_g0.32_fixed_cdt_straight_diagnostic"
+        ],
+        "order": [
+          "straight control first; inspect all incident monitors",
+          "matched crossing only after valid control",
+          "if low overlap persists, inspect sampling/source in a distinct diagnostic"
+        ]
+      },
+      "diagnostic_observed_execution_s": null
+    },
+    {
+      "case_id": "a45_g0.32",
+      "angle_deg": 45.0,
+      "grid_um": 0.32,
+      "canonical_status": "failed_quality",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a45_g0.32.json",
+        "sha256": "d93f018ed29597349b90fcec4da87871e782abcae2458ab34198f09e886e7d54"
+      },
+      "candidate_state": "independent_diagnostic_pending",
+      "dispatch_owner": "P1",
+      "eligible_for_original_acceptance": false,
+      "preserve_original_files": true,
+      "original_diagnostic_status": "invalid_incident",
+      "center_native_input_overlap_min": 0.0002253756785311542,
+      "required_min_input_overlap": 0.01,
+      "original_variants": {
+        "control": {
+          "root": "p0_native",
+          "path": "runs/a45_g0.32_control/5708999159b547aa/attempt-1796322329135355500",
+          "source": "new_native",
+          "input_sha256": "7d8b1b9bfd8edd8e6fcfc1a1b048d93dba6ee60b85cfc74dfd79e1ca7f2b6448",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "f02717db30011bf468839f74cadefe5c0cd23249af219daf8bd8641b36d4da78",
+            "out.tmn": "5a9306d438e31a2d1c9db830e4cf211889eda8ef01461b62ee50c684fe4674c1",
+            "out.txt": "23bdeb83a7919361fc2001aafa240aa4398b54e95133ab21f5d3fb4429480d02"
+          },
+          "native_execution_s": 66.437,
+          "time_step_ct_um": 0.16375,
+          "peak_job_commit_bytes": 554012672
+        },
+        "pair": {
+          "root": "p0_native",
+          "path": "runs/a45_g0.32_pair/71a3a2f4be37feab/attempt-1796322397692842400",
+          "source": "new_native",
+          "input_sha256": "de00efdbda40fdfe6ea6b0b1ffcc7c40c5ba6023d549ec060de6ce8af2476a4d",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "98f9028df71d571007a65991dab668e054d8958c33b22a07cc0191466f615614",
+            "out.tmn": "8c6c372fdd1dbf42088cb11637c8204f555b8badf2c1c00c0325291cd68572a5",
+            "out.txt": "3c62b5edb84985afabde4ef2238995c4ba29f96d12c7aec61ccfb3fa429bb1a5"
+          },
+          "native_execution_s": 66.437,
+          "time_step_ct_um": 0.16375,
+          "peak_job_commit_bytes": 553410560
+        }
+      },
+      "timing": {
+        "control_s": 66.437,
+        "crossing_s": 66.437,
+        "native_variant_seconds_sum": 132.874,
+        "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+      },
+      "identical_native_diagnostic_repeats": [],
+      "independent_candidate": {
+        "isolated_root": {
+          "root": "p0_native",
+          "path": "coordination/diagnostic-native"
+        },
+        "diagnostic_id": "a45_g0.32_fixed_cdt_straight_diagnostic",
+        "changes": {
+          "fdtd_time_step_auto": 0,
+          "fdtd_time_step": 0.109167
+        },
+        "baseline_time_step_ct_um": 0.16375,
+        "only_change": "time-step control; keep the original grid, geometry, domain, cT, ports, source and reference",
+        "expected_variants": {
+          "control": {
+            "input_sha256": "e5cf33d2388a56cccb9e56f71c1d404cd66d8c3143f5a3a9d6d1de86f105f4ad",
+            "isolated_case_dir": "coarse_dt_fixed/a45_g0.32/control",
+            "roles_in_dispatch_order": 0
+          },
+          "pair": {
+            "input_sha256": "322d3e14ca1585d95273fafce6dc11066d9670b856ab133a01260dc8adcf0d6b",
+            "isolated_case_dir": "coarse_dt_fixed/a45_g0.32/pair",
+            "roles_in_dispatch_order": 1
+          }
+        },
+        "method_status": "deck hashes generated without invoking solver; P1/P3 may plan separate diagnostic invocation",
+        "dependencies": [
+          "a60_g0.32_fixed_cdt_straight_diagnostic"
+        ],
+        "order": [
+          "straight control first; inspect all incident monitors",
+          "matched crossing only after valid control",
+          "if low overlap persists, inspect sampling/source in a distinct diagnostic"
+        ]
+      },
+      "diagnostic_observed_execution_s": null
+    },
+    {
+      "case_id": "a90_g0.32",
+      "angle_deg": 90.0,
+      "grid_um": 0.32,
+      "canonical_status": "failed_quality",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a90_g0.32.json",
+        "sha256": "821e3ab59d2bb2fd1b20b18afa2d1efeb0519f3c311d7bd122fc8b823c4f68fc"
+      },
+      "candidate_state": "independent_diagnostic_pending",
+      "dispatch_owner": "P1",
+      "eligible_for_original_acceptance": false,
+      "preserve_original_files": true,
+      "original_diagnostic_status": "invalid_incident",
+      "center_native_input_overlap_min": 0.0002253756785311542,
+      "required_min_input_overlap": 0.01,
+      "original_variants": {
+        "control": {
+          "root": "p0_native",
+          "path": "runs/a90_g0.32_control/277fb2bcad32b92a/attempt-1796322471457898600",
+          "source": "new_native",
+          "input_sha256": "0e38ad03e1df06a46b55e15a5dd4ad6a6f33276e599df343b9bc60b77d3c0f7a",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "2682a0f963f5b95c151c659261c700984baad28df5ab818d4f98f3a8b1d417ce",
+            "out.tmn": "7c39035dab9c8257fe1ee5da446485d14f0380ac62abfddf81e9a17eb679bbba",
+            "out.txt": "c7610ff9dec9e317d201beacb0014a5b8b08dd665a10972093660a4eb549bebb"
+          },
+          "native_execution_s": 63.219,
+          "time_step_ct_um": 0.16375,
+          "peak_job_commit_bytes": 541458432
+        },
+        "pair": {
+          "root": "p0_native",
+          "path": "runs/a90_g0.32_pair/76fc997a2d820afc/attempt-1796322536785017900",
+          "source": "new_native",
+          "input_sha256": "78252d86e4c3bb81e6416564f25bf35924c760e2117a228238a5d9cc96b2f8a1",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "c3ec8c5ad7d948436a069e8a113579f71277fc9e805e660bef0767e423ab4acc",
+            "out.tmn": "78a0779fc7741baf14d1cc1137c8722c2e04f481bb31dae1689f3c13a1a1778d",
+            "out.txt": "28431f92acf38f18a6a26e1c513fd13af39b0f4ce66c5ccb2429b6d770fc6673"
+          },
+          "native_execution_s": 62.735,
+          "time_step_ct_um": 0.16375,
+          "peak_job_commit_bytes": 541687808
+        }
+      },
+      "timing": {
+        "control_s": 63.219,
+        "crossing_s": 62.735,
+        "native_variant_seconds_sum": 125.954,
+        "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+      },
+      "identical_native_diagnostic_repeats": [],
+      "independent_candidate": {
+        "isolated_root": {
+          "root": "p0_native",
+          "path": "coordination/diagnostic-native"
+        },
+        "diagnostic_id": "a90_g0.32_fixed_cdt_straight_diagnostic",
+        "changes": {
+          "fdtd_time_step_auto": 0,
+          "fdtd_time_step": 0.109167
+        },
+        "baseline_time_step_ct_um": 0.16375,
+        "only_change": "time-step control; keep the original grid, geometry, domain, cT, ports, source and reference",
+        "expected_variants": {
+          "control": {
+            "input_sha256": "2fd4d29fde0be13767798e7bd438b8351f1b0d099e967b027f51a9f4ac31045a",
+            "isolated_case_dir": "coarse_dt_fixed/a90_g0.32/control",
+            "roles_in_dispatch_order": 0
+          },
+          "pair": {
+            "input_sha256": "0735f1d79efbba45e21a5dd8b4e19197208536d4dceafa463211901d26b68656",
+            "isolated_case_dir": "coarse_dt_fixed/a90_g0.32/pair",
+            "roles_in_dispatch_order": 1
+          }
+        },
+        "method_status": "deck hashes generated without invoking solver; P1/P3 may plan separate diagnostic invocation",
+        "dependencies": [
+          "a60_g0.32_fixed_cdt_straight_diagnostic"
+        ],
+        "order": [
+          "straight control first; inspect all incident monitors",
+          "matched crossing only after valid control",
+          "if low overlap persists, inspect sampling/source in a distinct diagnostic"
+        ]
+      },
+      "diagnostic_observed_execution_s": null
+    }
+  ],
+  "accepted_cases": [
+    {
+      "case_id": "a60_g0.24",
+      "angle_deg": 60.0,
+      "grid_um": 0.24,
+      "canonical_status": "strict_history",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a60_g0.24.json",
+        "sha256": "d0b1f1e2aa986c953134a9ef9a4f21fb41834f79384a5445fad2908392173ec5"
+      },
+      "dispatch": false,
+      "variants": {
+        "control": {
+          "root": "phase3_history",
+          "path": "02_fullwave_convergence/a60_g0.24_8bb321b94883_control/16100ab2b061d141/attempt-1796056264916199200",
+          "source": "strict_history",
+          "input_sha256": "39c107eb83da61ba9d97ba549e1f5ddc1e74ce4f102ec83b825e34733bc37695",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "e18d0736ad1b69e7d69f3c27f35286f41bc37b0011b02fe486f8f104770161be",
+            "out.tmn": "753b900dcbfeb78be1c3797354990f7225f6edba1fd300c6fdafce243cb7da14",
+            "out.txt": "7b600cbb055ab816c6c20378d69dd1252426aac1e58659c5a27d558adbb6d105"
+          },
+          "native_execution_s": 288.562,
+          "time_step_ct_um": 0.109167,
+          "peak_job_commit_bytes": null
+        },
+        "pair": {
+          "root": "phase3_history",
+          "path": "02_fullwave_convergence/a60_g0.24_8bb321b94883_pair/d97d57cdb5d0081e/attempt-1796056553640403500",
+          "source": "strict_history",
+          "input_sha256": "9ca3a1fc499a96a562af948e391584d5bc367b23fc017db7e38a4cad21b5a5c6",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "1695f489ccf8de98cdd3b318c4eeedf5d25fa7c23def534c79e9a4c168891fc5",
+            "out.tmn": "5e64bb7c1a8c91a322c1794fcaa58fe5a3ffbb2fc3f1484ef5d54c6583065340",
+            "out.txt": "68840652795836c7d8e2812c7a13d2eefa0590bd9d9200b0476ccba50e31cf4a"
+          },
+          "native_execution_s": 294.5,
+          "time_step_ct_um": 0.109167,
+          "peak_job_commit_bytes": null
+        }
+      },
+      "timing": {
+        "control_s": 288.562,
+        "crossing_s": 294.5,
+        "native_variant_seconds_sum": 583.062,
+        "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+      }
+    },
+    {
+      "case_id": "a75_g0.24",
+      "angle_deg": 75.0,
+      "grid_um": 0.24,
+      "canonical_status": "strict_history",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a75_g0.24.json",
+        "sha256": "e1bca0990f7ec5651ce40b330b8b9df0d7ba585a5d142cf77d836a5e4fd8bf51"
+      },
+      "dispatch": false,
+      "variants": {
+        "control": {
+          "root": "phase3_history",
+          "path": "02_fullwave_convergence/a75_g0.24_98a600ce6022_control/b81d5d5a324d5cf2/attempt-1796056848333330200",
+          "source": "strict_history",
+          "input_sha256": "58b0a45debdc1b0251eb11e8a5ec356defc1485d496f3c604f480bec5e8ba87d",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "b40454df1a2730444c5aa89ed899ef5b125a5e92c758d2f673183ccde07001b6",
+            "out.tmn": "42d2e2a43c549f0b2dd46c28506c2f7159dcb48b9eca2269a184d829a2835e6e",
+            "out.txt": "bdc4b4fe89bc67be671185b14e1c1e98401a0ad950e91625b4f4cfbcc83c1111"
+          },
+          "native_execution_s": 268.063,
+          "time_step_ct_um": 0.109167,
+          "peak_job_commit_bytes": null
+        },
+        "pair": {
+          "root": "phase3_history",
+          "path": "02_fullwave_convergence/a75_g0.24_98a600ce6022_pair/8149c3810630f998/attempt-1796057116575751900",
+          "source": "strict_history",
+          "input_sha256": "7e3a86f42efd0afafb47d0cb01ac796e851b310ac1e86469ed71963cd916b2b6",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "ba576448c710fe52b0f4fe7d5dc5f300d86021477523f89a8c859993a341ccf1",
+            "out.tmn": "8432b48cd7407d2d69eb40f653d0b8fc1994b199a4a834e1af7d7c3db815701a",
+            "out.txt": "2477f16a81fd54d25db11aec78f00137437cca4a68ba35c017d989095757ee27"
+          },
+          "native_execution_s": 306.578,
+          "time_step_ct_um": 0.109167,
+          "peak_job_commit_bytes": null
+        }
+      },
+      "timing": {
+        "control_s": 268.063,
+        "crossing_s": 306.578,
+        "native_variant_seconds_sum": 574.641,
+        "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+      }
+    },
+    {
+      "case_id": "a60_g0.18",
+      "angle_deg": 60.0,
+      "grid_um": 0.18,
+      "canonical_status": "new_native",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a60_g0.18.json",
+        "sha256": "d5a5f6a0d18d5a2d4505eb6f056a11bddd50f486667f231069605b5d8e063666"
+      },
+      "dispatch": false,
+      "variants": {
+        "control": {
+          "root": "p0_native",
+          "path": "runs/a60_g0.18_control/5a567b101689d09a/attempt-1796292863640201000",
+          "source": "new_native",
+          "input_sha256": "70538b184308f46d2761b9b3f9a25013fa1c40adb1c2ccf3353d552b9fd3fed4",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "e18d0736ad1b69e7d69f3c27f35286f41bc37b0011b02fe486f8f104770161be",
+            "out.tmn": "d12aa860b2947ed15656a440d7aebd244e643a5fbcd6765c61ce403fa8f1067d",
+            "out.txt": "fd5d2627ddf541c4db1c3c8e3a77b0e4fba2a0d544093669359f67e7c2318d79"
+          },
+          "native_execution_s": 247.453,
+          "time_step_ct_um": 0.081875,
+          "peak_job_commit_bytes": 956456960
+        },
+        "pair": {
+          "root": "p0_native",
+          "path": "runs/a60_g0.18_pair/576670a7d652bddc/attempt-1796293113186431800",
+          "source": "new_native",
+          "input_sha256": "dc2da37ad313cfe321da8b97873378ac1aace9ede83aa1a7f8609365a6913492",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "1695f489ccf8de98cdd3b318c4eeedf5d25fa7c23def534c79e9a4c168891fc5",
+            "out.tmn": "9c7e64683cbc158c9b9f54a749c7f046316c7d06c4d0dced29f5c2fe9d0dc69b",
+            "out.txt": "f1662656fd1a7fd37adb8dd01470371e0302d988aef006ec12dbab277fd05ec4"
+          },
+          "native_execution_s": 240.937,
+          "time_step_ct_um": 0.081875,
+          "peak_job_commit_bytes": 956203008
+        }
+      },
+      "timing": {
+        "control_s": 247.453,
+        "crossing_s": 240.937,
+        "native_variant_seconds_sum": 488.39,
+        "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+      }
+    },
+    {
+      "case_id": "a75_g0.18",
+      "angle_deg": 75.0,
+      "grid_um": 0.18,
+      "canonical_status": "new_native",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a75_g0.18.json",
+        "sha256": "0f7b65011b57f264e340ec96b77f601e12b142fb749298ec63f4b2c5706ed25b"
+      },
+      "dispatch": false,
+      "variants": {
+        "control": {
+          "root": "p0_native",
+          "path": "runs/a75_g0.18_control/c82b3f5adffdfa75/attempt-1796293356235741900",
+          "source": "new_native",
+          "input_sha256": "17ef4a226cb3a2dfe8a33781e8e0395e98b570b6369d35dd2e2ffe7a30301fba",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "b40454df1a2730444c5aa89ed899ef5b125a5e92c758d2f673183ccde07001b6",
+            "out.tmn": "996a03a53494a3dea0a21bb1a4e1b8596bd9ae9e87c720fc263fe052ea564c1a",
+            "out.txt": "44eca5086b08d6e6851e8a3003fa57b0794809fbab4e648bb3a68d7759c8e195"
+          },
+          "native_execution_s": 229.234,
+          "time_step_ct_um": 0.081875,
+          "peak_job_commit_bytes": 944635904
+        },
+        "pair": {
+          "root": "p0_native",
+          "path": "runs/a75_g0.18_pair/e19723b23eef9aab/attempt-1796293587582737700",
+          "source": "new_native",
+          "input_sha256": "995c55fc6a19d0c01c9724753427cad4c0c4dc9222d7b6a4eb9c81ec20a4ed4f",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "ba576448c710fe52b0f4fe7d5dc5f300d86021477523f89a8c859993a341ccf1",
+            "out.tmn": "a6baac0ebbe78e82443d821a24aa0f5d87f1d5db97e31663d21d01500e9bffe1",
+            "out.txt": "b603a1dd50a1e8f426e2f1a1c7f584791b5a00f82a225ccaa7e456782e4a4806"
+          },
+          "native_execution_s": 228.078,
+          "time_step_ct_um": 0.081875,
+          "peak_job_commit_bytes": 944738304
+        }
+      },
+      "timing": {
+        "control_s": 229.234,
+        "crossing_s": 228.078,
+        "native_variant_seconds_sum": 457.312,
+        "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+      }
+    },
+    {
+      "case_id": "a60_g0.15",
+      "angle_deg": 60.0,
+      "grid_um": 0.15,
+      "canonical_status": "new_native",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a60_g0.15.json",
+        "sha256": "1febb6aa4619c877a6861e40777f900bea0635c81554452afa409a99dd996c84"
+      },
+      "dispatch": false,
+      "variants": {
+        "control": {
+          "root": "p0_native",
+          "path": "runs/a60_g0.15_control/a62075cb638d9b11/attempt-1796293817757538100",
+          "source": "new_native",
+          "input_sha256": "4df31c9e283c316bba3ce1d3b341f7d1f04b3b7a6182391cf4405f902f53b449",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "e18d0736ad1b69e7d69f3c27f35286f41bc37b0011b02fe486f8f104770161be",
+            "out.tmn": "0b9bf3fb973342b42618d9ccb575a3003a3d27e2b57485b1103e22ec90ea1d3e",
+            "out.txt": "0a7df3a0fbdb91eb21ae35bea3550060bacad05a8aa136613f174ee1ab00409f"
+          },
+          "native_execution_s": 359.094,
+          "time_step_ct_um": 0.081875,
+          "peak_job_commit_bytes": 1268346880
+        },
+        "pair": {
+          "root": "p0_native",
+          "path": "runs/a60_g0.15_pair/efc7c2d576457b45/attempt-1796294178962505100",
+          "source": "new_native",
+          "input_sha256": "8d77bc88060ec48be1954e5b85f108b4862af4ab43442d1fd2952b9918e88dc1",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "1695f489ccf8de98cdd3b318c4eeedf5d25fa7c23def534c79e9a4c168891fc5",
+            "out.tmn": "65a7edc9b0bd79ee7493f14c531800cf57f01a2a859528ef6d944df67ef178ca",
+            "out.txt": "9a8b4ccbbcc971127710b759440f2ac29a4a91411d97cd5d59bd7c94bfceb4a8"
+          },
+          "native_execution_s": 358.344,
+          "time_step_ct_um": 0.081875,
+          "peak_job_commit_bytes": 1268297728
+        }
+      },
+      "timing": {
+        "control_s": 359.094,
+        "crossing_s": 358.344,
+        "native_variant_seconds_sum": 717.438,
+        "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+      }
+    },
+    {
+      "case_id": "a75_g0.15",
+      "angle_deg": 75.0,
+      "grid_um": 0.15,
+      "canonical_status": "new_native",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a75_g0.15.json",
+        "sha256": "22ea290ae5b1092b737a90a890e8b41c6403792275fcbe3969d6cc57eeb10d2d"
+      },
+      "dispatch": false,
+      "variants": {
+        "control": {
+          "root": "p0_native",
+          "path": "runs/a75_g0.15_control/5c6234d6648be50c/attempt-1796294539400684000",
+          "source": "new_native",
+          "input_sha256": "21a31f88e01937abd7fabfc92d4e241cb05cb8837d206673f0d4b5cc3efd2df9",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "b40454df1a2730444c5aa89ed899ef5b125a5e92c758d2f673183ccde07001b6",
+            "out.tmn": "627a93839f999fba8088752ff3c93ccfcaef7d970935b4036b40052b6267da62",
+            "out.txt": "16419a7dfe3519d26edee045584d8d87caddc1aa2394d2b4bf4a0f5e0501d7cd"
+          },
+          "native_execution_s": 347.39,
+          "time_step_ct_um": 0.081875,
+          "peak_job_commit_bytes": 1250807808
+        },
+        "pair": {
+          "root": "p0_native",
+          "path": "runs/a75_g0.15_pair/e9ea07c2d302396b/attempt-1796294888893879800",
+          "source": "new_native",
+          "input_sha256": "aaa619abbace81eb888136fc6dc13413aaf0318ee5545ad6ed4a6fd86288c3d1",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "ba576448c710fe52b0f4fe7d5dc5f300d86021477523f89a8c859993a341ccf1",
+            "out.tmn": "4314e45fa8f47a3c973e26e4938ad6541ed9db664c827c4b17a8a05ae85fe84d",
+            "out.txt": "23c9e3f79b3e10bbc7c16b8b13c774469f5399cc5493f2bc0f591a8133dbedad"
+          },
+          "native_execution_s": 341.437,
+          "time_step_ct_um": 0.081875,
+          "peak_job_commit_bytes": 1251127296
+        }
+      },
+      "timing": {
+        "control_s": 347.39,
+        "crossing_s": 341.437,
+        "native_variant_seconds_sum": 688.827,
+        "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+      }
+    },
+    {
+      "case_id": "a60_g0.12",
+      "angle_deg": 60.0,
+      "grid_um": 0.12,
+      "canonical_status": "new_native",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a60_g0.12.json",
+        "sha256": "077ff1a26c4368acdd890ae31df6dfdb3ee2fbf1a045338d1e29bc7de2cab76e"
+      },
+      "dispatch": false,
+      "variants": {
+        "control": {
+          "root": "p0_native",
+          "path": "runs/a60_g0.12_control/44f6217f346c4705/attempt-1796295232442274900",
+          "source": "new_native",
+          "input_sha256": "1f33a2fe83b953c5bb170f7f26146184b7015a52999b02726d364d74a9a67c85",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "e18d0736ad1b69e7d69f3c27f35286f41bc37b0011b02fe486f8f104770161be",
+            "out.tmn": "5ba70cdf933c8374252b43ede95b41584d86a11292eca0e8277e07a7432d7eae",
+            "out.txt": "ba1ed2700add8413029159ec3fd0c47b0c88ffcd7b5b383b6ebf28f5b380509b"
+          },
+          "native_execution_s": 654.437,
+          "time_step_ct_um": 0.0655,
+          "peak_job_commit_bytes": 1936564224
+        },
+        "pair": {
+          "root": "p0_native",
+          "path": "runs/a60_g0.12_pair/a8534d4101633972/attempt-1796297788532373700",
+          "source": "new_native",
+          "input_sha256": "65703d1fda35d0b23c4f37d61db5072b009a10062ac136ec9cc41f20166375ec",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "1695f489ccf8de98cdd3b318c4eeedf5d25fa7c23def534c79e9a4c168891fc5",
+            "out.tmn": "50fc59f511373d5aea399265377daa7f4c0f62e5233d6ad4ee17eed4443b2add",
+            "out.txt": "83c861d5664a25bf5a8d79e3c9d775791ac10ef8c613ae31d66136105449a52d"
+          },
+          "native_execution_s": 648.984,
+          "time_step_ct_um": 0.0655,
+          "peak_job_commit_bytes": 1936830464
+        }
+      },
+      "timing": {
+        "control_s": 654.437,
+        "crossing_s": 648.984,
+        "native_variant_seconds_sum": 1303.421,
+        "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+      }
+    },
+    {
+      "case_id": "a75_g0.12",
+      "angle_deg": 75.0,
+      "grid_um": 0.12,
+      "canonical_status": "new_native",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a75_g0.12.json",
+        "sha256": "fd24de7c1877c84805a445dd455153c2b255233a4a76a3a42927b0cc944cb30f"
+      },
+      "dispatch": false,
+      "variants": {
+        "control": {
+          "root": "p0_native",
+          "path": "runs/a75_g0.12_control/17ae33eef6e3ce93/attempt-1796295888954980600",
+          "source": "new_native",
+          "input_sha256": "7835599c83b402309b598c4d268c83ff13d8fcafaf0a8ec550cd71bec3ba99e8",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "b40454df1a2730444c5aa89ed899ef5b125a5e92c758d2f673183ccde07001b6",
+            "out.tmn": "84b5bef5ec2cfa54d291a1cc9c5a68e8cb6625b5ba9863a81481a13730fa8ba9",
+            "out.txt": "cb96a94fdc3ca454ad1fe50a2188b8dde9d857b756c90e3ce111a5c740667737"
+          },
+          "native_execution_s": 615.907,
+          "time_step_ct_um": 0.0655,
+          "peak_job_commit_bytes": 1909616640
+        },
+        "pair": {
+          "root": "p0_native",
+          "path": "runs/a75_g0.12_pair/ecfcdd4b290868b6/attempt-1796298439617372900",
+          "source": "new_native",
+          "input_sha256": "ac5975701f76fcb52e38e1bd0e357d70bca898e02c1acfc7d0c0e4fef27b068f",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "ba576448c710fe52b0f4fe7d5dc5f300d86021477523f89a8c859993a341ccf1",
+            "out.tmn": "2c33bd7783ab24f8d6e98124f465d200c76d2611e2f20c6d569ebf5b1f543d41",
+            "out.txt": "874d61cb27aeabf9b1035ee277d67ba557890e8a4a6eff21040452719ab11787"
+          },
+          "native_execution_s": 615.796,
+          "time_step_ct_um": 0.0655,
+          "peak_job_commit_bytes": 1910018048
+        }
+      },
+      "timing": {
+        "control_s": 615.907,
+        "crossing_s": 615.796,
+        "native_variant_seconds_sum": 1231.703,
+        "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+      }
+    },
+    {
+      "case_id": "a60_g0.10",
+      "angle_deg": 60.0,
+      "grid_um": 0.1,
+      "canonical_status": "new_native",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a60_g0.10.json",
+        "sha256": "3d5f018087fea942e6e74548178548451bfc3d5a54d8178a203f7b0bef013c13"
+      },
+      "dispatch": false,
+      "variants": {
+        "control": {
+          "root": "p0_native",
+          "path": "runs/a60_g0.10_control/fe5e21fa49f1b3aa/attempt-1796299057757056200",
+          "source": "new_native",
+          "input_sha256": "5be1233cba7ba27eed249130c7db6f2d4356e796b4394c1f7d6eb8b3db8391b0",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "e18d0736ad1b69e7d69f3c27f35286f41bc37b0011b02fe486f8f104770161be",
+            "out.tmn": "4adaa69b18a1fc9626feaf62d7af262615f690b7d397e9a2b6fa6cfd914fd458",
+            "out.txt": "1ad74189e37e8038b60652941041dae224142abf80d4b642bd16ea309b91e206"
+          },
+          "native_execution_s": 1081.844,
+          "time_step_ct_um": 0.0545833,
+          "peak_job_commit_bytes": 2851094528
+        },
+        "pair": {
+          "root": "p0_native",
+          "path": "runs/a60_g0.10_pair/006bba40bca2fa6c/attempt-1796300141692495800",
+          "source": "new_native",
+          "input_sha256": "fed682fd67e2ceb57bd20f469b8f36636170e9aaff8f8173728b93e7b005c490",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "1695f489ccf8de98cdd3b318c4eeedf5d25fa7c23def534c79e9a4c168891fc5",
+            "out.tmn": "e7f6b2e8ccc23ea49b1e1c13785d65fd8a52ec8d4a36bb1d444826f483187107",
+            "out.txt": "a1f685481ce9a074975935237b7c0625e7ff1b750964e335db14eb5a53ac016e"
+          },
+          "native_execution_s": 1079.14,
+          "time_step_ct_um": 0.0545833,
+          "peak_job_commit_bytes": 2851639296
+        }
+      },
+      "timing": {
+        "control_s": 1081.844,
+        "crossing_s": 1079.14,
+        "native_variant_seconds_sum": 2160.984,
+        "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+      }
+    },
+    {
+      "case_id": "a75_g0.10",
+      "angle_deg": 75.0,
+      "grid_um": 0.1,
+      "canonical_status": "new_native",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a75_g0.10.json",
+        "sha256": "9d08318eb19663551af572c51964fde64e964bc3106651de3c2ba0681930cae6"
+      },
+      "dispatch": false,
+      "variants": {
+        "control": {
+          "root": "p0_native",
+          "path": "runs/a75_g0.10_control/34d3638aac1c7ada/attempt-1796301222970027100",
+          "source": "new_native",
+          "input_sha256": "fd92f6864c877bfd3f242ff29f41c7e29244c12ecefd3c483324d9ca756fafdc",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "b40454df1a2730444c5aa89ed899ef5b125a5e92c758d2f673183ccde07001b6",
+            "out.tmn": "954e812fccb9ea9cd6329757da7b2a1a821a3ae8b29518bb7a03cc22691bff29",
+            "out.txt": "d70b53d2b16ae87eef15f596ac70e235be6a9b743d46d46181b2af0f2f561d8c"
+          },
+          "native_execution_s": 1135.985,
+          "time_step_ct_um": 0.0545833,
+          "peak_job_commit_bytes": 2812821504
+        },
+        "pair": {
+          "root": "p0_native",
+          "path": "runs/a75_g0.10_pair/45f3ad230815ce95/attempt-1796302361056264600",
+          "source": "new_native",
+          "input_sha256": "18e18849d1c2367a2eb33836cc68fbd83d06cbe3c45ee421da37d8bbbc950cd8",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "ba576448c710fe52b0f4fe7d5dc5f300d86021477523f89a8c859993a341ccf1",
+            "out.tmn": "3c3738683395c04c6a2c722c4c0ce6f58acf03fd942feeaad54434e7d195bf71",
+            "out.txt": "2307a0efb9f56bb22b770cbacf2d331b041cc9565890e864eb842a01a8323a83"
+          },
+          "native_execution_s": 1091.188,
+          "time_step_ct_um": 0.0545833,
+          "peak_job_commit_bytes": 2813599744
+        }
+      },
+      "timing": {
+        "control_s": 1135.985,
+        "crossing_s": 1091.188,
+        "native_variant_seconds_sum": 2227.173,
+        "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+      }
+    },
+    {
+      "case_id": "a45_g0.24",
+      "angle_deg": 45.0,
+      "grid_um": 0.24,
+      "canonical_status": "new_native",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a45_g0.24.json",
+        "sha256": "3776c14bd3898dced9e3e77d4c12e3633d527218e67dc45770db4230c6a5105a"
+      },
+      "dispatch": false,
+      "variants": {
+        "control": {
+          "root": "p0_native",
+          "path": "cpu_benchmark/a45_g0.24_legacy4_control/9a596dc47f258d7a/attempt-1796296509203641100",
+          "source": "new_native",
+          "input_sha256": "7f61b69d2a1dbd5016a6e28465e70d0352222f35a20d5037d29f1cce592689d8",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "f02717db30011bf468839f74cadefe5c0cd23249af219daf8bd8641b36d4da78",
+            "out.tmn": "4cf7ac7ba1949df1d4be2a55ae886a8426e32a68cd37e8c4aae16f79e35f7f5d",
+            "out.txt": "dfc228927050c3d6527f36123a4e5839f8dedc300d7793b9f380fb60f26050af"
+          },
+          "native_execution_s": 134.985,
+          "time_step_ct_um": 0.109167,
+          "peak_job_commit_bytes": 697856000
+        },
+        "pair": {
+          "root": "p0_native",
+          "path": "cpu_benchmark/a45_g0.24_legacy4_pair/6783a6aee305d9dd/attempt-1796296687616442000",
+          "source": "new_native",
+          "input_sha256": "f2d4feb087cd8ab5450264a330f530e230b3077b570f0b46eed6c77e51e96e9f",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "98f9028df71d571007a65991dab668e054d8958c33b22a07cc0191466f615614",
+            "out.tmn": "347cf83f5adf4fb083701594f39612fa589475dfc215f2b23486839083737902",
+            "out.txt": "fd8d3a2638fdfdc69a719a0e864497402fbd6a86a3348f164aaa1a1370b456a6"
+          },
+          "native_execution_s": 135.281,
+          "time_step_ct_um": 0.109167,
+          "peak_job_commit_bytes": 697974784
+        }
+      },
+      "timing": {
+        "control_s": 134.985,
+        "crossing_s": 135.281,
+        "native_variant_seconds_sum": 270.266,
+        "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+      }
+    },
+    {
+      "case_id": "a90_g0.24",
+      "angle_deg": 90.0,
+      "grid_um": 0.24,
+      "canonical_status": "new_native",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a90_g0.24.json",
+        "sha256": "88a9d32b5b44bdeb86fecdd74047950d2c180cec7766f23061d476339e2fc563"
+      },
+      "dispatch": false,
+      "variants": {
+        "control": {
+          "root": "p0_native",
+          "path": "cpu_benchmark/coarse_pair_concurrency/a90_g0.24/control/runs/a90_g0.24/4ca5c9a22cd04188/attempt-1796297645599165100",
+          "source": "new_native",
+          "input_sha256": "e783c428f9a3797e0cef10a65020f2f52a9889b6edbd868e3226f1122efdb9f0",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "2682a0f963f5b95c151c659261c700984baad28df5ab818d4f98f3a8b1d417ce",
+            "out.tmn": "ee8299c0052913ffaf73e1a5fdbd815a58072ba5939c04bbfe5bbb7a5680e3d5",
+            "out.txt": "99ad853f36480772cbc3896eb98ae24b7d147a6e257ae39025eb25cc5f2696f5"
+          },
+          "native_execution_s": 138.656,
+          "time_step_ct_um": 0.109167,
+          "peak_job_commit_bytes": 677543936
+        },
+        "pair": {
+          "root": "p0_native",
+          "path": "cpu_benchmark/coarse_pair_concurrency/a90_g0.24/pair/runs/a90_g0.24/04bfd47b67711c53/attempt-1796297645599165100",
+          "source": "new_native",
+          "input_sha256": "27ffb08cb15dda1704a711e78c45b305198f024261c9418f7acba0ef6b9e74dd",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "c3ec8c5ad7d948436a069e8a113579f71277fc9e805e660bef0767e423ab4acc",
+            "out.tmn": "501316437dd89202dbcaf59c636d762d44b22e5b4cb1e5a581e54c570ff6c378",
+            "out.txt": "4393721b3a8f8078b2ffa0af25d449f13888d661448e8c9d0b08d3d654d0b4b3"
+          },
+          "native_execution_s": 83.812,
+          "time_step_ct_um": 0.109167,
+          "peak_job_commit_bytes": 677453824
+        }
+      },
+      "timing": {
+        "control_s": 138.656,
+        "crossing_s": 83.812,
+        "native_variant_seconds_sum": 222.468,
+        "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+      }
+    },
+    {
+      "case_id": "a45_g0.18",
+      "angle_deg": 45.0,
+      "grid_um": 0.18,
+      "canonical_status": "new_native",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a45_g0.18.json",
+        "sha256": "ed57184a895c9391cd3cd6da7c039d63218d9497023be10250bc07a8c7287bcb"
+      },
+      "dispatch": false,
+      "variants": {
+        "control": {
+          "root": "p0_native",
+          "path": "runs/a45_g0.18_control/3542fb6de90c956e/attempt-1796304667107753200",
+          "source": "new_native",
+          "input_sha256": "1091e7332220ddaba773c8114a6234c299f2e7fd97fecd58d5d945487e377795",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "f02717db30011bf468839f74cadefe5c0cd23249af219daf8bd8641b36d4da78",
+            "out.tmn": "80efb70b9151867556270903cb2b033c11a4c7d601db62a50aa0d1b3a0b7bbb9",
+            "out.txt": "f415c7b9304d6f679ca83cf94dcac995ce939be3627262465dfd71cfa1becbb8"
+          },
+          "native_execution_s": 256.625,
+          "time_step_ct_um": 0.081875,
+          "peak_job_commit_bytes": 960667648
+        },
+        "pair": {
+          "root": "p0_native",
+          "path": "runs/a45_g0.18_pair/1fd50a2ba5551bbe/attempt-1796304925829522000",
+          "source": "new_native",
+          "input_sha256": "2e63151e6b6ae54c3b2b86e02a5574e5bd5e4dfb3cf4dc261b921dd97ee507bd",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "98f9028df71d571007a65991dab668e054d8958c33b22a07cc0191466f615614",
+            "out.tmn": "cfc6d531a8238bc4d43eb2f0d3bc9187bd40f6af51ca13b623d8120412a1f25b",
+            "out.txt": "e1803369ac05288b6480dcbf1c08775bdec78ab8cf0272e113e6364c49cc55b5"
+          },
+          "native_execution_s": 263.36,
+          "time_step_ct_um": 0.081875,
+          "peak_job_commit_bytes": 960487424
+        }
+      },
+      "timing": {
+        "control_s": 256.625,
+        "crossing_s": 263.36,
+        "native_variant_seconds_sum": 519.985,
+        "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+      }
+    },
+    {
+      "case_id": "a90_g0.18",
+      "angle_deg": 90.0,
+      "grid_um": 0.18,
+      "canonical_status": "new_native",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a90_g0.18.json",
+        "sha256": "a99a9ec8edbe3fc3a4845b25477ee7575dcc76f857e0ad6fb573850dee1ee3af"
+      },
+      "dispatch": false,
+      "variants": {
+        "control": {
+          "root": "p0_native",
+          "path": "runs/a90_g0.18_control/c81ed5045911ce70/attempt-1796305196539334700",
+          "source": "new_native",
+          "input_sha256": "4b59b5019918aa46f12bf53f98a11dfad2f3a9a72dfb3248c7e033e8f35e271f",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "2682a0f963f5b95c151c659261c700984baad28df5ab818d4f98f3a8b1d417ce",
+            "out.tmn": "39bb5a3b67954615d2ac920dce47060d239d9a6d30672f48b23477e6a27f7011",
+            "out.txt": "62be0ad28fdce5aebd234a1049e01f7be4e17d0e39daee1d8406e532ce174926"
+          },
+          "native_execution_s": 236.079,
+          "time_step_ct_um": 0.081875,
+          "peak_job_commit_bytes": 926658560
+        },
+        "pair": {
+          "root": "p0_native",
+          "path": "runs/a90_g0.18_pair/bce5ecac261b3a90/attempt-1796305434701430300",
+          "source": "new_native",
+          "input_sha256": "a28d640980c32352536f0ac85a7fdcb6930c4632bedd2f4ecfb8c72f3b5cd4d9",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "c3ec8c5ad7d948436a069e8a113579f71277fc9e805e660bef0767e423ab4acc",
+            "out.tmn": "dc7be15454163c320e7ab5bcf0ababc6851abbcca3244651d5a765d960d3aaf0",
+            "out.txt": "af0f0a9fbfbfba084d662f06709b5d33efb24e00abe417853d08081991bc7afb"
+          },
+          "native_execution_s": 233.031,
+          "time_step_ct_um": 0.081875,
+          "peak_job_commit_bytes": 926011392
+        }
+      },
+      "timing": {
+        "control_s": 236.079,
+        "crossing_s": 233.031,
+        "native_variant_seconds_sum": 469.11,
+        "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+      }
+    },
+    {
+      "case_id": "a45_g0.15",
+      "angle_deg": 45.0,
+      "grid_um": 0.15,
+      "canonical_status": "new_native",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a45_g0.15.json",
+        "sha256": "1695f28dba0706e12acd32eca61d9abae0544b4292914afcdb6614f733e7a2f7"
+      },
+      "dispatch": false,
+      "variants": {
+        "control": {
+          "root": "p0_native",
+          "path": "runs/a45_g0.15_control/be6f2b797f67ec9a/attempt-1796305674519916900",
+          "source": "new_native",
+          "input_sha256": "c9cf20feade45d6fb1dcd849ce675f424affc6b34be22796e9e40471682fefd9",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "f02717db30011bf468839f74cadefe5c0cd23249af219daf8bd8641b36d4da78",
+            "out.tmn": "dd95f306c846d2e13bd61593107ee461fbf22dd06fac18c767055d5e99930cf6",
+            "out.txt": "2416aacbdfea8388105c412e2484dc9cd214bb51a41cd3ab9bbd0f60ae2eb6a5"
+          },
+          "native_execution_s": 394.015,
+          "time_step_ct_um": 0.081875,
+          "peak_job_commit_bytes": 1274257408
+        },
+        "pair": {
+          "root": "p0_native",
+          "path": "runs/a45_g0.15_pair/49caa2ae67813dcb/attempt-1796306070651241500",
+          "source": "new_native",
+          "input_sha256": "d2a063accafb9f9732e73b830418318d8d98f267cff5d6256cd3a19802de2da8",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "98f9028df71d571007a65991dab668e054d8958c33b22a07cc0191466f615614",
+            "out.tmn": "3b9abbfce7e104e48292a7ad4e2b1400b7bd3e60fc4d688356c08531534a63db",
+            "out.txt": "7052d1b3fbf1b8fc62aa24654ea858c50f9d16ea76feff2dbbf95c1c4dff3204"
+          },
+          "native_execution_s": 389.328,
+          "time_step_ct_um": 0.081875,
+          "peak_job_commit_bytes": 1273929728
+        }
+      },
+      "timing": {
+        "control_s": 394.015,
+        "crossing_s": 389.328,
+        "native_variant_seconds_sum": 783.343,
+        "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+      }
+    },
+    {
+      "case_id": "a90_g0.15",
+      "angle_deg": 90.0,
+      "grid_um": 0.15,
+      "canonical_status": "new_native",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a90_g0.15.json",
+        "sha256": "2af46f6c0844ebb14dd3364fed8aa9507c4717847bebc296cd545e42f0d0c913"
+      },
+      "dispatch": false,
+      "variants": {
+        "control": {
+          "root": "p0_native",
+          "path": "runs/a90_g0.15_control/cd9b005473261bd9/attempt-1796306467084463400",
+          "source": "new_native",
+          "input_sha256": "4638c1658dbdfa61ba78fad54926abf1ad2ab713fd45feae0d51b2359bde40f5",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "2682a0f963f5b95c151c659261c700984baad28df5ab818d4f98f3a8b1d417ce",
+            "out.tmn": "6c1ebd7e92ef1e2353cb0528418a9355d103fb6a125368dbd612bc6a205814b6",
+            "out.txt": "e3382818a1e3274c8234c2dd247a32acbc8d3c10b754e5979a068480d0108cb6"
+          },
+          "native_execution_s": 345.203,
+          "time_step_ct_um": 0.081875,
+          "peak_job_commit_bytes": 1225273344
+        },
+        "pair": {
+          "root": "p0_native",
+          "path": "runs/a90_g0.15_pair/130f7d4c9858b6b6/attempt-1796306814397994800",
+          "source": "new_native",
+          "input_sha256": "c1dab02ab95b545a5932e0fbf8bf2af4005d729a27bfcdb499a72dc0ea6c5acd",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "c3ec8c5ad7d948436a069e8a113579f71277fc9e805e660bef0767e423ab4acc",
+            "out.tmn": "0fa17c3b1373a796e3df8c1a1c5308b4f72948231fd268e617910f472f8634e6",
+            "out.txt": "b96aa4f68d26e9e55e3a202cf3d34067dfaf2ece9971b3d3038e096f44775f06"
+          },
+          "native_execution_s": 355.156,
+          "time_step_ct_um": 0.081875,
+          "peak_job_commit_bytes": 1224994816
+        }
+      },
+      "timing": {
+        "control_s": 345.203,
+        "crossing_s": 355.156,
+        "native_variant_seconds_sum": 700.359,
+        "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+      }
+    },
+    {
+      "case_id": "a45_g0.12",
+      "angle_deg": 45.0,
+      "grid_um": 0.12,
+      "canonical_status": "new_native",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a45_g0.12.json",
+        "sha256": "21340b5f56eeb0edeee77b41ceb2232fffc78c363383647b9e76b1b42f2b70d4"
+      },
+      "dispatch": false,
+      "variants": {
+        "control": {
+          "root": "p0_native",
+          "path": "runs/a45_g0.12_control/bac410dc9a5a11b9/attempt-1796307176635157500",
+          "source": "new_native",
+          "input_sha256": "997bcc3c5b7f3be63801d5aab3c46e257a5a3556bde59ba9817493ad0c69f5cc",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "f02717db30011bf468839f74cadefe5c0cd23249af219daf8bd8641b36d4da78",
+            "out.tmn": "60cc6f605cbb556aef9cdd9b3ce3563bcd94e2aac9ca32cf287744131887c76e",
+            "out.txt": "35df97b503a97045ee74da3a6840be28468b6e12dc4785c15c7434373f046c2e"
+          },
+          "native_execution_s": 718.547,
+          "time_step_ct_um": 0.0655,
+          "peak_job_commit_bytes": 1946054656
+        },
+        "pair": {
+          "root": "p0_native",
+          "path": "runs/a45_g0.12_pair/2344e318c21fca97/attempt-1796307897302974400",
+          "source": "new_native",
+          "input_sha256": "6da77089a3761aec6e3975f1600b43ea686222ed8bdf66f288ea8d7de2d480a3",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "98f9028df71d571007a65991dab668e054d8958c33b22a07cc0191466f615614",
+            "out.tmn": "417ea34679823075e349059df1c814a782989f0c8d99ae60f682d1d87a8f41f5",
+            "out.txt": "26294d0dfb238f19f480f8dff7e79d47f0139609277c231ec76b36988213d51b"
+          },
+          "native_execution_s": 720.781,
+          "time_step_ct_um": 0.0655,
+          "peak_job_commit_bytes": 1946112000
+        }
+      },
+      "timing": {
+        "control_s": 718.547,
+        "crossing_s": 720.781,
+        "native_variant_seconds_sum": 1439.328,
+        "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+      }
+    },
+    {
+      "case_id": "a90_g0.12",
+      "angle_deg": 90.0,
+      "grid_um": 0.12,
+      "canonical_status": "new_native",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a90_g0.12.json",
+        "sha256": "baa4a73781be102e3e32418543685c14d54c9bb677cd720f2b54cf656c43f9b1"
+      },
+      "dispatch": false,
+      "variants": {
+        "control": {
+          "root": "p0_native",
+          "path": "runs/a90_g0.12_control/756283bf2c8d57eb/attempt-1796308625577919400",
+          "source": "new_native",
+          "input_sha256": "b9f645756630c3d3b3458ff22e4439dc2e7e093da3adbf3539690a2cada052dd",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "2682a0f963f5b95c151c659261c700984baad28df5ab818d4f98f3a8b1d417ce",
+            "out.tmn": "7acbdfe2f7bc9764c60954c42e18973dbbf9303ccb202ce44044fc290763edb5",
+            "out.txt": "c9db8d0be69a8558cea1d80988adacd5d47f38dd75b3b83a99735940b06ed227"
+          },
+          "native_execution_s": 645.375,
+          "time_step_ct_um": 0.0655,
+          "peak_job_commit_bytes": 1869848576
+        },
+        "pair": {
+          "root": "p0_native",
+          "path": "runs/a90_g0.12_pair/1781762833e34a0a/attempt-1796309273072574800",
+          "source": "new_native",
+          "input_sha256": "fc8704083566b6c722ad2e249db8b9d6593a7d06cd905956d7e8b40da71c2d2a",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "c3ec8c5ad7d948436a069e8a113579f71277fc9e805e660bef0767e423ab4acc",
+            "out.tmn": "323f689afce7376af627d425dcbef1d65f5a19a5caecc0f155d9e1825980257d",
+            "out.txt": "d4b5b726f54a74e574673304dab44b3d974a35c83415cb9641e32e24357986b2"
+          },
+          "native_execution_s": 643.593,
+          "time_step_ct_um": 0.0655,
+          "peak_job_commit_bytes": 1869725696
+        }
+      },
+      "timing": {
+        "control_s": 645.375,
+        "crossing_s": 643.593,
+        "native_variant_seconds_sum": 1288.968,
+        "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+      }
+    },
+    {
+      "case_id": "a45_g0.10",
+      "angle_deg": 45.0,
+      "grid_um": 0.1,
+      "canonical_status": "new_native",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a45_g0.10.json",
+        "sha256": "0bddd48c1f521a366b42b30bb73b35d0b9656a9ba4d3c00d742eae6adb40f1f4"
+      },
+      "dispatch": false,
+      "variants": {
+        "control": {
+          "root": "p0_native",
+          "path": "runs/a45_g0.10_control/4e244e02ab168083/attempt-1796309924158518200",
+          "source": "new_native",
+          "input_sha256": "b44e254220cb556dc0168c8fe5c0c0ea4e9bfa9f9e4dec3ab5239a36f06beb17",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "f02717db30011bf468839f74cadefe5c0cd23249af219daf8bd8641b36d4da78",
+            "out.tmn": "2072d6744df75a5478fb82f398a1565dfdfe15ff9d6042b67fc0c58415b8b8ad",
+            "out.txt": "51c4c76e0ceb90502da0d9667646e2ae7b0ede6793dbdc2a56669ca727e28287"
+          },
+          "native_execution_s": 1216.359,
+          "time_step_ct_um": 0.0545833,
+          "peak_job_commit_bytes": 2864926720
+        },
+        "pair": {
+          "root": "p0_native",
+          "path": "runs/a45_g0.10_pair/a30cdd5b9a730fea/attempt-1796311142623347900",
+          "source": "new_native",
+          "input_sha256": "42f4273cc5e9c1249fa77958b41efea32bc249028ed268c69f7977c08db9f3a7",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "98f9028df71d571007a65991dab668e054d8958c33b22a07cc0191466f615614",
+            "out.tmn": "21b17c015211bb2c9633e63da03d53aefa6d390025d7809c9d8ea7b9a928c600",
+            "out.txt": "7add928563c7670fd171239f5c45e56e25a98e4b1c6f4025836f4baaabcdc67e"
+          },
+          "native_execution_s": 1175.781,
+          "time_step_ct_um": 0.0545833,
+          "peak_job_commit_bytes": 2864623616
+        }
+      },
+      "timing": {
+        "control_s": 1216.359,
+        "crossing_s": 1175.781,
+        "native_variant_seconds_sum": 2392.14,
+        "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+      }
+    },
+    {
+      "case_id": "a90_g0.10",
+      "angle_deg": 90.0,
+      "grid_um": 0.1,
+      "canonical_status": "new_native",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a90_g0.10.json",
+        "sha256": "324fef3b30d66951bfdb92cec427480b7f6caa98b240b8a0fc48d66e82d1e594"
+      },
+      "dispatch": false,
+      "variants": {
+        "control": {
+          "root": "p0_native",
+          "path": "runs/a90_g0.10_control/4204169ab2d811f9/attempt-1796312985659443800",
+          "source": "new_native",
+          "input_sha256": "e7e54f49f65d7935518163f246a3822387c4108208c1c0f92d4e9c0af69cde97",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "2682a0f963f5b95c151c659261c700984baad28df5ab818d4f98f3a8b1d417ce",
+            "out.tmn": "99a1ac35c7e7eaf9cbf8aeb55e46ef6f7f643748fdef8f7e7b1a0b5c18ab93b9",
+            "out.txt": "c4513d7f73f895496b19bac3f41c51ae8d7ad0940149e7e126fe69cba1b1f1ae"
+          },
+          "native_execution_s": 1120.782,
+          "time_step_ct_um": 0.0545833,
+          "peak_job_commit_bytes": 2755043328
+        },
+        "pair": {
+          "root": "p0_native",
+          "path": "runs/a90_g0.10_pair/72fad631925ccd9c/attempt-1796319376078496000",
+          "source": "new_native",
+          "input_sha256": "81721f4f259dfbc80a13391269dd731169e9eae6c7f2040f93964f745746be88",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "c3ec8c5ad7d948436a069e8a113579f71277fc9e805e660bef0767e423ab4acc",
+            "out.tmn": "f354cf0b73644f724c44f916d0758320148a06188c481a3675e57b0ab12d034f",
+            "out.txt": "8122d8f8c1d275e70f7917f09fe8999d9f2b928f4290bf260cd73f26c9ff29f6"
+          },
+          "native_execution_s": 1028.328,
+          "time_step_ct_um": 0.0545833,
+          "peak_job_commit_bytes": 2756063232
+        }
+      },
+      "timing": {
+        "control_s": 1120.782,
+        "crossing_s": 1028.328,
+        "native_variant_seconds_sum": 2149.11,
+        "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+      }
+    },
+    {
+      "case_id": "a60_g0.20",
+      "angle_deg": 60.0,
+      "grid_um": 0.2,
+      "canonical_status": "new_native",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a60_g0.20.json",
+        "sha256": "6642349e06bd88bf0c5ba359a7b99912a343d58f2f737c514c79378cdcb726c8"
+      },
+      "dispatch": false,
+      "variants": {
+        "control": {
+          "root": "p0_native",
+          "path": "runs/a60_g0.20_control/d83b81952f33f4a2/attempt-1796315907321014200",
+          "source": "new_native",
+          "input_sha256": "b4d99114d64967be25aaea2c5b810166c7162ac2990fdf21dc2d336b9536b298",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "e18d0736ad1b69e7d69f3c27f35286f41bc37b0011b02fe486f8f104770161be",
+            "out.tmn": "d87d5773e091bb835e6b209fccb91ede6b684fd8711ae509485fd2992584bdde",
+            "out.txt": "20d9b3160dd11e77ac0d7e28a9641cda4aa34e3187a32e4881ed7e6930b9702d"
+          },
+          "native_execution_s": 248.343,
+          "time_step_ct_um": 0.109167,
+          "peak_job_commit_bytes": 853467136
+        },
+        "pair": {
+          "root": "p0_native",
+          "path": "runs/a60_g0.20_pair/28ebc95f5c841091/attempt-1796316157817038100",
+          "source": "new_native",
+          "input_sha256": "f8d395c0317e15d7026c698a7814306a6488e3828d7642ab3d3f23ef267ffccb",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "1695f489ccf8de98cdd3b318c4eeedf5d25fa7c23def534c79e9a4c168891fc5",
+            "out.tmn": "2495a35195b59cf7c96f20009e3f0b351810de8f22ef8daaf4e4c7974b6cbe7f",
+            "out.txt": "1e5ed6a9d5e13ce17cc64ca417a0f8e986cd6dc83867c40f6fa9d8e7bda2b4ab"
+          },
+          "native_execution_s": 247.86,
+          "time_step_ct_um": 0.109167,
+          "peak_job_commit_bytes": 853463040
+        }
+      },
+      "timing": {
+        "control_s": 248.343,
+        "crossing_s": 247.86,
+        "native_variant_seconds_sum": 496.203,
+        "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+      }
+    },
+    {
+      "case_id": "a75_g0.20",
+      "angle_deg": 75.0,
+      "grid_um": 0.2,
+      "canonical_status": "new_native",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a75_g0.20.json",
+        "sha256": "db45d5a556bacb990aa2f660334473c9fcc33578a641f16cefa3779d4b1ca0ff"
+      },
+      "dispatch": false,
+      "variants": {
+        "control": {
+          "root": "p0_native",
+          "path": "runs/a75_g0.20_control/e2eac45e11acf99f/attempt-1796316415183749600",
+          "source": "new_native",
+          "input_sha256": "15b4a10fdd7b3b94a38a57d7622f9613a32f9846eed479a7e94b0e7d17a8edb5",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "b40454df1a2730444c5aa89ed899ef5b125a5e92c758d2f673183ccde07001b6",
+            "out.tmn": "1aab04da7cdcd41b4b0169b6afaf63e761fe38acf07ee478037ed5a60e7f44a2",
+            "out.txt": "991aef702e96f7fb8059d4d111c378e304c7a4d735af4876568631dc48cb6531"
+          },
+          "native_execution_s": 238.031,
+          "time_step_ct_um": 0.109167,
+          "peak_job_commit_bytes": 843071488
+        },
+        "pair": {
+          "root": "p0_native",
+          "path": "runs/a75_g0.20_pair/a1b67e60f5bbce6b/attempt-1796316655365457100",
+          "source": "new_native",
+          "input_sha256": "85d20ffc1cb06b6e39b8a89dd1caf1be5c99ad6b803b18188e89ec6f363d896c",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "ba576448c710fe52b0f4fe7d5dc5f300d86021477523f89a8c859993a341ccf1",
+            "out.tmn": "17eff892e4c4132a307dd087509c561547f259ad0c653036253525cd68fa61d9",
+            "out.txt": "5bdbcb7400ac07560a38437355fb738608a997d0628cb4cd2458dcab1e1952ed"
+          },
+          "native_execution_s": 231.828,
+          "time_step_ct_um": 0.109167,
+          "peak_job_commit_bytes": 843120640
+        }
+      },
+      "timing": {
+        "control_s": 238.031,
+        "crossing_s": 231.828,
+        "native_variant_seconds_sum": 469.859,
+        "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+      }
+    },
+    {
+      "case_id": "a45_g0.20",
+      "angle_deg": 45.0,
+      "grid_um": 0.2,
+      "canonical_status": "new_native",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a45_g0.20.json",
+        "sha256": "8afc2cae9dd57240a726917fd7a90de14dbbf4c984b52d5ebc69f92aed9a8df1"
+      },
+      "dispatch": false,
+      "variants": {
+        "control": {
+          "root": "p0_native",
+          "path": "runs/a45_g0.20_control/66888f209f88c38a/attempt-1796316896711305100",
+          "source": "new_native",
+          "input_sha256": "88556911b9dca41c3f7da92f30d2c1cf6aef28082bf9380de3a8d8dd02966023",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "f02717db30011bf468839f74cadefe5c0cd23249af219daf8bd8641b36d4da78",
+            "out.tmn": "f07c905ac305a8733d557bd006deecc038856afb909a021d2af1a271c2dde893",
+            "out.txt": "953af66edc108c56469a9c43a85192eab3d9e7b69c987e1122970e925b101477"
+          },
+          "native_execution_s": 253.641,
+          "time_step_ct_um": 0.109167,
+          "peak_job_commit_bytes": 856199168
+        },
+        "pair": {
+          "root": "p0_native",
+          "path": "runs/a45_g0.20_pair/36c923344ec3b4d8/attempt-1796317152469421100",
+          "source": "new_native",
+          "input_sha256": "b84310ed695dde6bc7e4faa4aaaf70c33e9acf31ccb00070c74f6bd1589f40b1",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "98f9028df71d571007a65991dab668e054d8958c33b22a07cc0191466f615614",
+            "out.tmn": "120a06f14e312ec6be8ad32f58b467df6f1858924bc5e4f21e9e87c5bd0868fd",
+            "out.txt": "294ab2f7d05678bee0b97e58dae8995a96ebe3e060120dd3888cf36c705866d6"
+          },
+          "native_execution_s": 252.844,
+          "time_step_ct_um": 0.109167,
+          "peak_job_commit_bytes": 856698880
+        }
+      },
+      "timing": {
+        "control_s": 253.641,
+        "crossing_s": 252.844,
+        "native_variant_seconds_sum": 506.485,
+        "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+      }
+    },
+    {
+      "case_id": "a90_g0.20",
+      "angle_deg": 90.0,
+      "grid_um": 0.2,
+      "canonical_status": "new_native",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a90_g0.20.json",
+        "sha256": "657bf12f60f4bd17fdf3ced9ec2cf5dabdeb3166148d6d3b0b2a34aaa8d125ed"
+      },
+      "dispatch": false,
+      "variants": {
+        "control": {
+          "root": "p0_native",
+          "path": "runs/a90_g0.20_control/b0d9406c1648fd1a/attempt-1796317414752797800",
+          "source": "new_native",
+          "input_sha256": "fa710b747a132f129ee33f35e58be59b7a2908df9ade7634fde29b8dd69e94af",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "2682a0f963f5b95c151c659261c700984baad28df5ab818d4f98f3a8b1d417ce",
+            "out.tmn": "d1972c00bd896d0bbaa6df9d870d2f140f8d1106000ff367c55f215633b953c1",
+            "out.txt": "deefe0d13fabdb102036700f0bf5d4d65cfb33c4b7603b60b2432b6ab8d480ca"
+          },
+          "native_execution_s": 230.0,
+          "time_step_ct_um": 0.109167,
+          "peak_job_commit_bytes": 826982400
+        },
+        "pair": {
+          "root": "p0_native",
+          "path": "runs/a90_g0.20_pair/3ee3152a70a75597/attempt-1796317646899749600",
+          "source": "new_native",
+          "input_sha256": "a7d7b405b5ce3b9db939ae095a987bf411060207800437757672134d120aff94",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "c3ec8c5ad7d948436a069e8a113579f71277fc9e805e660bef0767e423ab4acc",
+            "out.tmn": "748d3a27afae88219d070c576d2bb4f6fc83739eb6a558c8085069acfc8a11c3",
+            "out.txt": "cccfaa3e1694b99bfcc54665d364c28be52a07eb06e786968947c399b63cfe97"
+          },
+          "native_execution_s": 215.735,
+          "time_step_ct_um": 0.109167,
+          "peak_job_commit_bytes": 827064320
+        }
+      },
+      "timing": {
+        "control_s": 230.0,
+        "crossing_s": 215.735,
+        "native_variant_seconds_sum": 445.735,
+        "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+      }
+    },
+    {
+      "case_id": "a60_g0.25",
+      "angle_deg": 60.0,
+      "grid_um": 0.25,
+      "canonical_status": "new_native",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a60_g0.25.json",
+        "sha256": "ddba6bdb7408a288223c635d29732e179458fc599032f9b123a859fd41de0532"
+      },
+      "dispatch": false,
+      "variants": {
+        "control": {
+          "root": "p0_native",
+          "path": "cpu_benchmark/coarse_pair_concurrency/a60_g0.25/control/runs/a60_g0.25/b33a57d22b03aad5/attempt-1796317879738721800",
+          "source": "new_native",
+          "input_sha256": "a2242206e5b3fb66b20ad64dcb37b52c45c345440a0916e3d13f143bd75d3493",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "e18d0736ad1b69e7d69f3c27f35286f41bc37b0011b02fe486f8f104770161be",
+            "out.tmn": "ee952f0edbde51d97884952251b6dc9292bbe7c72f8ca0d77f0ec085ef33f857",
+            "out.txt": "84c65e5ec24b99e51be7112dbaedf7841a7ee6f662c54860558a8ec930b00074"
+          },
+          "native_execution_s": 90.484,
+          "time_step_ct_um": 0.109167,
+          "peak_job_commit_bytes": 670593024
+        },
+        "pair": {
+          "root": "p0_native",
+          "path": "runs/a60_g0.25_pair/1392c61462c99cc0/attempt-1796320417753713800",
+          "source": "new_native",
+          "input_sha256": "af20b060a3f757967d8e8d05b17f74e182c01c939dab8141e3a94a9cba17e1c8",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "1695f489ccf8de98cdd3b318c4eeedf5d25fa7c23def534c79e9a4c168891fc5",
+            "out.tmn": "d33483f701fac0fbe09690c2ee9cd5c348ad4eba0b85e8e5830e29d8259d02f7",
+            "out.txt": "30c42a7e64474fc0c26f578b85530416a8c69fd4cbb09e1dbbd4cbd12bd34583"
+          },
+          "native_execution_s": 127.453,
+          "time_step_ct_um": 0.109167,
+          "peak_job_commit_bytes": 670801920
+        }
+      },
+      "timing": {
+        "control_s": 90.484,
+        "crossing_s": 127.453,
+        "native_variant_seconds_sum": 217.937,
+        "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+      }
+    },
+    {
+      "case_id": "a75_g0.25",
+      "angle_deg": 75.0,
+      "grid_um": 0.25,
+      "canonical_status": "new_native",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a75_g0.25.json",
+        "sha256": "c6e55be836e0583a035be1399aeff00ff95661be56e8fbefb08139f317b3596f"
+      },
+      "dispatch": false,
+      "variants": {
+        "control": {
+          "root": "p0_native",
+          "path": "runs/a75_g0.25_control/0d475e8f2414cab6/attempt-1796320552602319700",
+          "source": "new_native",
+          "input_sha256": "e8b222eaab05d3d287be8f7f5c92d925d670423389222edcf51ee2fa4e3176af",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "b40454df1a2730444c5aa89ed899ef5b125a5e92c758d2f673183ccde07001b6",
+            "out.tmn": "1ddbdf0c81de8797f5c2e839923f4ea6b5a6a29089cafb821970acb80bbf9fd7",
+            "out.txt": "7c3e2cbc236475bb2429dedc0f9dc8b53853a245e7f0ee1537d696ed6fd9ad0d"
+          },
+          "native_execution_s": 122.141,
+          "time_step_ct_um": 0.109167,
+          "peak_job_commit_bytes": 664133632
+        },
+        "pair": {
+          "root": "p0_native",
+          "path": "runs/a75_g0.25_pair/63fc02703761fe1f/attempt-1796320676855862500",
+          "source": "new_native",
+          "input_sha256": "008b37c6458acc00cfaa670ff89b1dda9435ff42cc36d2007f211f816be432fe",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "ba576448c710fe52b0f4fe7d5dc5f300d86021477523f89a8c859993a341ccf1",
+            "out.tmn": "a950fb979e522455a455b7f029f731b7a1a479fa1be1f718c7b371e9f6c35d1e",
+            "out.txt": "a9b6c2b3028957bd7319c10b887536457a1ca8b1b5ebcb26de85881125b4a99e"
+          },
+          "native_execution_s": 122.328,
+          "time_step_ct_um": 0.109167,
+          "peak_job_commit_bytes": 664018944
+        }
+      },
+      "timing": {
+        "control_s": 122.141,
+        "crossing_s": 122.328,
+        "native_variant_seconds_sum": 244.469,
+        "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+      }
+    },
+    {
+      "case_id": "a45_g0.25",
+      "angle_deg": 45.0,
+      "grid_um": 0.25,
+      "canonical_status": "new_native",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a45_g0.25.json",
+        "sha256": "2251b48f5c5b50c10e68670f6c741a9db608620d4af0a3d1a6fa6b513e436ba2"
+      },
+      "dispatch": false,
+      "variants": {
+        "control": {
+          "root": "p0_native",
+          "path": "runs/a45_g0.25_control/fcdd43de7eb5350c/attempt-1796320806945920400",
+          "source": "new_native",
+          "input_sha256": "e66a9c791e2df839fd4da896b8595db57fb1ffde5fc695a0d73a1271aa59ab72",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "f02717db30011bf468839f74cadefe5c0cd23249af219daf8bd8641b36d4da78",
+            "out.tmn": "b34a82163be56bdcaec4bf44dbaaf4a71a80f6457ec98467aaa96113d63da0da",
+            "out.txt": "13f0edbf4c719df779500ab2fd3adbeec3d2cde98dd85b308ecfb0175fa0cc47"
+          },
+          "native_execution_s": 135.64,
+          "time_step_ct_um": 0.109167,
+          "peak_job_commit_bytes": 672509952
+        },
+        "pair": {
+          "root": "p0_native",
+          "path": "runs/a45_g0.25_pair/1e3a6ac6ef385f3f/attempt-1796320944696539900",
+          "source": "new_native",
+          "input_sha256": "989ecd74923052c90e8308c9e4f40dabd7e15e8fc1ba6223e759449545a5e9ef",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "98f9028df71d571007a65991dab668e054d8958c33b22a07cc0191466f615614",
+            "out.tmn": "a8937521a34b84ca777d44555e190a39ce3020ec9f14991bacd7d4fdd0e890c8",
+            "out.txt": "bd95637bc33ae03e75c9720326e4518b4d912b9195d187f795ef973f9d1316f9"
+          },
+          "native_execution_s": 129.828,
+          "time_step_ct_um": 0.109167,
+          "peak_job_commit_bytes": 672960512
+        }
+      },
+      "timing": {
+        "control_s": 135.64,
+        "crossing_s": 129.828,
+        "native_variant_seconds_sum": 265.468,
+        "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+      }
+    },
+    {
+      "case_id": "a90_g0.25",
+      "angle_deg": 90.0,
+      "grid_um": 0.25,
+      "canonical_status": "new_native",
+      "canonical_state": {
+        "root": "p0_native",
+        "path": "state/a90_g0.25.json",
+        "sha256": "56042e7cf1b09f09559bd7db2212482c1b47dcb9745b694a454d1778be38bb4f"
+      },
+      "dispatch": false,
+      "variants": {
+        "control": {
+          "root": "p0_native",
+          "path": "runs/a90_g0.25_control/e60ec37e1f709518/attempt-1796321082142380700",
+          "source": "new_native",
+          "input_sha256": "c46299b826d38a50c4d8f5fdbcd5fbadcee85cd7161bc279ac40d650c0a80037",
+          "output_sha256": {
+            "out.dataindex": "4258a71f21c87bb576f9d9a58fcc1ada41e24fe9dd8fdf162b5eb017a20dbeb3",
+            "out.ptm": "2682a0f963f5b95c151c659261c700984baad28df5ab818d4f98f3a8b1d417ce",
+            "out.tmn": "f0e2daef8216220b2e88eebbee4194c53bcec296699fec085f22acad40387bd1",
+            "out.txt": "9d5bc22cafa9fd3b4d37c373d1ee1a28f6adc1a3c7aa4de6ea10b5bba122530d"
+          },
+          "native_execution_s": 119.109,
+          "time_step_ct_um": 0.109167,
+          "peak_job_commit_bytes": 655585280
+        },
+        "pair": {
+          "root": "p0_native",
+          "path": "runs/a90_g0.25_pair/e762f9b07dc41d64/attempt-1796321203377943600",
+          "source": "new_native",
+          "input_sha256": "0f76a6e55a395047f03f828d37430a2e81e3dd3ee6a215b6840b967b57351aad",
+          "output_sha256": {
+            "out.dataindex": "7f46725871b9a3f692b3e6df626a034aca95ab213261385baeb98017dd97e9e4",
+            "out.ptm": "c3ec8c5ad7d948436a069e8a113579f71277fc9e805e660bef0767e423ab4acc",
+            "out.tmn": "8413e4e3321baae95f37f0812f0ee8db0e2e0d49c6bf210c1e671c59154c619e",
+            "out.txt": "684359b432040493e23dee6179003db029e52457ab284ff91814408e18ff4e47"
+          },
+          "native_execution_s": 119.203,
+          "time_step_ct_um": 0.109167,
+          "peak_job_commit_bytes": 655851520
+        }
+      },
+      "timing": {
+        "control_s": 119.109,
+        "crossing_s": 119.203,
+        "native_variant_seconds_sum": 238.312,
+        "basis": "recorded per native variant; sum is not wall time where variants overlapped"
+      }
+    }
+  ]
+}

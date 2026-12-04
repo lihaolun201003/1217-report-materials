@@ -1,0 +1,104 @@
+{
+  "status": "verified_independent_scalar_kernel_recalculation",
+  "scope": "isolated straight identical square lossless cores in uniform cladding; unit forward fundamental input and ideal phase matching",
+  "geometry_anchor": {
+    "event_id": "G4.610.2:0.612.0:2.0",
+    "scheme": "G4",
+    "route_a": "610",
+    "segment_a": "2:0",
+    "route_b": "612",
+    "segment_b": "0:2",
+    "event_class": "parallel",
+    "kind_a": "line",
+    "kind_b": "line",
+    "center_distance_um": "50",
+    "distance_lower_um": "50",
+    "distance_upper_um": "50",
+    "s_a_min_mm": "20.53363156456",
+    "s_a_max_mm": "129.3759624911",
+    "s_b_min_mm": "152.9369449019",
+    "s_b_max_mm": "261.7792758285",
+    "s_a_closest_mm": "129.3759624911",
+    "s_b_closest_mm": "261.6869449019",
+    "x_a_mm": "20.625",
+    "y_a_mm": "144.375",
+    "z_a_mm": "0.475",
+    "x_b_mm": "20.625",
+    "y_b_mm": "144.375",
+    "z_b_mm": "0.525",
+    "dz_um": "50",
+    "signed_angle_deg": "0",
+    "projected_angle_deg": "0",
+    "kappa_a_mm_inv": "0",
+    "kappa_b_mm_inv": "0",
+    "overlap_parallel_mm": "108.75",
+    "axis_aligned_core_gap_um": "43",
+    "action_a_geom_mm": "108.8423309266",
+    "action_b_geom_mm": "108.8423309266",
+    "interval_boundary_error_um": "1e-05",
+    "method": "analytic_finite_tube"
+  },
+  "geometry_assumptions": "fixed 108.75 mm exact overlap, fixed common in-plane location, shift second guide vertically only",
+  "lambda_um": 1.31,
+  "n_cladding": 1.5,
+  "n_core": 1.5065,
+  "input_evidence": "Four previously verified even-Ey fields from FemSIM 2020.03; no new native simulation",
+  "transverse_window": "four native source windows; scalar Green kernel in infinite uniform cladding",
+  "metric": "sin^2(kappa L) under identical matched forward scalar modes; unrelated to normalized directional ports",
+  "validation_cases": 12,
+  "L_archived_cases": 8,
+  "independent_kappa_max_relative_difference": 6.8833827526759706e-15,
+  "independent_overlap_max_relative_difference": 1.1324274851176597e-14,
+  "archive_kappa_max_relative_difference": 6.994405055138486e-15,
+  "spacing_trend_separated_across_four_source_configurations": true,
+  "native_vector_50_um": "D: unresolved split; no inferred 45 or 55 um native resolution",
+  "physical_error_bounds": null,
+  "v2_admissions": 0,
+  "resource_observation": {
+    "single_python_process": 14752,
+    "runtime_s": 3.865277500008233,
+    "host_cpu_over_process_window_percent": 47.4,
+    "available_memory_at_completion_bytes": 4257492992,
+    "peak_process_working_set_bytes": 148353024
+  },
+  "source_sha256": {
+    "L_interlayer_proximity\\board_proximity_events.csv": "a3f43b6f1077fcd23438922f625b424cd595d2425667b889527812ba2359e0a6",
+    "L_interlayer_proximity\\fem\\scalar\\green_scan.py": "ed40acb707f3308fccfa6397e01a89a195f2eeb12daa8958b916b399113a7eb7",
+    "L_interlayer_proximity\\fem\\scalar\\scalar_cases.csv": "84baf9b69f119afae0a2ab81c2d2e679f56e7d78ccc979d584f2ccff20bba498",
+    "L_interlayer_proximity\\fem\\scalar\\scalar_verification.json": "f690e9ede924ee72580983f5a250777c5595da0aefc12dd9fabc767ab587e4ff"
+  },
+  "native_source_hashes": {
+    "g0.5_p18": {
+      "01_mode_analysis\\g0.5_p18\\fea676ecca139dfc\\attempt-1796043069359315500\\design.ind": "8efdf912882028ab534db642dae2a38fbf281a3c66a4586b97253964365d0a7e",
+      "01_mode_analysis\\g0.5_p18\\fea676ecca139dfc\\attempt-1796043069359315500\\out.nef": "972e6008fd8c278125fa5d6b2e59de6a2f51a3776d81316d1586616c54c6b866",
+      "01_mode_analysis\\g0.5_p18\\fea676ecca139dfc\\success.json": "ccf3b41f18d7919380b08a5a59bcbf8a3d1b516de8b060e23e3def076cec806d",
+      "01_mode_analysis\\g0.5_p18\\fea676ecca139dfc\\attempt-1796043069359315500\\out_ey.m00": "31184dbb87d44a8b908b8ae2f937d6e5f7226f490a4f5d5b0d564a4b858e2ea8",
+      "01_mode_analysis\\g0.5_p18\\fea676ecca139dfc\\attempt-1796043069359315500\\out_ey.m01": "deebf6e807b8da79596c4fb80d83b143d8c66aef3461d6b5b349ec3ecaa4bbb6"
+    },
+    "g0.35_p18": {
+      "01_mode_analysis\\g0.35_p18\\9f90d6ce29215331\\attempt-1796043071663566300\\design.ind": "a864d7a621459539201dc47b0ca14486cdd5fbc735c1569ff6fa8f2ffb5d2915",
+      "01_mode_analysis\\g0.35_p18\\9f90d6ce29215331\\attempt-1796043071663566300\\out.nef": "a874604773f82d70c6e04eb1141c925855cf8ffe141870866ad871ecb1a25796",
+      "01_mode_analysis\\g0.35_p18\\9f90d6ce29215331\\success.json": "63daf3b0ce386aea368be3af2834eb03178e034b31f85b6f2c2c79e3c4fc6bfc",
+      "01_mode_analysis\\g0.35_p18\\9f90d6ce29215331\\attempt-1796043071663566300\\out_ey.m00": "25aaf74d62799e9817e5864af709d1c235eb27e45421151e945b87a316397fa3",
+      "01_mode_analysis\\g0.35_p18\\9f90d6ce29215331\\attempt-1796043071663566300\\out_ey.m01": "2866f7ef32d0eac5428701111b96d5fc490600d7c1720ae939327a565ccad767"
+    },
+    "g0.25_p18": {
+      "01_mode_analysis\\g0.25_p18\\c0ad5b16ead7ea25\\attempt-1796043074944981300\\design.ind": "68eec089b4c66deb4d52bb3734d77d812bac44c9d1076817e06b8401eb61a262",
+      "01_mode_analysis\\g0.25_p18\\c0ad5b16ead7ea25\\attempt-1796043074944981300\\out.nef": "c9f3f9374082cc908405551e8a3b8859e0921d912470de39c1c44cfd2cf0f581",
+      "01_mode_analysis\\g0.25_p18\\c0ad5b16ead7ea25\\success.json": "f6cfd6330619ab59203935f8066eaa7d4614f945448994c60231857b6b07a18a",
+      "01_mode_analysis\\g0.25_p18\\c0ad5b16ead7ea25\\attempt-1796043074944981300\\out_ey.m00": "a68242cc291aa93025ea632f57a65c59716398c857bc9d51d170a1a387be2003",
+      "01_mode_analysis\\g0.25_p18\\c0ad5b16ead7ea25\\attempt-1796043074944981300\\out_ey.m01": "9b33256aa986a2cc0866cad9c2bf0c8721f67d589c9558fe82ceb2a4a8bf83c3"
+    },
+    "g0.25_p24": {
+      "01_mode_analysis\\g0.25_p24\\c97c680e237423a7\\attempt-1796043080820355800\\design.ind": "6da8b0156f55721430db9dec6eed79292ae87a3ec47c3583b49822957d9843d9",
+      "01_mode_analysis\\g0.25_p24\\c97c680e237423a7\\attempt-1796043080820355800\\out.nef": "a77e9f7387b4234373082f5294b4ee129558dc8970761d6cc2cd7153949d5653",
+      "01_mode_analysis\\g0.25_p24\\c97c680e237423a7\\success.json": "968e6b2c373e5a2e43605aa58ef1f5453c543d316821cac4faa5fa5cd1e626a4",
+      "01_mode_analysis\\g0.25_p24\\c97c680e237423a7\\attempt-1796043080820355800\\out_ey.m00": "d14721f01088cf33446ed6179ec763bb889b51b6a660967e5cb6f8adacc2b479",
+      "01_mode_analysis\\g0.25_p24\\c97c680e237423a7\\attempt-1796043080820355800\\out_ey.m01": "78e077174f5e20c02b384ad7bb3a4d9a32fe02f9118594722694844d29ca532b"
+    }
+  },
+  "output_sha256": {
+    "layer_proxy_raw.csv": "5ecb8e26fe4a686ad2ffdac295d728fad85411215817a2b9d3456aba1db7f747",
+    "layer_proxy_summary.csv": "85162766985f5221faac1a27b8127f99332814951e8d2c5d719e2c9b42338748"
+  }
+}

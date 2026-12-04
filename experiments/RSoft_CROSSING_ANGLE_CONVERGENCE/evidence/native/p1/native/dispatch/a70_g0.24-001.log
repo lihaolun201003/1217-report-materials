@@ -1,0 +1,56 @@
+{
+  "case_id": "a70_g0.24",
+  "series": "fullwave_g0.24_p0_auto_ct150_center10",
+  "p0_handoff": "READY_FOR_P1",
+  "native_dispatch_requested": true,
+  "window_released": true,
+  "next_action": "dispatch_serial",
+  "resources": {
+    "ready": true,
+    "checks": {
+      "verified_efficiency_core_range": true,
+      "no_other_native_solver": true,
+      "physical_capacity": true,
+      "system_commit_capacity": true,
+      "disk_capacity": true,
+      "cpu_capacity": true,
+      "native_root_not_paused": true
+    },
+    "active_native_names": [],
+    "logical_cpu_affinity": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "estimated_job_bytes": 697974784,
+    "available_phys_bytes": 6663286784,
+    "physical_floor_bytes": 4912592896,
+    "host_memory_percent": 60.5,
+    "commit_headroom_bytes": 9374543872,
+    "min_commit_headroom_bytes": 697974784,
+    "disk_free_bytes": 588040912896,
+    "cpu_percent": 3.4
+  }
+}
+{"ready": true, "checks": {"verified_efficiency_core_range": true, "no_other_native_solver": true, "physical_capacity": true, "system_commit_capacity": true, "disk_capacity": true, "cpu_capacity": true, "native_root_not_paused": true}, "active_native_names": [], "logical_cpu_affinity": [16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31], "estimated_job_bytes": 697974784, "available_phys_bytes": 6659760128, "physical_floor_bytes": 4912592896, "host_memory_percent": 60.5, "commit_headroom_bytes": 9366818816, "min_commit_headroom_bytes": 697974784, "disk_free_bytes": 588040847360, "cpu_percent": 2.1}
+OK a70_g0.24_control 125.0 s <recovery-root>\rsoft-crossing-p1\experiments\RSoft_CROSSING_ANGLE_CONVERGENCE\03_fullwave_angle_sweep\_p1_generated\native\runs\a70_g0.24_control\c5ea7db6bbefaf95\attempt-1796344590759974500
+{"ready": true, "checks": {"verified_efficiency_core_range": true, "no_other_native_solver": true, "physical_capacity": true, "system_commit_capacity": true, "disk_capacity": true, "cpu_capacity": true, "native_root_not_paused": true}, "active_native_names": [], "logical_cpu_affinity": [16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31], "estimated_job_bytes": 697974784, "available_phys_bytes": 6650380288, "physical_floor_bytes": 4912592896, "host_memory_percent": 60.6, "commit_headroom_bytes": 9350623232, "min_commit_headroom_bytes": 697974784, "disk_free_bytes": 588014338048, "cpu_percent": 6.3}
+OK a70_g0.24_pair 124.969 s <recovery-root>\rsoft-crossing-p1\experiments\RSoft_CROSSING_ANGLE_CONVERGENCE\03_fullwave_angle_sweep\_p1_generated\native\runs\a70_g0.24_pair\b9bcb6d17ed6e750\attempt-1796344719889885800
+new_native a70_g0.24
+{
+  "case_id": "a70_g0.24",
+  "native_state": "new_native"
+}
