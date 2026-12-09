@@ -1,0 +1,135 @@
+{
+  "version": "RSoft_7um_1310nm_OpticalDB_v2.0",
+  "release": "crossing_closeout_candidate",
+  "frozen": false,
+  "wavelength_nm": 1310,
+  "normal_core_dimensions_um": [
+    7,
+    7
+  ],
+  "nominal_core_index": 1.5065,
+  "nominal_cladding_index": 1.5,
+  "inherit_from": "RSoft_7um_1310nm_OpticalDB_v1.0",
+  "inherited_records": {
+    "propagation": [
+      {
+        "source": "experiments/RSoft_FINAL/optical_database/propagation_loss.json",
+        "sha256": "21b855304f761e8c6874ae2397ccc27faafe718fecae7a4bf9aab4729183215b"
+      }
+    ],
+    "planar_bend_radiation": [
+      {
+        "source": "experiments/RSoft_FINAL/optical_database/planar_bending_loss.csv",
+        "sha256": "a700d015290817fa987d775d72fdd4438650154d565e63a0c15c5684aeeb3b72"
+      }
+    ],
+    "local_mode_mismatch": [
+      {
+        "source": "experiments/RSoft_FINAL/optical_database/local_mode_mismatch.csv",
+        "sha256": "f6f157028ea3de352defe586ece30ee1d71c911bff78503e839fd0009f75773e"
+      }
+    ],
+    "complete_lift": [
+      {
+        "source": "experiments/RSoft_FINAL/optical_database/s_bend_loss_final.csv",
+        "sha256": "f3be9fdcd4f32a899ed0034e098c5cb69247de1600cd069006e79b0ebde2722d"
+      }
+    ],
+    "crossing_insertion_loss_legacy": [
+      {
+        "source": "experiments/RSoft_FINAL/optical_database/crossing_loss_final.csv",
+        "sha256": "bc0a3ea640aedd7a753efca96d28882d53cbdf48585dcd50e844db2072bdfaf4"
+      }
+    ],
+    "directional_crosstalk_legacy": [
+      {
+        "source": "experiments/RSoft_FINAL/optical_database/crossing_crosstalk_final.csv",
+        "sha256": "34f5db9b3f70d64d2b8756c9a0a4750bb4622b9154d2d4e948d2ab4be707b2a2"
+      },
+      {
+        "source": "experiments/RSoft_FINAL/optical_database/crossing_crosstalk_selection.json",
+        "sha256": "a061392101f09bccec99c6c1c29810b3a33eebfd80e9a20f084565f16794a0dd"
+      }
+    ],
+    "interlayer_coupling": [
+      {
+        "source": "experiments/RSoft_FINAL/optical_database/interlayer_coupling.csv",
+        "sha256": "636f83bb6cd38bab9e9f7ca515846f5ba65f972a6a6b5a349904bd5048a3d1f5"
+      },
+      {
+        "source": "experiments/RSoft_FINAL/optical_database/parallel_coupling.csv",
+        "sha256": "a485a1dfed85fee7eff50b4d4448ca0c6b3f41e7a428ca2bb821544266ae4da0"
+      }
+    ],
+    "real_curvature_crossing": [
+      {
+        "source": "experiments/RSoft_FINAL/optical_database/real_curvature_crossing.csv",
+        "sha256": "a3b2285a7dbab92b8d5c2cb07d6e819d25ca7943f59c77422ca128827fbcb923"
+      }
+    ],
+    "optical_configuration": [
+      {
+        "source": "experiments/RSoft_FINAL/optical_database/material_parameters.json",
+        "sha256": "219a8321138a74bf9066add85f48a3709b05af75ea8a3e6ea16aeba63a13bc8a"
+      },
+      {
+        "source": "experiments/RSoft_FINAL/optical_database/mode_properties.csv",
+        "sha256": "36e9939789f959b3f6dc28535a36c49ac74599ce3a93f10a5081ad1aeb575193"
+      },
+      {
+        "source": "experiments/RSoft_FINAL/optical_database/database_schema.md",
+        "sha256": "d116c7e50182fe3645bd5b6ed4ca42099ef8494f6da8b57c1c90da745bd5580c"
+      }
+    ]
+  },
+  "previous_phase5_release": {
+    "source": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/optical_database/RSoft_7um_1310nm_OpticalDB_v2.0/database.json",
+    "sha256": "a683455055259fdf3468d78ece20b22e05eaa8740b7e8b09c2949661c395553b"
+  },
+  "crossing_candidate_evidence": [
+    {
+      "source": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/09_curve_fitting/engineering_model.json",
+      "sha256": "a351b6d5edec0976d1d2cb9c99a3731fb4193edd0dc4167183771e67c39d1e60"
+    },
+    {
+      "source": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/09_curve_fitting/model_api.py",
+      "sha256": "ff5d0633b2382fc2ec5ef184b676db8f0bb343d40739615ae03cb644c8038172"
+    },
+    {
+      "source": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/09_curve_fitting/model_metrics.csv",
+      "sha256": "075d9d56ff309179072be400fe7ba1daa45bf99a24bc8144f8896134a358cb07"
+    },
+    {
+      "source": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/09_curve_fitting/model_residuals.csv",
+      "sha256": "15a74e2513f0e7bbec4e91b815c7651b84a88ee3b0950587f2dc45b4ddc06f58"
+    },
+    {
+      "source": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/09_curve_fitting/native_observations.csv",
+      "sha256": "122ece5e40b0d6c9aec023c14f11d97939f6dc2e1628638bcf55d68fa411c241"
+    },
+    {
+      "source": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/09_curve_fitting/input_manifest.json",
+      "sha256": "9bd3208081e5aa17622f3f8e8c3881339064c6939f5ee4775f62f927b85ec8b3"
+    },
+    {
+      "source": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/09_curve_fitting/xt_lookup.csv",
+      "sha256": "a5bfa151d932e0351fc2b0f73d421698bd5fa45cf7764fbbc9dd296cc69c7883"
+    }
+  ],
+  "candidate_api_sha256": "4beed73c6a9711147c162620281edcf9be2fc84a937057a81ee946174a7ff758",
+  "modal_scope": {
+    "fund": "fundamental output with fundamental input",
+    "guided_3mode_bpm": "three same-polarization scalar guided modes",
+    "guided_6mode_fullwave": "six-mode relative FullWAVE observable"
+  },
+  "validity": {
+    "strict_board_absolute_xt": "unknown",
+    "strict_board_end_to_end_loss": "unknown",
+    "zero_angle": "no independent crossing",
+    "target_angle_deg": [
+      5,
+      90
+    ],
+    "numerical_window": "solver and angle dependent"
+  }
+}

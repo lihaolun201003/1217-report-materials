@@ -5,7 +5,7 @@ from concurrent.futures import ProcessPoolExecutor
 from study import *
 from proxy import SA,SEEDS,active
 from refine import flats
-from finish import metrics,pack_table,per_route,sensitivity
+from finish import metrics,write_csv,per_route,sensitivity
 from validate import materialize,inspect_geometry
 from four_side_1024.fanout1024.xyzrouter.g5 import model as M,candidates as C
 from four_side_1024.fanout1024.xyzrouter.g6 import geometry as G
@@ -67,7 +67,7 @@ def run(task):
     b,events=full_board(list(w.routes.values()),name)
     sm=metrics(list(w.routes.values()),b,events)
     materialize(name,[dict(id=i,route=r) for i,r in accepted.items()],dest)
-    pack_table(dest/'per_route_loss.csv.gz',per_route(b));pack_table(dest/'crossing_events.csv.gz',events)
+    write_csv(dest/'per_route_loss.csv',per_route(b));write_csv(dest/'crossing_events.csv',events)
     save(dest/'sensitivity.json',sensitivity(b,events))
     save(dest/'metrics.json',sm)
     result=dict(start=name,mode=mode,seed=seed,requested=len(hist),realized=len(accepted),retained=len(hist)-len(accepted),seconds=time.perf_counter()-started,score=sm['mean_db'],crossing_db=sm['crossing_db'])

@@ -79,9 +79,9 @@ def sensitivity(b,ev):
             v=total+corr+b[:,0]*(alpha/.05-1)
             outputs.append(dict(bridge_half_width_deg=width,alpha_db_cm=alpha,mean_db=v.mean(),p95_db=np.percentile(v,95),p99_db=np.percentile(v,99),max_db=v.max(),jump_band_events=sum(40-width<=e['angle_deg']<=40+width for e in ev)))
     return outputs
-def pack_table(path,data):
+def write_csv(path,data):
     data=list(data)
-    with gzip.open(path,'wt',newline='',encoding='utf-8',compresslevel=5) as f:
+    with path.open('w',newline='',encoding='utf-8') as f:
         w=csv.DictWriter(f,fieldnames=list(dict.fromkeys(k for x in data for k in x)))
         w.writeheader();w.writerows(data)
 def per_route(b):
@@ -99,8 +99,8 @@ def replay_one(r):
     b,ev=full_board(rlist,r['start'])
     sm=metrics(rlist,b,ev)
     assert abs(sm['mean_db']-r['mean_db'])<2e-6 and len(ev)==r['events'],(r['run'],sm['mean_db'],r['mean_db'],len(ev),r['events'])
-    pack_table(dest/'per_route_loss.csv.gz',per_route(b))
-    pack_table(dest/'crossing_events.csv.gz',ev)
+    write_csv(dest/'per_route_loss.csv',per_route(b))
+    write_csv(dest/'crossing_events.csv',ev)
     save(dest/'sensitivity.json',sensitivity(b,ev))
     save(dest/'geometry_recipe.json',dict(start=r['start'],baseline_sha256=sha(geom_path(r['start'])),bank_sha256=sha(BANK/(r['start']+'_bank.json')),route_ids=r['route_ids']))
     save(dest/'metrics.json',sm)

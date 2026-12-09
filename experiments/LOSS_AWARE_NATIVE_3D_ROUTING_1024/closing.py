@@ -1,5 +1,5 @@
-"""Prepare the archived configuration, acceptance checks and submission package."""
-import hashlib,json,zipfile
+"""Prepare the configuration, acceptance checks and plain-file publication manifest."""
+
 from pathlib import Path
 from collections import Counter
 from study import *
@@ -41,23 +41,18 @@ def check():
     assert len(read(ROOT/'06_sensitivity_analysis/source_scenarios.json'))==11
     assert len(rows(EX/'angle_sweep.csv'))==32
     save(ROOT/'07_final_validation/archive_checks.json',dict(comparison_rows=len(records),stages=dict(Counter(r['stage'] for r in records)),valid_rows=sum(r['geometry_validation_pass'] for r in records),infeasible_runs=len(rows(ROOT/'10_reports/infeasible_runs.csv')),matched_geometry_count=len({r['geometry_id'] for r in records if r['stage']=='matched'}),best_sha256=sha(p/'routes_l3d.json'),best_mean_db=best['mean_db'],independent_raw_checkpoints=len(rows(ROOT/'03_simulated_annealing/raw_checkpoint_reconciliation.csv')),independent_11_checks=read(p/'validation.json')['independent_11_summary'],root_aliases_verified=True))
-def bundle():
-    dest=ROOT/'10_reports/LOSS_AWARE_NATIVE_3D_ROUTING_1024.zip'
-    receipt=dest.with_suffix('.zip.sha256')
-    archive_manifest=ROOT/'MANIFEST.json'
-    skip={dest,receipt,archive_manifest}
-    files=[p for p in sorted(ROOT.rglob('*')) if p.is_file() and p not in skip and '__pycache__' not in p.parts and '.git' not in p.parts]
-    inventory=[dict(path=p.relative_to(ROOT).as_posix(),bytes=p.stat().st_size,sha256=sha(p)) for p in files]
-    save(archive_manifest,dict(schema='loss-aware-routing-manifest-1',coverage='all study payload files except this manifest, the submission ZIP and its external digest',files=inventory))
-    with zipfile.ZipFile(dest,'w',zipfile.ZIP_DEFLATED,compresslevel=4) as z:
-        for f in [*files,archive_manifest]:z.write(f,ROOT.name+'/'+f.relative_to(ROOT).as_posix())
-    with zipfile.ZipFile(dest) as z:
-        assert len(z.namelist())==len(files)+1 and z.testzip() is None
-        # Check the actual compressed archive entries against the SHA-256 manifest.
-        for item in inventory:
-            assert hashlib.sha256(z.read(ROOT.name+'/'+item['path'])).hexdigest()==item['sha256']
-    receipt.write_text(sha(dest)+'  '+dest.name+'\n',encoding='ascii')
-    print(len(files),'files;',round(dest.stat().st_size/1048576,1),'MiB compressed',flush=True)
-if __name__=='__main__':
-    extra();check();bundle()
+def write_manifest():
+    output=ROOT/'MANIFEST.json'
+    paths=[p for p in sorted(ROOT.rglob('*')) if p.is_file() and p!=output and '__pycache__' not in p.parts and '.git' not in p.parts]
+    entries=[dict(path=p.relative_to(ROOT).as_posix(),bytes=p.stat().st_size,sha256=sha(p)) for p in paths]
+    save(output,dict(schema='loss-aware-routing-manifest-1',coverage='all published study files except MANIFEST.json',files=entries))
 
+def write_analysis_table():
+    fields=('stage','start','mode','run','seed','theta','routes','events','min_angle_deg','mean_db','p95_db','max_db','propagation_db','planar_db','lift_db','crossing_db','geometry_validation_pass')
+    table(ROOT/'10_reports/analysis_summary.csv',({k:r.get(k) for k in fields} for r in read(ROOT/'comparison.json')))
+
+if __name__=='__main__':
+    extra()
+    check()
+    write_analysis_table()
+    write_manifest()

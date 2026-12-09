@@ -8,6 +8,13 @@ def run(replay=False):
         REPLAY.mkdir(exist_ok=True)
         historical.HERE=REPLAY
         historical.evaluate()
+        for filename in ('event_model_overlay.csv','route_budgets.csv'):
+            target=REPLAY/filename
+            compressed=target.with_suffix('.csv.gz')
+            if compressed.is_file():
+                with gzip.open(compressed,'rb') as source, target.open('wb') as output:
+                    shutil.copyfileobj(source,output)
+                compressed.unlink()
     records=[]
     for label,repo,rev in [('1217',REPO,'a1577233'),('1130',OLD,'8c753955'),('1109',PROJECT/'work/11.9-second-report-all-work','833a009b')]:
         (AUDIT/(label+'_tree.txt')).write_bytes(git(repo,'-c','core.quotepath=false','ls-tree','-rl',rev))

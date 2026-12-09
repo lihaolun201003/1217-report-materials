@@ -2,7 +2,7 @@
 from collections import defaultdict
 import csv,shutil
 from study import *
-from finish import EX,VAL,BANK,identity,collection,metrics,per_route,pack_table
+from finish import EX,VAL,BANK,identity,collection,metrics,per_route,write_csv
 T=ROOT/'10_reports'
 def witness(routes):
     # A pair of distinct-route, orthogonal line interiors on adjacent height
@@ -34,7 +34,7 @@ def build():
     for e in evidence():
         n=e['scheme'];folder=geom_path(n).parent; b=np.load(folder/'budget.npy')
         sm=metrics(read(geom_path(n))['routes'],b,rows(folder/'crossing_events.csv'))
-        pack_table(folder/'per_route_loss.csv.gz',per_route(b))
+        write_csv(folder/'per_route_loss.csv',per_route(b))
         allrows.append(dict(stage='historical',start=n,mode='frozen',run=n,**sm,**checked(VAL/('baseline_'+n))))
     for r in trials:
         if r['status']!='searched':continue

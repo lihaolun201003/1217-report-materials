@@ -47,7 +47,10 @@ def run(name,steps=6000):
     save(GRAPH/(name+'_chord.json'),metrics)
     if name=='G4':
         i,j=np.where(np.triu(edges,1))
-        np.savez_compressed(GRAPH/'port_chords.npz',route_a=i+1,route_b=j+1,angle=theta[i,j],weight_db=weight[i,j],within_model=measurable[i,j])
+        with (GRAPH/'port_chords.csv').open('w',newline='',encoding='utf-8') as f:
+            writer=csv.writer(f)
+            writer.writerow(['route_a','route_b','angle','weight_db','within_model'])
+            writer.writerows(zip(i+1,j+1,theta[i,j],weight[i,j],measurable[i,j]))
     unary=np.full((1024,len(planes)),np.inf)
     detail=[]
     for i,r in enumerate(routes):

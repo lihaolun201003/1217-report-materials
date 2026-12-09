@@ -4,20 +4,22 @@
 
 **研究结论、十个问题的回答和关键数字见 [FINAL_REPORT.md](FINAL_REPORT.md)。** 完整比较可用 [CSV](comparison.csv) 或 [JSON](comparison.json) 读取。每个记录均附几何和验证路径，同一几何可以对应多个种子或目标。
 
+**用于 Chat 分析**，先读[最终报告](FINAL_REPORT.md)和[210 条结果的核心指标表](10_reports/analysis_summary.csv)。按相同起点、种子和角度策略比较 A–D 时，筛选 `stage=matched`；六个逐线优化终点归在 `stage=engineering`。复核推荐方案可读[逐通道损耗](per_route_loss.csv)、[实际交叉事件](crossing_events.csv)和[独立验收记录](validation.json)。[不可行试验](10_reports/infeasible_runs.csv)单独列出。
+
 | 内容 | 文件 |
 |---|---|
 | 最低名义损耗方案 | [三维几何](08_best_solutions/routes_l3d.json) · [逐路损耗](08_best_solutions/per_route_loss.csv) · [实际交叉](08_best_solutions/crossing_events.csv) · [几何验收](08_best_solutions/validation.json) |
 | 全部平面弧固定 R15 的备选方案 | [三维几何](08_best_solutions/fixed_R15/routes_l3d.json) · [验收记录](08_best_solutions/fixed_R15/validation.json) |
 | 最小真实交叉角 45° 的备选方案 | [三维几何](08_best_solutions/hard45/routes_l3d.json) · [验收记录](08_best_solutions/hard45/validation.json) |
 | 精确提交、输入与历史 | [版本与环境](00_baseline_audit/environment.json) · [模型与几何 SHA256](00_baseline_audit/input_sha256.csv) · [历史运行伴随文件](00_baseline_audit/contract_sha256.csv) · [基线复算](00_baseline_audit/replay) |
-| 冲突图与退火 | [端口弦边表](02_weighted_conflict_graph/port_chords.npz) · [代理相关性](02_weighted_conflict_graph/state_correlations.csv) · [全高度及实际重建实验](03_simulated_annealing) |
+| 冲突图与退火 | [端口弦边表](02_weighted_conflict_graph/port_chords.csv) · [代理相关性](02_weighted_conflict_graph/state_correlations.csv) · [全高度及实际重建实验](03_simulated_annealing) |
 | 三维几何与角度对照 | [候选及逐线重布](04_joint_geometry_optimization) · [逐种子记录](05_angle_constraint_experiments/runs) · [逐个几何的光学复算](05_angle_constraint_experiments/geometries) |
 | 敏感性、验收与图件 | [配对情景](06_sensitivity_analysis/paired_deltas.csv) · [独立运行](07_final_validation) · [六幅图](09_figures) · [分析表](10_reports) |
-| 归档和校验 | [完整提交包](10_reports/LOSS_AWARE_NATIVE_3D_ROUTING_1024.zip) · [提交包 SHA256](10_reports/LOSS_AWARE_NATIVE_3D_ROUTING_1024.zip.sha256) · [逐文件清单](MANIFEST.json) |
+| 文件校验 | [逐文件 SHA256 清单](MANIFEST.json) · [冻结源码的逐文件校验值](00_baseline_audit/source_snapshot.csv) |
 
 ## 独立复算交付的最优解
 
-Python 3.10 及以上，安装 NumPy、Shapely 2。以下命令直接从交付的三维基元独立重建交叉事件、重新调用冻结模型，并逐一比对 1024 路损耗。使用包内源代码快照即可运行。
+Python 3.10 及以上，安装 NumPy、Shapely 2。以下命令直接从交付的三维基元独立重建交叉事件、重新调用冻结模型，并逐一比对 1024 路损耗。复算直接读取目录中的源代码快照。
 
 ```powershell
 python -B replay_best.py
@@ -25,7 +27,7 @@ python -B replay_best.py
 
 ## 在原项目环境复现实验
 
-本专项位于 Graduation Project 下。完整搜索依赖同级 OpticalWaveguideRouter2D、work/1130-report-materials、1217-report-materials 和 experiments。环境变量 LOSS_AWARE_1217 可指定检出提交 a1577233 的 1217 工作树。引擎本地未建立 Git 版本的源码以 [逐文件 SHA256](00_baseline_audit/source_snapshot.csv) 和 [源码包](01_optical_model/source_snapshot.zip) 固定。原始光场仍在历史 RSoft 档案中。运行命令的工作目录是本专项根目录。
+完整重跑可将本专项放在原 Graduation Project 下，或设置环境变量 LOSS_AWARE_PROJECT 指向该目录。完整搜索依赖同级 OpticalWaveguideRouter2D、work/1130-report-materials、1217-report-materials 和 experiments。环境变量 LOSS_AWARE_1217 可指定检出提交 a1577233 的 1217 工作树。引擎本地未建立 Git 版本的源码以 [逐文件 SHA256](00_baseline_audit/source_snapshot.csv) 和 [源码目录](01_optical_model/source_snapshot) 固定。原始光场仍在历史 RSoft 档案中。运行命令的工作目录是本专项根目录。
 
 ```powershell
 $env:OPENBLAS_NUM_THREADS='1'

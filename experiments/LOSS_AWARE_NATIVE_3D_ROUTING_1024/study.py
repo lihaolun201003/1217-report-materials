@@ -6,7 +6,7 @@ from functools import lru_cache
 import numpy as np
 
 ROOT = Path(__file__).resolve().parent
-PROJECT = ROOT.parent
+PROJECT = Path(os.environ.get('LOSS_AWARE_PROJECT', ROOT.parent))
 REPO = Path(os.environ.get('LOSS_AWARE_1217', Path.home()/'rsoft-crossing-closeout-integrate'))
 ANGLE = REPO/'experiments/RSoft_CROSSING_ANGLE_CONVERGENCE'
 VAR = PROJECT/'1217-report-materials/experiments/variable_bend_radius_1024'
@@ -76,7 +76,7 @@ def key(e):
     return a,b,*(round(float(e[k]),5) for k in ('z_mm','x_mm','y_mm'))
 @lru_cache(maxsize=1)
 def native():
-    matches=[e for e in rows(REPLAY/'event_model_overlay.csv.gz') if e['scope']=='fund' and e['v2_matched_native_candidate_db']]
+    matches=[e for e in rows(REPLAY/'event_model_overlay.csv') if e['scope']=='fund' and e['v2_matched_native_candidate_db']]
     events={int(e['event_id']):e for e in rows(historical.FROZEN/'04_geometry_mapping/G4_events.csv')}
     return [(events[int(e['event_id'])],int(e['source_route']),float(e['v2_substitute_db']),float(e['v2_substitute_width_db'])) for e in matches]
 def event_losses(e):

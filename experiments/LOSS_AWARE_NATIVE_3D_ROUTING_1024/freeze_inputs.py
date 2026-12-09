@@ -31,7 +31,7 @@ def main():
     table(ROOT/'00_baseline_audit/contract_sha256.csv',records)
     names=subprocess.check_output(['rg','--files','--hidden','-g','!.git','-g','!.venv','-g','!node_modules','-g','!__pycache__','-g','!uvcache','-g','!LOSS_AWARE_NATIVE_3D_ROUTING_1024'],cwd=PROJECT)
     terms=('1024','rsoft','anneal','validator','reheight','g4','g5','g6','g7','multiarc','multi_arc','chord','optical_model','native3d')
-    with gzip.open(ROOT/'00_baseline_audit/local_relevant_files.txt.gz','wt',encoding='utf8') as f:
+    with (ROOT/'00_baseline_audit/local_relevant_files.txt').open('w',encoding='utf8') as f:
         for name in names.decode('utf8','replace').splitlines():
             if any(term in name.lower() for term in terms):f.write(name+'\n')
 if __name__=='__main__':main()
