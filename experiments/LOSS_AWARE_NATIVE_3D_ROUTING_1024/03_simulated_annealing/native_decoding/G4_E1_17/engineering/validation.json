@@ -1,0 +1,2418 @@
+{
+ "schema": "native3d_validation_v1",
+ "validator": "four_side_1024.fanout1024.native3d.validate_native3d",
+ "validated_at": "2026-12-09T14:57:18",
+ "mode": "native3d",
+ "manual_policy": "fully_optimizable",
+ "run_dir": "C:\\Users\\lihao\\Desktop\\Graduation Project\\LOSS_AWARE_NATIVE_3D_ROUTING_1024\\03_simulated_annealing\\native_decoding\\G4_E1_17",
+ "baseline_dir": "C:\\Users\\lihao\\Desktop\\Graduation Project\\1217-report-materials\\experiments\\variable_bend_radius_1024\\00_baseline_frozen",
+ "out_dir": "C:\\Users\\lihao\\Desktop\\Graduation Project\\LOSS_AWARE_NATIVE_3D_ROUTING_1024\\03_simulated_annealing\\native_decoding\\G4_E1_17\\engineering",
+ "routes_file": "C:\\Users\\lihao\\Desktop\\Graduation Project\\LOSS_AWARE_NATIVE_3D_ROUTING_1024\\03_simulated_annealing\\native_decoding\\G4_E1_17\\routes_l3d.json",
+ "routes_file_sha256": "d6a79a039ed55cd3bec45ce123b57c4c5d0f62fa764462085d07dd9e71e8fb40",
+ "baseline_routes_file": "C:\\Users\\lihao\\Desktop\\Graduation Project\\1217-report-materials\\experiments\\variable_bend_radius_1024\\00_baseline_frozen\\routes_l3d.json",
+ "baseline_routes_file_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753",
+ "assignment_file": "C:\\Users\\lihao\\Desktop\\Graduation Project\\LOSS_AWARE_NATIVE_3D_ROUTING_1024\\03_simulated_annealing\\native_decoding\\G4_E1_17\\assignment_1024.csv",
+ "assignment_source": "run",
+ "layer_planes_file": "C:\\Users\\lihao\\Desktop\\Graduation Project\\LOSS_AWARE_NATIVE_3D_ROUTING_1024\\03_simulated_annealing\\native_decoding\\G4_E1_17\\layer_planes.json",
+ "layer_planes_source": "layer_planes.json",
+ "model": {
+  "source": "layer_planes.json",
+  "path": "C:\\Users\\lihao\\Desktop\\Graduation Project\\LOSS_AWARE_NATIVE_3D_ROUTING_1024\\03_simulated_annealing\\native_decoding\\G4_E1_17\\layer_planes.json",
+  "plane_count": 20,
+  "plane_ids": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   20,
+   1001,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   1002,
+   17,
+   18
+  ],
+  "z_map": {
+   "2": -0.325,
+   "3": -0.275,
+   "4": -0.225,
+   "5": -0.175,
+   "6": -0.125,
+   "7": -0.075,
+   "20": -0.025,
+   "1001": 0.025,
+   "8": 0.075,
+   "9": 0.125,
+   "10": 0.175,
+   "11": 0.225,
+   "12": 0.275,
+   "13": 0.325,
+   "14": 0.375,
+   "15": 0.425,
+   "16": 0.475,
+   "1002": 0.525,
+   "17": 0.575,
+   "18": 0.625
+  },
+  "interface_plane_ids": [
+   1001,
+   1002
+  ],
+  "interface_z": {
+   "z1": 0.025,
+   "z2": 0.525
+  },
+  "min_pitch_mm": 0.05,
+  "pitch_rows": [
+   {
+    "low": 2,
+    "high": 3,
+    "low_z_mm": -0.325,
+    "high_z_mm": -0.275,
+    "gap_mm": 0.04999999999999999
+   },
+   {
+    "low": 3,
+    "high": 4,
+    "low_z_mm": -0.275,
+    "high_z_mm": -0.225,
+    "gap_mm": 0.05000000000000002
+   },
+   {
+    "low": 4,
+    "high": 5,
+    "low_z_mm": -0.225,
+    "high_z_mm": -0.175,
+    "gap_mm": 0.05000000000000002
+   },
+   {
+    "low": 5,
+    "high": 6,
+    "low_z_mm": -0.175,
+    "high_z_mm": -0.125,
+    "gap_mm": 0.04999999999999999
+   },
+   {
+    "low": 6,
+    "high": 7,
+    "low_z_mm": -0.125,
+    "high_z_mm": -0.075,
+    "gap_mm": 0.05
+   },
+   {
+    "low": 7,
+    "high": 20,
+    "low_z_mm": -0.075,
+    "high_z_mm": -0.025,
+    "gap_mm": 0.049999999999999996
+   },
+   {
+    "low": 20,
+    "high": 1001,
+    "low_z_mm": -0.025,
+    "high_z_mm": 0.025,
+    "gap_mm": 0.05
+   },
+   {
+    "low": 1001,
+    "high": 8,
+    "low_z_mm": 0.025,
+    "high_z_mm": 0.075,
+    "gap_mm": 0.049999999999999996
+   },
+   {
+    "low": 8,
+    "high": 9,
+    "low_z_mm": 0.075,
+    "high_z_mm": 0.125,
+    "gap_mm": 0.05
+   },
+   {
+    "low": 9,
+    "high": 10,
+    "low_z_mm": 0.125,
+    "high_z_mm": 0.175,
+    "gap_mm": 0.04999999999999999
+   },
+   {
+    "low": 10,
+    "high": 11,
+    "low_z_mm": 0.175,
+    "high_z_mm": 0.225,
+    "gap_mm": 0.05000000000000002
+   },
+   {
+    "low": 11,
+    "high": 12,
+    "low_z_mm": 0.225,
+    "high_z_mm": 0.275,
+    "gap_mm": 0.05000000000000002
+   },
+   {
+    "low": 12,
+    "high": 13,
+    "low_z_mm": 0.275,
+    "high_z_mm": 0.325,
+    "gap_mm": 0.04999999999999999
+   },
+   {
+    "low": 13,
+    "high": 14,
+    "low_z_mm": 0.325,
+    "high_z_mm": 0.375,
+    "gap_mm": 0.04999999999999999
+   },
+   {
+    "low": 14,
+    "high": 15,
+    "low_z_mm": 0.375,
+    "high_z_mm": 0.425,
+    "gap_mm": 0.04999999999999999
+   },
+   {
+    "low": 15,
+    "high": 16,
+    "low_z_mm": 0.425,
+    "high_z_mm": 0.475,
+    "gap_mm": 0.04999999999999999
+   },
+   {
+    "low": 16,
+    "high": 1002,
+    "low_z_mm": 0.475,
+    "high_z_mm": 0.525,
+    "gap_mm": 0.050000000000000044
+   },
+   {
+    "low": 1002,
+    "high": 17,
+    "low_z_mm": 0.525,
+    "high_z_mm": 0.575,
+    "gap_mm": 0.04999999999999993
+   },
+   {
+    "low": 17,
+    "high": 18,
+    "low_z_mm": 0.575,
+    "high_z_mm": 0.625,
+    "gap_mm": 0.050000000000000044
+   }
+  ],
+  "warnings": [],
+  "checks": {
+   "check": "model",
+   "source": "layer_planes.json",
+   "baseline_mode": false,
+   "plane_count": 20,
+   "expected_plane_count": 20,
+   "body_plane_count": 18,
+   "interface_plane_count": 2,
+   "plane_pitch": [
+    {
+     "low": 2,
+     "high": 3,
+     "low_z_mm": -0.325,
+     "high_z_mm": -0.275,
+     "gap_mm": 0.04999999999999999
+    },
+    {
+     "low": 3,
+     "high": 4,
+     "low_z_mm": -0.275,
+     "high_z_mm": -0.225,
+     "gap_mm": 0.05000000000000002
+    },
+    {
+     "low": 4,
+     "high": 5,
+     "low_z_mm": -0.225,
+     "high_z_mm": -0.175,
+     "gap_mm": 0.05000000000000002
+    },
+    {
+     "low": 5,
+     "high": 6,
+     "low_z_mm": -0.175,
+     "high_z_mm": -0.125,
+     "gap_mm": 0.04999999999999999
+    },
+    {
+     "low": 6,
+     "high": 7,
+     "low_z_mm": -0.125,
+     "high_z_mm": -0.075,
+     "gap_mm": 0.05
+    },
+    {
+     "low": 7,
+     "high": 20,
+     "low_z_mm": -0.075,
+     "high_z_mm": -0.025,
+     "gap_mm": 0.049999999999999996
+    },
+    {
+     "low": 20,
+     "high": 1001,
+     "low_z_mm": -0.025,
+     "high_z_mm": 0.025,
+     "gap_mm": 0.05
+    },
+    {
+     "low": 1001,
+     "high": 8,
+     "low_z_mm": 0.025,
+     "high_z_mm": 0.075,
+     "gap_mm": 0.049999999999999996
+    },
+    {
+     "low": 8,
+     "high": 9,
+     "low_z_mm": 0.075,
+     "high_z_mm": 0.125,
+     "gap_mm": 0.05
+    },
+    {
+     "low": 9,
+     "high": 10,
+     "low_z_mm": 0.125,
+     "high_z_mm": 0.175,
+     "gap_mm": 0.04999999999999999
+    },
+    {
+     "low": 10,
+     "high": 11,
+     "low_z_mm": 0.175,
+     "high_z_mm": 0.225,
+     "gap_mm": 0.05000000000000002
+    },
+    {
+     "low": 11,
+     "high": 12,
+     "low_z_mm": 0.225,
+     "high_z_mm": 0.275,
+     "gap_mm": 0.05000000000000002
+    },
+    {
+     "low": 12,
+     "high": 13,
+     "low_z_mm": 0.275,
+     "high_z_mm": 0.325,
+     "gap_mm": 0.04999999999999999
+    },
+    {
+     "low": 13,
+     "high": 14,
+     "low_z_mm": 0.325,
+     "high_z_mm": 0.375,
+     "gap_mm": 0.04999999999999999
+    },
+    {
+     "low": 14,
+     "high": 15,
+     "low_z_mm": 0.375,
+     "high_z_mm": 0.425,
+     "gap_mm": 0.04999999999999999
+    },
+    {
+     "low": 15,
+     "high": 16,
+     "low_z_mm": 0.425,
+     "high_z_mm": 0.475,
+     "gap_mm": 0.04999999999999999
+    },
+    {
+     "low": 16,
+     "high": 1002,
+     "low_z_mm": 0.475,
+     "high_z_mm": 0.525,
+     "gap_mm": 0.050000000000000044
+    },
+    {
+     "low": 1002,
+     "high": 17,
+     "low_z_mm": 0.525,
+     "high_z_mm": 0.575,
+     "gap_mm": 0.04999999999999993
+    },
+    {
+     "low": 17,
+     "high": 18,
+     "low_z_mm": 0.575,
+     "high_z_mm": 0.625,
+     "gap_mm": 0.050000000000000044
+    }
+   ],
+   "min_pitch_mm": 0.04999999999999993,
+   "distinct_heights": 20,
+   "sorted_planes": [
+    {
+     "plane_id": 2,
+     "label": "L2",
+     "z_mm": -0.325,
+     "kind": "body",
+     "interface": null
+    },
+    {
+     "plane_id": 3,
+     "label": "L3",
+     "z_mm": -0.275,
+     "kind": "body",
+     "interface": null
+    },
+    {
+     "plane_id": 4,
+     "label": "L4",
+     "z_mm": -0.225,
+     "kind": "body",
+     "interface": null
+    },
+    {
+     "plane_id": 5,
+     "label": "L5",
+     "z_mm": -0.175,
+     "kind": "body",
+     "interface": null
+    },
+    {
+     "plane_id": 6,
+     "label": "L6",
+     "z_mm": -0.125,
+     "kind": "body",
+     "interface": null
+    },
+    {
+     "plane_id": 7,
+     "label": "L7",
+     "z_mm": -0.075,
+     "kind": "body",
+     "interface": null
+    },
+    {
+     "plane_id": 20,
+     "label": "L20",
+     "z_mm": -0.025,
+     "kind": "body",
+     "interface": null
+    },
+    {
+     "plane_id": 1001,
+     "label": "Z1_INTERFACE",
+     "z_mm": 0.025,
+     "kind": "interface_body",
+     "interface": "z1"
+    },
+    {
+     "plane_id": 8,
+     "label": "L8",
+     "z_mm": 0.075,
+     "kind": "body",
+     "interface": null
+    },
+    {
+     "plane_id": 9,
+     "label": "L9",
+     "z_mm": 0.125,
+     "kind": "body",
+     "interface": null
+    },
+    {
+     "plane_id": 10,
+     "label": "L10",
+     "z_mm": 0.175,
+     "kind": "body",
+     "interface": null
+    },
+    {
+     "plane_id": 11,
+     "label": "L11",
+     "z_mm": 0.225,
+     "kind": "body",
+     "interface": null
+    },
+    {
+     "plane_id": 12,
+     "label": "L12",
+     "z_mm": 0.275,
+     "kind": "body",
+     "interface": null
+    },
+    {
+     "plane_id": 13,
+     "label": "L13",
+     "z_mm": 0.325,
+     "kind": "body",
+     "interface": null
+    },
+    {
+     "plane_id": 14,
+     "label": "L14",
+     "z_mm": 0.375,
+     "kind": "body",
+     "interface": null
+    },
+    {
+     "plane_id": 15,
+     "label": "L15",
+     "z_mm": 0.425,
+     "kind": "body",
+     "interface": null
+    },
+    {
+     "plane_id": 16,
+     "label": "L16",
+     "z_mm": 0.475,
+     "kind": "body",
+     "interface": null
+    },
+    {
+     "plane_id": 1002,
+     "label": "Z2_INTERFACE",
+     "z_mm": 0.525,
+     "kind": "interface_body",
+     "interface": "z2"
+    },
+    {
+     "plane_id": 17,
+     "label": "L17",
+     "z_mm": 0.575,
+     "kind": "body",
+     "interface": null
+    },
+    {
+     "plane_id": 18,
+     "label": "L18",
+     "z_mm": 0.625,
+     "kind": "body",
+     "interface": null
+    }
+   ],
+   "violations": 0,
+   "violation_kinds": {},
+   "offending_route_ids": [],
+   "offending_route_count": 0
+  }
+ },
+ "counts": {
+  "records": 1024,
+  "routed": 1024,
+  "failed": 0,
+  "routed_by_plane": {
+   "z1": 512,
+   "z2": 512
+  },
+  "direct_routes": 92,
+  "non_direct_routes": 932,
+  "native_routes": 36,
+  "baseline_routes": 988,
+  "transitions": 1950,
+  "flat_arc_count": 1964,
+  "flat_arcs": 1964,
+  "mid_transitions": 86,
+  "excursions": 43,
+  "body_flats": 1110,
+  "total_length_mm": 159022.606295,
+  "max_route_length_mm": 328.603029,
+  "same_plane_crossings": 8751,
+  "same_plane_crossing_pairs": 6254,
+  "same_plane_crossing_violations": 0,
+  "audited_heights": 20,
+  "min_non_crossing_centerline_mm": 0.090483738,
+  "per_route_crossing_distribution": {
+   "routes": 986,
+   "max": 89,
+   "p95": 51.0,
+   "mean": 17.750507,
+   "median": 12.0,
+   "routes_with_crossings": 986
+  },
+  "manual_route_count": 368,
+  "manual_geometry_mismatch_count": 0,
+  "min_flat_arc_radius_mm": 15.0,
+  "min_transition_sampled_radius_mm": 14.99999998,
+  "min_3d_clearance_mm": 0.062212557,
+  "min_3d_clearance_lower_bound_mm": 0.05,
+  "min_centerline_glass_margin_mm": -0.0,
+  "min_edge_glass_margin_mm": -0.025,
+  "assignment_primary_mismatch_count": 0,
+  "min_route_layer_pitch_mm": 0.04999999999999993,
+  "violation_total": 0,
+  "baseline_same_plane_crossings": 1283,
+  "baseline_same_plane_crossing_pairs": 1221,
+  "crossing_delta_vs_baseline": 7468,
+  "crossing_pair_delta_vs_baseline": 5033
+ },
+ "checks": {
+  "model": {
+   "check": "model",
+   "source": "layer_planes.json",
+   "baseline_mode": false,
+   "plane_count": 20,
+   "expected_plane_count": 20,
+   "body_plane_count": 18,
+   "interface_plane_count": 2,
+   "plane_pitch": [
+    {
+     "low": 2,
+     "high": 3,
+     "low_z_mm": -0.325,
+     "high_z_mm": -0.275,
+     "gap_mm": 0.04999999999999999
+    },
+    {
+     "low": 3,
+     "high": 4,
+     "low_z_mm": -0.275,
+     "high_z_mm": -0.225,
+     "gap_mm": 0.05000000000000002
+    },
+    {
+     "low": 4,
+     "high": 5,
+     "low_z_mm": -0.225,
+     "high_z_mm": -0.175,
+     "gap_mm": 0.05000000000000002
+    },
+    {
+     "low": 5,
+     "high": 6,
+     "low_z_mm": -0.175,
+     "high_z_mm": -0.125,
+     "gap_mm": 0.04999999999999999
+    },
+    {
+     "low": 6,
+     "high": 7,
+     "low_z_mm": -0.125,
+     "high_z_mm": -0.075,
+     "gap_mm": 0.05
+    },
+    {
+     "low": 7,
+     "high": 20,
+     "low_z_mm": -0.075,
+     "high_z_mm": -0.025,
+     "gap_mm": 0.049999999999999996
+    },
+    {
+     "low": 20,
+     "high": 1001,
+     "low_z_mm": -0.025,
+     "high_z_mm": 0.025,
+     "gap_mm": 0.05
+    },
+    {
+     "low": 1001,
+     "high": 8,
+     "low_z_mm": 0.025,
+     "high_z_mm": 0.075,
+     "gap_mm": 0.049999999999999996
+    },
+    {
+     "low": 8,
+     "high": 9,
+     "low_z_mm": 0.075,
+     "high_z_mm": 0.125,
+     "gap_mm": 0.05
+    },
+    {
+     "low": 9,
+     "high": 10,
+     "low_z_mm": 0.125,
+     "high_z_mm": 0.175,
+     "gap_mm": 0.04999999999999999
+    },
+    {
+     "low": 10,
+     "high": 11,
+     "low_z_mm": 0.175,
+     "high_z_mm": 0.225,
+     "gap_mm": 0.05000000000000002
+    },
+    {
+     "low": 11,
+     "high": 12,
+     "low_z_mm": 0.225,
+     "high_z_mm": 0.275,
+     "gap_mm": 0.05000000000000002
+    },
+    {
+     "low": 12,
+     "high": 13,
+     "low_z_mm": 0.275,
+     "high_z_mm": 0.325,
+     "gap_mm": 0.04999999999999999
+    },
+    {
+     "low": 13,
+     "high": 14,
+     "low_z_mm": 0.325,
+     "high_z_mm": 0.375,
+     "gap_mm": 0.04999999999999999
+    },
+    {
+     "low": 14,
+     "high": 15,
+     "low_z_mm": 0.375,
+     "high_z_mm": 0.425,
+     "gap_mm": 0.04999999999999999
+    },
+    {
+     "low": 15,
+     "high": 16,
+     "low_z_mm": 0.425,
+     "high_z_mm": 0.475,
+     "gap_mm": 0.04999999999999999
+    },
+    {
+     "low": 16,
+     "high": 1002,
+     "low_z_mm": 0.475,
+     "high_z_mm": 0.525,
+     "gap_mm": 0.050000000000000044
+    },
+    {
+     "low": 1002,
+     "high": 17,
+     "low_z_mm": 0.525,
+     "high_z_mm": 0.575,
+     "gap_mm": 0.04999999999999993
+    },
+    {
+     "low": 17,
+     "high": 18,
+     "low_z_mm": 0.575,
+     "high_z_mm": 0.625,
+     "gap_mm": 0.050000000000000044
+    }
+   ],
+   "min_pitch_mm": 0.04999999999999993,
+   "distinct_heights": 20,
+   "sorted_planes": [
+    {
+     "plane_id": 2,
+     "label": "L2",
+     "z_mm": -0.325,
+     "kind": "body",
+     "interface": null
+    },
+    {
+     "plane_id": 3,
+     "label": "L3",
+     "z_mm": -0.275,
+     "kind": "body",
+     "interface": null
+    },
+    {
+     "plane_id": 4,
+     "label": "L4",
+     "z_mm": -0.225,
+     "kind": "body",
+     "interface": null
+    },
+    {
+     "plane_id": 5,
+     "label": "L5",
+     "z_mm": -0.175,
+     "kind": "body",
+     "interface": null
+    },
+    {
+     "plane_id": 6,
+     "label": "L6",
+     "z_mm": -0.125,
+     "kind": "body",
+     "interface": null
+    },
+    {
+     "plane_id": 7,
+     "label": "L7",
+     "z_mm": -0.075,
+     "kind": "body",
+     "interface": null
+    },
+    {
+     "plane_id": 20,
+     "label": "L20",
+     "z_mm": -0.025,
+     "kind": "body",
+     "interface": null
+    },
+    {
+     "plane_id": 1001,
+     "label": "Z1_INTERFACE",
+     "z_mm": 0.025,
+     "kind": "interface_body",
+     "interface": "z1"
+    },
+    {
+     "plane_id": 8,
+     "label": "L8",
+     "z_mm": 0.075,
+     "kind": "body",
+     "interface": null
+    },
+    {
+     "plane_id": 9,
+     "label": "L9",
+     "z_mm": 0.125,
+     "kind": "body",
+     "interface": null
+    },
+    {
+     "plane_id": 10,
+     "label": "L10",
+     "z_mm": 0.175,
+     "kind": "body",
+     "interface": null
+    },
+    {
+     "plane_id": 11,
+     "label": "L11",
+     "z_mm": 0.225,
+     "kind": "body",
+     "interface": null
+    },
+    {
+     "plane_id": 12,
+     "label": "L12",
+     "z_mm": 0.275,
+     "kind": "body",
+     "interface": null
+    },
+    {
+     "plane_id": 13,
+     "label": "L13",
+     "z_mm": 0.325,
+     "kind": "body",
+     "interface": null
+    },
+    {
+     "plane_id": 14,
+     "label": "L14",
+     "z_mm": 0.375,
+     "kind": "body",
+     "interface": null
+    },
+    {
+     "plane_id": 15,
+     "label": "L15",
+     "z_mm": 0.425,
+     "kind": "body",
+     "interface": null
+    },
+    {
+     "plane_id": 16,
+     "label": "L16",
+     "z_mm": 0.475,
+     "kind": "body",
+     "interface": null
+    },
+    {
+     "plane_id": 1002,
+     "label": "Z2_INTERFACE",
+     "z_mm": 0.525,
+     "kind": "interface_body",
+     "interface": "z2"
+    },
+    {
+     "plane_id": 17,
+     "label": "L17",
+     "z_mm": 0.575,
+     "kind": "body",
+     "interface": null
+    },
+    {
+     "plane_id": 18,
+     "label": "L18",
+     "z_mm": 0.625,
+     "kind": "body",
+     "interface": null
+    }
+   ],
+   "violations": 0,
+   "violation_kinds": {},
+   "offending_route_ids": [],
+   "offending_route_count": 0
+  },
+  "coverage": {
+   "check": "coverage",
+   "records": 1024,
+   "routed": 1024,
+   "failed": 0,
+   "baseline_records": 1024,
+   "expected_route_ids": 1024,
+   "unique_route_ids": 1024,
+   "duplicate_route_ids": [],
+   "missing_route_ids": [],
+   "missing_route_id_count": 0,
+   "extra_route_ids": [],
+   "extra_route_id_count": 0,
+   "planes": {
+    "z1": 512,
+    "z2": 512
+   },
+   "identity_field_mismatches": 0,
+   "assignment_rows": 1024,
+   "assignment_missing_rows": 0,
+   "assignment_identity_mismatches": 0,
+   "violations": 0,
+   "violation_kinds": {},
+   "offending_route_ids": [],
+   "offending_route_count": 0
+  },
+  "structure": {
+   "check": "structure",
+   "routes_checked": 1024,
+   "parts_total": 4924,
+   "flats_total": 2974,
+   "transitions_total": 1950,
+   "junctions_checked": 3900,
+   "max_position_gap_mm": 4.864382230351794e-10,
+   "max_z_gap_mm": 0.0,
+   "max_tangent_gap": 1.0106430996148606e-15,
+   "world_structure_flagged": 0,
+   "tagged_parts": 2527,
+   "missing_tags": 2397,
+   "direct_routes": 92,
+   "non_direct_routes": 932,
+   "native_routes": 36,
+   "violations": 0,
+   "violation_kinds": {},
+   "offending_route_ids": [],
+   "offending_route_count": 0
+  },
+  "native_metadata": {
+   "check": "native_metadata",
+   "routes_checked": 1024,
+   "native_routes": 36,
+   "baseline_routes": 988,
+   "flat_parts": 2974,
+   "body_flats": 1110,
+   "native_body_flats": 122,
+   "mid_transitions": 86,
+   "excursions": 43,
+   "assignment_primary_mismatch": 0,
+   "assignment_primary_mismatch_ids": [],
+   "native_route_ids": [
+    11,
+    35,
+    36,
+    99,
+    100,
+    107,
+    109,
+    118,
+    127,
+    142,
+    151,
+    154,
+    163,
+    167,
+    216,
+    223,
+    227,
+    412,
+    416,
+    419,
+    422,
+    423,
+    434,
+    437,
+    439,
+    440,
+    444,
+    458,
+    461,
+    463,
+    464,
+    487,
+    492,
+    493,
+    494,
+    496
+   ],
+   "mid_transition_counts": [
+    {
+     "route_id": 11,
+     "mid_transitions": 2,
+     "excursions": 1,
+     "body_flats": 3
+    },
+    {
+     "route_id": 35,
+     "mid_transitions": 2,
+     "excursions": 1,
+     "body_flats": 3
+    },
+    {
+     "route_id": 36,
+     "mid_transitions": 2,
+     "excursions": 1,
+     "body_flats": 3
+    },
+    {
+     "route_id": 99,
+     "mid_transitions": 2,
+     "excursions": 1,
+     "body_flats": 3
+    },
+    {
+     "route_id": 100,
+     "mid_transitions": 4,
+     "excursions": 2,
+     "body_flats": 5
+    },
+    {
+     "route_id": 107,
+     "mid_transitions": 2,
+     "excursions": 1,
+     "body_flats": 3
+    },
+    {
+     "route_id": 109,
+     "mid_transitions": 4,
+     "excursions": 2,
+     "body_flats": 5
+    },
+    {
+     "route_id": 118,
+     "mid_transitions": 4,
+     "excursions": 2,
+     "body_flats": 5
+    },
+    {
+     "route_id": 127,
+     "mid_transitions": 2,
+     "excursions": 1,
+     "body_flats": 3
+    },
+    {
+     "route_id": 142,
+     "mid_transitions": 2,
+     "excursions": 1,
+     "body_flats": 3
+    },
+    {
+     "route_id": 151,
+     "mid_transitions": 2,
+     "excursions": 1,
+     "body_flats": 3
+    },
+    {
+     "route_id": 154,
+     "mid_transitions": 2,
+     "excursions": 1,
+     "body_flats": 3
+    },
+    {
+     "route_id": 163,
+     "mid_transitions": 2,
+     "excursions": 1,
+     "body_flats": 3
+    },
+    {
+     "route_id": 167,
+     "mid_transitions": 2,
+     "excursions": 1,
+     "body_flats": 3
+    },
+    {
+     "route_id": 216,
+     "mid_transitions": 2,
+     "excursions": 1,
+     "body_flats": 3
+    },
+    {
+     "route_id": 223,
+     "mid_transitions": 2,
+     "excursions": 1,
+     "body_flats": 3
+    },
+    {
+     "route_id": 227,
+     "mid_transitions": 2,
+     "excursions": 1,
+     "body_flats": 3
+    },
+    {
+     "route_id": 412,
+     "mid_transitions": 2,
+     "excursions": 1,
+     "body_flats": 3
+    },
+    {
+     "route_id": 416,
+     "mid_transitions": 2,
+     "excursions": 1,
+     "body_flats": 3
+    },
+    {
+     "route_id": 419,
+     "mid_transitions": 2,
+     "excursions": 1,
+     "body_flats": 3
+    },
+    {
+     "route_id": 422,
+     "mid_transitions": 4,
+     "excursions": 2,
+     "body_flats": 5
+    },
+    {
+     "route_id": 423,
+     "mid_transitions": 2,
+     "excursions": 1,
+     "body_flats": 3
+    },
+    {
+     "route_id": 434,
+     "mid_transitions": 2,
+     "excursions": 1,
+     "body_flats": 3
+    },
+    {
+     "route_id": 437,
+     "mid_transitions": 2,
+     "excursions": 1,
+     "body_flats": 3
+    },
+    {
+     "route_id": 439,
+     "mid_transitions": 4,
+     "excursions": 2,
+     "body_flats": 5
+    },
+    {
+     "route_id": 440,
+     "mid_transitions": 2,
+     "excursions": 1,
+     "body_flats": 3
+    },
+    {
+     "route_id": 444,
+     "mid_transitions": 2,
+     "excursions": 1,
+     "body_flats": 3
+    },
+    {
+     "route_id": 458,
+     "mid_transitions": 4,
+     "excursions": 2,
+     "body_flats": 5
+    },
+    {
+     "route_id": 461,
+     "mid_transitions": 2,
+     "excursions": 1,
+     "body_flats": 3
+    },
+    {
+     "route_id": 463,
+     "mid_transitions": 2,
+     "excursions": 1,
+     "body_flats": 3
+    },
+    {
+     "route_id": 464,
+     "mid_transitions": 2,
+     "excursions": 1,
+     "body_flats": 3
+    },
+    {
+     "route_id": 487,
+     "mid_transitions": 2,
+     "excursions": 1,
+     "body_flats": 3
+    },
+    {
+     "route_id": 492,
+     "mid_transitions": 2,
+     "excursions": 1,
+     "body_flats": 3
+    },
+    {
+     "route_id": 493,
+     "mid_transitions": 2,
+     "excursions": 1,
+     "body_flats": 3
+    },
+    {
+     "route_id": 494,
+     "mid_transitions": 2,
+     "excursions": 1,
+     "body_flats": 3
+    },
+    {
+     "route_id": 496,
+     "mid_transitions": 4,
+     "excursions": 2,
+     "body_flats": 5
+    }
+   ],
+   "min_route_pitch_mm": 0.04999999999999993,
+   "distinct_heights": 1983,
+   "total_length_mm": 159022.606295,
+   "max_route_length_mm": 328.603029,
+   "max_body_flats_per_route": 5,
+   "violations": 0,
+   "violation_kinds": {},
+   "offending_route_ids": [],
+   "offending_route_count": 0
+  },
+  "radius": {
+   "check": "radius",
+   "routes_checked": 1024,
+   "flat_arc_count": 1964,
+   "flat_arc_radii": [
+    15.0
+   ],
+   "transition_count": 1950,
+   "transition_declared_radii": [
+    15.0
+   ],
+   "transition_samples_total": 646618,
+   "transition_min_sampled_radius": 14.99999998,
+   "r15_required_mm": 15.0,
+   "transition_min_required_mm": 14.999999,
+   "multi_transition_route_support": true,
+   "min_flat_arc_radius_mm": 15.0,
+   "violations": 0,
+   "violation_kinds": {},
+   "offending_route_ids": [],
+   "offending_route_count": 0
+  },
+  "glass": {
+   "check": "glass",
+   "routes_checked": 1024,
+   "samples": 1165396,
+   "min_centerline_margin_mm": -0.0,
+   "min_edge_margin_mm": -0.025,
+   "min_z_mm": -0.325,
+   "max_z_mm": 0.625,
+   "edge_margin_negative_route_count": 1024,
+   "waveguide_half_width_mm": 0.025,
+   "bounds": {
+    "x": [
+     0.0,
+     150.0
+    ],
+    "y": [
+     0.0,
+     150.0
+    ],
+    "z": [
+     -0.35,
+     0.65
+    ]
+   },
+   "violations": 0,
+   "violation_kinds": {},
+   "offending_route_ids": [],
+   "offending_route_count": 0
+  },
+  "clearance": {
+   "check": "clearance",
+   "method": "fresh four_side_1024.l3d.world.World(model stack from the run layer_planes body heights, clearance=0.05); check_route(route, check_self=True) in route-id order, then add_route",
+   "clearance_mm": 0.05,
+   "body_plane_count": 18,
+   "routes_checked": 1024,
+   "routes_added": 1024,
+   "world": {
+    "clearance_mm": 0.05,
+    "body_plane_count": 18
+   },
+   "violation_kinds": {},
+   "min_clearance_scan": {
+    "flat_segments": 2079022,
+    "transition_segments": 323396,
+    "query_radius_mm": 0.2,
+    "transition_vs_flat": {
+     "violations": 0,
+     "min_mm": 0.062212557,
+     "pairs": [],
+     "min_pair": {
+      "route_id": 463,
+      "other_route": 277,
+      "distance_mm": 0.062212557,
+      "point": [
+       98.125,
+       36.322515872,
+       -0.112854306
+      ]
+     }
+    },
+    "transition_vs_transition": {
+     "violations": 0,
+     "min_mm": 0.1,
+     "pairs": [],
+     "min_pair": {
+      "route_id": 335,
+      "other_route": 829,
+      "distance_mm": 0.1,
+      "point": [
+       146.291676707,
+       122.625,
+       0.225
+      ]
+     }
+    },
+    "min_3d_clearance_mm": 0.062212557,
+    "violation_count": 0,
+    "min_plane_gap_mm": 0.05,
+    "min_3d_clearance_lower_bound_mm": 0.05,
+    "runtime_seconds": 2.63
+   },
+   "min_3d_clearance_mm": 0.062212557,
+   "min_3d_clearance_lower_bound_mm": 0.05,
+   "runtime_seconds": 21.39,
+   "violations": 0,
+   "offending_route_ids": [],
+   "offending_route_count": 0
+  },
+  "ports": {
+   "check": "ports",
+   "records": 1024,
+   "routed": 1024,
+   "failed": 0,
+   "unique_route_ids": 1024,
+   "duplicate_route_ids": [],
+   "missing_route_ids": [],
+   "missing_route_id_count": 0,
+   "extra_route_ids": [],
+   "planes": {
+    "z1": 512,
+    "z2": 512
+   },
+   "port_pairs_checked": 1024,
+   "port_pair_set_matches": true,
+   "routed_missing_endpoints": 0,
+   "endpoint_table_size": 2048,
+   "validation_route_ids_vs_true_data": "reused validate21.check_ports",
+   "violations": 0,
+   "violation_kinds": {},
+   "offending_route_ids": [],
+   "offending_route_count": 0
+  },
+  "crossings": {
+   "check": "crossings",
+   "planes": [
+    {
+     "plane_id": 2,
+     "label": "L2",
+     "z_mm": -0.325,
+     "kind": "body",
+     "interface": null,
+     "routes": 53,
+     "parts": 245,
+     "assigned_routes": 53,
+     "direct_routes": 0,
+     "crossings": 567,
+     "crossing_pairs": 500,
+     "min_non_crossing_centerline_mm": 0.177599308,
+     "violations": 0,
+     "route_crossing_distribution": {
+      "routes": 53,
+      "max": 55,
+      "p95": 46.4,
+      "mean": 21.396226,
+      "median": 16.0,
+      "routes_with_crossings": 53
+     },
+     "crossing_kinds": {},
+     "interface_direct_crossings": null,
+     "runtime_seconds": 0.079
+    },
+    {
+     "plane_id": 3,
+     "label": "L3",
+     "z_mm": -0.275,
+     "kind": "body",
+     "interface": null,
+     "routes": 85,
+     "parts": 415,
+     "assigned_routes": 85,
+     "direct_routes": 0,
+     "crossings": 681,
+     "crossing_pairs": 543,
+     "min_non_crossing_centerline_mm": 0.179704672,
+     "violations": 0,
+     "route_crossing_distribution": {
+      "routes": 85,
+      "max": 78,
+      "p95": 49.2,
+      "mean": 16.023529,
+      "median": 10.0,
+      "routes_with_crossings": 85
+     },
+     "crossing_kinds": {},
+     "interface_direct_crossings": null,
+     "runtime_seconds": 0.141
+    },
+    {
+     "plane_id": 4,
+     "label": "L4",
+     "z_mm": -0.225,
+     "kind": "body",
+     "interface": null,
+     "routes": 81,
+     "parts": 397,
+     "assigned_routes": 81,
+     "direct_routes": 0,
+     "crossings": 620,
+     "crossing_pairs": 341,
+     "min_non_crossing_centerline_mm": 0.262540381,
+     "violations": 0,
+     "route_crossing_distribution": {
+      "routes": 81,
+      "max": 72,
+      "p95": 67.0,
+      "mean": 15.308642,
+      "median": 11.0,
+      "routes_with_crossings": 81
+     },
+     "crossing_kinds": {},
+     "interface_direct_crossings": null,
+     "runtime_seconds": 0.131
+    },
+    {
+     "plane_id": 5,
+     "label": "L5",
+     "z_mm": -0.175,
+     "kind": "body",
+     "interface": null,
+     "routes": 105,
+     "parts": 520,
+     "assigned_routes": 105,
+     "direct_routes": 0,
+     "crossings": 646,
+     "crossing_pairs": 442,
+     "min_non_crossing_centerline_mm": 0.259987814,
+     "violations": 0,
+     "route_crossing_distribution": {
+      "routes": 97,
+      "max": 67,
+      "p95": 51.4,
+      "mean": 13.319588,
+      "median": 8.0,
+      "routes_with_crossings": 97
+     },
+     "crossing_kinds": {},
+     "interface_direct_crossings": null,
+     "runtime_seconds": 0.137
+    },
+    {
+     "plane_id": 6,
+     "label": "L6",
+     "z_mm": -0.125,
+     "kind": "body",
+     "interface": null,
+     "routes": 34,
+     "parts": 121,
+     "assigned_routes": 30,
+     "direct_routes": 0,
+     "crossings": 166,
+     "crossing_pairs": 153,
+     "min_non_crossing_centerline_mm": 0.177599308,
+     "violations": 0,
+     "route_crossing_distribution": {
+      "routes": 31,
+      "max": 33,
+      "p95": 27.0,
+      "mean": 10.709677,
+      "median": 8.0,
+      "routes_with_crossings": 31
+     },
+     "crossing_kinds": {},
+     "interface_direct_crossings": null,
+     "runtime_seconds": 0.019
+    },
+    {
+     "plane_id": 7,
+     "label": "L7",
+     "z_mm": -0.075,
+     "kind": "body",
+     "interface": null,
+     "routes": 43,
+     "parts": 149,
+     "assigned_routes": 36,
+     "direct_routes": 0,
+     "crossings": 92,
+     "crossing_pairs": 75,
+     "min_non_crossing_centerline_mm": 0.090483738,
+     "violations": 0,
+     "route_crossing_distribution": {
+      "routes": 37,
+      "max": 31,
+      "p95": 13.4,
+      "mean": 4.972973,
+      "median": 4.0,
+      "routes_with_crossings": 37
+     },
+     "crossing_kinds": {},
+     "interface_direct_crossings": null,
+     "runtime_seconds": 0.018
+    },
+    {
+     "plane_id": 20,
+     "label": "L20",
+     "z_mm": -0.025,
+     "kind": "body",
+     "interface": null,
+     "routes": 45,
+     "parts": 183,
+     "assigned_routes": 38,
+     "direct_routes": 0,
+     "crossings": 278,
+     "crossing_pairs": 259,
+     "min_non_crossing_centerline_mm": 0.105024497,
+     "violations": 0,
+     "route_crossing_distribution": {
+      "routes": 45,
+      "max": 36,
+      "p95": 34.8,
+      "mean": 12.355556,
+      "median": 10.0,
+      "routes_with_crossings": 45
+     },
+     "crossing_kinds": {},
+     "interface_direct_crossings": null,
+     "runtime_seconds": 0.043
+    },
+    {
+     "plane_id": 1001,
+     "label": "Z1_INTERFACE",
+     "z_mm": 0.025,
+     "kind": "interface_body",
+     "interface": "z1",
+     "routes": 512,
+     "parts": 1123,
+     "assigned_routes": 43,
+     "direct_routes": 43,
+     "crossings": 76,
+     "crossing_pairs": 71,
+     "min_non_crossing_centerline_mm": 0.141333746,
+     "violations": 0,
+     "route_crossing_distribution": {
+      "routes": 37,
+      "max": 15,
+      "p95": 9.0,
+      "mean": 4.108108,
+      "median": 3.0,
+      "routes_with_crossings": 37
+     },
+     "crossing_kinds": {},
+     "interface_direct_crossings": {
+      "direct_direct": 76,
+      "direct_lead": 0,
+      "lead_non_direct": 0
+     },
+     "runtime_seconds": 0.369
+    },
+    {
+     "plane_id": 8,
+     "label": "L8",
+     "z_mm": 0.075,
+     "kind": "body",
+     "interface": null,
+     "routes": 37,
+     "parts": 139,
+     "assigned_routes": 37,
+     "direct_routes": 0,
+     "crossings": 56,
+     "crossing_pairs": 50,
+     "min_non_crossing_centerline_mm": 0.256562827,
+     "violations": 0,
+     "route_crossing_distribution": {
+      "routes": 28,
+      "max": 11,
+      "p95": 8.95,
+      "mean": 4.0,
+      "median": 4.0,
+      "routes_with_crossings": 28
+     },
+     "crossing_kinds": {},
+     "interface_direct_crossings": null,
+     "runtime_seconds": 0.015
+    },
+    {
+     "plane_id": 9,
+     "label": "L9",
+     "z_mm": 0.125,
+     "kind": "body",
+     "interface": null,
+     "routes": 39,
+     "parts": 105,
+     "assigned_routes": 30,
+     "direct_routes": 0,
+     "crossings": 147,
+     "crossing_pairs": 106,
+     "min_non_crossing_centerline_mm": 0.311943939,
+     "violations": 0,
+     "route_crossing_distribution": {
+      "routes": 33,
+      "max": 38,
+      "p95": 24.2,
+      "mean": 8.909091,
+      "median": 7.0,
+      "routes_with_crossings": 33
+     },
+     "crossing_kinds": {},
+     "interface_direct_crossings": null,
+     "runtime_seconds": 0.02
+    },
+    {
+     "plane_id": 10,
+     "label": "L10",
+     "z_mm": 0.175,
+     "kind": "body",
+     "interface": null,
+     "routes": 44,
+     "parts": 208,
+     "assigned_routes": 44,
+     "direct_routes": 0,
+     "crossings": 441,
+     "crossing_pairs": 261,
+     "min_non_crossing_centerline_mm": 0.206150458,
+     "violations": 0,
+     "route_crossing_distribution": {
+      "routes": 42,
+      "max": 49,
+      "p95": 46.85,
+      "mean": 21.0,
+      "median": 21.0,
+      "routes_with_crossings": 42
+     },
+     "crossing_kinds": {},
+     "interface_direct_crossings": null,
+     "runtime_seconds": 0.058
+    },
+    {
+     "plane_id": 11,
+     "label": "L11",
+     "z_mm": 0.225,
+     "kind": "body",
+     "interface": null,
+     "routes": 53,
+     "parts": 219,
+     "assigned_routes": 53,
+     "direct_routes": 0,
+     "crossings": 498,
+     "crossing_pairs": 384,
+     "min_non_crossing_centerline_mm": 0.257202885,
+     "violations": 0,
+     "route_crossing_distribution": {
+      "routes": 53,
+      "max": 40,
+      "p95": 37.4,
+      "mean": 18.792453,
+      "median": 16.0,
+      "routes_with_crossings": 53
+     },
+     "crossing_kinds": {},
+     "interface_direct_crossings": null,
+     "runtime_seconds": 0.081
+    },
+    {
+     "plane_id": 12,
+     "label": "L12",
+     "z_mm": 0.275,
+     "kind": "body",
+     "interface": null,
+     "routes": 62,
+     "parts": 293,
+     "assigned_routes": 62,
+     "direct_routes": 0,
+     "crossings": 665,
+     "crossing_pairs": 538,
+     "min_non_crossing_centerline_mm": 0.322357923,
+     "violations": 0,
+     "route_crossing_distribution": {
+      "routes": 62,
+      "max": 77,
+      "p95": 61.5,
+      "mean": 21.451613,
+      "median": 16.0,
+      "routes_with_crossings": 62
+     },
+     "crossing_kinds": {},
+     "interface_direct_crossings": null,
+     "runtime_seconds": 0.126
+    },
+    {
+     "plane_id": 13,
+     "label": "L13",
+     "z_mm": 0.325,
+     "kind": "body",
+     "interface": null,
+     "routes": 63,
+     "parts": 290,
+     "assigned_routes": 63,
+     "direct_routes": 0,
+     "crossings": 561,
+     "crossing_pairs": 468,
+     "min_non_crossing_centerline_mm": 0.322807098,
+     "violations": 0,
+     "route_crossing_distribution": {
+      "routes": 63,
+      "max": 89,
+      "p95": 53.3,
+      "mean": 17.809524,
+      "median": 16.0,
+      "routes_with_crossings": 63
+     },
+     "crossing_kinds": {},
+     "interface_direct_crossings": null,
+     "runtime_seconds": 0.099
+    },
+    {
+     "plane_id": 14,
+     "label": "L14",
+     "z_mm": 0.375,
+     "kind": "body",
+     "interface": null,
+     "routes": 42,
+     "parts": 156,
+     "assigned_routes": 42,
+     "direct_routes": 0,
+     "crossings": 598,
+     "crossing_pairs": 365,
+     "min_non_crossing_centerline_mm": 0.17149848,
+     "violations": 0,
+     "route_crossing_distribution": {
+      "routes": 42,
+      "max": 69,
+      "p95": 50.85,
+      "mean": 28.47619,
+      "median": 29.0,
+      "routes_with_crossings": 42
+     },
+     "crossing_kinds": {},
+     "interface_direct_crossings": null,
+     "runtime_seconds": 0.055
+    },
+    {
+     "plane_id": 15,
+     "label": "L15",
+     "z_mm": 0.425,
+     "kind": "body",
+     "interface": null,
+     "routes": 46,
+     "parts": 181,
+     "assigned_routes": 46,
+     "direct_routes": 0,
+     "crossings": 629,
+     "crossing_pairs": 384,
+     "min_non_crossing_centerline_mm": 0.323234217,
+     "violations": 0,
+     "route_crossing_distribution": {
+      "routes": 46,
+      "max": 49,
+      "p95": 47.75,
+      "mean": 27.347826,
+      "median": 28.5,
+      "routes_with_crossings": 46
+     },
+     "crossing_kinds": {},
+     "interface_direct_crossings": null,
+     "runtime_seconds": 0.065
+    },
+    {
+     "plane_id": 16,
+     "label": "L16",
+     "z_mm": 0.475,
+     "kind": "body",
+     "interface": null,
+     "routes": 36,
+     "parts": 145,
+     "assigned_routes": 36,
+     "direct_routes": 0,
+     "crossings": 441,
+     "crossing_pairs": 314,
+     "min_non_crossing_centerline_mm": 1.481208625,
+     "violations": 0,
+     "route_crossing_distribution": {
+      "routes": 36,
+      "max": 57,
+      "p95": 42.75,
+      "mean": 24.5,
+      "median": 23.0,
+      "routes_with_crossings": 36
+     },
+     "crossing_kinds": {},
+     "interface_direct_crossings": null,
+     "runtime_seconds": 0.05
+    },
+    {
+     "plane_id": 1002,
+     "label": "Z2_INTERFACE",
+     "z_mm": 0.525,
+     "kind": "interface_body",
+     "interface": "z2",
+     "routes": 512,
+     "parts": 1079,
+     "assigned_routes": 49,
+     "direct_routes": 49,
+     "crossings": 89,
+     "crossing_pairs": 83,
+     "min_non_crossing_centerline_mm": 0.247881508,
+     "violations": 0,
+     "route_crossing_distribution": {
+      "routes": 42,
+      "max": 12,
+      "p95": 9.0,
+      "mean": 4.238095,
+      "median": 4.0,
+      "routes_with_crossings": 42
+     },
+     "crossing_kinds": {},
+     "interface_direct_crossings": {
+      "direct_direct": 89,
+      "direct_lead": 0,
+      "lead_non_direct": 0
+     },
+     "runtime_seconds": 0.593
+    },
+    {
+     "plane_id": 17,
+     "label": "L17",
+     "z_mm": 0.575,
+     "kind": "body",
+     "interface": null,
+     "routes": 43,
+     "parts": 165,
+     "assigned_routes": 43,
+     "direct_routes": 0,
+     "crossings": 643,
+     "crossing_pairs": 427,
+     "min_non_crossing_centerline_mm": 0.860241365,
+     "violations": 0,
+     "route_crossing_distribution": {
+      "routes": 43,
+      "max": 66,
+      "p95": 58.8,
+      "mean": 29.906977,
+      "median": 27.0,
+      "routes_with_crossings": 43
+     },
+     "crossing_kinds": {},
+     "interface_direct_crossings": null,
+     "runtime_seconds": 0.071
+    },
+    {
+     "plane_id": 18,
+     "label": "L18",
+     "z_mm": 0.625,
+     "kind": "body",
+     "interface": null,
+     "routes": 48,
+     "parts": 206,
+     "assigned_routes": 48,
+     "direct_routes": 0,
+     "crossings": 857,
+     "crossing_pairs": 490,
+     "min_non_crossing_centerline_mm": 0.53739661,
+     "violations": 0,
+     "route_crossing_distribution": {
+      "routes": 48,
+      "max": 67,
+      "p95": 60.3,
+      "mean": 35.708333,
+      "median": 40.0,
+      "routes_with_crossings": 48
+     },
+     "crossing_kinds": {},
+     "interface_direct_crossings": null,
+     "runtime_seconds": 0.089
+    }
+   ],
+   "totals": {
+    "crossings": 8751,
+    "crossing_pairs": 6254,
+    "violations": 0
+   },
+   "min_non_crossing_centerline_mm": 0.090483738,
+   "per_route_distribution": {
+    "routes": 986,
+    "max": 89,
+    "p95": 51.0,
+    "mean": 17.750507,
+    "median": 12.0,
+    "routes_with_crossings": 986
+   },
+   "audited_heights": 20,
+   "missing_model_planes": [],
+   "runtime_seconds": 2.29,
+   "crossing_rule": "every flat part grouped by physical z (all heights, interface leads merged); fslw strict D56 audit per height; reused validate21.check_crossings",
+   "violations": 0,
+   "violation_kinds": {},
+   "offending_route_ids": [],
+   "offending_route_count": 0
+  },
+  "manual_frozen": {
+   "check": "manual_frozen",
+   "rule": "manual-group routes must keep route identity (endpoints, plane, sides, rows); the 3D geometry may be freely re-optimized subject to all hard constraints; the full geometry checks always run",
+   "policy": "fully_optimizable",
+   "contract": {
+    "schema": "xyz_manual_policy_v1",
+    "policy": "fully_optimizable",
+    "geometry_checks": [
+     "structure",
+     "native_metadata",
+     "radius",
+     "glass",
+     "clearance",
+     "crossings"
+    ],
+    "constraints": {
+     "r15_mm": 15.0,
+     "min_3d_clearance_mm": 0.05,
+     "d56_crossing_rule": "strict same-plane (unchanged)",
+     "crossing_grouping": "per physical z",
+     "model_height_count": 20
+    },
+    "description": "manual route identity / ports / connection are fixed; the whole 3D geometry may change",
+    "identity_fixed": true,
+    "body_xy_fixed": false,
+    "body_z_fixed": false,
+    "identity_fields": [
+     "source_endpoint",
+     "target_endpoint",
+     "plane",
+     "source_side",
+     "target_side",
+     "source_row",
+     "target_row"
+    ],
+    "allowed_changes": [
+     "body_xy_geometry",
+     "body_flat_z_mm",
+     "n_transitions",
+     "lead_lengths",
+     "transition_geometry",
+     "layer_ids"
+    ]
+   },
+   "manual_route_count": 368,
+   "checked": 368,
+   "matched": 368,
+   "mismatch_count": 0,
+   "mismatch_route_ids": [],
+   "missing_in_baseline": [],
+   "missing_in_run": [],
+   "changed_manual_route_ids": [],
+   "identity_fields": [
+    "source_endpoint",
+    "target_endpoint",
+    "plane",
+    "source_side",
+    "target_side",
+    "source_row",
+    "target_row"
+   ],
+   "identity_mismatch_count": 0,
+   "identity_mismatched_route_ids": [],
+   "body_flat_xy_tolerance_mm": null,
+   "body_flats_checked": 0,
+   "body_flat_count_mismatch_count": 0,
+   "body_flat_count_mismatch_route_ids": [],
+   "body_primitive_kind_mismatch_count": 0,
+   "body_primitive_count_mismatch_count": 0,
+   "body_xy_mismatch_count": 0,
+   "body_xy_mismatch_route_ids": [],
+   "body_z_changed_count": 0,
+   "body_z_changed_route_ids": [],
+   "transition_count_changed_count": 0,
+   "transition_count_changed_route_ids": [],
+   "lead_length_changed_count": 0,
+   "lead_length_changed_route_ids": [],
+   "manual_geometry_mismatch_count": 0,
+   "violations": 0,
+   "violation_kinds": {},
+   "offending_route_ids": [],
+   "offending_route_count": 0
+  },
+  "synthetic": {
+   "check": "synthetic",
+   "tests": 7,
+   "passed": 7,
+   "failed": 0,
+   "all_passed": true,
+   "cases": [
+    {
+     "name": "duckout_L6_L7_L6_accepted",
+     "passed": true,
+     "detail": {
+      "structure_errors": [],
+      "world_violations": [],
+      "radius_violations": [],
+      "max_position_gap_mm": 0.0,
+      "max_z_gap_mm": 0.0,
+      "max_tangent_gap": 0.0
+     }
+    },
+    {
+     "name": "z_offset_49um_rejected",
+     "passed": true,
+     "detail": {
+      "rejection_kinds": [
+       "flat_cross_plane_too_close"
+      ],
+      "rejection_violations": [
+       {
+        "kind": "flat_cross_plane_too_close",
+        "route_id": 900202,
+        "z_mm": -0.076,
+        "other_z_mm": -0.125,
+        "detail": "layer_gap=0.049<0.05"
+       }
+      ],
+      "flat_z_not_model_height": true,
+      "control_50um_violations": []
+     }
+    },
+    {
+     "name": "radius_14_rejected",
+     "passed": true,
+     "detail": {
+      "violation_kinds": [
+       "transition_declared_radius_not_r15",
+       "transition_true_3d_radius_below_r15"
+      ],
+      "violations": [
+       {
+        "kind": "transition_declared_radius_not_r15",
+        "route_id": 900001,
+        "detail": "part=1 radius_mm=14.0"
+       },
+       {
+        "kind": "transition_true_3d_radius_below_r15",
+        "route_id": 900001,
+        "detail": "part=1 min_sampled_radius=14"
+       },
+       {
+        "kind": "transition_declared_radius_not_r15",
+        "route_id": 900001,
+        "detail": "part=3 radius_mm=14.0"
+       },
+       {
+        "kind": "transition_true_3d_radius_below_r15",
+        "route_id": 900001,
+        "detail": "part=3 min_sampled_radius=14"
+       }
+      ],
+      "transition_count": 2,
+      "min_sampled_radius": 13.9999999953457
+     }
+    },
+    {
+     "name": "position_discontinuity_1e-3_rejected",
+     "passed": true,
+     "detail": {
+      "world_structure_errors": [
+       "flat_transition_position_mismatch"
+      ],
+      "max_position_gap_mm": 0.0010000000000012221,
+      "tolerance_mm": 1e-06
+     }
+    },
+    {
+     "name": "flat_overlap_rejected",
+     "passed": true,
+     "detail": {
+      "violation_kinds": [
+       "flat_same_plane_conflict"
+      ],
+      "violations": [
+       {
+        "kind": "flat_same_plane_conflict",
+        "route_id": 900302,
+        "z_mm": -0.125,
+        "blockers": [
+         900301000
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "complete_native_route_accepted",
+     "passed": true,
+     "detail": {
+      "structure_violations": [],
+      "metadata_violations": [],
+      "radius_violations": [],
+      "world_violations": [],
+      "max_position_gap_mm": 0.0,
+      "max_z_gap_mm": 0.0,
+      "max_tangent_gap": 0.0,
+      "metadata_counts": {
+       "native_routes": 1,
+       "mid_transitions": 2,
+       "excursions": 1
+      }
+     }
+    },
+    {
+     "name": "two_excursions_accepted",
+     "passed": true,
+     "detail": {
+      "structure_violations": [],
+      "metadata_violations": [],
+      "radius_violations": [],
+      "world_violations": [],
+      "max_position_gap_mm": 0.0,
+      "max_z_gap_mm": 0.0,
+      "max_tangent_gap": 0.0,
+      "recomputed": {
+       "body_heights": [
+        -0.125,
+        -0.075,
+        -0.125,
+        -0.175,
+        -0.125
+       ],
+       "mid_part_indices": [
+        3,
+        5,
+        7,
+        9
+       ],
+       "excursion_indices": [
+        [
+         3,
+         4,
+         5
+        ],
+        [
+         7,
+         8,
+         9
+        ]
+       ],
+       "layer_sequence": [
+        1,
+        6,
+        7,
+        6,
+        5,
+        6,
+        1
+       ]
+      },
+      "metadata_counts": {
+       "native_routes": 1,
+       "mid_transitions": 4,
+       "excursions": 2,
+       "max_body_flats_per_route": 5
+      }
+     }
+    }
+   ],
+   "error": null,
+   "violations": 0,
+   "violation_kinds": {},
+   "offending_route_ids": [],
+   "offending_route_count": 0
+  }
+ },
+ "violations": [],
+ "violation_count": 0,
+ "violations_truncated": false,
+ "violation_counts_by_check": {},
+ "violation_kinds": {},
+ "offending_route_ids": [],
+ "offending_route_count": 0,
+ "synthetic_consistency": {
+  "schema": "native3d_consistency_v1",
+  "generated_at": "2026-12-09T14:57:18",
+  "all_passed": true,
+  "tests": [
+   {
+    "name": "duckout_L6_L7_L6_accepted",
+    "passed": true,
+    "detail": {
+     "structure_errors": [],
+     "world_violations": [],
+     "radius_violations": [],
+     "max_position_gap_mm": 0.0,
+     "max_z_gap_mm": 0.0,
+     "max_tangent_gap": 0.0
+    }
+   },
+   {
+    "name": "z_offset_49um_rejected",
+    "passed": true,
+    "detail": {
+     "rejection_kinds": [
+      "flat_cross_plane_too_close"
+     ],
+     "rejection_violations": [
+      {
+       "kind": "flat_cross_plane_too_close",
+       "route_id": 900202,
+       "z_mm": -0.076,
+       "other_z_mm": -0.125,
+       "detail": "layer_gap=0.049<0.05"
+      }
+     ],
+     "flat_z_not_model_height": true,
+     "control_50um_violations": []
+    }
+   },
+   {
+    "name": "radius_14_rejected",
+    "passed": true,
+    "detail": {
+     "violation_kinds": [
+      "transition_declared_radius_not_r15",
+      "transition_true_3d_radius_below_r15"
+     ],
+     "violations": [
+      {
+       "kind": "transition_declared_radius_not_r15",
+       "route_id": 900001,
+       "detail": "part=1 radius_mm=14.0"
+      },
+      {
+       "kind": "transition_true_3d_radius_below_r15",
+       "route_id": 900001,
+       "detail": "part=1 min_sampled_radius=14"
+      },
+      {
+       "kind": "transition_declared_radius_not_r15",
+       "route_id": 900001,
+       "detail": "part=3 radius_mm=14.0"
+      },
+      {
+       "kind": "transition_true_3d_radius_below_r15",
+       "route_id": 900001,
+       "detail": "part=3 min_sampled_radius=14"
+      }
+     ],
+     "transition_count": 2,
+     "min_sampled_radius": 13.9999999953457
+    }
+   },
+   {
+    "name": "position_discontinuity_1e-3_rejected",
+    "passed": true,
+    "detail": {
+     "world_structure_errors": [
+      "flat_transition_position_mismatch"
+     ],
+     "max_position_gap_mm": 0.0010000000000012221,
+     "tolerance_mm": 1e-06
+    }
+   },
+   {
+    "name": "flat_overlap_rejected",
+    "passed": true,
+    "detail": {
+     "violation_kinds": [
+      "flat_same_plane_conflict"
+     ],
+     "violations": [
+      {
+       "kind": "flat_same_plane_conflict",
+       "route_id": 900302,
+       "z_mm": -0.125,
+       "blockers": [
+        900301000
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "name": "complete_native_route_accepted",
+    "passed": true,
+    "detail": {
+     "structure_violations": [],
+     "metadata_violations": [],
+     "radius_violations": [],
+     "world_violations": [],
+     "max_position_gap_mm": 0.0,
+     "max_z_gap_mm": 0.0,
+     "max_tangent_gap": 0.0,
+     "metadata_counts": {
+      "native_routes": 1,
+      "mid_transitions": 2,
+      "excursions": 1
+     }
+    }
+   },
+   {
+    "name": "two_excursions_accepted",
+    "passed": true,
+    "detail": {
+     "structure_violations": [],
+     "metadata_violations": [],
+     "radius_violations": [],
+     "world_violations": [],
+     "max_position_gap_mm": 0.0,
+     "max_z_gap_mm": 0.0,
+     "max_tangent_gap": 0.0,
+     "recomputed": {
+      "body_heights": [
+       -0.125,
+       -0.075,
+       -0.125,
+       -0.175,
+       -0.125
+      ],
+      "mid_part_indices": [
+       3,
+       5,
+       7,
+       9
+      ],
+      "excursion_indices": [
+       [
+        3,
+        4,
+        5
+       ],
+       [
+        7,
+        8,
+        9
+       ]
+      ],
+      "layer_sequence": [
+       1,
+       6,
+       7,
+       6,
+       5,
+       6,
+       1
+      ]
+     },
+     "metadata_counts": {
+      "native_routes": 1,
+      "mid_transitions": 4,
+      "excursions": 2,
+      "max_body_flats_per_route": 5
+     }
+    }
+   }
+  ],
+  "error": null
+ },
+ "regression": null,
+ "geometry_pass": true,
+ "contract_pass": true,
+ "policy_report": {
+  "schema": "xyz_manual_policy_report_v1",
+  "policy": "fully_optimizable",
+  "check": "manual_frozen",
+  "contract": {
+   "schema": "xyz_manual_policy_v1",
+   "policy": "fully_optimizable",
+   "geometry_checks": [
+    "structure",
+    "native_metadata",
+    "radius",
+    "glass",
+    "clearance",
+    "crossings"
+   ],
+   "constraints": {
+    "r15_mm": 15.0,
+    "min_3d_clearance_mm": 0.05,
+    "d56_crossing_rule": "strict same-plane (unchanged)",
+    "crossing_grouping": "per physical z",
+    "model_height_count": 20
+   },
+   "description": "manual route identity / ports / connection are fixed; the whole 3D geometry may change",
+   "identity_fixed": true,
+   "body_xy_fixed": false,
+   "body_z_fixed": false,
+   "identity_fields": [
+    "source_endpoint",
+    "target_endpoint",
+    "plane",
+    "source_side",
+    "target_side",
+    "source_row",
+    "target_row"
+   ],
+   "allowed_changes": [
+    "body_xy_geometry",
+    "body_flat_z_mm",
+    "n_transitions",
+    "lead_lengths",
+    "transition_geometry",
+    "layer_ids"
+   ]
+  },
+  "rule": "manual-group routes must keep route identity (endpoints, plane, sides, rows); the 3D geometry may be freely re-optimized subject to all hard constraints; the full geometry checks always run",
+  "passed": true,
+  "violation_count": 0,
+  "violation_kinds": {},
+  "offending_route_ids": [],
+  "offending_route_count": 0,
+  "manual_route_count": 368,
+  "checked": 368,
+  "matched": 368,
+  "mismatch_count": 0,
+  "mismatch_route_ids": [],
+  "changed_manual_route_ids": [],
+  "body_z_changed_count": 0,
+  "body_z_changed_route_ids": [],
+  "identity_mismatch_count": 0,
+  "identity_mismatched_route_ids": [],
+  "body_flat_count_mismatch_count": 0,
+  "body_flat_count_mismatch_route_ids": [],
+  "body_xy_mismatch_count": 0,
+  "body_xy_mismatch_route_ids": [],
+  "transition_count_changed_count": 0,
+  "transition_count_changed_route_ids": [],
+  "lead_length_changed_count": 0,
+  "lead_length_changed_route_ids": [],
+  "body_flats_checked": 0,
+  "body_flat_xy_tolerance_mm": null,
+  "geometry_checks_run": [
+   "structure",
+   "native_metadata",
+   "radius",
+   "glass",
+   "clearance",
+   "crossings"
+  ],
+  "constraints": {
+   "r15_mm": 15.0,
+   "min_3d_clearance_mm": 0.05,
+   "min_layer_pitch_mm": 0.05,
+   "d56_crossing_rule": "strict same-plane (unchanged)",
+   "crossing_grouping": "per physical z",
+   "model_height_count": 20
+  },
+  "body_primitive_kind_mismatch_count": 0,
+  "body_primitive_count_mismatch_count": 0,
+  "identity_fields": [
+   "source_endpoint",
+   "target_endpoint",
+   "plane",
+   "source_side",
+   "target_side",
+   "source_row",
+   "target_row"
+  ]
+ },
+ "validation_pass": true,
+ "exit_code": 0,
+ "runtime_seconds": 25.06,
+ "validation_file": "C:\\Users\\lihao\\Desktop\\Graduation Project\\LOSS_AWARE_NATIVE_3D_ROUTING_1024\\03_simulated_annealing\\native_decoding\\G4_E1_17\\engineering\\validation.json",
+ "consistency_file": "C:\\Users\\lihao\\Desktop\\Graduation Project\\LOSS_AWARE_NATIVE_3D_ROUTING_1024\\03_simulated_annealing\\native_decoding\\G4_E1_17\\engineering\\validator_consistency_tests.json",
+ "xyz_validator": "four_side_1024.fanout1024.xyzrouter.validate_xyz"
+}

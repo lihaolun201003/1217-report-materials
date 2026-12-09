@@ -1,0 +1,1625 @@
+[
+ {
+  "path": "README.md",
+  "headings": [
+   "# 1217 汇报研究材料",
+   "## RSoft 交叉角度专项研究",
+   "## 1024 通道三维光波导光学仿真",
+   "## 其他研究"
+  ]
+ },
+ {
+  "path": "REAL512_TOPOLOGY_MIGRATION_20H_R15/00_inputs/topology_migration_report.md",
+  "headings": [
+   "# 真实 512 路端口迁移"
+  ]
+ },
+ {
+  "path": "REAL512_TOPOLOGY_MIGRATION_20H_R15/03_experiments/E0_ORIGINAL_ENGINEERING_BASELINE/report.md",
+  "headings": [
+   "# E0 原始工程基线"
+  ]
+ },
+ {
+  "path": "REAL512_TOPOLOGY_MIGRATION_20H_R15/03_experiments/E1_FIXED_TWO_LAYER_R15/polish/README.md",
+  "headings": [
+   "# E1 逐轮修复检查点"
+  ]
+ },
+ {
+  "path": "REAL512_TOPOLOGY_MIGRATION_20H_R15/03_experiments/E1_FIXED_TWO_LAYER_R15/report.md",
+  "headings": [
+   "# E1 实验结果"
+  ]
+ },
+ {
+  "path": "REAL512_TOPOLOGY_MIGRATION_20H_R15/03_experiments/E2_NATIVE_3D_20_HEIGHT/report.md",
+  "headings": [
+   "# E2 实验结果"
+  ]
+ },
+ {
+  "path": "REAL512_TOPOLOGY_MIGRATION_20H_R15/03_experiments/E3_LOCAL_3D_JOINT_OPTIMIZATION/report.md",
+  "headings": [
+   "# E3 实验结果"
+  ]
+ },
+ {
+  "path": "REAL512_TOPOLOGY_MIGRATION_20H_R15/03_experiments/E4_MULTIARC_OPTIMIZATION/E4-A/report.md",
+  "headings": [
+   "# E4-A 实验结果"
+  ]
+ },
+ {
+  "path": "REAL512_TOPOLOGY_MIGRATION_20H_R15/03_experiments/E4_MULTIARC_OPTIMIZATION/E4-B/report.md",
+  "headings": [
+   "# E4-B 实验结果"
+  ]
+ },
+ {
+  "path": "REAL512_TOPOLOGY_MIGRATION_20H_R15/03_experiments/E4_MULTIARC_OPTIMIZATION/report.md",
+  "headings": [
+   "# E4 实验结果"
+  ]
+ },
+ {
+  "path": "REAL512_TOPOLOGY_MIGRATION_20H_R15/07_reports/FINAL_REPORT.md",
+  "headings": [
+   "# 真实 512 通道三维光波导布线实验 E0–E4",
+   "## 对照结果",
+   "## 研究问题",
+   "## 归档"
+  ]
+ },
+ {
+  "path": "REAL512_TOPOLOGY_MIGRATION_20H_R15/07_reports/algorithm_adaptation_report.md",
+  "headings": [
+   "# 1130 算法继承与 512 接入",
+   "## 物理与验收参数差异"
+  ]
+ },
+ {
+  "path": "REAL512_TOPOLOGY_MIGRATION_20H_R15/07_reports/engineering_feasibility_report.md",
+  "headings": [
+   "# 150 mm 板面几何可行性"
+  ]
+ },
+ {
+  "path": "REAL512_TOPOLOGY_MIGRATION_20H_R15/07_reports/failure_analysis.md",
+  "headings": [
+   "# 候选修复与剩余交叉"
+  ]
+ },
+ {
+  "path": "REAL512_TOPOLOGY_MIGRATION_20H_R15/07_reports/single_vs_multi_arc_report.md",
+  "headings": [
+   "# E4 单圆弧与组合圆弧对照"
+  ]
+ },
+ {
+  "path": "REAL512_TOPOLOGY_MIGRATION_20H_R15/07_reports/topology_analysis_report.md",
+  "headings": [
+   "# 真实端口拓扑与高度数"
+  ]
+ },
+ {
+  "path": "REAL512_TOPOLOGY_MIGRATION_20H_R15/README.md",
+  "headings": [
+   "# 真实 512 通道迁移实验"
+  ]
+ },
+ {
+  "path": "REAL512_TOPOLOGY_MIGRATION_20H_R15/REPRODUCTION.md",
+  "headings": [
+   "# 本地复现",
+   "## 对归档几何重新验收",
+   "## 从冻结拓扑重新搜索"
+  ]
+ },
+ {
+  "path": "REAL512_TOPOLOGY_MIGRATION_20H_R15/SPEC.md",
+  "headings": [
+   "# 真实512通道连接拓扑迁移与20高度三维光波导自动布线实验（E0–E4）",
+   "## 一、项目背景",
+   "## 二、已有算法继承要求",
+   "## 三、冻结工程参数",
+   "## 四、真实连接拓扑迁移",
+   "### 4.1 原始数据特征",
+   "### 4.2 端口映射",
+   "### 4.3 输出",
+   "## 五、拓扑理论分析",
+   "## 六、E0：原始真实工程基线",
+   "## 七、E1：150 mm板面固定双层自动布线",
+   "## 八、E2：20高度全局层分配与原生三维冷启动",
+   "### 8.1 全局冲突图",
+   "### 8.2 层分配优化",
+   "### 8.3 三维几何生成",
+   "### 8.4 优化目标",
+   "## 九、E3：三维局部升降与联合重布优化",
+   "## 十、E4：组合圆弧几何优化",
+   "### 10.1 固定结构",
+   "### 10.2 候选几何",
+   "### 10.3 目标函数",
+   "### 10.4 单段与多段圆弧对照",
+   "## 十一、优化运行策略",
+   "## 十二、独立验证",
+   "## 十三、统一统计指标",
+   "### 连接与几何",
+   "### 交叉",
+   "### 三维升降",
+   "### 算法效率",
+   "## 十四、可视化",
+   "## 十五、实验目录与交付文件",
+   "## 十六、最终报告",
+   "## 十七、Git与数据安全",
+   "## 十八、执行要求"
+  ]
+ },
+ {
+  "path": "THESIS_CHAPTER2_FIGURES/README.md",
+  "headings": [
+   "# 第二章科研插图",
+   "## 复现",
+   "## 数据依据"
+  ]
+ },
+ {
+  "path": "THESIS_CHAPTER2_FIGURES/data/README.md",
+  "headings": [
+   "# 图件数据"
+  ]
+ },
+ {
+  "path": "THESIS_CHAPTER2_FIGURES/validation/figure_review.md",
+  "headings": [
+   "# 第二章插图审查记录",
+   "## 几何与数据核对",
+   "## 图 2-2 物理表达",
+   "## 视觉与文件检查"
+  ]
+ },
+ {
+  "path": "experiments/INDEX.md",
+  "headings": [
+   "# 研究索引"
+  ]
+ },
+ {
+  "path": "experiments/README.md",
+  "headings": [
+   "# 实验索引"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/01_geometry_audit/HISTORICAL_REUSE.md",
+  "headings": [
+   "# P0 历史与冻结数据核验"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/01_geometry_audit/README.md",
+  "headings": [
+   "# P0 几何与口径"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/02_beamprop_angle_sweep/README.md",
+  "headings": [
+   "# P2 BeamPROP 原生扫描与收敛",
+   "## 文件",
+   "## 运行与恢复"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/02_beamprop_angle_sweep/closeout_package/ARCHIVE_README.md",
+  "headings": [
+   "# P2 BeamPROP 本地收尾与 P5/P6 数据",
+   "## P6 原生候选表",
+   "## P5 模态证据",
+   "## 原生证据和运行账目"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/03_fullwave_angle_sweep/P1_COORDINATION.md",
+  "headings": [
+   "# P1 扫描范围与派发交接"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/03_fullwave_angle_sweep/P1_HANDOFF.md",
+  "headings": [
+   "# P1 同网格角度扫描交接",
+   "## 证据和续跑"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/03_fullwave_angle_sweep/P1_PREP_HANDOFF.md",
+  "headings": [
+   "# P1 准备交接",
+   "## 配置和接口",
+   "## 计划与复用",
+   "## 实际验证与续接",
+   "## 正式交接核对",
+   "## 首波续跑及资源门槛",
+   "## 原生运行进度"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/03_fullwave_angle_sweep/finalization/P1_FINALIZATION_HANDOFF.md",
+  "headings": [
+   "# P1 本地收尾与拟合交接",
+   "## 可用范围",
+   "## 60° 附近的限制",
+   "## 数据文件"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/04_mesh_convergence/P0_CPU_TUNING.md",
+  "headings": [
+   "# P0 FullWAVE 吞吐实测"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/04_mesh_convergence/finalization/P0_FINAL_ARCHIVE_HANDOFF.md",
+  "headings": [
+   "# P0 最终移交 · P6 与本地归档",
+   "## P6 输入",
+   "### 同网格四角响应",
+   "## 原生证据与恢复"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/05_grid_shift_rotation/P3_PREP_HANDOFF.md",
+  "headings": [
+   "# P3 准备交接",
+   "## 比较基线与首批",
+   "## 几何与网格",
+   "## 复现与续跑"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/06_boundary_time_port_controls/P3_ARCHIVED_PORT_SENSITIVITY.md",
+  "headings": [
+   "# 已归档 FullWAVE 配对的监视面灵敏度",
+   "## 基模插损",
+   "## 方向串扰",
+   "## 40° 复核及适用范围",
+   "## 复算与后续"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/06_boundary_time_port_controls/P3_CLOSEOUT.md",
+  "headings": [
+   "# P3 收尾与证据清单",
+   "## 各组完成状态",
+   "## 可下结论的数值敏感性",
+   "## 归档和耗时"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/06_boundary_time_port_controls/P3_COORDINATOR_HANDOFF.md",
+  "headings": [
+   "# P3 算例级派发交接",
+   "## 分母和就绪",
+   "## 可插入的首批与细档优先项",
+   "## 协调者调用",
+   "# P1 owns the global native slot for exactly this role."
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/06_boundary_time_port_controls/P3_TIME_60_G024_ACCEPTANCE.md",
+  "headings": [
+   "# P3 60°、0.24 μm 终止时间 1.5 倍验收",
+   "## 原生与几何核验",
+   "## 各监视面的时长敏感性",
+   "## 左右方向串扰",
+   "## 转交协调者的最小集合"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/06_boundary_time_port_controls/README.md",
+  "headings": [
+   "# P3 时间、边界及端口控制",
+   "## 归档监视面复算",
+   "## P1 协调者派发",
+   "## 60°、0.24 μm 延时验收",
+   "## P3 收尾"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/07_solver_comparison/P4_40_MESH_COMPARISON.md",
+  "headings": [
+   "# P4 40° FullWAVE 两档网格对照",
+   "## 求解器差与条件分辨线",
+   "## 共同偏振模态",
+   "## 复算"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/07_solver_comparison/P4_40_NATIVE_COMPARISON.md",
+  "headings": [
+   "# P4 40° 原生证据对齐",
+   "## 已复核的基模结果",
+   "## 源、几何及监视面",
+   "## 模态与 P3/P4",
+   "## 接续门槛",
+   "## 复算"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/07_solver_comparison/P4_DISPATCH_HANDOFF.md",
+  "headings": [
+   "# P4 按算例派发的候选清单",
+   "## 现行范围和计数",
+   "## 独立首波",
+   "## 复现与派发接口"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/07_solver_comparison/P4_FINAL_CLOSEOUT.md",
+  "headings": [
+   "# P4 存档复用与长域停发",
+   "## 七角证据",
+   "## 可比范围",
+   "## 处置与复算"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/07_solver_comparison/P4_LONG40_NATIVE_HANDOFF.md",
+  "headings": [
+   "# P4 40° 长域 FullWAVE 原生交接",
+   "## 首个候选与实时门槛",
+   "## 只读命令",
+   "## P1 桥接约定"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/07_solver_comparison/P4_PREP_HANDOFF.md",
+  "headings": [
+   "# P4 小角 FullWAVE 与跨求解器准备",
+   "## 配对证据",
+   "## 几何与入射验收",
+   "## 对齐后的减算",
+   "## 历史失败与派发梯次",
+   "## 可开始条件与复现"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/08_physical_mechanism/README.md",
+  "headings": [
+   "# P5 交叉损耗与串扰的机制分析",
+   "## 1. 小角度的分支转移与逐模分布",
+   "## 2. 极小角非单调与 7.5° 附近浅峰",
+   "## 3. 大角度原峰和空间离散",
+   "## 4. 端口、时间、边界及串扰",
+   "## 5. 跨求解器约束与工程解释",
+   "## 证据复算"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/09_curve_fitting/CONTRACT.md",
+  "headings": [
+   "# P6 engineering model contract"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/09_curve_fitting/README.md",
+  "headings": [
+   "# P6 交叉插损建模与验证",
+   "## 推荐候选模型",
+   "## 数据筛选与样本独立性",
+   "## 拟合、残差和数值敏感度",
+   "## 网格误差修正",
+   "## 方向串扰",
+   "## 复现"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/09_curve_fitting/REFERENCES.md",
+  "headings": [
+   "# P6 原始文献和公式核对"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/10_optical_database/RSoft_7um_1310nm_OpticalDB_v2.0/README.md",
+  "headings": [
+   "# RSoft 7 µm / 1310 nm 光学参数库 v2.0 候选版",
+   "## Python 接口"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/11_board_evaluation/README.md",
+  "headings": [
+   "# 五套冻结布线的光学复算",
+   "## 情景口径",
+   "## 基模预算结果",
+   "## 文件与复现"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/EXECUTIVE_SUMMARY.md",
+  "headings": [
+   "# 执行摘要"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/FINAL_REPORT.md",
+  "headings": [
+   "# RSoft 交叉角度专项研究结题报告",
+   "## 统一网格解释原大角度峰",
+   "## 小角度、逐模和求解器",
+   "## 连续工程模型和更新库",
+   "## 实验范围与复现"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/FINAL_RESULTS_TABLE.md",
+  "headings": [
+   "# 最终结果表",
+   "## 四个关键角度的最细统一网格",
+   "## 阶段状态与证据计数",
+   "## 计算记录",
+   "## 工程候选函数和独立验证",
+   "## 路由工程结果"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/LIMITATIONS.md",
+  "headings": [
+   "# 科学与数值局限"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/P0_CHECKPOINT.md",
+  "headings": [
+   "# P0 检查点",
+   "## Windows 恢复续跑",
+   "## 0.25 μm 四角度配对",
+   "## 0.30 μm 原生完成与测量质量",
+   "## 0.32 μm 与质量复跑"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/P0_HANDOFF.md",
+  "headings": [
+   "# P0 交接",
+   "## 覆盖与证据",
+   "## 同网格结果与局限",
+   "## 失败、重试及计算窗口",
+   "## P1 输入及复现"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/P2_HANDOFF.md",
+  "headings": [
+   "# P2 BeamPROP 扫描交接",
+   "## 完成覆盖",
+   "## 极小角与基线峰",
+   "## 运行证据与断点",
+   "## 1° 长域控制",
+   "## 5° 代表角控制",
+   "## 7.5° 单因素控制",
+   "## 10° 代表角控制",
+   "## 20° 代表角控制",
+   "## 30° 代表角控制",
+   "## 40° 代表角控制",
+   "## P4 和 P5"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/README.md",
+  "headings": [
+   "# RSoft 交叉角度专项研究"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/REFERENCES.md",
+  "headings": [
+   "# 资料与来源",
+   "## 项目原生及冻结资料",
+   "## 外部文献"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/SPEC.md",
+  "headings": [
+   "# 研究定义与验收",
+   "## 仿真与输出",
+   "## 工程与归档"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/evidence/README.md",
+  "headings": [
+   "# 原生证据和恢复"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/evidence/VALIDATION.md",
+  "headings": [
+   "# 结题归档验收记录"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/evidence/historical/P0/README.md",
+  "headings": [
+   "# RSoft 交叉角度与网格灵敏度",
+   "## 本机复现"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/evidence/historical/P0/SPEC.md",
+  "headings": [
+   "# 交叉角度专项研究"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/evidence/historical/P1/04_mesh_convergence/P0_CPU_TUNING.md",
+  "headings": [
+   "# P0 FullWAVE 吞吐实测"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/evidence/historical/P1/P0_CHECKPOINT.md",
+  "headings": [
+   "# P0 检查点"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/evidence/historical/P1/README.md",
+  "headings": [
+   "# RSoft 交叉角度与网格灵敏度",
+   "## 本机复现"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/evidence/native/p0/coordination/straight_reference_reuse_offline/P0_REFERENCE_REUSE_HANDOFF.md",
+  "headings": [
+   "# P0 直波导参考合并离线交接",
+   "## 原生证据与差分",
+   "## 原生 pilot 的验收与回滚",
+   "## 当前 0.18 μm 缺口",
+   "## 本地证据"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/figures/README.md",
+  "headings": [
+   "# Crossing study figures",
+   "## Regenerate"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_FINAL/EXECUTIVE_SUMMARY.md",
+  "headings": [
+   "# 1024 通道三维光波导光学研究执行摘要",
+   "## 研究设计与主要结果",
+   "## 整板工程结果",
+   "## 五方案对照与后续使用"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_FINAL/FINAL_RESULTS_TABLE.md",
+  "headings": [
+   "# 最终科研结果汇总",
+   "## 论文与组会图表"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_FINAL/LIMITATIONS.md",
+  "headings": [
+   "# 光学结果适用范围"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_FINAL/OPTICAL_DATABASE_GUIDE.md",
+  "headings": [
+   "# 光学性能数据库接入指南",
+   "## 查询局部结构",
+   "## 逐路与整板"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_FINAL/README.md",
+  "headings": [
+   "# RSoft 光学仿真最终归档"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_FINAL/REPRODUCTION.md",
+  "headings": [
+   "# 复现与校验",
+   "## 直接验证与使用",
+   "## 从已有历史证据重建"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_FINAL/RSOFT_FINAL_REPORT.md",
+  "headings": [
+   "# 面向1024通道三维光波导自动布线的光学损耗与串扰仿真研究",
+   "## 摘要",
+   "## 第一章 研究背景与总体研究框架",
+   "## 第二章 RSoft 仿真方法与基础光学参数",
+   "### 单根光波导本征模式",
+   "## 第三章 传播损耗",
+   "## 第四章 圆弧弯曲辐射损耗",
+   "## 第五章 局部模式失配损耗",
+   "## 第六章 完整 R15 双圆弧升降结构传输损耗",
+   "## 第七章 交叉插入损耗",
+   "## 第八章 交叉串扰",
+   "## 第九章 平行波导与层间串扰",
+   "## 第十章 真实三维布线几何与光学数据库映射",
+   "## 第十一章 1024 通道综合光学性能模型",
+   "## 第十二章 五种布线方案光学性能对照",
+   "## 第十三章 研究结论与局限性",
+   "### 原生求解审计"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_FINAL/archive/README.md",
+  "headings": [
+   "# 历史归档与文件完整性"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_FINAL/board_results/README.md",
+  "headings": [
+   "# 整板和五方案冻结工程结果"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_FINAL/evidence/NATIVE_RUN_AUDIT.md",
+  "headings": [
+   "# 原生调用与复用审计"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_FINAL/evidence/README.md",
+  "headings": [
+   "# 原始证据索引"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_FINAL/optical_database/database_schema.md",
+  "headings": [
+   "# RSoft 7 μm 光学性能数据库 v1.0",
+   "## 表与主键",
+   "## 数据状态",
+   "## 查询规则",
+   "## 完整性"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_FINAL/reports/INDEPENDENT_DATA_AUDIT.md",
+  "headings": [
+   "# 最终数据一致性审计",
+   "## 收尾状态"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_FINAL/tables/README.md",
+  "headings": [
+   "# 论文和汇报用科研表格"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_1024/BOARD_OPTICAL_PERFORMANCE.md",
+  "headings": [
+   "# 基于RSoft局部仿真的整板网络级光学性能预测",
+   "## 已完成的几何核查",
+   "## 名义传播预算",
+   "## 网络模型状态"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_1024/CONVERGENCE_REPORT.md",
+  "headings": [
+   "# 数值收敛与分辨率"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_1024/EXPERIMENT_REPORT.md",
+  "headings": [
+   "# RSoft 光波导损耗与串扰独立验证实验报告",
+   "## 建模条件与求解环境",
+   "## 直波导",
+   "## 弯曲本征模及三个 R15 接头",
+   "## 完整 R15 双圆弧 S 弯",
+   "## 同层交叉与层间耦合",
+   "## 整板级工作状态"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_1024/RSOFT_VS_CUSTOM_SOLVER.md",
+  "headings": [
+   "# RSoft 与自研求解器对照"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE2/BOARD_OPTICAL_PERFORMANCE.md",
+  "headings": [
+   "# 基于RSoft局部仿真的整板网络级光学性能预测"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE2/CONVERGENCE_REPORT.md",
+  "headings": [
+   "# 数值收敛报告",
+   "## 双圆弧升降",
+   "## 交叉"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE2/EXPERIMENT_REPORT.md",
+  "headings": [
+   "# RSoft 光波导损耗与串扰收敛验证",
+   "## 模型与材料",
+   "## 完整双圆弧升降",
+   "## 同层交叉",
+   "## 供数据库采用的范围"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE2/README.md",
+  "headings": [
+   "# RSoft_OPTICAL_VALIDATION_PHASE2"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE2/REPRODUCTION.md",
+  "headings": [
+   "# Phase 2 复现说明"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE2/reports/范围与判据.md",
+  "headings": [
+   "# Phase 2 结果采用范围"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/00_baseline_audit/README.md",
+  "headings": [
+   "# 前期证据审计"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/08_board_prediction/README.md",
+  "headings": [
+   "# 整板工程预算"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/BEAMPROP_FULLWAVE_COMPARISON.md",
+  "headings": [
+   "# BeamPROP 与 FullWAVE 对照",
+   "## 45° 的几何修正",
+   "## 45° 的 BeamPROP 对照",
+   "## 恢复阶段的比较口径"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/BOARD_OPTICAL_PERFORMANCE.md",
+  "headings": [
+   "# 基于RSoft局部仿真的整板网络级光学性能预测",
+   "## 模型 A 工程预算",
+   "## 模型 B 和模型 C 的输入覆盖",
+   "## 单次直接交叉工程场景"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/CPU_RESOURCE_REPORT.md",
+  "headings": [
+   "# RSoft Phase 3 CPU 与内存记录"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/CROSSING_DATABASE_REPORT.md",
+  "headings": [
+   "# 交叉光学数据库",
+   "## 优先角度工程输入",
+   "## 新增 R15 曲率对照"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/EXPERIMENT_REPORT.md",
+  "headings": [
+   "# 光波导交叉损耗与串扰专项验证",
+   "## 暂停后的恢复证据"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/FULLWAVE_CONVERGENCE_REPORT.md",
+  "headings": [
+   "# FullWAVE 四端口收敛验证",
+   "## 45° 实测配置",
+   "## 90° 实测配置",
+   "## 其他角度的 FullWAVE 中央端口样本",
+   "## 独立 E/H 功率复核",
+   "## 90° 恢复对照",
+   "## 45° 的 0.10 μm 半域对照"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/PAUSE_STATUS.md",
+  "headings": [
+   "# RSoft Phase 3 暂停状态",
+   "## 中断算例",
+   "## 手动恢复"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/README.md",
+  "headings": [
+   "# RSoft 交叉损耗与串扰专项验证"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/REPRODUCTION.md",
+  "headings": [
+   "# 复现方法",
+   "## 环境",
+   "## 关键命令",
+   "## 暂停后恢复"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/SCHEME_COMPARISON_REPORT.md",
+  "headings": [
+   "# 冻结布线方案对照"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/S_BEND_FINAL_REPORT.md",
+  "headings": [
+   "# R15 双圆弧升降结构补充验证"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE3/reports/INDEX.md",
+  "headings": [
+   "# 报告索引"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE4/BOARD_OPTICAL_PERFORMANCE.md",
+  "headings": [
+   "# G4 整板光学性能"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE4/CPU_RESOURCE_REPORT.md",
+  "headings": [
+   "# CPU 与内存资源报告"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE4/CROSSING_CROSSTALK_REPORT.md",
+  "headings": [
+   "# 交叉串扰对照"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE4/FINAL_CROSSING_DATABASE_REPORT.md",
+  "headings": [
+   "# 交叉数据库"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE4/FINAL_EXPERIMENT_REPORT.md",
+  "headings": [
+   "# RSoft Phase 4 科研汇总"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE4/POWER_NORMALIZATION_REPORT.md",
+  "headings": [
+   "# FullWAVE 绝对功率校准"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE4/README.md",
+  "headings": [
+   "# RSoft 光学验证 Phase 4"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE4/REPRODUCTION.md",
+  "headings": [
+   "# 复现方法"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE4/SCHEME_COMPARISON_REPORT.md",
+  "headings": [
+   "# 五个冻结布线方案比较"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE4/reports/INDEX.md",
+  "headings": []
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/00_audit/OPTICAL_AUDIT_REPORT.md",
+  "headings": [
+   "# RSoft Phase 5 任务 A 审计",
+   "## A1 冻结数据库与验证",
+   "### 数值复算",
+   "## A2 真实路由需求",
+   "## 最小交接"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/B_planar_single_arc/B_PROTOCOL.md",
+  "headings": [
+   "# B 与后续组合圆弧共用的配对协议",
+   "## 几何、材料与端口",
+   "## 去嵌入与功率定义",
+   "## 局部模型与适用范围",
+   "## 数值验收与排程"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/B_planar_single_arc/B_STAGE_SUMMARY.md",
+  "headings": [
+   "# 任务 B 阶段摘要",
+   "## G4 路线 5 的 R15／90° 隔离单弧",
+   "## 原生 BeamPROP 检查",
+   "## 覆盖与开放项",
+   "## 最终运行核对"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/B_planar_single_arc/README.md",
+  "headings": [
+   "# Phase 5 B · 平面单圆弧完整传输",
+   "## 文件"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/CHANGELOG.md",
+  "headings": [
+   "# Phase 5 变更",
+   "## v2.0"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/C_planar_composite_arc/PLANAR_COMPOSITE_ARC_REPORT.md",
+  "headings": [
+   "# Phase 5 任务 C · 平面组合圆弧完整传输损耗",
+   "## 真实结构与几何",
+   "## 完整传播、逐弧相加与数值核对",
+   "## 受约束传统圆弧与几何长度",
+   "## 平面与竖直 S 弯旋转",
+   "## 原生限制、复跑与交接"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/D_curvature_transition/CURVATURE_TRANSITION_REPORT.md",
+  "headings": [
+   "# 任务 D｜可变曲率与模式失配",
+   "## 结论与发布范围",
+   "## D1　本征截面与场性质",
+   "## D2　接头、归一化与收敛",
+   "## D3　模式转换覆盖与不可分辨量",
+   "## D4　复现、调度和 E 接口"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/EXECUTIVE_SUMMARY.md",
+  "headings": [
+   "# Phase 5 摘要"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/E_mode_evolution/MODE_EVOLUTION_AND_RECOUPLING_REPORT.md",
+  "headings": [
+   "# Phase 5 任务 E｜模式演化与相干再耦合机制",
+   "## E1｜沿程模态和场中心",
+   "## E2｜传播相位与拍长",
+   "## E3｜受控几何与再耦合",
+   "## 数值验收、缺口和交接"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/F_s_bend_extension/S_BEND_DATABASE_EXTENSION_REPORT.md",
+  "headings": [
+   "# Phase 5 任务 F｜三维升降数据库扩展",
+   "## F1｜实际高度覆盖",
+   "## F2｜可变半径",
+   "## F3｜连续高度独立验证",
+   "## F4｜上升、下降与偏振",
+   "## 原生设置、复现与交接"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/F_s_bend_extension/report_template.md",
+  "headings": [
+   "# Phase 5 任务 F｜三维升降数据库扩展",
+   "## F1｜实际高度覆盖",
+   "## F2｜可变半径",
+   "## F3｜连续高度独立验证",
+   "## F4｜上升、下降与偏振",
+   "## 原生设置、复现与交接"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/G_fullwave_power_normalization/FULLWAVE_POWER_NORMALIZATION_REPORT.md",
+  "headings": [
+   "# Phase 5 G · FullWAVE 绝对功率归一化",
+   "## 结论",
+   "## 条件与来源",
+   "## 激励、通量与模式监视器",
+   "## Yee 网格、坐标和孔径",
+   "## 直波导与交叉对照",
+   "## 闭合功率收支",
+   "## 误差预算与 H／I 数据条件",
+   "## 复现与资源"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/G_fullwave_power_normalization/report_template.md",
+  "headings": [
+   "# Phase 5 G · FullWAVE 绝对功率归一化",
+   "## 结论",
+   "## 条件与来源",
+   "## 激励、通量与模式监视器",
+   "## Yee 网格、坐标和孔径",
+   "## 直波导与交叉对照",
+   "## 闭合功率收支",
+   "## 误差预算与 H／I 数据条件",
+   "## 复现与资源"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/H_crossing_loss_convergence/CROSSING_LOSS_CONVERGENCE_REPORT.md",
+  "headings": [
+   "# Phase 5 H · 交叉插入损耗全角度收敛",
+   "## 口径与适用范围",
+   "## 新准入与收敛",
+   "## 来自真实布线的角度",
+   "## 复核和交接"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/I_directional_crossing_crosstalk/DIRECTIONAL_CROSSING_CROSSTALK_REPORT.md",
+  "headings": [
+   "# 任务 I · 四端口交叉串扰",
+   "## 四端口与已知方向对照",
+   "## 相对观测与离散误差",
+   "## 强信号对照与 G4 覆盖",
+   "## 复跑与退出"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/I_directional_crossing_crosstalk/report_template.md",
+  "headings": [
+   "# 任务 I · 四端口交叉串扰",
+   "## 四端口与已知方向对照",
+   "## 相对观测与离散误差",
+   "## 强信号对照与 G4 覆盖",
+   "## 复跑与退出"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/J_real_geometry_crossing/REAL_GEOMETRY_CROSSING_REPORT.md",
+  "headings": [
+   "# Phase 5 J　真实交叉曲率与结构联合研究",
+   "## 来源与样本",
+   "## Event 581",
+   "### 入射与参考",
+   "### 端口、反向入射与曲率反事实",
+   "### 复数场交叉复核",
+   "## 独立样本和工程候选",
+   "## 执行与交接",
+   "## 数据索引"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/K_multiple_crossing/K_METHODS.md",
+  "headings": [
+   "# Phase 5 K 多交叉数值方法",
+   "## 几何与适用范围",
+   "## 共同参考与标量对照",
+   "## 三连及网络级联",
+   "## 数值复核与证据"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/K_multiple_crossing/MULTIPLE_CROSSING_INTERACTION_REPORT.md",
+  "headings": [
+   "# Phase 5 K 多个邻近交叉的联合光学效应",
+   "## 结论",
+   "## 真实事件与选样",
+   "## 冻结条件与对照",
+   "## K1 双交叉",
+   "## K2 多交叉结构",
+   "## K3 级联验证与证据等级",
+   "## 调度、资源与复跑"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/L_interlayer_proximity/INTERLAYER_AND_PROXIMITY_REPORT.md",
+  "headings": [
+   "# 层间耦合与三维近邻结构",
+   "## 模型与证据来源",
+   "## 整板几何与光学覆盖",
+   "## L1 · 从超模分裂到平行段功率",
+   "## L2–L4 · 投影交叉、升降与非平行近邻",
+   "## L5 · 多邻居",
+   "## 数值等级、调度与交接"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/L_interlayer_proximity/complex/METHODS.md",
+  "headings": [
+   "# L2–L4 跨层投影、升降与非平行近邻验证",
+   "## 可复核结论",
+   "## 求解与证据口径",
+   "## 复跑"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/L_interlayer_proximity/geometry/README.md",
+  "headings": [
+   "# L 整板几何复核",
+   "## 输入与输出",
+   "## 几何判据",
+   "## 字段与分母",
+   "## 复跑"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/MASTER_RESEARCH_REPORT.md",
+  "headings": [
+   "# Phase 5 光学研究及最终评价",
+   "## 范围和冻结条件",
+   "## A–Q 完成项与物理边界",
+   "## 正式库准入与冻结结果",
+   "## 单通道预算和多通道网络",
+   "## 路由优化比较",
+   "## 最终验收"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/M_single_channel_budget/SINGLE_CHANNEL_LOSS_MODEL_REPORT.md",
+  "headings": [
+   "# M · 单通道光学损耗预算",
+   "## 结果",
+   "## 区间与去嵌",
+   "## 端口、模式与 B–L 证据",
+   "## 不确定度与工程压力",
+   "## 独立验收与复算"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/N_incoherent_multimode_network/INCOHERENT_MULTIMODE_NETWORK_REPORT.md",
+  "headings": [
+   "# Phase 5 N　按真实路线顺序的非相干多模功率网络",
+   "## 输入及适用范围",
+   "## 沿程站位、方向及记账",
+   "## 功率算子及缺项传播",
+   "## 测试、局部对照与误差",
+   "## 导出、复算与 Q 接口",
+   "## 实测资源与关闭状态"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/N_incoherent_multimode_network/NETWORK_ARRAYS.md",
+  "headings": [
+   "# N 数组字段与使用约定"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/O_coherent_scattering_network/COHERENT_SCATTERING_NETWORK_REPORT.md",
+  "headings": [
+   "# Phase 5 O · 相干散射矩阵与相干光学网络",
+   "## 数据与实验条件",
+   "## O1–O3 局部复振幅与验收",
+   "### K 联合端点复振幅候选",
+   "## O4 同源、多源与相干级联",
+   "## 验收与 P/Q 使用边界",
+   "## 复跑与资源"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/PUBLISH_POLICY.md",
+  "headings": [
+   "# Phase 5 发布范围"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/P_material_fabrication_sensitivity/FABRICATION_MEASUREMENT_VALIDATION_PLAN.md",
+  "headings": [
+   "# P7 未来加工与实测验证计划",
+   "## 样品及复测",
+   "## 结构矩阵和读出",
+   "## 动态范围与验收"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/P_material_fabrication_sensitivity/MATERIAL_AND_FABRICATION_SENSITIVITY_REPORT.md",
+  "headings": [
+   "# 材料与加工参数敏感度报告",
+   "## 结论与可用范围",
+   "## 输入和前序适用边界",
+   "## P1–P3 直波导模式和约束",
+   "## P4 折射率剖面的显式假设",
+   "## P5 几何扰动及 P1–P3 的局部损耗对照",
+   "### 原生弯曲本征和层间距",
+   "## P6 真实三维弧长上的传播损耗",
+   "## P7 未来加工与实测",
+   "## 调度与复现"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/P_material_fabrication_sensitivity/report_template.md",
+  "headings": [
+   "# 材料与加工参数敏感度报告",
+   "## 结论与可用范围",
+   "## 输入和前序适用边界",
+   "## P1–P3 直波导模式和约束",
+   "## P4 折射率剖面的显式假设",
+   "## P5 几何扰动及 P1–P3 的局部损耗对照",
+   "### 原生弯曲本征和层间距",
+   "## P6 真实三维弧长上的传播损耗",
+   "## P7 未来加工与实测",
+   "## 调度与复现"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/README.md",
+  "headings": [
+   "# RSoft Phase 5 光学证据与布线评价"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/REMAINING_LIMITATIONS.md",
+  "headings": [
+   "# 剩余限制"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/REPRODUCTION.md",
+  "headings": [
+   "# Phase 5 复跑",
+   "## Q 派生结果",
+   "## A–P 原生及派生证据"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/STAGE_INDEX.md",
+  "headings": [
+   "# Phase 5 编号索引"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/THESIS_CHAPTER4_EVIDENCE.md",
+  "headings": [
+   "# 第四章《光波导光学性能分析与建模》证据索引",
+   "## 4.1 光学仿真模型",
+   "### 4.1.1 光波导结构与材料参数",
+   "### 4.1.2 光学仿真方法及数值验证",
+   "### 4.1.3 光波导本征模式分析",
+   "## 4.2 光波导传输损耗分析",
+   "### 4.2.1 光波导传播损耗",
+   "### 4.2.2 圆弧弯曲辐射损耗",
+   "### 4.2.3 曲率变化引起的模式失配",
+   "### 4.2.4 三维升降结构传输损耗",
+   "## 4.3 光波导交叉特性分析",
+   "### 4.3.1 不同交叉角度下的插入损耗",
+   "### 4.3.2 不同交叉角度下的串扰",
+   "### 4.3.3 不同交叉结构的光学特性",
+   "### 4.3.4 交叉仿真结果的可靠性分析",
+   "## 4.4 光波导层间耦合分析",
+   "### 4.4.1 平行光波导耦合",
+   "### 4.4.2 不同高度光波导的串扰",
+   "### 4.4.3 层间距对光学性能的影响",
+   "## 4.5 综合光学性能评价模型",
+   "### 4.5.1 单通道传输损耗模型",
+   "### 4.5.2 多通道串扰模型",
+   "### 4.5.3 整体布线光学性能评价",
+   "## 4.6 本章小结",
+   "## 已核实的候选文献"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/archive/README.md",
+  "headings": [
+   "# Phase 5 证据归档"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/board_results/Q_BOARD_COMPARISON_REPORT.md",
+  "headings": [
+   "# Phase 5 Q · 全部布线方案光学评价",
+   "## 分项和适用边界",
+   "## 串扰",
+   "## 条件工程比较",
+   "## 文件"
+  ]
+ },
+ {
+  "path": "experiments/RSoft_OPTICAL_VALIDATION_PHASE5/optical_database/RSoft_7um_1310nm_OpticalDB_v2.0/README.md",
+  "headings": [
+   "# RSoft_7um_1310nm_OpticalDB_v2.0",
+   "## 调用",
+   "## 复核"
+  ]
+ },
+ {
+  "path": "experiments/variable_bend_radius_1024/00_baseline_frozen/validator_report.md",
+  "headings": [
+   "# Independent validator report -- 20-height experiment",
+   "## Final accepted layout (`10_best_valid/`)",
+   "## Validator consistency (positive and negative controls)",
+   "## Every stage's independent validation"
+  ]
+ },
+ {
+  "path": "experiments/variable_bend_radius_1024/01_audit/_research/BASELINE_HISTORY_AUDIT.md",
+  "headings": [
+   "# 1024 通道 / 20 层 / 1283 交叉 基线历史审计",
+   "## 路径约定",
+   "# 1. 基线身份：权威的「1024 通道 / 20 物理高度 / 1283 同层交叉」解",
+   "## 1.1 结论",
+   "## 1.2 基线核心指标",
+   "## 1.3 物理层表与 z 高度",
+   "## 1.4 基线硬约束（全部已验证、无放宽）",
+   "# 2. 通往 1283 的阶段曲线（新实验要知道自己冻结在哪一段）",
+   "## 2.1 主链阶段表（全部独立验证过）",
+   "## 2.2 G4 各臂与渐进链（同一起点 1395，等计数预算）",
+   "## 2.3 21 层历史参照曲线（冻结只读，不是 20 层目标）",
+   "## 2.4 新实验应冻结在哪一段（用于解释「冻结了哪一环」）",
+   "## 2.5 阶段曲线的三处数据口径差异（引用时必须知道）",
+   "# 3. 多圆弧 ON/OFF 消融（「组合弧 vs 简单弧」最接近的既有对照）",
+   "## 3.1 20 层正式消融（20H FINAL）：协议",
+   "## 3.2 20H FINAL 主实验：逐种子与统计（等候选评价预算 d56=24000）",
+   "## 3.3 20H FINAL 辅助实验（等墙钟 900 s）",
+   "## 3.4 三种成本归一化（回应「ON 是不是只是干了更多活」）",
+   "## 3.5 严格共同起点在 20 层**不可行**（abort 记录，必须引用）",
+   "## 3.6 实际执行的 20H 冷启动 ON/OFF（等合法性、等预算）",
+   "## 3.7 21 层历史正式消融（协议来源与参照数值）",
+   "## 3.8 可复用的消融协议要点（新实验照抄即可）",
+   "# 4. 45° 最小交叉角约束战役（G5 / G6 / G7）",
+   "## 4.1 G4 基线的交叉角完整审计（304 次 <45°）",
+   "## 4.2 G5：把 304 降到 51（未取得 45° 全局合法解）",
+   "## 4.3 G6：首次 0 次 <45°（双验证器 PASS）",
+   "## 4.4 G7：固定层 + 固定过渡下继续降交叉（4578 → 4353，仍全 ≥45°）",
+   "## 4.5 逐层交叉数与最小交叉角（G4 / G5 / G6 / G7）",
+   "## 4.6 明确判定：哪些解「完全合法」",
+   "# 5. 冻结清单：不可覆盖 vs 可引用只读输入",
+   "## 5.1 A 类：绝对不可覆盖（任何新实验都不得写入）",
+   "## 5.2 B 类：可引用的只读输入（含清单记录的 SHA256）",
+   "## 5.3 新实验 `00_baseline_frozen/` 的复核结果（已存在，需注意一处差异）",
+   "## 5.4 代码冻结",
+   "# 6. 可复用代码清单（`C/four_side_1024`，按报告/脚本证据逐行说明）",
+   "## 6.1 包级结构",
+   "## 6.2 `fanout1024/coldstart20/`（20 层冷启动壳层，18 个模块）",
+   "## 6.3 `fanout1024/native3d/`（原生三维中段换层 + 冻结验证器，节选关键模块）",
+   "## 6.4 `fanout1024/xyzrouter/`（XYZ 联合优化 + 各代引擎）",
+   "### 6.4.1 `xyzrouter/g4/`（G4 全局联合优化，23 个模块）",
+   "### 6.4.2 `xyzrouter/g5/`、`xyzrouter/g6/`、`xyzrouter/g7/`（45° 三战役）",
+   "## 6.5 两个「独立验收」的准确模块路径",
+   "## 6.6 新实验最可能直接复用的东西（按用途）",
+   "# 7. 仍属未知 / 绝不可宣称（负数清单）",
+   "## 附：本次审计中做过的可复核操作（只读）"
+  ]
+ },
+ {
+  "path": "experiments/variable_bend_radius_1024/01_audit/_research/R15_USAGE_AUDIT.md",
+  "headings": [
+   "# R = 15 mm 使用审计：1024 通道 3D 光波导路由器中的半径载体与可变半径影响面",
+   "## 证据路径约定",
+   "# 1. R = 15 mm 的每一处出现：固定半径 vs 最小半径",
+   "## 1.1 结论先行：两套互不相通的半径机制",
+   "## 1.2 2D 平面体路由器（`fanout1024/layer2d.py`）",
+   "## 1.3 3D fanout / S 曲线层过渡（`fanout1024/fanout.py`）",
+   "## 1.4 native-3D 中段换层（`fanout1024/native3d/`）",
+   "## 1.5 fslw/config.py：RADIUS_MM、FSLW_PROCESS_RADIUS_MM、FIXED_RADIUS_40MM",
+   "## 1.6 `fanout1024/common.py` 的 `MIN_BEND_RADIUS_MM = 15.0` 影响什么",
+   "## 1.7 全仓库 `15.0` 字面量副本清单（与半径有关的常量）",
+   "# 2. 已经 R 参数化的函数（半径 sweep 可直接复用）",
+   "## 2.1 S 曲线 / 三维过渡",
+   "# [R]/four_side_1024/fsd25d/path3d.py",
+   "# [R]/four_side_1024/fanout1024/native3d/transition.py",
+   "# [R]/four_side_1024/fanout1024/xyzrouter/motion_primitives.py",
+   "## 2.2 D56 平面图元 / 候选族",
+   "# [R]/four_side_1024/v2opt/candext.py",
+   "# [R]/four_side_1024/fslw/geom.py（radius=None -> C.RADIUS_MM，调用时读）",
+   "# [R]/four_side_1024/legacy_geometry.py",
+   "# [R]/four_side_1024/geometry.py",
+   "# [R]/four_side_1024/r15/u_geometry.py",
+   "# [R]/four_side_1024/fanout1024/layer2d.py",
+   "## 2.3 半径无关（因此任意 R 都无需改动）",
+   "## 2.4 明确\"未参数化\"的入口（sweep 必须改代码）",
+   "# 3. R 增大时会破坏 / 必须修改的机制",
+   "## 3.1 候选放置边界：`2R`、`R` 区间、阶梯步长",
+   "## 3.2 版面（board-fit）需求",
+   "## 3.3 D56 同平面冲突索引：`SAGITTA_MM` 是什么、大弧为什么相关",
+   "## 3.4 `d56/index.py` 的交叉窗口逻辑",
+   "## 3.5 最小交叉角处理：`min_cross_angle_deg → min_sine → 哪些角非法`",
+   "## 3.6 弧族检查：`fslw/validate_fslw.py` 的 `_check_arc_family` / `_pair_reason`",
+   "# 4. R15_BENDING_MODE_MISMATCH_AUDIT 的定量结果（R=15 单点）",
+   "## 4.1 模拟了哪些半径：只有 R = 15 mm",
+   "## 4.2 模式与恒曲率辐射（R=15）",
+   "## 4.3 曲率接头（junction）失配",
+   "## 4.4 单次升降与两段 S 弯（真实 20 高度，R=15）",
+   "## 4.5 整板模型",
+   "## 4.6 报告明确说\"尚未验证\"的部分",
+   "# 5. 不可用的系数/结论，以及未来 RSoft 接口",
+   "## 5.1 明确不可用（代码与报告都这么说）",
+   "## 5.2 报告对未来 RSoft 接口到底说了什么",
+   "# 6. 对可变半径实验的直接含义",
+   "## 附：可复现性"
+  ]
+ },
+ {
+  "path": "experiments/variable_bend_radius_1024/README.md",
+  "headings": [
+   "# variable_bend_radius_1024 — 1024 通道三维光波导可变弯曲半径与组合圆弧优化实验",
+   "## 一句话结论",
+   "## 目录结构",
+   "## 环境与复现",
+   "## 关键设计（为什么可比）",
+   "## 重要限制（不得越过）",
+   "## 许可与引用"
+  ]
+ },
+ {
+  "path": "experiments/variable_bend_radius_1024/SPEC.md",
+  "headings": [
+   "# SPEC — 1024 通道三维光波导可变弯曲半径与组合圆弧优化实验规范",
+   "## 1. 实验目标与九个研究问题的形式化",
+   "### 1.1 总目标",
+   "### 1.2 形式化",
+   "### 1.3 九个研究问题（7 个核心 + 2 个补充）",
+   "## 2. 冻结变量清单",
+   "### 2.1 连接、端口与端点",
+   "### 2.2 板、玻璃与工艺规则",
+   "### 2.3 高度模型：20 个物理高度（18 body + 2 interface，50 µm 栅距）",
+   "### 2.4 Fanout / transition / lead（全部 Z 结构冻结）",
+   "### 2.5 路由类别与本体计数",
+   "### 2.6 冻结载荷哈希（`00_baseline_frozen/SHA256SUMS.csv` 逐行核对）",
+   "### 2.7 冻结基线的公开参考量（比较基准，不是本实验结果）",
+   "### 2.8 审计例外与已知偏差（必须在本实验中被显式处理）",
+   "## 3. 唯一自由变量与自由度计数",
+   "### 3.1 自由变量分解",
+   "### 3.2 移动语法（L/Q/S/H）",
+   "### 3.3 精确闭合线性系统与可行性分类",
+   "### 3.4 半径自由度",
+   "### 3.5 固定半径（E1）下的失败分类",
+   "### 3.6 E4 的唯一例外：层分配解冻",
+   "## 4. 半径与结构策略的形式化定义",
+   "### 4.1 半径策略（V0–V5 + 固定大半径对照）",
+   "### 4.2 复合候选分数（仅作搜索启发式）",
+   "### 4.3 结构类 G0–G5",
+   "### 4.4 无回退规则（no-fallback）",
+   "## 5. 实验设计 E0–E5",
+   "### 5.0 公共约定（所有实验共享）",
+   "### 5.1 E0 — 基线回放与独立复算",
+   "### 5.2 E1 — 固定半径扫描",
+   "### 5.3 E2 — 可变半径策略（等预算局部搜索）",
+   "### 5.4 E3 — 结构族 G0–G5",
+   "### 5.5 E4 — 层分配 × 半径联合优化",
+   "### 5.6 E5 — 最小交叉角约束 × 半径策略",
+   "## 6. 统一评价指标",
+   "### 6.1 完备性",
+   "### 6.2 交叉指标",
+   "### 6.3 几何指标",
+   "### 6.4 算法指标",
+   "### 6.5 几何曲率代理 J_kappa 与“不是光学损耗”的声明",
+   "### 6.6 未来 RSoft 弯曲损耗—半径曲线的预留接口",
+   "### 6.7 指标一致性规则",
+   "## 7. 独立验证规范",
+   "### 7.1 双层验证",
+   "### 7.2 11 项必需检查（补充验证器 B 的 c1–c11）",
+   "### 7.3 冻结项目验证器的复用方式",
+   "### 7.4 为可变半径新增的验证逻辑（补充验证器相对冻结验证器的增量）",
+   "### 7.5 E4 候选的验证特殊规定",
+   "### 7.6 判定与硬性门槛",
+   "## 8. 图表与数据交付清单",
+   "### 8.1 必需图表（11 张，全部来自真实实验数据）",
+   "### 8.2 必需数据交付",
+   "### 8.3 原始数据政策",
+   "## 9. 执行原则与负结果处理",
+   "### 9.1 分阶段执行（每阶段有 gate）",
+   "### 9.2 种子与预算",
+   "### 9.5 负结果处理（预注册）",
+   "### 9.6 结论口径",
+   "### 9.7 只读纪律",
+   "### 9.8 预注册与变更记录",
+   "### 9.9 启动前硬性检查清单",
+   "## 10. 目录与复现",
+   "### 10.1 目录布局",
+   "### 10.2 环境",
+   "### 10.3 复现命令（PowerShell；`$PY`/`$RR` 先设置一次）",
+   "# 仅 R15 快速核对：& $PY \"03_experiments\\run_e1_fixed_radius.py\" --radii 15",
+   "# 只跑 Part A：--skip-b；只跑 Part B：--skip-a",
+   "# 自定义：--part-a-radii \"15,17.5,20,22.5,25,30,40,50\" --part-b-radii \"15,20,25\"",
+   "# 已有 SA 结果时复用：--skip-sa（仅当 layer_assignment_sa.json 存在且协议未变）",
+   "### 10.4 产物校验（每次重跑后）",
+   "### 10.5 已知过期/待实现组件（不得作为论文证据）"
+  ]
+ },
+ {
+  "path": "experiments/variable_bend_radius_1024/baseline_audit.md",
+  "headings": [
+   "# 基线审计（baseline_audit）",
+   "## 0. 结论摘要",
+   "## 1. 权威基线的确认",
+   "### 1.1 权威目录与判定依据",
+   "### 1.2 基线核心指标（每项带来源）",
+   "### 1.3 通往 1283 的阶段曲线",
+   "### 1.4 1283 的合法性边界（关键）",
+   "### 1.5 冻结副本的元数据差异（必须随引用披露）",
+   "## 2. 物理与工程约束的冻结清单",
+   "## 3. R=15 mm 在代码中的确切作用",
+   "### 3.1 (a) 15 mm 作为**硬固定半径**：具体代码位点与执行语义",
+   "### 3.2 (b) 15 mm 作为**最小允许半径**：只有 ≥ 检查的位置，以及为什么这不够",
+   "### 3.3 (c) 去重后的死常量与重复字面量",
+   "### 3.4 (d) 独立的 fslw R=40 legacy 机制与 `FSLW_PROCESS_RADIUS_MM`",
+   "### 3.5 (e) 两套 transition/fanout 半径机制与不同 footprint",
+   "## 4. 哪些几何结构本身已经支持可变半径",
+   "### 4.1 已带 `radius=` 参数的 API（可直接复用）",
+   "### 4.2 D56 primitive set 与索引是 radius-agnostic 的",
+   "### 4.3 冻结 1110 条 body 链 100% 分解进 move grammar",
+   "### 4.4 纯 rescale 可行性的量化（本审计独立复跑 + E1 落盘复核）",
+   "## 5. 增大半径会影响哪些几何生成与冲突检测机制",
+   "### 5.1 fanout footprint 与 landing 位姿",
+   "### 5.2 板面死亡阈值：|bx| ≥ 2R / 3R / 4R / 5R",
+   "### 5.3 D56 角度门与 strict 交叉窗口",
+   "### 5.4 混半径今天被拒的路径 + 本实验的补充校验",
+   "### 5.5 E1 已落盘的纯 rescale 观测（机制证据，不是最终结论）",
+   "## 6. 本实验如何实现可变半径（方法说明）",
+   "### 6.1 冻结 Z 结构 + 1110 可变 body / 1864 冻结 lead",
+   "### 6.2 精确位姿闭合：线性求解（m 个直线长度 vs 2 个位置方程）",
+   "### 6.3 逐段半径与切向连续",
+   "### 6.4 15 mm 下限与 no-fallback 规则",
+   "### 6.5 复用同一 D56 索引 ⇒ 交叉度量与 1283 完全同口径",
+   "## 7. 基线可复现性证据",
+   "### 7.1 脚本与精确命令",
+   "# 基线清点 + 独立交叉重算 + 冻结位姿提取（只写 01_audit/）",
+   "# 几何核 / grammar 分解 / R=15 回代 / 1283 双重复核 自检",
+   "# E1 固定半径 sweep（默认 workers=12，radii=15…50，budget=160，pool=48）",
+   "### 7.2 本次审计实际执行过的只读复核",
+   "### 7.3 冻结哈希表（清单值，本审计已逐项复算）",
+   "### 7.4 已知差异与必须记录的 4 条 `audit_failures`",
+   "### 7.5 未复现 / 未验证项",
+   "## 8. 禁止覆盖的产物与引用边界",
+   "### 8.1 A 类：绝对不可覆盖（任何新实验都不得写入）",
+   "### 8.2 B 类：可引用的只读输入（含清单记录的 SHA-256）",
+   "### 8.3 不得宣称清单（Negative claims）",
+   "## 附录 A：本次审计没有写出的东西"
+  ]
+ },
+ {
+  "path": "experiments/variable_bend_radius_1024/report.md",
+  "headings": [
+   "# 1024 通道三维光波导可变弯曲半径与组合圆弧优化实验报告",
+   "## 1. 实验目标",
+   "## 2. 冻结条件与基线确认",
+   "## 3. 方法：可变半径的实现",
+   "## 4. 实验一：固定弯曲半径扫描（R01–R08）",
+   "## 5. 实验二：可变半径策略（V0–V5，等预算、成对随机种子）",
+   "## 6. 实验三：几何结构 G0–G5（单圆弧 / 双圆弧 / 多段组合圆弧）",
+   "### 6.1 纯几何可行域（不需要布线，精确位姿闭合判定）",
+   "### 6.2 强制结构布线（等预算，从空板布起）",
+   "## 7. 实验四：层分配 × 弯曲半径联合优化（J0–J4）",
+   "## 8. 实验五：最小交叉角约束（5° / 15° / 30° / 45° / 60°）",
+   "## 9. 十个问题的逐条回答",
+   "### 9.1 固定 15 mm 是否限制了现有算法的优化能力？",
+   "### 9.2 增大半径是否能够改善交叉数量？",
+   "### 9.3 自适应半径是否优于统一固定半径？",
+   "### 9.4 大半径圆弧能否替代现有组合圆弧？",
+   "### 9.5 逐弯曲段自适应是否具有额外收益？",
+   "### 9.6 联合层分配优化后能够达到什么结果？",
+   "### 9.7 能否改善 45° 交叉角约束引起的交叉数量增加？",
+   "### 9.8 最终推荐哪一种几何结构与半径选择策略？",
+   "### 9.9 哪些结果可以作为毕业论文的创新点和实验依据？",
+   "### 9.10 哪些结论仍需要 RSoft 光学仿真或实际加工验证？",
+   "## 10. 最终推荐方案",
+   "## 11. 交付物与可复现性"
+  ]
+ }
+]

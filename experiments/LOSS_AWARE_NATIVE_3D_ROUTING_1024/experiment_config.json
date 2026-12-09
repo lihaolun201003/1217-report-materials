@@ -1,0 +1,60 @@
+{
+ "channel_count": 1024,
+ "board_side_mm": 150,
+ "min_radius_mm": 15,
+ "min_height_pitch_mm": 0.05,
+ "interface_z_mm": [
+  0.025,
+  0.525
+ ],
+ "physical_heights": 20,
+ "alpha_db_cm": 0.05,
+ "mean_ranking_unit": "dB per channel",
+ "source_profile": "C:\\Users\\lihao\\Desktop\\Graduation Project\\1217-report-materials\\experiments\\variable_bend_radius_1024\\00_baseline_frozen",
+ "historical_reference_commits": {
+  "1217": "a1577233c8feed4131821c05c5550399ae3e0b95",
+  "1130": "8c753955674958172792ae50ba9fdd66ea056739",
+  "1109": "833a009b411c75e327088ee02056f670851d1664"
+ },
+ "seeds": [
+  17,
+  41,
+  83
+ ],
+ "height_proposals_per_arm": 6000,
+ "pilot_calibration_proposals": 256,
+ "shared_geometry_proposals_per_arm": 768,
+ "shared_bank_sampled_routes": 160,
+ "shared_bank_seed": 211,
+ "geometric_pilot_steps": 64,
+ "periodic_ledger_check_steps": 64,
+ "pair_flip_every": 5,
+ "soft_search_term_sum_db_per_event": "0.10 * (max(0,45-theta)/40)^2",
+ "full_geometry_checkpoint_steps": [
+  256,
+  512,
+  768
+ ],
+ "theta_min_deg": [
+  5,
+  10,
+  15,
+  20,
+  30,
+  40,
+  45,
+  60
+ ],
+ "refinement_seed": 20261209,
+ "alpha_scenarios_db_cm": [
+  0.03,
+  0.05,
+  0.07
+ ],
+ "continuous_bridge_half_width_deg": [
+  2,
+  5
+ ],
+ "xt_contributes_to_il": false,
+ "new_rsoft_runs": 0
+}

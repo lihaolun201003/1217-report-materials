@@ -1,0 +1,671 @@
+{
+ "schema": "vbr_repair_3d_v1",
+ "note": "Layouts are repaired ONLY to restore the frozen true-3-D transition-vs-body clearance; no same-plane rule and no crossing-angle rule is relaxed.",
+ "records": [
+  {
+   "experiment": "E2",
+   "job": "E0_frozen_baseline",
+   "arm": "E0_frozen_baseline",
+   "seed": 0,
+   "theta_min_deg": null,
+   "crossings_search": 1283,
+   "crossings_3d_repaired": 1283,
+   "violations_before": 0,
+   "bodies_repaired": 0,
+   "bodies_still_unrouted": 0,
+   "min_angle_3d_repaired": 5.153763467,
+   "length_3d_repaired": 150472.270395148,
+   "policy": {
+    "policy": "v2_multi_radius_scored",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "all radii evaluated jointly with the composite score; larger radius is not assumed better"
+   }
+  },
+  {
+   "experiment": "E2",
+   "job": "F20_fixed_R20_s0",
+   "arm": "F20_fixed_R20",
+   "seed": 0,
+   "theta_min_deg": null,
+   "crossings_search": 1276,
+   "crossings_3d_repaired": 1303,
+   "violations_before": 7,
+   "bodies_repaired": 4,
+   "bodies_still_unrouted": 3,
+   "min_angle_3d_repaired": 5.153763467,
+   "length_3d_repaired": 149894.067403118,
+   "policy": {
+    "policy": "fixed_radius",
+    "radius_mm": 20.0,
+    "description": "all arcs at one fixed radius"
+   }
+  },
+  {
+   "experiment": "E2",
+   "job": "F20_fixed_R20_s1",
+   "arm": "F20_fixed_R20",
+   "seed": 1,
+   "theta_min_deg": null,
+   "crossings_search": 1274,
+   "crossings_3d_repaired": 1301,
+   "violations_before": 7,
+   "bodies_repaired": 4,
+   "bodies_still_unrouted": 3,
+   "min_angle_3d_repaired": 5.153763467,
+   "length_3d_repaired": 149849.967052715,
+   "policy": {
+    "policy": "fixed_radius",
+    "radius_mm": 20.0,
+    "description": "all arcs at one fixed radius"
+   }
+  },
+  {
+   "experiment": "E2",
+   "job": "V0_fixed_R15_s0",
+   "arm": "V0_fixed_R15",
+   "seed": 0,
+   "theta_min_deg": null,
+   "crossings_search": 1276,
+   "crossings_3d_repaired": 1280,
+   "violations_before": 3,
+   "bodies_repaired": 3,
+   "bodies_still_unrouted": 0,
+   "min_angle_3d_repaired": 5.153763467,
+   "length_3d_repaired": 150523.4262207,
+   "policy": {
+    "policy": "fixed_radius",
+    "radius_mm": 15.0,
+    "description": "all arcs at one fixed radius"
+   }
+  },
+  {
+   "experiment": "E2",
+   "job": "V0_fixed_R15_s1",
+   "arm": "V0_fixed_R15",
+   "seed": 1,
+   "theta_min_deg": null,
+   "crossings_search": 1274,
+   "crossings_3d_repaired": 1278,
+   "violations_before": 3,
+   "bodies_repaired": 3,
+   "bodies_still_unrouted": 0,
+   "min_angle_3d_repaired": 5.153763467,
+   "length_3d_repaired": 150482.779618311,
+   "policy": {
+    "policy": "fixed_radius",
+    "radius_mm": 15.0,
+    "description": "all arcs at one fixed radius"
+   }
+  },
+  {
+   "experiment": "E2",
+   "job": "V0_fixed_R15_s2",
+   "arm": "V0_fixed_R15",
+   "seed": 2,
+   "theta_min_deg": null,
+   "crossings_search": 1274,
+   "crossings_3d_repaired": 1278,
+   "violations_before": 3,
+   "bodies_repaired": 3,
+   "bodies_still_unrouted": 0,
+   "min_angle_3d_repaired": 5.153763467,
+   "length_3d_repaired": 150502.800578952,
+   "policy": {
+    "policy": "fixed_radius",
+    "radius_mm": 15.0,
+    "description": "all arcs at one fixed radius"
+   }
+  },
+  {
+   "experiment": "E2",
+   "job": "V1_big_first_s0",
+   "arm": "V1_big_first",
+   "seed": 0,
+   "theta_min_deg": null,
+   "crossings_search": 1267,
+   "crossings_3d_repaired": 1273,
+   "violations_before": 16,
+   "bodies_repaired": 16,
+   "bodies_still_unrouted": 0,
+   "min_angle_3d_repaired": 5.70214846,
+   "length_3d_repaired": 148783.668538416,
+   "policy": {
+    "policy": "v2_multi_radius_scored",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "all radii evaluated jointly with the composite score; larger radius is not assumed better"
+   }
+  },
+  {
+   "experiment": "E2",
+   "job": "V1_big_first_s1",
+   "arm": "V1_big_first",
+   "seed": 1,
+   "theta_min_deg": null,
+   "crossings_search": 1265,
+   "crossings_3d_repaired": 1266,
+   "violations_before": 16,
+   "bodies_repaired": 16,
+   "bodies_still_unrouted": 0,
+   "min_angle_3d_repaired": 5.70214846,
+   "length_3d_repaired": 148926.057443335,
+   "policy": {
+    "policy": "v2_multi_radius_scored",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "all radii evaluated jointly with the composite score; larger radius is not assumed better"
+   }
+  },
+  {
+   "experiment": "E2",
+   "job": "V2_multi_radius_s0",
+   "arm": "V2_multi_radius",
+   "seed": 0,
+   "theta_min_deg": null,
+   "crossings_search": 1267,
+   "crossings_3d_repaired": 1273,
+   "violations_before": 16,
+   "bodies_repaired": 16,
+   "bodies_still_unrouted": 0,
+   "min_angle_3d_repaired": 5.70214846,
+   "length_3d_repaired": 148789.490265327,
+   "policy": {
+    "policy": "v2_multi_radius_scored",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "all radii evaluated jointly with the composite score; larger radius is not assumed better"
+   }
+  },
+  {
+   "experiment": "E2",
+   "job": "V2_multi_radius_s1",
+   "arm": "V2_multi_radius",
+   "seed": 1,
+   "theta_min_deg": null,
+   "crossings_search": 1265,
+   "crossings_3d_repaired": 1266,
+   "violations_before": 16,
+   "bodies_repaired": 16,
+   "bodies_still_unrouted": 0,
+   "min_angle_3d_repaired": 5.70214846,
+   "length_3d_repaired": 148929.276470884,
+   "policy": {
+    "policy": "v2_multi_radius_scored",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "all radii evaluated jointly with the composite score; larger radius is not assumed better"
+   }
+  },
+  {
+   "experiment": "E2",
+   "job": "V2_multi_radius_s2",
+   "arm": "V2_multi_radius",
+   "seed": 2,
+   "theta_min_deg": null,
+   "crossings_search": 1265,
+   "crossings_3d_repaired": 1266,
+   "violations_before": 14,
+   "bodies_repaired": 14,
+   "bodies_still_unrouted": 0,
+   "min_angle_3d_repaired": 5.70214846,
+   "length_3d_repaired": 149020.780952141,
+   "policy": {
+    "policy": "v2_multi_radius_scored",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "all radii evaluated jointly with the composite score; larger radius is not assumed better"
+   }
+  },
+  {
+   "experiment": "E2",
+   "job": "V3_per_route_s0",
+   "arm": "V3_per_route",
+   "seed": 0,
+   "theta_min_deg": null,
+   "crossings_search": 1263,
+   "crossings_3d_repaired": 1273,
+   "violations_before": 13,
+   "bodies_repaired": 13,
+   "bodies_still_unrouted": 0,
+   "min_angle_3d_repaired": 5.70214846,
+   "length_3d_repaired": 149425.033626664,
+   "policy": {
+    "policy": "v2_multi_radius_scored",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "all radii evaluated jointly with the composite score; larger radius is not assumed better"
+   }
+  },
+  {
+   "experiment": "E2",
+   "job": "V3_per_route_s1",
+   "arm": "V3_per_route",
+   "seed": 1,
+   "theta_min_deg": null,
+   "crossings_search": 1263,
+   "crossings_3d_repaired": 1267,
+   "violations_before": 12,
+   "bodies_repaired": 12,
+   "bodies_still_unrouted": 0,
+   "min_angle_3d_repaired": 5.70214846,
+   "length_3d_repaired": 149434.454511028,
+   "policy": {
+    "policy": "v2_multi_radius_scored",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "all radii evaluated jointly with the composite score; larger radius is not assumed better"
+   }
+  },
+  {
+   "experiment": "E2",
+   "job": "V4_per_segment_s0",
+   "arm": "V4_per_segment",
+   "seed": 0,
+   "theta_min_deg": null,
+   "crossings_search": 1278,
+   "crossings_3d_repaired": 1278,
+   "violations_before": 8,
+   "bodies_repaired": 8,
+   "bodies_still_unrouted": 0,
+   "min_angle_3d_repaired": 5.000228908,
+   "length_3d_repaired": 149366.791128233,
+   "policy": {
+    "policy": "v4_per_segment_adaptive",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "per-arc radius inside one body; adjacent arcs stay tangent by construction"
+   }
+  },
+  {
+   "experiment": "E2",
+   "job": "V4_per_segment_s1",
+   "arm": "V4_per_segment",
+   "seed": 1,
+   "theta_min_deg": null,
+   "crossings_search": 1278,
+   "crossings_3d_repaired": 1278,
+   "violations_before": 8,
+   "bodies_repaired": 8,
+   "bodies_still_unrouted": 0,
+   "min_angle_3d_repaired": 5.000228908,
+   "length_3d_repaired": 149330.652929313,
+   "policy": {
+    "policy": "v4_per_segment_adaptive",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "per-arc radius inside one body; adjacent arcs stay tangent by construction"
+   }
+  },
+  {
+   "experiment": "E2",
+   "job": "V4_per_segment_s2",
+   "arm": "V4_per_segment",
+   "seed": 2,
+   "theta_min_deg": null,
+   "crossings_search": 1278,
+   "crossings_3d_repaired": 1278,
+   "violations_before": 8,
+   "bodies_repaired": 8,
+   "bodies_still_unrouted": 0,
+   "min_angle_3d_repaired": 5.000228908,
+   "length_3d_repaired": 149358.019319333,
+   "policy": {
+    "policy": "v4_per_segment_adaptive",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "per-arc radius inside one body; adjacent arcs stay tangent by construction"
+   }
+  },
+  {
+   "experiment": "E2",
+   "job": "V5_continuous_s0",
+   "arm": "V5_continuous",
+   "seed": 0,
+   "theta_min_deg": null,
+   "crossings_search": 1267,
+   "crossings_3d_repaired": 1273,
+   "violations_before": 16,
+   "bodies_repaired": 16,
+   "bodies_still_unrouted": 0,
+   "min_angle_3d_repaired": 5.70214846,
+   "length_3d_repaired": 148789.490265327,
+   "policy": {
+    "policy": "v2_multi_radius_scored",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "all radii evaluated jointly with the composite score; larger radius is not assumed better"
+   }
+  },
+  {
+   "experiment": "E2",
+   "job": "V5_continuous_s1",
+   "arm": "V5_continuous",
+   "seed": 1,
+   "theta_min_deg": null,
+   "crossings_search": 1265,
+   "crossings_3d_repaired": 1266,
+   "violations_before": 16,
+   "bodies_repaired": 16,
+   "bodies_still_unrouted": 0,
+   "min_angle_3d_repaired": 5.70214846,
+   "length_3d_repaired": 148929.276470884,
+   "policy": {
+    "policy": "v2_multi_radius_scored",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "all radii evaluated jointly with the composite score; larger radius is not assumed better"
+   }
+  },
+  {
+   "experiment": "E4",
+   "job": "J0_original_fixedR15",
+   "arm": "J0",
+   "seed": 0,
+   "theta_min_deg": null,
+   "crossings_search": 1283,
+   "crossings_3d_repaired": 1283,
+   "violations_before": 0,
+   "bodies_repaired": 0,
+   "bodies_still_unrouted": 0,
+   "min_angle_3d_repaired": 5.153763467,
+   "length_3d_repaired": 150472.270395148,
+   "policy": {
+    "policy": "v2_multi_radius_scored",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "all radii evaluated jointly with the composite score; larger radius is not assumed better"
+   }
+  },
+  {
+   "experiment": "E4",
+   "job": "J1_original_adaptive_s0",
+   "arm": "J1",
+   "seed": 0,
+   "theta_min_deg": null,
+   "crossings_search": 1271,
+   "crossings_3d_repaired": 1277,
+   "violations_before": 16,
+   "bodies_repaired": 16,
+   "bodies_still_unrouted": 0,
+   "min_angle_3d_repaired": 5.70214846,
+   "length_3d_repaired": 148820.786004507,
+   "policy": {
+    "policy": "v2_multi_radius_scored",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "all radii evaluated jointly with the composite score; larger radius is not assumed better"
+   }
+  },
+  {
+   "experiment": "E4",
+   "job": "J1_original_adaptive_s1",
+   "arm": "J1",
+   "seed": 1,
+   "theta_min_deg": null,
+   "crossings_search": 1271,
+   "crossings_3d_repaired": 1272,
+   "violations_before": 16,
+   "bodies_repaired": 16,
+   "bodies_still_unrouted": 0,
+   "min_angle_3d_repaired": 5.70214846,
+   "length_3d_repaired": 148954.167688293,
+   "policy": {
+    "policy": "v2_multi_radius_scored",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "all radii evaluated jointly with the composite score; larger radius is not assumed better"
+   }
+  },
+  {
+   "experiment": "E4",
+   "job": "J1_original_adaptive_s2",
+   "arm": "J1",
+   "seed": 2,
+   "theta_min_deg": null,
+   "crossings_search": 1271,
+   "crossings_3d_repaired": 1272,
+   "violations_before": 14,
+   "bodies_repaired": 14,
+   "bodies_still_unrouted": 0,
+   "min_angle_3d_repaired": 5.70214846,
+   "length_3d_repaired": 149045.672169549,
+   "policy": {
+    "policy": "v2_multi_radius_scored",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "all radii evaluated jointly with the composite score; larger radius is not assumed better"
+   }
+  },
+  {
+   "experiment": "E5",
+   "job": "A_fixed_R15_theta05_s0",
+   "arm": "A_fixed_R15",
+   "seed": 0,
+   "theta_min_deg": 5.0,
+   "crossings_search": 1279,
+   "crossings_3d_repaired": 1280,
+   "violations_before": 1,
+   "bodies_repaired": 1,
+   "bodies_still_unrouted": 0,
+   "min_angle_3d_repaired": 5.153763467,
+   "length_3d_repaired": 150517.152326462,
+   "policy": {
+    "policy": "fixed_radius",
+    "radius_mm": 15.0,
+    "description": "all arcs at one fixed radius"
+   }
+  },
+  {
+   "experiment": "E5",
+   "job": "A_fixed_R15_theta05_s1",
+   "arm": "A_fixed_R15",
+   "seed": 1,
+   "theta_min_deg": 5.0,
+   "crossings_search": 1277,
+   "crossings_3d_repaired": 1278,
+   "violations_before": 1,
+   "bodies_repaired": 1,
+   "bodies_still_unrouted": 0,
+   "min_angle_3d_repaired": 5.153763467,
+   "length_3d_repaired": 150473.814158273,
+   "policy": {
+    "policy": "fixed_radius",
+    "radius_mm": 15.0,
+    "description": "all arcs at one fixed radius"
+   }
+  },
+  {
+   "experiment": "E5",
+   "job": "B_variable_theta05_s0",
+   "arm": "B_variable",
+   "seed": 0,
+   "theta_min_deg": 5.0,
+   "crossings_search": 1271,
+   "crossings_3d_repaired": 1279,
+   "violations_before": 17,
+   "bodies_repaired": 17,
+   "bodies_still_unrouted": 0,
+   "min_angle_3d_repaired": 5.70214846,
+   "length_3d_repaired": 148834.624279102,
+   "policy": {
+    "policy": "v2_multi_radius_scored",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "all radii evaluated jointly with the composite score; larger radius is not assumed better"
+   }
+  },
+  {
+   "experiment": "E5",
+   "job": "B_variable_theta05_s1",
+   "arm": "B_variable",
+   "seed": 1,
+   "theta_min_deg": 5.0,
+   "crossings_search": 1271,
+   "crossings_3d_repaired": 1274,
+   "violations_before": 17,
+   "bodies_repaired": 17,
+   "bodies_still_unrouted": 0,
+   "min_angle_3d_repaired": 5.70214846,
+   "length_3d_repaired": 148963.713926155,
+   "policy": {
+    "policy": "v2_multi_radius_scored",
+    "radius_candidates_mm": [
+     15.0,
+     17.5,
+     20.0,
+     22.5,
+     25.0,
+     30.0,
+     40.0,
+     50.0
+    ],
+    "description": "all radii evaluated jointly with the composite score; larger radius is not assumed better"
+   }
+  }
+ ]
+}

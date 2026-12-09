@@ -1,0 +1,28 @@
+{
+ "label": "best_delivered",
+ "supplementary_pass": true,
+ "frozen_validator_pass": null,
+ "summary": {
+  "checks_total": 11,
+  "checks_passed": 11,
+  "violation_count": 0,
+  "same_plane_crossings": 1296,
+  "same_plane_crossing_pairs": 1251,
+  "min_crossing_angle_deg": 5.731967965197567,
+  "min_3d_clearance_mm": 0.05000000000000009,
+  "min_bend_radius_mm": 15.0
+ },
+ "checks": {
+  "c1_connections": true,
+  "c2_port_positions": true,
+  "c3_port_directions": true,
+  "c4_min_bend_radius": true,
+  "c5_continuity": true,
+  "c6_min_3d_clearance": true,
+  "c7_layer_pitch": true,
+  "c8_collision": true,
+  "c9_board": true,
+  "c10_lift_structure": true,
+  "c11_crossing_angle": true
+ }
+}

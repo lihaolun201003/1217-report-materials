@@ -1,0 +1,2520 @@
+[
+ {
+  "path": "G4_MULTI_ARC_ABLATION_1024/RUNBOOK.md",
+  "headings": [
+   "# RUNBOOK — G4 多圆弧消融实验（可复现命令 / 种子 / 参数 / SHA256 / 代码修改）",
+   "## 1. 环境",
+   "## 2. 数据与代码来源",
+   "### 2.1 代码修改（唯一一处语义变更）",
+   "## 3. 判定口径（消融的\"多圆弧\"到底指什么）",
+   "## 4. 实验流程（实际命令）",
+   "### 4.1 基线审查（任务一 + 任务二第 2 步）",
+   "# 21 张分层图 + 拼图 + 逐层统计（复用 g4/plots_g4.py 的 plot_layer_suite）",
+   "# 平面多圆弧几何审计（G3 起点 / G4 最终 / NoMultiArc 转换后）",
+   "# 归档 G4 最终解的独立 Validator 复核",
+   "### 4.2 候选生成器策略自检",
+   "### 4.3 对照组 Stage-0：把继承的多圆弧几何重造为单圆弧",
+   "### 4.4 两个臂（唯一差别 = 环境变量）",
+   "# 原始组同代码对照（multi-arc ON）",
+   "# 对照组（multi-arc OFF）",
+   "### 4.5 图表、表格、汇总",
+   "## 5. 关键参数（与归档 G4 完全一致，未做任何放宽）",
+   "## 6. 产物 SHA256",
+   "## 7. 复现性说明与局限（必读）"
+  ]
+ },
+ {
+  "path": "G4_MULTI_ARC_ABLATION_1024/comparison/core_table.md",
+  "headings": []
+ },
+ {
+  "path": "G4_MULTI_ARC_ABLATION_1024/layer_figures/G4_baseline/G4_baseline_LAYERS.md",
+  "headings": [
+   "# G4 original (1185)"
+  ]
+ },
+ {
+  "path": "G4_MULTI_ARC_ABLATION_1024/layer_figures/NoMultiArc/NoMultiArc_LAYERS.md",
+  "headings": [
+   "# G4-NoMultiArc"
+  ]
+ },
+ {
+  "path": "G4_MULTI_ARC_ABLATION_1024/report.md",
+  "headings": [
+   "# G4 多圆弧消融实验报告（G4-NoMultiArc，1024 通道）",
+   "## 0. 结论速览",
+   "## 1. 任务一：G4 原始方案 21 层交叉图的重新检查与导出",
+   "## 2. 任务二（第 1 步）：现有多圆弧机制审查",
+   "### 2.1 代码审查：平面候选生成器与圆弧家族",
+   "### 2.2 几何证据：机制**确实被启用**，而且**确实改变了 XY 路径**",
+   "## 3. 实验设计",
+   "### 3.1 单一变量",
+   "### 3.2 起点问题与 Stage-0 转换（本实验最关键的设计决定）",
+   "### 3.3 两组设置",
+   "## 4. 结果",
+   "### 4.1 两个最终解（均为独立 Validator PASS，0 violations）",
+   "### 4.2 交叉数变化的完整分解",
+   "### 4.3 转换代价的几何成因（阈值恰好是 2R = 30 mm）",
+   "### 4.4 逐层影响（最终解，精确 z 匹配）",
+   "### 4.5 图件（两组真实 XY 差异，不只是数字）",
+   "## 5. 五个必答问题",
+   "## 6. 因果性与局限（请务必连同 §0 的结论一起读）",
+   "## 7. 产物与复现"
+  ]
+ },
+ {
+  "path": "README.md",
+  "headings": [
+   "# 11 月 30 日汇报材料｜1024 路三维光波导布线",
+   "## 为什么做 1024 路",
+   "## 20 层布线实验",
+   "## 多圆弧消融与串扰仿真",
+   "## 专利材料"
+  ]
+ },
+ {
+  "path": "docs/research/32x32_1024_justification/01_光交换与WSS基础.md",
+  "headings": [
+   "# 光交换与 WSS 基础",
+   "## 从外部交换端口数到内部物理链路数",
+   "## Cheng 等人的标准 route-and-select OXC",
+   "## 32×32 与 64×64 原型的数量核对",
+   "## 并发、无阻塞与部署条件",
+   "## 视觉核查记录与边界"
+  ]
+ },
+ {
+  "path": "docs/research/32x32_1024_justification/02_Fiber_Shuffle与三维玻璃波导.md",
+  "headings": [
+   "# Fiber Shuffle 与三维玻璃波导",
+   "## 固定重排的工作对象",
+   "## 单盒、并列与级联的计数",
+   "## Castro 的 IEEE 802.3 E4AI 材料",
+   "## 加工与测试规模",
+   "## 玻璃方案的比较条件"
+  ]
+ },
+ {
+  "path": "docs/research/32x32_1024_justification/03_为什么是32x32.md",
+  "headings": [
+   "# 为什么选 32×32",
+   "## 工程证据链",
+   "## 五个候选规模",
+   "## 每种规模对应什么需求",
+   "## 其他出现 32 的位置"
+  ]
+ },
+ {
+  "path": "docs/research/32x32_1024_justification/04_HBM_GPU_CPU应用评估.md",
+  "headings": [
+   "# HBM、GPU 与 CPU 应用评估",
+   "## 同样的数值在不同接口统计什么",
+   "## 数量推导应该从带宽与空间接口同时开始",
+   "## 有哪些不同的千路案例"
+  ]
+ },
+ {
+  "path": "docs/research/32x32_1024_justification/05_现有1024连接表适配分析.md",
+  "headings": [
+   "# 现有 1024 连接表与 OXC Shuffle 的适配分析",
+   "## 核对对象与口径",
+   "## 几何验收能够支持的叙述",
+   "## 标准基准的定义"
+  ]
+ },
+ {
+  "path": "docs/research/32x32_1024_justification/06_本科毕业论文应用背景建议.md",
+  "headings": [
+   "# 本科毕业论文应用背景与答辩",
+   "## 可用于绪论的正文",
+   "## 30 秒回答",
+   "## 2 分钟回答",
+   "## 详细学术回答"
+  ]
+ },
+ {
+  "path": "docs/research/32x32_1024_justification/README.md",
+  "headings": [
+   "# 32×32 光互连拓扑与 1024 通道选型"
+  ]
+ },
+ {
+  "path": "docs/research/32x32_1024_justification/references.md",
+  "headings": [
+   "# 参考文献和证据定位",
+   "## 检索与覆盖记录",
+   "## 参考条目",
+   "### S01 A Three-Phase Modularization Approach of OXC for Large-Scale ROADM",
+   "### S02 Optical Cross-Connect Technology and Application",
+   "### S03 Huawei OptiX OSN 9800 P32",
+   "### S04 Wavelength Selective Switch (WSS) Modules",
+   "### S05 32 × 32 silicon photonic MEMS switch with gap-adjustable directional couplers fabricated in commercial CMOS foundry",
+   "### S06 Broadband 32 × 32 Strictly-Nonblocking Optical Switch on a Multi-Layer Si3N4-on-SOI Platform",
+   "### S07 Silicon photonic MEMS switches based on split waveguide crossings",
+   "### S08 Mission Apollo: Landing Optical Circuit Switching at Datacenter Scale",
+   "### S09 Jupiter Evolving: Transforming Google’s Datacenter Network via Optical Circuit Switches and Software-Defined Networking",
+   "### S10 Data Center Shuffling Solutions",
+   "### S11 Optical Shuffle Architectures for Large AI Networks",
+   "### S12 Photonic Chip with Embedded Data Center Fabric",
+   "### S13 Concept Demonstration of 3D Waveguides Shuffle Converter for Multi-Core Fiber/Single-Mode Fiber Fan-in Fan-out Configuration Toward Over 1,000 Port Count",
+   "### S14 Large-Scale Glass Waveguide Circuit for Board-Level Optical Interconnects Between Faceplate and Co-Packaged Optical Transceivers",
+   "### S15 Optical Design and Applications for Ion-Exchanged Glass Waveguide Circuits",
+   "### S16 Heterogeneous 2D/3D photonic integrated microsystems",
+   "### S17 Ultrafast laser processing of glass waveguide substrates for multi-fiber connectivity in co-packaged optics",
+   "### S18 Next Generation Multi-Fiber Ferrule Using 165 Micron Pitch Optical Fiber",
+   "### S19 HBM3E",
+   "### S20 HBM4",
+   "### S21 Intel Demonstrates First Fully Integrated Optical I/O Chiplet",
+   "### S22 Hardware — NVIDIA DGX GB Rack Scale Systems User Guide",
+   "### S23 Optically Connected Multi-Stack HBM Modules for Large Language Model Training and Inference",
+   "### S24 Optically connected memory for disaggregated data centers",
+   "### S25 OptoConnect Aggregation Fiber Shuffle Boxes",
+   "### S26 NVIDIA NVL72 GB200/GB300 Systems: InfiniBand and Ethernet Connectivity Solutions",
+   "### S27 NVIDIA Spectrum-4 SN5000 2U Switch Systems Hardware User Manual",
+   "### S28 Low-loss and polarization insensitive 32 × 4 optical switch for ROADM applications",
+   "### S29 32×32 Strictly Non-Blocking Si-Wire Optical Switch on Ultra-Small Die of 11×25 mm²",
+   "### S30 Large-scale and nonblocking OXC using a hybrid of WSSs and OCSs",
+   "### S31 Optical cross connect",
+   "### S32 Connection management method for high degree optical cross-connect cluster node",
+   "### S33 Photonic Fabric Technology: How Optical Connectivity Enables the Next Generation of AI Infrastructure",
+   "## 关键证据的作用与下一步"
+  ]
+ },
+ {
+  "path": "docs/research/32x32_1024_justification/参考文献与引文追踪.md",
+  "headings": [
+   "# 参考文献与引文追踪",
+   "## 论文与会议",
+   "## 厂商、IEEE 工程资料和专利",
+   "## 检索范围与双向追踪",
+   "## 研究状态"
+  ]
+ },
+ {
+  "path": "docs/research/32x32_1024_justification/应用需求线索.md",
+  "headings": [
+   "# 为什么做 1024 路，需求在哪里",
+   "## 优先追的工程线索",
+   "## 对我们现有的 1024 路意味着什么"
+  ]
+ },
+ {
+  "path": "docs/research/32x32_1024_justification/研究报告.md",
+  "headings": [
+   "# 32×32 光互连拓扑与 1024 条物理连接的工程依据",
+   "## 摘要",
+   "## 1. 同一个“32×32”分别在数什么",
+   "## 2. 电信 OXC：如何从 WSS 端口落实到物理连纤",
+   "### 2.1 从原图和净表追一条光路",
+   "### 2.2 为什么同一厂商写出 992 和 1024",
+   "### 2.3 哪些是真实站点，哪些是同规模反例",
+   "## 3. 为什么选 32，何时选 16、20 或 64",
+   "## 4. 数据中心 Fiber Shuffle：实际有固定光纤，组对需要另证",
+   "## 5. 光背板与玻璃器件的实物证据",
+   "## 6. 可采用的研究口径"
+  ]
+ },
+ {
+  "path": "experiments/20H_G4_MULTI_ARC_ABLATION_1024/02_experiment1/tables/conversion_summary.md",
+  "headings": [
+   "# Stage-0 OFF conversion accounting (20H, exp-1)"
+  ]
+ },
+ {
+  "path": "experiments/20H_G4_MULTI_ARC_ABLATION_1024/03_PER_STRUCTURE_CONTRIBUTION/03_figures/README.md",
+  "headings": [
+   "# 20H G4 multi-arc ablation -- figure / table index",
+   "## Re-run on the final experiment data (when it exists)",
+   "## `route-case`  (2026-11-18T21:58:45+0800, 1.1 s)",
+   "## `route-case`  (2026-11-18T21:58:46+0800, 1.0 s)",
+   "## `route-case`  (2026-11-18T21:58:48+0800, 1.0 s)",
+   "## `route-case`  (2026-11-18T21:58:49+0800, 1.0 s)",
+   "## `route-case`  (2026-11-18T21:58:51+0800, 0.9 s)",
+   "## `route-case`  (2026-11-18T21:58:52+0800, 0.9 s)",
+   "## `route-case`  (2026-11-18T21:58:54+0800, 1.0 s)"
+  ]
+ },
+ {
+  "path": "experiments/20H_G4_MULTI_ARC_ABLATION_1024/03_PER_STRUCTURE_CONTRIBUTION/04_code_changes/README.md",
+  "headings": [
+   "# Code changes used by the per-patent-structure experiment"
+  ]
+ },
+ {
+  "path": "experiments/20H_G4_MULTI_ARC_ABLATION_1024/03_PER_STRUCTURE_CONTRIBUTION/PROTOCOL.md",
+  "headings": [
+   "# 03_PER_STRUCTURE_CONTRIBUTION — 七种专利组合圆弧构型独立收益实验（预注册协议）",
+   "## 1. 研究问题",
+   "## 2. 统一参考起点与重构",
+   "### 2.1 统一参考起点",
+   "### 2.2 重构（只对使用被禁构型的线路）",
+   "### 2.3 逐步计账",
+   "## 3. 实验组",
+   "## 4. 冻结的搜索预算与种子",
+   "## 5. 必须记录的指标",
+   "## 6. 硬性验收",
+   "## 7. 预注册的解释规则",
+   "## 8. 产物"
+  ]
+ },
+ {
+  "path": "experiments/20H_G4_MULTI_ARC_ABLATION_1024/03_PER_STRUCTURE_CONTRIBUTION/REPORT.md",
+  "headings": [
+   "# 七种专利组合圆弧构型的独立收益（20 层 / 1024 通道）",
+   "## 0. 结论速览",
+   "## 1. 实验设计",
+   "### 1.1 统一起点与独立复制",
+   "### 1.2 逐构型开关",
+   "### 1.3 重构（只对使用被禁构型的线路）",
+   "### 1.4 搜索预算与种子",
+   "## 2. 七种构型的几何分类与本布局使用情况",
+   "### 2.1 使用线路数 / 实例数 / 物理高度（Full-ON 三个种子的真实最终几何）",
+   "### 2.2 候选生成 / 几何合法 / 最终接受（27 次运行汇总）",
+   "## 3. 逐构型消融结果（核心表）",
+   "### 3.1 每个种子的最终交叉",
+   "### 3.2 三段计账（禁止混算）",
+   "### 3.3 长度与空间占用",
+   "## 4. 替代与协同：为什么七项不能相加",
+   "### 4.1 单构型禁用后的使用迁移（重构状态）",
+   "### 4.2 协同比",
+   "## 5. 图 6 / 图 7 内部结构比较",
+   "### 5.1 图 6(a) vs 6(b)：单组短 S vs 双组短 S",
+   "### 5.2 图 6(c) vs 6(d)：S+Z 与 Z+S 的顺序",
+   "### 5.3 图 7(a) vs 7(b)：横移后转向 vs 转向后横移",
+   "### 5.4 图 7(c)：第二次横移是否带来独立收益",
+   "## 6. 图件",
+   "## 7. 独立验证",
+   "## 8. 复现",
+   "## 9. 限制与解释边界"
+  ]
+ },
+ {
+  "path": "experiments/20H_G4_MULTI_ARC_ABLATION_1024/03_PER_STRUCTURE_CONTRIBUTION/tables/per_structure_core.md",
+  "headings": [
+   "# 七种专利组合圆弧构型的独立消融（20层，1024通道）"
+  ]
+ },
+ {
+  "path": "experiments/20H_G4_MULTI_ARC_ABLATION_1024/03_PER_STRUCTURE_CONTRIBUTION/tables/per_structure_table.md",
+  "headings": [
+   "# 七种专利组合圆弧构型独立收益（20层，1024通道）",
+   "## 候选生成 / 几何合法 / 接受事务（27 次消融运行汇总）"
+  ]
+ },
+ {
+  "path": "experiments/20H_G4_MULTI_ARC_ABLATION_1024/04_code_changes/README.md",
+  "headings": [
+   "# Code changes used by the 20H multi-arc ablation (round 1 + common start)"
+  ]
+ },
+ {
+  "path": "experiments/20H_G4_MULTI_ARC_ABLATION_1024/05_figures/README.md",
+  "headings": [
+   "# 20H G4 multi-arc ablation -- figure / table index",
+   "## Re-run on the final experiment data (when it exists)",
+   "## `layers`  (2026-11-18T18:18:44+0800, 29.9 s)",
+   "## `compare-layers`  (2026-11-18T18:19:09+0800, 20.8 s)",
+   "## `global3d`  (2026-11-18T18:19:36+0800, 4.0 s)",
+   "## `layer-stats`  (2026-11-18T18:19:40+0800, 2.5 s)",
+   "## `route-case`  (2026-11-18T18:19:49+0800, 2.7 s)",
+   "## `compare-layers`  (2026-11-18T18:21:42+0800, 17.9 s)",
+   "## `global3d`  (2026-11-18T18:21:46+0800, 3.2 s)",
+   "## `route-case`  (2026-11-18T18:21:50+0800, 2.1 s)",
+   "## `layer-stats`  (2026-11-18T18:21:53+0800, 2.1 s)",
+   "## `curves`  (2026-11-18T18:22:23+0800, 0.8 s)",
+   "## `summary-tables`  (2026-11-18T18:22:43+0800, 0.1 s)",
+   "## `curves`  (2026-11-18T18:22:46+0800, 0.8 s)",
+   "## `offset-2r`  (2026-11-18T18:22:52+0800, 1.9 s)",
+   "## `offset-2r`  (2026-11-18T18:23:38+0800, 1.8 s)",
+   "## `layers`  (2026-11-18T18:24:01+0800, 22.4 s)",
+   "## `layers`  (2026-11-18T18:24:23+0800, 20.5 s)",
+   "## `summary-tables`  (2026-11-18T18:24:56+0800, 0.1 s)",
+   "## `summary-tables`  (2026-11-18T18:25:06+0800, 0.1 s)",
+   "## `summary-tables`  (2026-11-18T18:25:32+0800, 0.1 s)",
+   "## `summary-tables`  (2026-11-18T18:25:51+0800, 0.0 s)",
+   "## `compare-layers`  (2026-11-18T18:26:45+0800, 14.5 s)",
+   "## `compare-layers`  (2026-11-18T18:27:53+0800, 14.1 s)",
+   "## `layers`  (2026-11-18T18:29:23+0800, 18.2 s)",
+   "## `layers`  (2026-11-18T18:29:43+0800, 18.6 s)",
+   "## `layers`  (2026-11-18T18:30:02+0800, 18.8 s)",
+   "## `summary-tables`  (2026-11-18T18:30:03+0800, 0.0 s)",
+   "## `offset-2r`  (2026-11-18T18:30:06+0800, 1.4 s)",
+   "## `offset-2r`  (2026-11-18T18:41:42+0800, 2.2 s)",
+   "## `layers`  (2026-11-18T19:51:59+0800, 25.2 s)",
+   "## `layers`  (2026-11-18T19:52:26+0800, 26.2 s)",
+   "## `compare-layers`  (2026-11-18T19:52:46+0800, 19.2 s)",
+   "## `global3d`  (2026-11-18T19:52:51+0800, 3.6 s)",
+   "## `layer-stats`  (2026-11-18T19:52:55+0800, 2.4 s)",
+   "## `curves`  (2026-11-18T19:52:57+0800, 1.0 s)",
+   "## `summary-tables`  (2026-11-18T19:52:59+0800, 1.4 s)"
+  ]
+ },
+ {
+  "path": "experiments/20H_G4_MULTI_ARC_ABLATION_1024/05_figures/layers_COLD_START_20_HEIGHT_1024_10_best_valid/README.md",
+  "headings": [
+   "# Per-height 2D routing figures -- 20-height cold-start solution",
+   "## What is drawn (real data only)",
+   "## The two sets",
+   "## Reproduce",
+   "## Source adaptation record",
+   "## Crossing counts are authoritative and verified",
+   "## Files",
+   "## Manifest quick facts"
+  ]
+ },
+ {
+  "path": "experiments/20H_G4_MULTI_ARC_ABLATION_1024/05_figures/layers_exp1_off_3980/README.md",
+  "headings": [
+   "# Per-height 2D routing figures -- 20-height cold-start solution",
+   "## What is drawn (real data only)",
+   "## The two sets",
+   "## Reproduce",
+   "## Source adaptation record",
+   "## Crossing counts are authoritative and verified",
+   "## Files",
+   "## Manifest quick facts"
+  ]
+ },
+ {
+  "path": "experiments/20H_G4_MULTI_ARC_ABLATION_1024/05_figures/layers_exp1_on_1305/README.md",
+  "headings": [
+   "# Per-height 2D routing figures -- 20-height cold-start solution",
+   "## What is drawn (real data only)",
+   "## The two sets",
+   "## Reproduce",
+   "## Source adaptation record",
+   "## Crossing counts are authoritative and verified",
+   "## Files",
+   "## Manifest quick facts"
+  ]
+ },
+ {
+  "path": "experiments/20H_G4_MULTI_ARC_ABLATION_1024/05_figures/layers_g3_start_1395/README.md",
+  "headings": [
+   "# Per-height 2D routing figures -- 20-height cold-start solution",
+   "## What is drawn (real data only)",
+   "## The two sets",
+   "## Reproduce",
+   "## Source adaptation record",
+   "## Crossing counts are authoritative and verified",
+   "## Files",
+   "## Manifest quick facts"
+  ]
+ },
+ {
+  "path": "experiments/20H_G4_MULTI_ARC_ABLATION_1024/05_figures/layers_stage0_converted_conv_test/README.md",
+  "headings": [
+   "# Per-height 2D routing figures -- 20-height cold-start solution",
+   "## What is drawn (real data only)",
+   "## The two sets",
+   "## Reproduce",
+   "## Source adaptation record",
+   "## Crossing counts are authoritative and verified",
+   "## Files",
+   "## Manifest quick facts"
+  ]
+ },
+ {
+  "path": "experiments/20H_G4_MULTI_ARC_ABLATION_1024/05_figures/route_cases_on_off/README.md",
+  "headings": [
+   "# 20H G4 multi-arc ablation -- figure / table index",
+   "## Re-run on the final experiment data (when it exists)",
+   "## `route-case`  (2026-11-18T21:59:41+0800, 1.3 s)",
+   "## `route-case`  (2026-11-18T21:59:43+0800, 1.1 s)",
+   "## `route-case`  (2026-11-18T21:59:45+0800, 1.1 s)"
+  ]
+ },
+ {
+  "path": "experiments/20H_G4_MULTI_ARC_ABLATION_1024/05_figures/tables/round1_original/summary_tables.md",
+  "headings": [
+   "# 20H G4 multi-arc ablation -- core summary tables (round1_original)",
+   "## Round 1 -- state table (per-height state audit)",
+   "## Round 1 -- effect decomposition",
+   "## Round 1 -- per-height ON vs OFF final crossings"
+  ]
+ },
+ {
+  "path": "experiments/20H_G4_MULTI_ARC_ABLATION_1024/05_figures/tables/summary_tables.md",
+  "headings": [
+   "# 20H G4 multi-arc ablation -- core summary tables (round2_final)",
+   "## Waiting for / missing data (not estimated, not filled in)"
+  ]
+ },
+ {
+  "path": "experiments/20H_G4_MULTI_ARC_ABLATION_1024/REPORT.md",
+  "headings": [
+   "# 20 层 G4 平面多段组合圆弧消融实验（原始设计迁移版，1024 通道）",
+   "## 0. 结论速览",
+   "## 1. 实验设计与唯一变量",
+   "## 2. Stage-0 几何审查与 OFF 合法化（含 route 456）",
+   "### 2.1 20H G3 起点的多圆弧审查（`00_audit/`）",
+   "### 2.2 OFF 转换（`01_common_start/`）",
+   "### 2.3 转换代价的几何成因：2R = 30 mm 阈值",
+   "## 3. 结果与分解",
+   "### 3.1 五个状态（独立复算）",
+   "### 3.2 交叉变化的完整分解",
+   "### 3.3 最终 ON/OFF 的全局对照",
+   "### 3.4 逐层影响",
+   "## 4. 图件与数据",
+   "## 5. 复现",
+   "## 6. 因果性与限制（必须与 §0 一起读）"
+  ]
+ },
+ {
+  "path": "experiments/20H_G4_MULTI_ARC_ABLATION_FINAL_1024/04_figures/README.md",
+  "headings": [
+   "# 20H G4 multi-arc ablation -- figure / table index",
+   "## Re-run on the final experiment data (when it exists)",
+   "## `summary-tables`  (2026-11-18T18:25:33+0800, 0.0 s)",
+   "## `summary-tables`  (2026-11-18T18:25:52+0800, 0.0 s)",
+   "## `offset-2r`  (2026-11-18T18:26:52+0800, 1.6 s)",
+   "## `layers`  (2026-11-18T18:27:14+0800, 21.1 s)",
+   "## `summary-tables`  (2026-11-18T18:30:04+0800, 0.0 s)",
+   "## `offset-2r`  (2026-11-18T18:30:08+0800, 1.5 s)",
+   "## `layers`  (2026-11-18T18:30:42+0800, 19.0 s)",
+   "## `layers`  (2026-11-18T20:10:52+0800, 25.6 s)",
+   "## `layers`  (2026-11-18T20:11:20+0800, 26.6 s)",
+   "## `compare-layers`  (2026-11-18T20:11:40+0800, 19.4 s)",
+   "## `global3d`  (2026-11-18T20:11:45+0800, 3.7 s)",
+   "## `layer-stats`  (2026-11-18T20:11:49+0800, 2.4 s)",
+   "## `curves`  (2026-11-18T20:11:52+0800, 1.7 s)",
+   "## `seed-summary`  (2026-11-18T20:11:54+0800, 0.8 s)",
+   "## `summary-tables`  (2026-11-18T20:11:55+0800, 0.6 s)"
+  ]
+ },
+ {
+  "path": "experiments/20H_G4_MULTI_ARC_ABLATION_FINAL_1024/04_figures/layers_common_start_off_converted/README.md",
+  "headings": [
+   "# Per-height 2D routing figures -- 20-height cold-start solution",
+   "## What is drawn (real data only)",
+   "## The two sets",
+   "## Reproduce",
+   "## Source adaptation record",
+   "## Crossing counts are authoritative and verified",
+   "## Files",
+   "## Manifest quick facts"
+  ]
+ },
+ {
+  "path": "experiments/20H_G4_MULTI_ARC_ABLATION_FINAL_1024/04_figures/layers_final_off_4052/README.md",
+  "headings": [
+   "# Per-height 2D routing figures -- 20-height cold-start solution",
+   "## What is drawn (real data only)",
+   "## The two sets",
+   "## Reproduce",
+   "## Source adaptation record",
+   "## Crossing counts are authoritative and verified",
+   "## Files",
+   "## Manifest quick facts"
+  ]
+ },
+ {
+  "path": "experiments/20H_G4_MULTI_ARC_ABLATION_FINAL_1024/04_figures/layers_final_on_2093/README.md",
+  "headings": [
+   "# Per-height 2D routing figures -- 20-height cold-start solution",
+   "## What is drawn (real data only)",
+   "## The two sets",
+   "## Reproduce",
+   "## Source adaptation record",
+   "## Crossing counts are authoritative and verified",
+   "## Files",
+   "## Manifest quick facts"
+  ]
+ },
+ {
+  "path": "experiments/20H_G4_MULTI_ARC_ABLATION_FINAL_1024/04_figures/tables/round2_final/summary_tables.md",
+  "headings": [
+   "# 20H G4 multi-arc ablation -- core summary tables (round2_final)",
+   "## Round 2 -- per-run table (three seeds, primary c1 and auxiliary a1)"
+  ]
+ },
+ {
+  "path": "experiments/20H_G4_MULTI_ARC_ABLATION_FINAL_1024/ANALYSIS_SUMMARY.md",
+  "headings": [
+   "# 20H planar multi-arc ON/OFF ablation -- analysis",
+   "## Effect A (conversion cost, separate from search)",
+   "## Effect B (the only search-ability measurement)",
+   "## Effect C (historical 21H reference, read-only)",
+   "## Separation rule"
+  ]
+ },
+ {
+  "path": "experiments/20H_G4_MULTI_ARC_ABLATION_FINAL_1024/EXPERIMENT_REPORT.md",
+  "headings": [
+   "# 20 层 G4 平面多段组合圆弧消融（严格共同起点 · 等候选评价预算 · 3 随机种子）",
+   "## 0. 结论速览",
+   "## 1. 共同起点（严格相同）",
+   "## 2. 唯一变量与预算",
+   "## 3. 主实验结果",
+   "### 3.1 每个种子",
+   "### 3.2 其他全局指标",
+   "### 3.3 三种成本归一化（真实数据）",
+   "### 3.4 辅助实验（等墙钟 900 s，判定 A）",
+   "## 4. 与 21 层历史 FINAL 实验的对照",
+   "## 5. 独立验收与硬性门槛",
+   "## 6. 图表与产物",
+   "## 7. 复现",
+   "## 8. 因果性与限制"
+  ]
+ },
+ {
+  "path": "experiments/20H_G4_MULTI_ARC_ABLATION_FINAL_1024/PROTOCOL.md",
+  "headings": [
+   "# 20H_G4_MULTI_ARC_ABLATION_FINAL_1024 — 严格共同起点多圆弧消融（20 层）",
+   "## 1. 研究问题",
+   "## 2. 共同起点（严格相同）",
+   "## 3. 预算与种子（与 21H FINAL 完全一致）",
+   "### 3.1 主实验（等候选评价预算，PRIMARY）",
+   "### 3.2 辅助实验（等墙钟，AUXILIARY）",
+   "### 3.3 种子",
+   "## 4. 度量与验收",
+   "## 5. 目录"
+  ]
+ },
+ {
+  "path": "experiments/20H_G4_MULTI_ARC_ABLATION_FINAL_1024/patent_zh/README.md",
+  "headings": [
+   "# L6 物理高度组合圆弧 ON/OFF 中文对比图（专利版）",
+   "## 数据来源（原始实验，未重跑优化）",
+   "## 文件",
+   "## 复现命令",
+   "## 图中中文标注"
+  ]
+ },
+ {
+  "path": "experiments/20H_G4_MULTI_ARC_ABLATION_FINAL_1024/tables/normalized_costs.md",
+  "headings": [
+   "# FINAL 三种成本归一化（真实运行）"
+  ]
+ },
+ {
+  "path": "experiments/20H_G4_MULTI_ARC_ABLATION_FINAL_1024/tables/summary_a1.md",
+  "headings": [
+   "# 20H multi-arc ON/OFF ablation -- Auxiliary: equal wall-clock budget (900 s)",
+   "## Pre-registered verdict"
+  ]
+ },
+ {
+  "path": "experiments/20H_G4_MULTI_ARC_ABLATION_FINAL_1024/tables/summary_c1.md",
+  "headings": [
+   "# 20H multi-arc ON/OFF ablation -- Primary: equal candidate-evaluation budget (d56 = 24000)",
+   "## Pre-registered verdict"
+  ]
+ },
+ {
+  "path": "experiments/20H_G4_MULTI_ARC_ABLATION_FINAL_1024/validation/summary.md",
+  "headings": [
+   "# Independent validation summary (20H multi-arc ablation)"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/00_audit/adaptation_log.md",
+  "headings": [
+   "# Adaptation log — 20-height rebuild, file-by-file and chronological",
+   "## 1. Chronological timeline (2026-11-17, local time)",
+   "## 2. Why the change is a configuration swap, not an algorithm rewrite",
+   "## 3. File-by-file log",
+   "### 3.1 `four_side_1024/l3d/layers.py` - stack gate (13,457 -> 15,773 B)",
+   "### 3.2 `reheight21/model.py` - 21H table -> profile constants (31,248 -> 37,190 B)",
+   "### 3.3 `reheight21/run21.py` - stages A-F (59,279 -> 59,278 B)",
+   "### 3.4 `reheight21/assign21.py` - assignment + audit/diff/reporting (68,627 -> 73,001 B)",
+   "### 3.5 `reheight21/validate21.py` - frozen independent validator (151,157 -> 154,420 B)",
+   "### 3.6 `native3d/common.py` (10,391 B), `native3d/route_model.py` (15,331 B), `native3d/phase2.py` (13,715 B)",
+   "### 3.7 `xyzrouter/paths.py` (4,671 B) and `xyzrouter/g4/paths.py` (7,491 B)",
+   "### 3.8 `nonc4/paths.py` (2,661 B)",
+   "### 3.9 `nonc4/data.py`, `nonc4/assign_nc.py`, `nonc4/assign_opt.py` (unaudited, 22:45-22:47)",
+   "### 3.10 New package `four_side_1024/fanout1024/coldstart20/`",
+   "## 4. Changed vs not changed",
+   "### 4.1 Geometry configuration that changed",
+   "### 4.2 Rules that were NOT changed (no relaxation anywhere)",
+   "### 4.3 Explicit statement",
+   "## 5. Legacy 21-height preservation evidence",
+   "### 5.1 21H assignment reproduces the archived artifact bit-for-bit",
+   "### 5.2 21H path modules still resolve to the frozen paths and G4 start values",
+   "### 5.3 Env-default / profile-guard design",
+   "### 5.4 The 20H run passes the frozen validators (no relaxed standard)",
+   "## 6. Residual risks / unlogged-change reconciliation",
+   "## 7. Read-only re-verification commands (no pipeline stage)",
+   "# 1) 21H assignment regression (in-memory; prints row_mismatches 0 / invariants 34/34)",
+   "# 2) frozen path/fingerprint resolution",
+   "# 3) frozen start hash",
+   "# 4) 20H profile sanity (separate process; installs the profile)",
+   "## Late-session changes (2026-11-17 22:55 -> 2026-11-18 02:30)",
+   "### 8.1 Chronological file-by-file table",
+   "### 8.2 Late driver/artefact work not covered by the table",
+   "### 8.3 Current verification state (2026-11-18 02:00-02:30, read-only probes)",
+   "#### 8.3.1 Legacy 21-height regression evidence (unchanged by this rebuild)",
+   "#### 8.3.2 20-height execution evidence (independent validator PASS at every accepted state)",
+   "### 8.4 Residual risks and reconciliation of the late change set"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/00_audit/g123.md",
+  "headings": [
+   "# G1/G2a/G2b/G3 (XYZ joint router) — cold audit for the 20-height rebuild",
+   "## 1. Run order, exact commands, and stage directories",
+   "### 1.1 Reproduced run order (archive evidence)",
+   "# 0) preflight authority audit (OPTIONAL in the README: \"可选，已有产物\")",
+   "# 1) G1: manual U frozen, 656 non-manual routes XY+Z re-routed   (2 x 1200 s rounds)",
+   "# 2) warm-start chain G2a -> G2b -> G3 (each stage validates itself)",
+   "# 3) independent same-budget cold control G3_cold (from the 2409 authority)",
+   "# 4) P0/P1/P2 router functional validation",
+   "# 5) reports / fair-warm comparison / best_valid / archive",
+   "# 6) (post-hoc, not in README) L7 forensic audit of best_valid, then plots",
+   "### 1.2 What each entry point writes",
+   "## 2. What each stage actually does",
+   "### 2.1 Search degrees of freedom per stage",
+   "### 2.2 Candidate construction (production engine)",
+   "### 2.3 Acceptance criteria / cost / budgets",
+   "### 2.4 Rollback and checkpoints",
+   "### 2.5 Named functions per module (as requested)",
+   "## 3. Stage interface: state files, schema, best_valid/checkpoints, paths resolution",
+   "### 3.1 State files read/written by each stage",
+   "### 3.2 `paths.py` resolution (21H literals)",
+   "## 4. Every hardcoded 21-specific / historical literal, classified",
+   "## 5. `validate_xyz.py` and `run_router_validation.py`: checks vs config",
+   "### 5.1 `validate_xyz.py` (thin wrapper, full geometry enforced underneath)",
+   "### 5.2 `run_router_validation.py` (P0/P1/P2 functional validation)",
+   "## 6. `preflight_audit.py` (124 KB) and `l7_geometry_audit.py` (52 KB)",
+   "### 6.1 `preflight_audit.py` — historical baseline provenance (optional for 20H)",
+   "### 6.2 `l7_geometry_audit.py` — post-hoc forensic audit of one height (optional)",
+   "## 7. What the G4 stage needs from G3",
+   "## 8. Wall-clock cost (measured, 2026-11-04 campaign)",
+   "## 9. Concrete adaptation points for a 20-height G1/G2a/G2b/G3 run",
+   "### 9.0 What the concurrent 20H workstream already provides (verify before relying)",
+   "### 9.1 Mandatory: bootstrap-first entry points (import-order seam)",
+   "### 9.2 Re-point `xyzrouter/paths.py` (path seam)",
+   "### 9.3 Re-point the historical numeric guards/constants",
+   "### 9.4 Keep bit-identical (do not touch)",
+   "### 9.5 Data-contract checks on the 20H Phase-2 legal baseline (before G1)",
+   "### 9.6 Stage semantics to preserve",
+   "### 9.7 Fix the checkpoint scoping (recommended, not strictly required)",
+   "### 9.8 Validator / regression mode for 20H",
+   "### 9.9 Other frozen-tree consumers that still need a 20H pass",
+   "### 9.10 Suggested 20H reproduction sequence (after 05/06 produce the legal baseline)",
+   "# (0) profile sanity check",
+   "# (1) 20H authority snapshot + independent frozen validation:",
+   "#     <new 20H preflight/authority writer>  -> 07_g123\\baseline_authoritative",
+   "# (2) G1 (bootstrap-first driver; NOT `python -m ...run_g1` -- see 9.1)",
+   "# (3) warm chain G2a -> G2b -> G3 (driver must run run_g2/run_g3 in-process)",
+   "# (4) optional G3_cold with the same 1200 s budget from the 20H authority",
+   "# (5) optional P0/P1/P2 router validation (its 2409 assert must be re-pointed)",
+   "# (6) reports/best_valid/archive with the re-pointed archive root",
+   "## 10. Evidence index (local archive)"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/00_audit/g4.md",
+  "headings": [
+   "# G4 audit — 21-height → 20-height rebuild",
+   "## 0. Verdict and top findings",
+   "### 0.1 What 21H G4 actually achieved (for scale/expectations only; **not 20H numbers**)",
+   "### 0.2 Archive inventory (`experiments/xyz_joint_g4_1024/`)",
+   "### 0.3 Code snapshot vs current source (important for the rebuild)",
+   "## 1. Exact run commands per arm (as executed 2026-11-04)",
+   "### 1.1 Mandatory independent validation (each arm / each chain link)",
+   "### 1.2 Per-arm commands",
+   "### 1.3 Progressive chain (`08_progressive_chain/`)",
+   "# link 0: copy of the verified G3 start (no search)",
+   "# link 1: adopt best legally validated of G4a/G4b -> 01_link_best_G4ab  (G4b 1294)",
+   "# link 2: real rerun from link 1",
+   "# link 2b: adopt the best legally validated G4c checkpoint (A-class G4c_free best_valid, 1189)",
+   "# link 3: real G4d rerun from 1189",
+   "### 1.4 Resume / checkpoint commands",
+   "## 2. What each arm actually does (semantics + code map)",
+   "### 2.1 Arm contracts",
+   "### 2.2 Real function map (what to port / keep)",
+   "### 2.3 Budget counters (exact semantics and bump sites)",
+   "### 2.4 How the start point is loaded",
+   "## 3. The start point (`g4/paths.py`) and what the 20H rebuild must change",
+   "### 3.1 Current constants (single source of truth for all G4 arms)",
+   "### 3.2 Required 20H values / sources (do not hardcode anything)",
+   "### 3.3 Hard guard is mandatory (evidence of a silent 21H↔20H mix)",
+   "### 3.4 Chain-start metadata bug to fix while porting",
+   "## 4. Every hardcoded 21-specific / historical literal in `g4/` (classification + 20H source)",
+   "### `paths.py` (all LOGIC/CONFIG)",
+   "### `arm_base.py`",
+   "### `artifacts.py`",
+   "### `joint_world.py`",
+   "### `alns.py`",
+   "### `make_way.py`",
+   "### `neighborhood.py`",
+   "### `group_replan.py`",
+   "### `run_g4a.py` / `run_g4b.py`",
+   "### `c0_continue.py`",
+   "### `fair_runner.py`",
+   "### `independent_metrics.py` (98,242 B) — see §5 for the validator detail",
+   "### `contract_audit.py` (39,946 B)",
+   "### `metrics_collect.py` (90,718 B) — archive table/report generator (reads arms, writes `experiment_matrix.csv`, `budget_ledger.csv`, `metrics.csv`, `fair_comparison.md`)",
+   "### `report_g4.py` (154,295 B) — report generator (`10_reports/{report,comparison,answers}.md`, `metrics_summary.json`, runs plots/archive)",
+   "### `plots_g4.py` (79,456 B)",
+   "### `archive_g4.py` (27,409 B)",
+   "### `failure_analysis.py`",
+   "### Other hardcoded historical values inside 21H *artifacts* (not code, do not copy)",
+   "## 5. Independent validators / auditors and their expected-configuration constants",
+   "### 5.1 Three independent layers (all used by G4)",
+   "### 5.2 Expected-configuration constants (what each layer reads)",
+   "### 5.3 Geometry / threshold checks that must stay **bit-identical**",
+   "### 5.4 20H changes for the validator layer",
+   "## 6. `best_valid`, checkpoints, `Ledger`, `Transaction`, rollback and resume",
+   "### 6.1 `Ledger` (`g4/ledger.py`, 129 lines)",
+   "### 6.2 `Transaction` / rollback guarantee (`joint_world.py`)",
+   "### 6.3 `best_valid` (`BestTracker`, `artifacts.py:152-192`)",
+   "### 6.4 Checkpoints and resume",
+   "### 6.5 Required output files per arm (SPEC_G4 §8; produced by `artifacts.flush` +",
+   "## 7. Budget contract and measured wall-clock cost (21H evidence)",
+   "### 7.1 Contract (`paths.DEFAULT_BUDGET` / `ARM_BUDGETS`)",
+   "### 7.2 Measured cost (search wall clock; process time in brackets where known)",
+   "### 7.3 20H recommendation",
+   "## 8. Concrete 20H G4 chain plan (what to change, in order)",
+   "### 8.1 Prerequisites (must exist before any G4 20H run)",
+   "### 8.2 Code changes (minimal, auditable)",
+   "### 8.3 Directory / run order and command templates (20H)",
+   "# common start fingerprint (writes START.json; recomputes crossings; hard profile guard)",
+   "# arms (each from the same 20H G3 start, same seed, declared budget; counted mode recommended)",
+   "# per-arm independent validator (fresh process with 20H profile installed)",
+   "# progressive chain builder/revalidation (fair_runner needs the 20H path/profile wiring)",
+   "# final best + audits",
+   "### 8.4 Acceptance gates (same strictness, profile-aware)",
+   "### 8.5 Risks / open issues",
+   "## Appendix A — evidence commands used (read-only)",
+   "# file inventory / sizes / hashes",
+   "# archive code snapshot vs current (6 equal-budget-patched files differ; others byte-identical)",
+   "# 20H model / bootstrap probe",
+   "# silent 21H↔20H mix probe (do not repeat in production):",
+   "#   load 21H G3 under 20H profile -> state builds 21 planes; 50 routes at deleted L19 z=0.65",
+   "## Appendix B — 20H model facts (`coldstart20/model20.py`)"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/00_audit/multiarc.md",
+  "headings": [
+   "# Multi-arc ON/OFF ablation audit — 21-height → 20-height rebuild",
+   "## 0. Verdict and the three things that must not be confused",
+   "## 1. The exact arm protocol",
+   "### 1.1 Single changed variable: where the switch lives in code",
+   "### 1.2 How the OFF state is produced from an ON start (geometry conversion)",
+   "### 1.3 Historical (mixed) result summary",
+   "### 1.4 Strict (FINAL) result summary (main result to carry forward)",
+   "## 2. Exact commands, budgets, seeds, validator, artifacts",
+   "### 2.1 Historical package (`G4_MULTI_ARC_ABLATION_1024`)",
+   "# environment / working dir: project root; python = .venv\\Scripts\\python.exe",
+   "# 1) baseline layer figures + multi-arc geometry audit + archived-1185 validator recheck",
+   "# 2) policy self-test: every candidate under OFF must have 0 multi-arc regions",
+   "# 3) Stage-0 OFF conversion of the ON start",
+   "# 4) the two arms (each: G4c_free 1800 s → validate → G4d 1200 s → validate; serial)",
+   "# 5) analysis / figures / manifest",
+   "### 2.2 FINAL package (`G4_MULTI_ARC_ABLATION_FINAL_1024`, strict common start)",
+   "# PRIMARY: equal candidate-evaluation budget (d56=24000), 2 arms × 3 seeds, serial",
+   "# AUXILIARY: equal wall clock (900 s)",
+   "# analysis chain (idempotent; never touches runs/)",
+   "## 3. What must change for a controlled ON/OFF comparison on a 20H common start",
+   "### 3.1 Prerequisites",
+   "### 3.2 Concrete porting list",
+   "### 3.3 Pre-registration / risk (must be decided before running 20H)",
+   "### 3.4 Expected command template (20H)",
+   "# 0) prerequisites: 20H G3 best_valid exists; 20H profile installed in every driver",
+   "# 1) audit the 20H start geometry (multi-arc regions count) + policy self-test",
+   "# 2) Stage-0 conversion of the 20H ON start to the OFF grammar (measure effect A)",
+   "# 3) strict ON/OFF arms from the SAME converted start, equal counted budget, 3 seeds",
+   "# 4) analysis chain (collect → summarize → curves → repair/gap → layers/2R → validation)",
+   "## 4. `G4_MULTI_ARC_COLD_START_1024` — what \"cold start\" meant, what actually ran, reuse",
+   "### 4.1 What cold start meant there",
+   "### 4.2 What actually ran (only smoke, seed 0, 21H model, 2026-11-16/17)",
+   "### 4.3 Reusability for the new 20H cold start — yes for feasibility, no for the strict ablation",
+   "## 5. Adaptation checklist (multi-arc, condensed)",
+   "## Appendix — evidence notes"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/00_audit/native3d_abc.md",
+  "headings": [
+   "# Native-3D Phase-1 (experiments A / B / C) — audit for the 20-height rebuild",
+   "## 0. TL;DR — concrete 20H adaptation points (file : constant : new source of truth)",
+   "## 1. Entry points, commands, stage order, checkpoints",
+   "### 1.1 How A / B / C are launched",
+   "### 1.2 Stage order and dependency reality",
+   "### 1.3 Checkpoints / resume",
+   "## 2. Module-by-module (inputs → outputs → callees)",
+   "## 3. Generic vs hardcoded-21H",
+   "### 3.1 Model-derived (generic, follows `M` automatically once the 20H model is installed)",
+   "### 3.2 21H-hardcoded — per requested constant, with classification",
+   "## 4. `validate_native3d.py` — checks and hardcoded expectations",
+   "### 4.1 Checks (independent of the builder; re-derives everything from `parts`)",
+   "### 4.2 Every hardcoded expectation, classified",
+   "## 5. `visualize.py` — figures, per-height count, height-table source",
+   "## 6. Mid-body excursion mechanism (changes for 20H: only the plane table)",
+   "## 7. Downstream artifact contracts that must be preserved",
+   "### 7.1 `routes_l3d.json` (written by A/B/C, read by Phase-2 D/E/F, G123, G4, validators)",
+   "### 7.2 `parts[]` contract",
+   "### 7.3 `excursions[]` records",
+   "### 7.4 `transition_stats.json` (root + experiment_C; also Phase-2 root)",
+   "### 7.5 `crossing_stats.json` and other required companions",
+   "## 8. Wall-clock cost of A / B / C (from archived logs)",
+   "## 9. Ordered adaptation checklist for the 20H Phase-1 run",
+   "### Appendix — quick evidence index"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/00_audit/native3d_def.md",
+  "headings": [
+   "# Native-3D Phase 2 (D/E/F) — read-only audit for the 20-height rebuild",
+   "## 0. TL;DR (for the 20-height rebuild)",
+   "## 1. Entry points, commands, stage order, checkpoints, output directories (Q1)",
+   "### 1.1 CLIs (argparse, verified with `--help`)",
+   "### 1.2 Stage order actually executed (from logs + mtimes)",
+   "### 1.3 Config JSON under `configs/`",
+   "### 1.4 Checkpoint / resume flags",
+   "### 1.5 Output directory of each stage",
+   "## 2. Module-by-module audit: what it does, inputs, outputs, transaction mechanics (Q2)",
+   "### 2.1 `run_d.py` — D: multi-route joint make-way",
+   "### 2.2 `run_e.py` — E: arc-region rebuild",
+   "### 2.3 `run_f.py` — F: global joint optimiser",
+   "### 2.4 `run_f_plus.py` — extra plain-batch sweep (Phase-1 batch engine)",
+   "### 2.5 `run_f_nearmiss.py` — near-miss interval refinement",
+   "### 2.6 `joint_reroute.py` — the joint transaction engine (library, no CLI)",
+   "### 2.7 `blocker_analysis.py` — independent D0 analysis (2 202 lines)",
+   "### 2.8 `arc_crossing_analysis.py` — independent E0 analysis (2 752 lines)",
+   "### 2.9 `crossing_intervals.py` — Phase-1 candidate generator (2 402 lines)",
+   "### 2.10 `crossing_cache.py` — exact crossing cache + fast candidate evaluation",
+   "### 2.11 `excursion2.py` — arc-spanning excursion + staircase geometry",
+   "### 2.12 `phase2.py` — shared paths/baseline/bookkeeping",
+   "### 2.13 `finalize_phase2.py` — deliverable for Phase 2",
+   "### 2.14 `final_deliverables.py` — **Phase-1** finaliser (not used by Phase 2)",
+   "### 2.15 Producers of `strategy_stats` / `failed_attempts`",
+   "### 2.16 Joint-transaction / rollback mechanism (summary)",
+   "## 3. plain / arc_span / joint: definition, selection, near-miss windows, budgets (Q3)",
+   "### 3.1 Strategy definitions",
+   "### 3.2 Selection / comparison logic (`run_f.py:288-351`)",
+   "### 3.3 Near-miss window adjustment mechanisms",
+   "### 3.4 Budgets / counters",
+   "## 4. Hard-coded 21-height / historical numbers inventory (Q4)",
+   "## 5. Per-transaction validators and how rollback is guaranteed (Q5)",
+   "### 5.1 Candidate gate used by every single-route strategy (`guard.candidate_guard`, `guard.py:115-134`)",
+   "### 5.2 Joint transaction (`joint_reroute.joint_try`, `:207-309`)",
+   "### 5.3 R15 / port contract",
+   "## 6. What later stages (G123, G4) consume from the Phase-2 output (Q6)",
+   "### 6.1 G123",
+   "### 6.2 G4",
+   "### 6.3 Minimal schema contract a 20H Phase-2 must keep",
+   "## 7. Arc-region reconstruction (Q7)",
+   "### 7.1 What “arc region” means",
+   "### 7.2 Construction (`excursion2.build_excursion_general`, `:61-113`)",
+   "### 7.3 Planning variant (E_A/E_B/E_C)",
+   "### 7.4 Is it height-table generic?",
+   "## 8. Wall-clock cost measured from the logs (Q8)",
+   "## 9. Concrete adaptation plan for Native-3D Phase 2 on a 20-height legal solution",
+   "### 9.1 Must-fix code (in order)",
+   "### 9.2 Add 20H entry points (no direct `python -m …native3d.run_*`!)",
+   "### 9.3 Keep the “no rule relaxation” guarantees",
+   "### 9.4 Expected behavioural deltas in 20H (sanity targets)",
+   "## 10. Defects / inconsistencies found during the audit",
+   "## Appendix A — 20-height table (authoritative, from `coldstart20/model20.py`; verified by import)",
+   "## Appendix B — Phase-2 output inventory & schemas",
+   "## Appendix C — Commands",
+   "## Appendix D — Verification performed during this audit"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/00_audit/nonc4.md",
+  "headings": [
+   "# NON_C4_CROSSING_OPT_1024 — deep audit for the 20-height rebuild",
+   "## 0. Verdict / executive summary",
+   "## 1. The experiment programme (what was actually run, in which order)",
+   "## 2. `assign_opt.py` — simulated-annealing layer assignment (full detail)",
+   "### 2.1 Why it exists",
+   "### 2.2 Energy / graph (`assign_opt.py:60-107`)",
+   "### 2.3 Simulated annealing (`partition_min_intra`, 110-178)",
+   "### 2.4 Family partition programme (`measure_cost_curves` / `optimise_allocation`)",
+   "### 2.5 What is 21-height-specific vs height-count-generic",
+   "## 3. `assign_nc.py` — C4-free per-route assignment",
+   "### 3.1 What it does",
+   "### 3.2 Route families",
+   "### 3.3 Manual U freeze (end-to-end)",
+   "### 3.4 C4 orbit integrity tracking",
+   "### 3.5 Per-plane capacity rules (there is no numeric capacity limit)",
+   "### 3.6 20H changes for `assign_nc`",
+   "## 4. `run_nc.py` — pipeline stages A–E and the joint-repair loop",
+   "### 4.1 Stage map (nonc4 packaging)",
+   "### 4.2 What “failed routes” means, and how re-allocation is attempted",
+   "### 4.3 Parts that consume the FROZEN 21H manual geometry (must be re-pointed)",
+   "## 5. Supporting modules: what they read/write and how to re-point them",
+   "## 6. Every hardcoded 21-specific / historical literal (file:line, classification)",
+   "### `nonc4/`",
+   "### `reheight21/` dependency (now partly generalised upstream)",
+   "## 7. Artifacts a 20H upstream stage must provide before the nonc4 campaign can start",
+   "### 7.1 What the campaign actually consumes from its “frozen baseline”",
+   "### 7.2 Can the campaign rebuild the manual U geometry from authoritative connectivity?",
+   "## 8. Wall-clock cost (measured from `_logs/run.log`, console logs, file timestamps)",
+   "## 9. Concrete adaptation points for the 20-height rebuild",
+   "## 10. Open risks / questions for the Lead"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/00_audit/pipeline_map.md",
+  "headings": [
+   "# 20-height pipeline map — authoritative algorithm-execution chain",
+   "## 0. Directory convention and the two code states",
+   "## 1. Top-level execution chain (real stage order and entry points)",
+   "## 2. The profile seam (common to every 20H stage)",
+   "### 2.1 `coldstart20.model20` — authoritative 20-height model",
+   "### 2.2 `coldstart20.bootstrap` — import-time installer (mandatory first import)",
+   "### 2.3 `coldstart20.paths20` + `profile_env` — run-directory seam",
+   "### 2.4 Live status at write time",
+   "## 3. Stage-by-stage map",
+   "### 3.1 Stage 03 — 20H fanout-first cold-start baseline (A–F)",
+   "### 3.2 Stage 04 — C4-free annealing + joint repair (20H \"E5\" legal solution)",
+   "### 3.3 Stage 05 — Native-3D Phase 1 (experiments A / B / C)",
+   "### 3.4 Stage 06 — Native-3D Phase 2 (D / E / F)",
+   "### 3.5 Stage 07 — G1 → G2a → G2b → G3 (XYZ joint router)",
+   "### 3.6 Stage 08 — G4 global ALNS chain (C0/G4a/G4b/G4c_frozen/G4c_free/G4d)",
+   "# common start fingerprint: G3 best_valid (routes SHA + crossings)",
+   "# independent validator per arm / chain link:",
+   "# progressive chain:",
+   "### 3.7 Stage 09 — multi-arc ON/OFF ablation",
+   "# Stage-0: convert an ON start into the OFF grammar (only the ON start; measure effect A)",
+   "# Primary: equal candidate-evaluation budget, 2 arms x 3 seeds",
+   "# (run_arm.ps1 -> run_g4_engine --arm G4c_free ..., then a fresh validate_xyz;",
+   "#  then run_all_analysis.ps1: collect -> summarize -> curves -> stage0/repair/gap ->",
+   "#  layers/2R -> make_validation_summary -> assemble_archive -> manifest)",
+   "### 3.8 Stage 10–12 — best_valid / figures / reports (planned)",
+   "## 4. What Stage X can modify",
+   "### 4.1 Degrees of freedom per stage",
+   "### 4.2 The 368 manual-U routes — freeze matrix",
+   "### 4.3 Where the planar multi-arc generator actually lives",
+   "## 5. Hard-coded 21-height assumptions found",
+   "## 6. 20-height configuration adaptation",
+   "### 6.1 What was changed (configuration only)",
+   "### 6.2 What was **not** changed (bit-identical by construction)",
+   "### 6.3 Explicit separation: geometry configuration vs validation standard",
+   "## 7. Known gaps / non-reusable code (what must be reconstructed)",
+   "## 8. Reproduction commands for the 20-height chain",
+   "## 9. Evidence index",
+   "## Executed 20-height chain: measured results and drifts",
+   "### 10.1 Executed command sequence per stage",
+   "### 10.2 Measured wall times (clock evidence per stage)",
+   "### 10.3 Per-stage start/end crossing counts and the validator actually used",
+   "### 10.4 Known deviations from the frozen 21H design (as executed)",
+   "### 10.5 Corrections to statements in the older text"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/00_audit/reheight21.md",
+  "headings": [
+   "# `reheight21` audit — frozen 21-height chain → 20-height rebuild",
+   "## 0. Snapshot, provenance and method",
+   "## 1. `model.py` — public API and the 21-specific configuration",
+   "### 1.1 Public API inventory",
+   "### 1.2 Which values are 21-specific literals, which are derived",
+   "### 1.3 Exact globals that need rebinding / rewriting for a 20-height table",
+   "## 2. `assign21.py` — what it computes, in what order",
+   "### 2.1 Call order",
+   "### 2.2 What drives the assignment",
+   "### 2.3 Per-plane expected counts are hardcoded",
+   "### 2.4 Determinism",
+   "### 2.5 What must change for 20 heights",
+   "## 3. `run21.py` — stages A–F, budgets, model propagation",
+   "## 4. `validate21.py` — every hardcoded 21-height expectation",
+   "### 4.1 The 21-specific literals with line numbers",
+   "### 4.2 Geometry / threshold checks — must stay bit-identical",
+   "## 5. `plots21.py`, `report21.py`, `archive21.py`",
+   "### 5.1 `plots21.py` (frozen 144146 B)",
+   "### 5.2 `report21.py` (frozen 97837 B)",
+   "### 5.3 `archive21.py` (frozen 23387 B)",
+   "## 6. Historical 21H reproduction commands (evidence)",
+   "## 7. Shared modules: model-aware seams vs the still-live 18-layer authority",
+   "### 7.1 `fanout1024/fanout.py` (96249 B, byte-identical to the 21H archive)",
+   "### 7.2 `fanout1024/layer2d.py` (current tree 88963 B; archived 21H 83671 B)",
+   "### 7.3 `fanout1024/assemble.py` (13258 B, identical to 21H archive)",
+   "### 7.4 `fanout1024/run_all.py` (74942 B) — **the 18-layer baseline driver, not used by 21H/20H**",
+   "### 7.5 `four_side_1024/l3d/layers.py` — the stack gate (critical, §9.1)",
+   "## 8. Required 20H call sequence and artifact contracts",
+   "### 8.1 Sequence (the 20H equivalent of §6)",
+   "# process setup (must happen before any pipeline import)",
+   "# A: assignment  (same functions as the 21H chain, model-driven)",
+   "# (or assign21.main())",
+   "# B..F: driver",
+   "#   optional: run21.run_stages('F', ...) -> stage_finalize()",
+   "# (or coldstart20.run_initial.main(['--stages','ABCDEF','--max-iters','3']))",
+   "# independent validation -> validation.json / validator_consistency_tests.json /",
+   "# crossing_stats.json  (requires routes_l3d.json + assignment_1024.csv +",
+   "# layer_planes.json)",
+   "# figures -> plots/per_height/01..20_*.png + 02..08 + plots_manifest.json",
+   "# report -> report.md, comparison.md, final_stats.json, tests.log",
+   "# archive -> code snapshot + MANIFEST + GitHub push (new experiment dir!)",
+   "### 8.2 Files needed by downstream stages (frozen schemas)",
+   "## 9. Empirical blockers and verified findings (probes run during this audit)",
+   "### 9.1 The frozen `l3d` stack **cannot** represent the 20H table (hard blocker)",
+   "### 9.2 The 20H assignment is producible and deterministic (verified)",
+   "### 9.3 In-flight patch status in the live tree (timestamped 22:33–22:38)",
+   "## 10. Downstream packages that consume `reheight21` (do not break them)",
+   "## 11. Recommended acceptance checklist for the 20H run"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/01_height_config/height_table_20.md",
+  "headings": [
+   "# 20-height configuration table (authoritative)",
+   "## The 20 routing heights (physical z order)",
+   "## 21H comparison",
+   "## Source changes / adaptation record",
+   "## Provenance / cross-checks"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/01_height_config/height_table_21_vs_20.md",
+  "headings": [
+   "# Migration table: frozen 21H plane ids -> 20H plane ids",
+   "## Height mapping (every 21H plane id)",
+   "## Interface heights",
+   "## Route-allocation migration (configuration change)",
+   "## Why this is a configuration change only"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/02_annealing/cold_assignment_20h/assignment_diff_vs_baseline.md",
+  "headings": [
+   "# COLD_START_20_HEIGHT_1024 assignment -- diff vs the 18-layer baseline",
+   "## 1. Plane counts (baseline 18 planes -> new 20 planes)",
+   "## 2. Manual groups (fixed)",
+   "## 3. Z1 other (64 C4 opposite orbits, sorted by group_id)",
+   "## 4. Z2 other (whole baseline layer C4 groups remapped)",
+   "## 5. Direction changes",
+   "## 6. Direct routes (interface bodies)",
+   "## 7. Heights and pitch",
+   "## 8. Summary"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/03_fanout_and_xy/crossing_summary_20h.md",
+  "headings": [
+   "# Crossing summary -- initial 20-height legal solution (stage 03, first pass)",
+   "## At a glance",
+   "## Per-height crossing distribution (all 20 heights)",
+   "## How the crossing numbers were obtained",
+   "## Top routes by crossing count",
+   "## Length / transition / geometry",
+   "## Planar multi-arc regions (exact counting method)",
+   "## Validator status (quoted from `validation.json`, treated as read-only truth)",
+   "## Provenance",
+   "## Caveats"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/03_fanout_and_xy/figures/README.md",
+  "headings": [
+   "# Per-height 2D routing figures -- 20-height cold-start solution",
+   "## What is drawn (real data only)",
+   "## The two sets",
+   "## Reproduce",
+   "## Source adaptation record",
+   "## Crossing counts are authoritative and verified",
+   "## Files",
+   "## Manifest quick facts"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/06_native3d_def/run_native3d_phase2/README.md",
+  "headings": [
+   "# run_native3d_phase2 — Phase 2（D/E/F：多线联合让路 + 圆弧重构 + 全局优化）",
+   "## 目录",
+   "## 复现"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/06_native3d_def/run_native3d_phase2/SPEC.md",
+  "headings": [
+   "# SPEC — Phase 2 数据/接口/验收规范",
+   "## 数据模型（与 Phase-1 完全兼容）",
+   "## 文件",
+   "## 验收标准（必须全部满足）"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/06_native3d_def/run_native3d_phase2/analysis/arc_crossing_report.md",
+  "headings": [
+   "# E0 圆弧交叉分析报告（2440 交叉基线 → 圆弧区局部三维重建输入）",
+   "## 1. 输入与口径",
+   "## 2. 总体分类",
+   "### 2.1 “≈49% 的交叉落在圆弧段上”复核",
+   "## 3. 按物理高度（平面）分布",
+   "## 4. 交叉角度分布",
+   "## 5. 圆弧热点线路 Top-20",
+   "## 6. XY 热点",
+   "## 7. Top-10 线路的圆弧区重建区间",
+   "### 7.1 route 149（opposite，body L6 z=-0.12 mm，自身弧上交叉 19，总交叉 29）",
+   "### 7.2 route 5（opposite，body L7 z=-0.07 mm，自身弧上交叉 17，总交叉 27）",
+   "### 7.3 route 448（opposite，body L6 z=-0.12 mm，自身弧上交叉 16，总交叉 23）",
+   "### 7.4 route 427（opposite，body L6 z=-0.12 mm，自身弧上交叉 14，总交叉 29）",
+   "### 7.5 route 104（opposite，body L7 z=-0.07 mm，自身弧上交叉 13，总交叉 27）",
+   "### 7.6 route 112（opposite，body L7 z=-0.07 mm，自身弧上交叉 13，总交叉 21）",
+   "### 7.7 route 131（opposite，body L6 z=-0.12 mm，自身弧上交叉 13，总交叉 25）",
+   "### 7.8 route 133（opposite，body L6 z=-0.12 mm，自身弧上交叉 13，总交叉 16）",
+   "### 7.9 route 12（opposite，body L7 z=-0.07 mm，自身弧上交叉 12，总交叉 19）",
+   "### 7.10 route 143（opposite，body L6 z=-0.12 mm，自身弧上交叉 12，总交叉 19）",
+   "## 8. 重建区间可用性统计（Top-10）",
+   "## 9. 结论与对实验 E 的建议",
+   "## 10. 产物与复现"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/06_native3d_def/run_native3d_phase2/analysis/crossing_intervals_report.md",
+  "headings": [
+   "# Native 3D 同层交叉位置与中部换层区间分析（实验 B 输入）",
+   "## 1. 数据与口径",
+   "## 2. 交叉沿路径的分布",
+   "## 3. 候选估计结果",
+   "## 4. Top-30 候选（按 estimated_net 排序，W=真 3D 复核通过）",
+   "## 4.1 真 3D 复核通过的候选（top 15，可直接交给实验 B 精确评估）",
+   "## 5. 估计的边界与限制因素",
+   "## 5.1 估计精度：对精确 strict-D56 缓存的抽检",
+   "## 6. 结论：一次换层能否移除多个交叉？"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/06_native3d_def/run_native3d_phase2/analysis/crossing_intervals_summary_for_lead.md",
+  "headings": [
+   "# 交叉区间分析 → Lead 摘要"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/06_native3d_def/run_native3d_phase2/comparison.md",
+  "headings": [
+   "# Phase-2 vs Phase-1 3103 基线对比"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/06_native3d_def/run_native3d_phase2/report.md",
+  "headings": [
+   "# 1024 通道近零交叉三维光波导自动布线 —— Phase 2（实验 D/E/F）报告",
+   "## 0. 结论摘要",
+   "## 1. 实验 D：多线路联合换层与让路",
+   "### D0 阻挡分析（为什么 11536 个几何可行候选大量被三维拒绝）",
+   "### D1/D2 联合重布尝试",
+   "## 2. 实验 E：圆弧区域整体重新布线",
+   "### E0 圆弧交叉统计（独立分析）",
+   "### E1/E2 三种方法",
+   "### E3 真实线路实验",
+   "## 3. 实验 F：全局联合交叉优化",
+   "## 4. 验证与合规",
+   "## 5. 距离个位数的剩余障碍（可验证结论）",
+   "## 6. 交付物"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/07_g123/run_xyz_joint_1024_20h/reports/G1_report.md",
+  "headings": [
+   "# G1 实验报告",
+   "## 结果",
+   "## 优化历史"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/07_g123/run_xyz_joint_1024_20h/reports/G2a_report.md",
+  "headings": [
+   "# G2a 实验报告",
+   "## 结果",
+   "## 优化历史",
+   "## 人工 U 改动"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/07_g123/run_xyz_joint_1024_20h/reports/G2b_report.md",
+  "headings": [
+   "# G2b 实验报告",
+   "## 结果",
+   "## 优化历史",
+   "## 人工 U 改动"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/07_g123/run_xyz_joint_1024_20h/reports/G3_cold_report.md",
+  "headings": [
+   "# G3_cold 实验报告",
+   "## 结果",
+   "## 优化历史"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/07_g123/run_xyz_joint_1024_20h/reports/G3_report.md",
+  "headings": [
+   "# G3 实验报告",
+   "## 结果",
+   "## 优化历史",
+   "## 人工 U 改动"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/07_g123/run_xyz_joint_1024_20h/reports/comparison.md",
+  "headings": [
+   "# G1/G2/G3 人工 U 解冻对照实验报告",
+   "## 1. 总表",
+   "## 2. 逐高度交叉分布",
+   "## 3. 结论摘要",
+   "## 4. 说明"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/07_g123/run_xyz_joint_1024_20h/reports/manual_u_comparison.md",
+  "headings": [
+   "# 人工 U 冻结 / 高度解冻 / 完全解冻 对照分析",
+   "## 1. 基线事实（来自预检审计与真实几何）",
+   "## 2. G1（人工 U 完全冻结）",
+   "## 3. G2（只解冻高度，保留 XY 主体形状）",
+   "## 4. G3（完整 XY+Z 解冻）",
+   "## 5. 回答区域 C 的六个问题"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/07_g123/run_xyz_joint_1024_20h/reports/router_report.md",
+  "headings": [
+   "# XY+Z 联合三维路由器报告",
+   "## 1. 与 Phase-2 make-way 的根本区别",
+   "## 2. 搜索状态与动作",
+   "## 3. 真实场景验证（P0/P1/P2）",
+   "### P0",
+   "### P1",
+   "### P2",
+   "## 4. 几何验证与失败原因"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/07_g123/run_xyz_joint_1024_20h/warmstart_comparison/summary.md",
+  "headings": [
+   "# Warm-start 对比链（G2a → G2b → G3）"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/08_g4/08_progressive_chain/README.md",
+  "headings": [
+   "# 08_progressive_chain — 逐步优化链（B 类补充结果）",
+   "## 1. 定位（重要）",
+   "## 2. 共同起点",
+   "## 3. 链段收益（真实运行）",
+   "## 4. 每段真实账本",
+   "## 5. 注记（终版）",
+   "## 6. 文件清单"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/08_g4/08_progressive_chain/progressive_chain.md",
+  "headings": [
+   "# 逐步优化链（G3 → best(G4a,G4b) → G4c → G4d）",
+   "## 链段收益表",
+   "## 归因规则与说明"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/09_multi_arc_ablation/ABLATION_REPORT.md",
+  "headings": [
+   "# 20-height planar multi-arc ON/OFF controlled ablation",
+   "## Part A -- strict common-start ablation (pre-registered design): FEASIBLE START DOES NOT EXIST",
+   "## Part B -- cold-start ON/OFF ablation (executed, fully controlled)",
+   "# strict common-start attempt (Part A)",
+   "# cold-start controlled arms (Part B)"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/09_multi_arc_ablation/PROTOCOL.md",
+  "headings": [
+   "# PROTOCOL — 20-height strict planar multi-arc ON/OFF ablation (1024 routes)",
+   "## 1. Research question",
+   "## 2. Design: one common start, one changed variable",
+   "## 3. Prerequisites (hard blockers)",
+   "## 4. Common start verification (`start`)",
+   "## 5. Stage-0 OFF conversion (`convert`, effect **A**)",
+   "### Pre-registered OFF feasibility rule",
+   "## 6. Budgets (counted, not wall-clock)",
+   "### 6.1 Primary experiment — equal candidate-evaluation budget",
+   "### 6.2 Auxiliary experiment — equal wall clock (secondary only)",
+   "## 7. Seeds (pre-registered)",
+   "## 8. Validators and hard gates",
+   "## 9. Pre-registered decision rule (A / B / C)",
+   "## 10. Artifacts",
+   "## 11. Commands",
+   "# 0) dry-run verification of the whole plan (blocked-prerequisite aware)",
+   "# 1) verify the 20H G3 common start (writes START.json)",
+   "# 2) Stage-0 OFF conversion (effect A) + pre-registered feasibility gate",
+   "# 3) single arms (each starts from the SAME converted common start)",
+   "#    … other seeds; or run the whole primary matrix:",
+   "# 4) analysis only (independent audits + A/B/C + pre-registered verdict)",
+   "## 12. Evidence for every frozen number in this file",
+   "## 13. What is still blocked (dry-run status)"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/09_multi_arc_ablation/cold_start_off/assignment_diff_vs_baseline.md",
+  "headings": [
+   "# COLD_START_20_HEIGHT_1024 assignment -- diff vs the 18-layer baseline",
+   "## 1. Plane counts (baseline 18 planes -> new 20 planes)",
+   "## 2. Manual groups (fixed)",
+   "## 3. Z1 other (64 C4 opposite orbits, sorted by group_id)",
+   "## 4. Z2 other (whole baseline layer C4 groups remapped)",
+   "## 5. Direction changes",
+   "## 6. Direct routes (interface bodies)",
+   "## 7. Heights and pitch",
+   "## 8. Summary"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/11_figures/final/README.md",
+  "headings": [
+   "# Final figure suite - final best legal 20H layout (G4 progressive chain link 4)",
+   "## Figures",
+   "## Reproduce exactly",
+   "## Data sources (all numbers are read, never invented)",
+   "## Data-quality caveats",
+   "## Stage curve / 21H reference (figures 06 and 07)",
+   "## Regenerate later for the final layout"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/11_figures/final/per_height/README.md",
+  "headings": [
+   "# Per-height 2D routing figures -- 20-height cold-start solution",
+   "## What is drawn (real data only)",
+   "## The two sets",
+   "## Reproduce",
+   "## Source adaptation record",
+   "## Crossing counts are authoritative and verified",
+   "## Files",
+   "## Manifest quick facts"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/12_reports/EXPERIMENT_REPORT.md",
+  "headings": [
+   "# 20-height cold-start rebuild of the 1024-channel 3D optical waveguide router",
+   "## 0. Answer to the question the report must answer",
+   "## 1. What changed physically -- the 20-height configuration",
+   "## 2. How the 21-height chain was reused (no simplified router)",
+   "## 3. Stage-by-stage results (all independently validated)",
+   "### 3.1 From-scratch layer assignment + simulated annealing (stages 02 / 04)",
+   "### 3.2 Complete stage curve",
+   "### 3.3 Native 3D Phase 1 (A/B/C)",
+   "### 3.4 Native 3D Phase 2 (D/E/F)",
+   "### 3.5 G1 / G2a / G2b / G3 (XYZ joint optimisation)",
+   "### 3.6 G4 global joint optimisation (a / b / c-frozen / c-free / d)",
+   "### 3.7 Multi-arc ON/OFF controlled ablation (stage 09)",
+   "## 4. Final state and deliverables",
+   "## 5. Hard engineering constraints (all verified, none relaxed)",
+   "## 6. Honest limitations and open items"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/12_reports/REPRODUCTION.md",
+  "headings": [
+   "# Reproduction: 20-height cold-start rebuild of the 1024-route 3D router",
+   "## 0. Prerequisites and execution model",
+   "## 1. Environment variables that matter",
+   "## 2. Stage 01 -- height configuration metadata (optional, ~5 s)",
+   "## 3. Stage 03 -- fanout-first cold start (A–F), validation, figures",
+   "# A assignment -> B fanout/R15 transitions -> C per-height strict-D56 multi-arc",
+   "#   -> D 3D assembly/world check -> E joint repair -> F final summary",
+   "# independent frozen validator (reheight21.validate21 under the 20H profile)",
+   "# 20 plain + 20 crossing-annotated per-height XY figures (frozen plots21 engine)",
+   "# crossing summary report for the initial layout (plain script, not a driver;",
+   "# run after the figures)",
+   "## 4. Stage 04 -- from-scratch C4-free annealing + joint repair (the 20H \"E5\")",
+   "## 5. Stage 05 -- Native 3D Phase 1 (A/B/C)",
+   "# record-only planar-assembly audit under validate21 (expected exit 1: its",
+   "# 5-part route contract cannot judge mid-path layer changes -- NOT the gate)",
+   "# official Native-3D validator (this is the acceptance gate)",
+   "## 6. Stage 06 -- Native 3D Phase 2 (D/E/F)",
+   "## 7. Stage 07 -- G1 -> G2a -> G2b -> G3 (XYZ joint)",
+   "# terminal A: G1, manual-U frozen (2 rounds x 1200 s wall)",
+   "# terminal B (in parallel): independent cold control, 1 round x 1200 s",
+   "# after both: G2a (2x300 s) -> G2b (1x240 s) -> G3 (1x500 s) in-process",
+   "# frozen router functional validation P0/P1/P2 under the 20H model",
+   "# reports + fair/warm comparison + best_valid + archive",
+   "## 8. Stage 08 -- G4 global ALNS arms (+ progressive chain)",
+   "# first batch (all from the common 1395 start)",
+   "# second batch: equal counted budget (d56 24000 / checks guard 9000), 1800 s wall safety net",
+   "# link 2: G4c_free 700 s from 01_link_best_G4ab (1371) -> 1309, validated",
+   "# link 3 (02b) is a 0-s SPEC-B inheritance and stays pending in the frozen",
+   "# fair_runner, so link 4 is blocked. The delivered run instead launched a manual",
+   "# G4d continuation from link 2 (not part of the A-class matrix):",
+   "## 9. Stage 09 -- multi-arc ON/OFF controlled ablation",
+   "# (1) verify the ON/common start (accepted G3 optimum, 1395) + record its validation",
+   "# (2) deterministic Stage-0 ON -> OFF conversion of the G3 start.",
+   "#     Expected outcome for 20 heights: exit code 4 (OFF start infeasible:",
+   "#     212/213 multi-arc routes converted, residual route 456, 1395 -> 4559,",
+   "#     effect A = +3164). It writes OFF_FEASIBILITY.json +",
+   "#     ABORTED_OFF_INFEASIBLE.json and the protocol forbids running a diluted",
+   "#     OFF arm from this start.",
+   "# (3) cold-start controlled OFF arm: identical cold assignment / seeds /",
+   "#     budgets / validator, only the multi-arc policy differs.",
+   "## 10. Stage 10/12 -- final figures, selection and reports",
+   "# machine-collected final metrics (reads artifacts only, no geometry)",
+   "# best-legal scan (WRITE: only if you want the 10_best_valid freeze; see §12)",
+   "# $PY -m four_side_1024.fanout1024.coldstart20.select_final --apply  # NOT SAFE yet, see §12",
+   "## 11. Verification / regression commands (read-only, no pipeline stage)",
+   "# 21H assignment regression: 0 row mismatches vs the archived assignment; 34/34 invariants",
+   "# 21H path/fingerprint resolution: 711cf910... / 1322 / frozen dirs",
+   "# 21H/20H patch verifiers (read-only)",
+   "# 20H profile sanity: 20 planes, no plane 19, interfaces +0.025/+0.525",
+   "# inspect a stage's validator identity/result (example: G4c-free final)",
+   "## 12. Checkpoints, resumability and known caveats"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/12_reports/final_metrics.md",
+  "headings": [
+   "# 20-height final metrics (machine-collected)"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/12_reports/stage_curve_20h.md",
+  "headings": [
+   "# 20-height experiment: stage curve (independently validated)",
+   "## 21-height historical reference (frozen, read-only)"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/12_reports/validator_report.md",
+  "headings": [
+   "# Independent validator report -- 20-height experiment",
+   "## Final accepted layout (`10_best_valid/`)",
+   "## Validator consistency (positive and negative controls)",
+   "## Every stage's independent validation"
+  ]
+ },
+ {
+  "path": "experiments/COLD_START_20_HEIGHT_1024/README.md",
+  "headings": [
+   "# COLD_START_20_HEIGHT_1024 -- 20-height cold-start rebuild (report materials)",
+   "## Physical change vs the frozen 21-height model",
+   "## Result",
+   "## Contents",
+   "## Key negative/limiting results (reported honestly)",
+   "## Reproduction"
+  ]
+ },
+ {
+  "path": "experiments/CROSSTALK_PREDICTION_20H_1283_1024/README.md",
+  "headings": [
+   "# CROSSTALK_PREDICTION_20H_1283_1024",
+   "## 快速开始",
+   "## 目录",
+   "## 关键约定",
+   "## 主要结论（详见报告）"
+  ]
+ },
+ {
+  "path": "experiments/CROSSTALK_PREDICTION_20H_1283_1024/reports/SIMULATION_REPORT.md",
+  "headings": [
+   "# 20 层 1024 通道三维玻璃光波导的传播损耗与全板光学串扰数值预测",
+   "## 0. 摘要",
+   "## 1. 研究背景与目标",
+   "## 2. 布线方案与输入数据",
+   "## 3. 光学模型",
+   "### 3.1 折射率与横截面",
+   "### 3.2 模式求解",
+   "### 3.3 双波导耦合",
+   "### 3.4 交叉处的局部电磁模型",
+   "### 3.5 传播衰减与串扰指标",
+   "## 4. 数值实现：从局部模型到 1024 条真实路径",
+   "## 5. 长度与传播损耗结果",
+   "## 6. 光学耦合结果",
+   "### 6.1 模式",
+   "### 6.2 耦合系数",
+   "## 7. 全板 1024 通道串扰预测",
+   "### 7.1 交叉的局部电磁结果",
+   "### 7.2 1024×1024 传输矩阵",
+   "### 7.3 分层与热点",
+   "## 8. 几何交叉与光学串扰的关系",
+   "## 9. 参数敏感性",
+   "## 10. 结论与后续算法方向",
+   "## 11. 模型局限与不确定度",
+   "## 12. 复现",
+   "## 13. 结果文件清单"
+  ]
+ },
+ {
+  "path": "experiments/CROSSTALK_PREDICTION_CTP2_20H_1283_1024/README.md",
+  "headings": [
+   "# CTP-2.0 — Literature-Grounded, Multi-Method Validated Full-Board Crosstalk Prediction",
+   "## 头条结果",
+   "## 目录",
+   "## 复现",
+   "## 诚实声明"
+  ]
+ },
+ {
+  "path": "experiments/CROSSTALK_PREDICTION_CTP2_20H_1283_1024/audit/ctp1_anomaly_reproduction.md",
+  "headings": [
+   "# CTP-1.0 四类异常的可复现诊断（数值证据）",
+   "## 0. 结论速览",
+   "## A. FDFD 与 CMT 在小角度处的分歧",
+   "### A.1 运行方式（可复现）",
+   "### A.2 legacy 入射模缺陷（实测）",
+   "### A.3 独立端口分析（多模、离散通量、正确相位参考）",
+   "### A.4 修正后的结果（实测，`audit/a_legacy_vs_corrected.csv`、`a_energy_balance.csv`）",
+   "### A.5 域截断测试（5°）与“小角度并未数值收敛”的证据",
+   "## B. T_through > 1 的确切数值来源与数值底",
+   "### B.1 逐项分解（`audit/b_legacy_terms.csv`）",
+   "### B.2 对照组：`no_cross` 是恒零对照",
+   "### B.3 修正求解器的 90° 噪声底扫描（`audit/b_floor_sweep.csv`）",
+   "### B.4 网格色散（“网格色散”项的数量级）",
+   "### B.5 线性/弱扰动对照（`audit/b_linearity.csv`）",
+   "## C. 50 µm 超模 κ 异常",
+   "### C.1 复现原值",
+   "### C.2 根因：Neumann ghost node 造成非对称矩阵",
+   "### C.3 d 扫描与分辨判据（`audit/supermode_kappa_vs_d.csv`）",
+   "### C.4 哪个 κ 是物理的",
+   "## D. 固定 p 全板模型",
+   "### D.1 传播路径（代码证据）",
+   "### D.2 标定关系（实测 `audit/d_board_scaling.csv`）",
+   "### D.3 能量学",
+   "### D.4 角度信息被彻底丢弃",
+   "## 数值底总结（诚实陈述）",
+   "## 复现清单"
+  ]
+ },
+ {
+  "path": "experiments/CROSSTALK_PREDICTION_CTP2_20H_1283_1024/audit/ctp1_code_audit.md",
+  "headings": [
+   "# CTP-1.0 源码级审计报告",
+   "## 0. 摘要：致命缺陷与影响",
+   "## 1. `src/config.py`",
+   "## 2. `src/modes.py`（2-D 标量弱导模求解）",
+   "## 3. `src/coupling.py`（双波导耦合）",
+   "## 4. `src/crossing.py`（交叉局部电磁模型）——重点",
+   "### 4.1 声称（L1-26）",
+   "### 4.2 实际计算",
+   "### 4.3 致命缺陷：离散入射模（`crossing.py:196-225`）",
+   "### 4.4 端口功率归一化（任务重点）：错在哪、没错在哪",
+   "### 4.5 `crossing_cmt`（L286-306）",
+   "### 4.6 `crossing_born`（L312-366）",
+   "### 4.7 `run_e3.py` 的运行参数（F9）",
+   "## 5. `src/board.py`（全板 1024×1024 传输矩阵）",
+   "## 6. `src/interactions.py`（交叉检测 + 近邻分析）",
+   "## 7. `src/geom3d.py`（三维中心线几何）",
+   "## 8. `src/lengths.py`（长度与传播损耗）",
+   "## 9. `src/dataio.py`（输入校验/序列化）",
+   "## 10. `src/report.py` 与 `reports/SIMULATION_REPORT.md`：声称 vs 实测",
+   "## 11. 缺陷分级与影响面",
+   "## 12. 数值证据索引"
+  ]
+ },
+ {
+  "path": "experiments/CROSSTALK_PREDICTION_CTP2_20H_1283_1024/audit/ctp1_vs_ctp2.md",
+  "headings": [
+   "# CTP-1.0 vs CTP-2.0：定量差异报告",
+   "## 1. 全板指标",
+   "## 2. 局部交叉串扰",
+   "## 3. 耦合系数 κ",
+   "## 4. 跨层 / 非交叉近邻",
+   "## 5. 能量与 T>1",
+   "## 6. 判据/建模差异清单"
+  ]
+ },
+ {
+  "path": "experiments/CROSSTALK_PREDICTION_CTP2_20H_1283_1024/audit/ctp1_vs_ctp2_gap_analysis.md",
+  "headings": [
+   "# CTP-1.0 → CTP-2.0：必须改什么（决策导向）",
+   "## P0（不修则任何全板串扰数字都不可用）",
+   "## P1（决定物理正确性）",
+   "## P2（一致性与可复现性）",
+   "## 哪些 legacy 数字可以安全复用",
+   "## 建议的 CTP-2.0 最小可行路径（按依赖排序）"
+  ]
+ },
+ {
+  "path": "experiments/CROSSTALK_PREDICTION_CTP2_20H_1283_1024/docs/literature_review.md",
+  "headings": [
+   "# 文献综述：1024 通道飞秒激光直写 3-D 玻璃波导阵列串扰（crosstalk）预测的文献依据",
+   "## 0. 一页结论（TL;DR）",
+   "## 1. 检索方法（Search methodology）",
+   "### 1.1 数据库与工具",
+   "### 1.2 主要 query（节选，均为英文原词）",
+   "### 1.3 纳入 / 排除标准",
+   "### 1.4 数量统计（诚实计数）",
+   "## 2. 逐篇精读档案",
+   "### S01 — Adikan et al., *Design and demonstration of direct UV-written small angle X couplers in silica-on-silicon for broadband operation*, Appl. Opt. **45**(24):6113–6118 (2006). DOI [10.1364/AO.45.006113](https://doi.org/10.1364/AO.45.006113)",
+   "### S02 — Hammer, Alhaddad & Förstner, *Hybrid coupled-mode modeling in 3D: perturbed and coupled channels, and waveguide crossings*, JOSA B **34**(3):613–624 (2017). DOI [10.1364/JOSAB.34.000613](https://doi.org/10.1364/JOSAB.34.000613)",
+   "### S03 — Johnson, Thompson & Sahin, *Low-loss, low-crosstalk waveguide crossing for scalable integrated silicon photonics applications*, Opt. Express **28**(9):12498–12507 (2020). DOI [10.1364/OE.381304](https://doi.org/10.1364/OE.381304)",
+   "### S04 — Keil et al., *All-optical routing and switching for three-dimensional photonic circuitry*, Sci. Rep. **1**:94 (2011). DOI [10.1038/srep00094](https://doi.org/10.1038/srep00094)",
+   "### S05 — Ansys Lumerical Knowledge Base, *Waveguide crossing*（官方技术文档，访问于 2026-11-19）",
+   "### S06 — Chiles et al., *Multi-planar amorphous silicon photonics with compact interplanar couplers, cross talk mitigation, and low crossing loss*, APL Photonics **2**(11):116101 (2017). DOI [10.1063/1.5000384](https://doi.org/10.1063/1.5000384)",
+   "### S07 — Bogaerts, Dumon, Van Thourhout & Baets, *Low-loss, low-cross-talk crossings for silicon-on-insulator nanophotonic waveguides*, Opt. Lett. **32**(19):2801–2803 (2007). DOI [10.1364/OL.32.002801](https://doi.org/10.1364/OL.32.002801)",
+   "### S08 — Ma et al., *Ultralow loss single layer submicron silicon waveguide crossing for SOI optical interconnect*, Opt. Express **21**(24):29374–29382 (2013). DOI [10.1364/OE.21.029374](https://doi.org/10.1364/OE.21.029374)",
+   "### S09 — Szameit et al., *Hexagonal waveguide arrays written with fs-laser pulses*, Appl. Phys. B **82**(4):507–512 (2006). DOI [10.1007/s00340-005-2127-4](https://doi.org/10.1007/s00340-005-2127-4)",
+   "### S10 — Amorim, Maia, Alexandre & Marques, *Monolithic Add–Drop Multiplexers in Fused Silica Fabricated by Femtosecond Laser Direct Writing*, J. Lightwave Technol. **35**(17):3615–3621 (2017). DOI [10.1109/JLT.2017.2715118](https://doi.org/10.1109/",
+   "### S11 — Fernandes, Grenier, Herman, Aitchison & Marques, *Femtosecond laser fabrication of birefringent directional couplers as polarization beam splitters in fused silica*, Opt. Express **19**(13):11992–11999 (2011). DOI [10.1364/OE.19.011992](htt",
+   "### S12 — Olivero & Svalgaard, *Direct UV-written broadband directional planar waveguide couplers*, Opt. Express **13**(21):8390–8396 (2005). DOI [10.1364/OPEX.13.008390](https://doi.org/10.1364/OPEX.13.008390)",
+   "### S13 — Baghsiahi, Wang & Selviah, *Optical loss and crosstalk in multimode photolithographically fabricated polyacrylate polymer waveguide crossings*, Proc. SPIE **8988**:898807 (2014). DOI [10.1117/12.2039860](https://doi.org/10.1117/12.2039860)",
+   "### S14 — Gevorgyan & Hovsepyan, *The optical power distribution and scattering losses in symmetric channel waveguide X-junctions*, Opt. Quantum Electron. **23**(5):649–656 (1991). DOI [10.1007/BF00620091](https://doi.org/10.1007/BF00620091)",
+   "### S15 — Zhang et al., *Power loss of X-junction in solid state optical gyrometer simulated by beam propagation method*, Proc. SPIE **5644**:479 (2005). DOI [10.1117/12.570300](https://doi.org/10.1117/12.570300)",
+   "### S16 — Chu & Chaudhuri, *FDTD Simulation of Wave Propagating in Waveguide-Crossings at Large Angle*, OSA topical meeting \"Numerical Simulation and Analysis in Guided-Wave Optics and Optoelectronics\", paper SC3 (1989). DOI [10.1364/GWOE.1989.SC3](h",
+   "### S17 — (题录作者未核验), *An Effective Way of Reducing Waveguide Crossovers using 3D Silica Waveguide*, Kyushu University repository, p.142 (2018). DOI [10.15017/1961324](https://doi.org/10.15017/1961324)",
+   "### S18 — Han et al., *High performance ultra-compact SOI waveguide crossing*, Opt. Express **26**(20):25602–25610 (2018). DOI [10.1364/OE.26.025602](https://doi.org/10.1364/OE.26.025602)",
+   "### S19 — Seok et al., *Large-scale broadband digital silicon photonic switches with vertical adiabatic couplers*, Optica **3**(1):64–70 (2016). DOI [10.1364/OPTICA.3.000064](https://doi.org/10.1364/OPTICA.3.000064)",
+   "### S20 — Chen & Poon, *Low-Loss Multimode-Interference-Based Crossings for Silicon Wire Waveguides*, IEEE PTL **18**(21):2260–2262 (2006). DOI [10.1109/LPT.2006.884726](https://doi.org/10.1109/LPT.2006.884726)",
+   "### S21 — Feng, Li & Fan, *Compact and low cross-talk silicon-on-insulator crossing using a periodic dielectric waveguide*, Opt. Lett. **35**(23):3904–3906 (2010). DOI [10.1364/OL.35.003904](https://doi.org/10.1364/OL.35.003904)",
+   "### S22 — Sun, Yu & Zhang, *Ultra-compact waveguide crossing for a mode-division multiplexing optical network*, Opt. Lett. **42**(23):4913–4916 (2017). DOI [10.1364/OL.42.004913](https://doi.org/10.1364/OL.42.004913)",
+   "### S23 — Lu et al., *Inverse-designed ultra-compact star-crossings based on PhC-like subwavelength structures for optical intercross connect*, Opt. Express **25**(15):18355–18364 (2017). DOI [10.1364/OE.25.018355](https://doi.org/10.1364/OE.25.01835",
+   "### S24 — Nevlacsil et al., *Broadband low loss and ultra-low crosstalk waveguide crossings based on a multimode interferometer for 840 nm operation*, OSA Continuum **3**(2):334 (2020). DOI [10.1364/OSAC.381003](https://doi.org/10.1364/OSAC.381003)",
+   "### S25 — Chang & Zhang, *Silicon-based multimode waveguide crossings*（综述）, J. Phys. Photonics **2**(2):022002 (2020). DOI [10.1088/2515-7647/ab8698](https://doi.org/10.1088/2515-7647/ab8698)",
+   "### S26 — Bamiedakis et al., *Low Loss and Low Crosstalk Multimode Polymer Waveguide Crossings for High-Speed Optical Interconnects*, CLEO 2007, pp.1–2. DOI [10.1109/CLEO.2007.4452523](https://doi.org/10.1109/CLEO.2007.4452523)",
+   "### S27 — Hildén & Shevchenko, *Matrix analysis of high-density arrayed waveguides: Crosstalk suppression by bending*, Phys. Rev. Applied **22**(2):024077 (2024). DOI [10.1103/PhysRevApplied.22.024077](https://doi.org/10.1103/PhysRevApplied.22.024077",
+   "### S28 — Bogaerts & Chrostowski, *Silicon Photonics Circuit Design: Methods, Tools and Challenges*, Laser Photonics Rev. **12**(4) (2018). DOI [10.1002/lpor.201700237](https://doi.org/10.1002/lpor.201700237)",
+   "### S29 — Feit & Fleck, *Light propagation in graded-index optical fibers*, Appl. Opt. **17**(24):3990 (1978). DOI [10.1364/AO.17.003990](https://doi.org/10.1364/AO.17.003990)",
+   "## 3. 横向分析：什么方法用在什么问题上",
+   "### 3.1 四类问题的\"文献默认方法\"",
+   "### 3.2 典型数值设置（能被证实的部分）",
+   "### 3.3 串扰（crosstalk）定义与报告方式（关键差异）",
+   "### 3.4 验证方式（文献怎么做）",
+   "## 4. 弱导玻璃 vs 硅光：哪些数字不能搬，为什么",
+   "## 5. 小角交叉的物理机理：文献说了什么、没说什么",
+   "### 5.1 文献中的角度依赖（可直接引用的部分）",
+   "### 5.2 物理图像（标准耦合模/相位匹配论证，**我们的重构，非某篇论文原文**）",
+   "### 5.3 文献沉默之处（必须声明）",
+   "## 6. 对本项目的直接可用结论 / 不可用结论",
+   "### 可用结论",
+   "### 不可用结论（禁止直接搬用）",
+   "## 7. 未获取到的全文与由此产生的不确定性（诚实清单）",
+   "## 附录 A：全部引用链接（按编号）",
+   "## 附录 B：辅助/背景资料（未入矩阵，仅用于背景阅读）"
+  ]
+ },
+ {
+  "path": "experiments/CROSSTALK_PREDICTION_CTP2_20H_1283_1024/docs/literature_search_log.md",
+  "headings": [
+   "# 文献检索日志（literature search log）",
+   "## 1. 检索批次与命中（web_search）",
+   "## 2. API/数据库请求（关键批处理）",
+   "## 3. 筛查统计",
+   "## 4. 数据质量规则（本次执行）",
+   "## 5. 待办（若后续可访问付费全文）",
+   "## 6. 产出文件"
+  ]
+ },
+ {
+  "path": "experiments/CROSSTALK_PREDICTION_CTP2_20H_1283_1024/docs/method_comparison.md",
+  "headings": [
+   "# CTP-2.0 方法对照与适用边界",
+   "## 1. 求解器清单",
+   "## 2. 每个物理量的方法选择",
+   "## 3. 为什么这样分区：实测依据",
+   "### 3.1 BPM 的上限为什么是 30°",
+   "### 3.2 Born 为什么**不能**作为 10–30° 的主方法",
+   "### 3.3 为什么 FDFD 在倾斜交叉上不可靠",
+   "### 3.4 交叉方向判据（CTP-1.0 缺失）",
+   "## 4. 每一步的误差预算（最坏路径）",
+   "## 5. 没有做到 / 明确做不到的事"
+  ]
+ },
+ {
+  "path": "experiments/CROSSTALK_PREDICTION_CTP2_20H_1283_1024/outputs/fullwave/fullwave_report.md",
+  "headings": [
+   "# 弱导玻璃波导交叉与平行耦合的独立时域全波（FDTD）验证报告",
+   "## 0. 主要结论",
+   "## 1. 求解器与数值方法",
+   "### 1.1 方程与离散",
+   "### 1.2 吸收边界（graded absorber，非 PML）",
+   "### 1.3 激励与端口分析",
+   "### 1.4 anti-alias 有效性",
+   "## 2. 2-D 验证（必须先通过）",
+   "### 2.1 解析模与离散本征模（straight slab）",
+   "### 2.2 FDTD 直波导：传播 217 µm 的 β 测量与损耗",
+   "### 2.3 NumPy 参考实现交叉核对",
+   "## 3. 2-D 交叉（主结果）",
+   "### 3.1 与 FFT-BPM 的比较",
+   "### 3.2 45°–90°（报告为上限）",
+   "### 3.3 能量收支与残差",
+   "## 4. 2-D 平行定向耦合器",
+   "## 5. 3-D 标量 FDTD spot checks",
+   "### 5.1 3-D 直波导 n_eff",
+   "### 5.2 3-D 90° 交叉（本次收尾前未完成，仅给可行性与定量障碍）",
+   "### 5.3 3-D 平行耦合器",
+   "### 5.4 3-D 小角度交叉为何不可行",
+   "## 6. 数值分辨 vs 未分辨（诚实清单）",
+   "## 7. 文件与复现"
+  ]
+ },
+ {
+  "path": "experiments/CROSSTALK_PREDICTION_CTP2_20H_1283_1024/reports/CTP2_REPORT.md",
+  "headings": [
+   "# CTP-2.0：基于文献、多方法交叉验证的 20 层 / 1283 交叉 / 1024 通道全板串扰预测",
+   "## 0. 摘要",
+   "## 1. 输入与冻结校验",
+   "## 2. 文献调研：研究者实际如何计算波导串扰",
+   "## 3. CTP-1.0 源码级审计",
+   "### 3.1 问题 A：FDFD 与 CMT 为什么相差 40 dB 以上",
+   "### 3.2 问题 B：FDFD 为什么 T>1",
+   "### 3.3 问题 C：50 µm 超模 κ 的六个数量级异常",
+   "### 3.4 问题 D：全板串扰矩阵实际使用固定交叉功率",
+   "## 4. 方法体系与验证策略",
+   "## 5. V1：单根波导模式",
+   "## 6. V2：平行双波导耦合",
+   "### 6.1 四条独立途径的 κ(d)（单位 mm⁻¹）",
+   "### 6.2 尾部衰减常数的物理说明",
+   "### 6.3 垂直偏移",
+   "## 7. V3：小角度交叉（1°–10°）",
+   "### 7.1 收敛性（2-D BPM，EIM 结构）",
+   "### 7.2 主要结果（三种方法对照）",
+   "### 7.3 与文献的量级对照",
+   "## 8. V4：中大角度交叉（15°–90°）",
+   "## 9. 独立全波验证",
+   "### 9.1 独立时域全波（子代理 `fullwave`，自研 2-D / 3-D FDTD）",
+   "### 9.1b 独立 FDTD 的自我验证、收敛性与 3-D 可行性（最终版）",
+   "### 9.2 其他全波证据",
+   "## 10. V5：真实三维跨层与非交叉近邻",
+   "## 11. V6：多模与模式转换",
+   "## 12. 1283 次真实交叉的光学映射",
+   "## 13. 全板 1024×1024 传播矩阵",
+   "### 13.1 定义",
+   "### 13.2 名义结果",
+   "### 13.3 分级：基线 / 名义 / 上下界 / 未分辨",
+   "### 13.4 分层与热点",
+   "## 14. 与文献的定量对比",
+   "## 15. 方法选择报告（逐条回答规定问题）",
+   "## 16. 验收清单",
+   "## 17. 局限与不确定度（不隐藏）",
+   "## 18. 图表清单",
+   "## 19. 复现",
+   "## 20. 结果文件清单"
+  ]
+ },
+ {
+  "path": "experiments/G4_CODE_RECOVERY_AUDIT/G4_CODE_RECOVERY_AUDIT.md",
+  "headings": [
+   "# G4 CODE RECOVERY AUDIT",
+   "## 0. 结论摘要",
+   "## 1. 完整备份（第 1 项要求）",
+   "## 2. 原始 1185 实验的准确出处",
+   "### 2.1 可信代码快照",
+   "### 2.2 1185 解的权威标识",
+   "### 2.3 真实链路（**不是单次 G4d**）",
+   "### 2.4 归档内部的三处哈希不一致（必须知道，但不影响解的正确性）",
+   "## 3. 逐文件差异（第 3、4 项要求）",
+   "### 3.1 总表",
+   "### 3.2 函数签名变化",
+   "### 3.3 13 行删除的全部内容（证明无功能删除）",
+   "### 3.4 预算与调度常量（逐值比对，全部未变）",
+   "## 4. 1130 两轮消融是否改变了候选几何或生产行为（第 4 项要求）",
+   "### 4.1 历史多圆弧开关（1130 第一轮）",
+   "### 4.2 最新等预算实验（1130 第二轮）",
+   "### 4.3 全包 mtime 调查（交叉验证）",
+   "## 5. 1130/FINAL 新实验为什么得到约 2203（第 5 项要求）",
+   "### 5.1 起点是主因：同一预算下 OFF 臂的天花板就是 3601",
+   "### 5.2 剩余 881 的逐条分解（FINAL 报告 §7.4 的结论，此处复核）",
+   "### 5.3 链路差异：即使给 FINAL 臂更多预算，它也不是 1185 的那条链",
+   "### 5.4 预算：FINAL 的 ON 臂在计数上限处仍在下降",
+   "## 6. 是否存在真正的 G4 回归错误（第 6 项要求）",
+   "## 7. 历史 1185 归档的独立验证结果（第 7 项要求）",
+   "## 8. 隔离恢复工程（第 6 项要求的位置与状态）",
+   "### 8.1 位置与构成",
+   "### 8.2 复现探针（首段 G4b，原代码 vs 当前代码）",
+   "### 8.3 若要做\"完整链\"复现，正确做法（未执行，等确认）",
+   "# 1) G4c_free：从 G3 1322 起，1800 s，seed 20261104 → 期望 ~1189",
+   "# 2) G4d：从第 1 步的 best_valid 起，1200 s → 期望 ~1185",
+   "## 9. 建议保留与回退的修改清单（第 9 项要求）",
+   "## 10. 与既有结论的更正",
+   "## 11. 复现本审计",
+   "# 1) 备份（若需重做）",
+   "# 2) 提取可信快照（必须关闭 autocrlf）",
+   "# 3) 逐文件差异",
+   "# 4) 链谱系",
+   "# 5) 1185 独立验收（在恢复工程里）",
+   "## 12. 未做 / 待确认",
+   "## 13. 发布记录"
+  ]
+ },
+ {
+  "path": "experiments/G4_CODE_RECOVERY_AUDIT/README.md",
+  "headings": [
+   "# G4_CODE_RECOVERY_AUDIT — 目录说明",
+   "## 目录",
+   "## 三分钟版本"
+  ]
+ },
+ {
+  "path": "experiments/G4_CODE_RECOVERY_AUDIT/trusted_08_code/g4_xyz_joint_1024/08_code/SPEC_G4.md",
+  "headings": [
+   "# G4 — 人工 U 动态重分组与大邻域 XY+Z 联合三维重布（SPEC / 写入契约）",
+   "## 0. 目标（来自任务书）",
+   "## 1. 不可改变的不变量（任何候选/最终解）",
+   "## 2. 共同起点（只读）",
+   "## 3. 共享引擎（Lead 提供，禁止修改）",
+   "### 3.1 联合事务用法（G4c/G4d/组级重布的核心）",
+   "# result: accepted / old_total / total / delta / gain / per_plane / reasons",
+   "### 3.2 预算与记账（公平实验核心）",
+   "## 4. 各臂语义（必须精确实现）",
+   "## 5. 邻域与搜索（G4c/G4d 最低要求）",
+   "## 6. 失败原因分类（所有臂统一字符串键）",
+   "## 7. 独立验收协议",
+   "## 8. 产物与归档",
+   "## 9. 写入范围（避免冲突）",
+   "## 10. 记录要求"
+  ]
+ },
+ {
+  "path": "experiments/G4_MULTI_ARC_ABLATION_FINAL_1024/EXPERIMENT_SPEC.md",
+  "headings": [
+   "# EXPERIMENT_SPEC — G4 平面多段组合圆弧消融（严格共同起点版，1024 通道）",
+   "## 1. 研究问题与假设",
+   "## 2. 三类效果必须分开报告（不得合并）",
+   "## 3. 共同起点（严格相同）",
+   "## 4. 唯一改变的算法因素",
+   "## 5. 候选评价计数的精确语义（同等预算的基础）",
+   "## 6. 冻结的预算",
+   "### 6.1 主实验（等候选评价预算，PRIMARY）",
+   "### 6.2 辅助实验（等墙钟预算，AUXILIARY）",
+   "### 6.3 种子（预先固定）",
+   "## 7. 度量与统计",
+   "### 7.1 每次运行必须记录",
+   "### 7.2 汇总",
+   "### 7.3 归一化对照（必须做）",
+   "## 8. 独立验收协议",
+   "## 9. 预注册判定规则（A / B / C）",
+   "## 10. 明确不做的声明",
+   "## 11. 产物"
+  ]
+ },
+ {
+  "path": "experiments/G4_MULTI_ARC_ABLATION_FINAL_1024/README.md",
+  "headings": [
+   "# G4_MULTI_ARC_ABLATION_FINAL_1024 — 严格共同起点多圆弧消融（1024 通道）",
+   "## 先读哪个",
+   "## 三个数字先记住",
+   "## 目录",
+   "## 硬性门槛（每次运行都逐项检查）"
+  ]
+ },
+ {
+  "path": "experiments/G4_MULTI_ARC_ABLATION_FINAL_1024/RUNBOOK.md",
+  "headings": [
+   "# RUNBOOK — G4 平面多圆弧消融（严格共同起点版，1024 通道）",
+   "## 0. 一句话复现",
+   "# 主实验：等候选评价预算（d56 = 24000），2 臂 × 3 种子，串行",
+   "# 辅助实验：等墙钟（900 s）",
+   "## 1. 环境",
+   "## 2. 数据来源（全部只读）",
+   "## 3. 代码状态（唯一变量之外全部冻结）",
+   "### 3.1 唯一变量",
+   "### 3.2 本实验新增的最小修改（**不影响候选几何**，只影响预算调度与记账）",
+   "## 4. 预算与计数口径",
+   "### 4.1 计数位置（精确）",
+   "### 4.2 冻结预算",
+   "## 5. 正式运行清单",
+   "## 6. 分析与出图命令",
+   "## 7. 复现性说明"
+  ]
+ },
+ {
+  "path": "experiments/G4_MULTI_ARC_ABLATION_FINAL_1024/comparison.md",
+  "headings": [
+   "# comparison.md — 新旧消融结论、因果强度与局限对照",
+   "## 1. 两个实验不是同一个实验",
+   "## 2. 效果分解（三件事必须分开）",
+   "## 3. 数值对照",
+   "### 3.1 历史（只读，未修改）",
+   "### 3.2 本次（严格共同起点）",
+   "## 4. 原有结论有多强？",
+   "## 5. 本次实验加强了什么、仍然缺什么",
+   "## 6. 结论口径（写论文时请照抄这一段）"
+  ]
+ },
+ {
+  "path": "experiments/G4_MULTI_ARC_ABLATION_FINAL_1024/report.md",
+  "headings": [
+   "# G4 平面多段组合圆弧消融实验（最终版，1024 通道）",
+   "## 0. 结论速览",
+   "## 1. 研究问题与预注册假设",
+   "## 2. 实验设计",
+   "### 2.1 共同起点（严格相同）",
+   "### 2.2 唯一改变的算法因素",
+   "### 2.3 预算与计数口径",
+   "### 2.4 种子与统计",
+   "## 3. 结果 A：严格共同起点（主实验，等候选评价预算）",
+   "### 3.1 每个种子",
+   "### 3.2 其他全局指标",
+   "### 3.3 三种成本归一化（回应\"是不是只是干了更多活\"）",
+   "### 3.4 逐层分布（seed 20261104，精确 z 匹配）",
+   "### 3.5 几何复杂度的代价",
+   "## 4. 结果 B：等墙钟辅助实验（900 s）",
+   "## 5. 结果 C：原始起点与转换代价分离（实验二）",
+   "### 5.1 起点与转换后状态（独立复算）",
+   "### 5.2 逐条重放验证（本次新增的独立证据）",
+   "### 5.3 2R 归因（145 / 52）",
+   "### 5.4 转换是否\"作弊\"？——身份、半径、合法性",
+   "## 6. 机制：2R 阈值（实验三）",
+   "### 6.1 参数化语法枚举（不是手绘曲线）",
+   "### 6.2 可行性悬崖（比\"绕远\"更强的结论）",
+   "### 6.3 真实线路案例",
+   "### 6.4 搜索是否真的在\"修复被转换的线路\"？",
+   "## 7. 实验四：全局结果的解释",
+   "### 7.1 三类效果（不得合并）",
+   "### 7.2 搜索过程曲线",
+   "### 7.3 是否优于历史 1185？",
+   "### 7.4 为什么没有到 1185？——逐条分解",
+   "## 8. 七个必答问题",
+   "## 9. 独立验证",
+   "### 9.1 每条最终解的两道独立验收",
+   "### 9.2 关于玻璃边距的口径说明（原有假设，未改变）",
+   "### 9.3 一个被发现的既有实现差异（如实记录）",
+   "## 10. 局限与不可外推",
+   "## 11. 判定",
+   "## 12. 产物与复现"
+  ]
+ },
+ {
+  "path": "experiments/G4_MULTI_ARC_ABLATION_FINAL_1024/results/INDEX.md",
+  "headings": [
+   "# results/ — 所有 ON / OFF 结果索引"
+  ]
+ },
+ {
+  "path": "experiments/G4_MULTI_ARC_ABLATION_FINAL_1024/tables/summary_a1.md",
+  "headings": [
+   "### Auxiliary: equal wall-clock budget (900 s)"
+  ]
+ },
+ {
+  "path": "experiments/G4_MULTI_ARC_ABLATION_FINAL_1024/tables/summary_c1.md",
+  "headings": [
+   "### Primary: equal candidate-evaluation budget (d56 = 24000)"
+  ]
+ },
+ {
+  "path": "experiments/G4_MULTI_ARC_ABLATION_FINAL_1024/validation/summary.md",
+  "headings": [
+   "# 独立验收汇总"
+  ]
+ },
+ {
+  "path": "experiments/G5_ANGLE45_NATIVE3D_20H_1024/00_baseline_audit/baseline_angle_report.md",
+  "headings": [
+   "# G4 基线交叉角度审计 / Baseline crossing-angle audit",
+   "## 1. 全局结果",
+   "## 2. 角度分布",
+   "## 3. 逐层违规",
+   "## 4. 违规冲突图",
+   "## 5. 形态学结论",
+   "## 6. 独立复核"
+  ]
+ },
+ {
+  "path": "experiments/G5_ANGLE45_NATIVE3D_20H_1024/00_baseline_audit/independent_angle_validator/README.md",
+  "headings": [
+   "# Independent G5 crossing-angle validator",
+   "## 1. How to run it",
+   "### 1.1 Self-tests (no baseline needed, exit code 0 = pass)",
+   "### 1.2 Audit of the frozen baseline (reproduces this directory's output)",
+   "### 1.3 Full CLI",
+   "## 2. What is checked (the physical contract)",
+   "## 3. Exactness claims",
+   "## 4. Tolerance policy",
+   "## 5. Outputs",
+   "### `g5_crossing_angles.csv` — every crossing, one row each",
+   "### `g5_angle_validation.json` — summary, per-height stats, histograms, verdict",
+   "### `g5_angle_violations.json` — detail for every failure category",
+   "### `SELFTEST.txt`",
+   "## 6. Calibration result on the frozen G4 baseline",
+   "## 7. Interpretation decisions (documented, not hidden)",
+   "## 8. Self-tests (28 checks, all analytic)",
+   "## 9. Known limits",
+   "## 10. Files in this directory"
+  ]
+ },
+ {
+  "path": "experiments/G5_ANGLE45_NATIVE3D_20H_1024/01_algorithm/constraint_audit/CROSSING_RULE_AUDIT.md",
+  "headings": [
+   "# CROSSING-RULE AUDIT — G5 `theta >= 45 deg` change surface",
+   "## 0. Executive answer (read this first)",
+   "## 1. Scope and method",
+   "## 2. The authoritative chain, end to end",
+   "### 2.1 Validator (final independent verdict) — the frozen 20-height validator",
+   "### 2.2 Search-side candidate legality + global conflict checker (G4/G5 engine)",
+   "## 3. Full inventory",
+   "### 3.1 Group A — the gate itself (live on the G5 path; **must change**)",
+   "#### A1. `four_side_1024/fslw/validate_fslw.py:60-72` — validator constants",
+   "#### A2. `four_side_1024/fslw/validate_fslw.py:104-130` — strict-policy block",
+   "#### A3. `four_side_1024/fslw/validate_fslw.py:1398-1424` — the actual comparison",
+   "#### A4. `four_side_1024/d56/index.py:43-49` + `111-136` — search-side constants and constructor",
+   "#### A5. `four_side_1024/d56/index.py:234-236` — strict dispatch",
+   "#### A6. `four_side_1024/d56/index.py:668-688` — the search-side comparison",
+   "#### A7. `four_side_1024/d56/index.py:704-756` — strict window construction (angle used only as a probe seed)",
+   "#### A8. `four_side_1024/fslw/config.py:22-23` + `96-97` — the single project-wide config knob",
+   "#### A9. `four_side_1024/l3d/world.py:39-49` — candidate-legality index (config-driven)",
+   "#### A10. `four_side_1024/fanout1024/xyzrouter/world_adapter.py:39-42` — **hard-coded** literal",
+   "#### A11. `four_side_1024/fanout1024/layer2d.py:1386-1388` — **hard-coded** literal (2D layer routing)",
+   "#### A12. `four_side_1024/d56/search.py:17-22` — **hard-coded** default cfg",
+   "### 3.2 Group B — duplicated / sibling implementations (same predicate, other modules)",
+   "### 3.3 Group C — a **third independent re-implementation** used as the G4 crosscheck",
+   "### 3.4 Group D — statistics / reporting only (no accept/reject power)",
+   "### 3.5 Group E — dead, legacy or unrelated uses of the same token",
+   "### 3.6 Group F — the other exemptions (small-angle crossings are legal *there*)",
+   "### 3.7 Verbatim snippets for the Group B–F rows",
+   "## 4. Which implementation is authoritative — proof",
+   "### 4.1 Validator: `validate_fslw._evaluate_pair_strict` is the only crossing predicate",
+   "### 4.2 Search: `d56.index.D56Index._evaluate_strict` is the only crossing predicate",
+   "### 4.3 They are two independent implementations that currently agree",
+   "## 5. Task 3 — the `theta_min = 45 deg` change surface",
+   "### 5.1 What is configurable vs hard-coded",
+   "### 5.2 Does the strict-D56 window logic get harder at 45 deg?",
+   "### 5.3 Impact on the frozen solution (measured)",
+   "### 5.4 Places that *count* crossings with the 5 deg rule and would still report a 5–45 deg crossing as legal",
+   "## 6. Consistency requirements for G5 (checklist)",
+   "## 7. Evidence index"
+  ]
+ },
+ {
+  "path": "experiments/G5_ANGLE45_NATIVE3D_20H_1024/01_algorithm/constraint_audit/VALIDATOR_RUNBOOK.md",
+  "headings": [
+   "# VALIDATOR RUNBOOK — run the frozen 20-height validator on an arbitrary run dir",
+   "## 1. TL;DR — the command",
+   "### 1.1 Canonical command (produces the same artefact shape as the frozen `validation.json`)",
+   "### 1.2 Equivalent minimal command (one layer less; same verdict, slightly smaller report)",
+   "## 2. What the validator is, and what it is not",
+   "## 3. Observed runs (all on the same scratch copy)",
+   "## 4. Files it writes",
+   "## 5. Inputs, dependencies, environment assumptions",
+   "## 6. Exit codes and how to read them",
+   "# G5 extra assertion: no crossing below 45 deg",
+   "# and inspect the per-event angles written by the search pipeline, not by the validator:",
+   "#   crossing_stats.json -> crossing_events[].angle_deg  (min must be >= 45)",
+   "## 7. Copy-paste PowerShell (parameterised, run from the project root)",
+   "# ---------------------------------------------------------------- parameters",
+   "# ------------------------------------------------- optional: snapshot run dir",
+   "# ---------------------------------------------------------------- validate",
+   "# ---------------------------------------------------------------- report",
+   "# ---------------------------------------------------------------- evidence",
+   "## 8. Verified evidence in this deliverable"
+  ]
+ },
+ {
+  "path": "experiments/G5_ANGLE45_NATIVE3D_20H_1024/01_algorithm/constraint_audit/probe/README.md",
+  "headings": [
+   "# probe/ — scratch validation probe for the G5 constraint audit",
+   "## Layout",
+   "## Reproduce",
+   "# 1) the angle/window probe (no file changes)",
+   "# 2) the validator (see ../VALIDATOR_RUNBOOK.md §7 for the full parameterised block)"
+  ]
+ },
+ {
+  "path": "experiments/G5_ANGLE45_NATIVE3D_20H_1024/03_best_feasible/README.md",
+  "headings": [
+   "# 03_best_feasible — intentionally empty"
+  ]
+ },
+ {
+  "path": "experiments/G5_ANGLE45_NATIVE3D_20H_1024/05_ctp2_comparison/PIPELINE_G5.md",
+  "headings": [
+   "# Running CTP-2.0 on the G5 geometry — copy, redirection, crossing regeneration, faithfulness",
+   "## 0. Summary of what was built",
+   "## 1. The copy",
+   "## 2. The exact diff",
+   "### 2.1 `src\\ctp2\\params.py` — the only behavioural edit",
+   "### 2.2 `src\\ctp2\\geometry.py` — the silent-fallback trap is closed",
+   "## 3. How the outputs are redirected",
+   "## 4. What is *not* re-run, and why",
+   "## 5. How the crossing list is regenerated",
+   "### 5.1 Why it must be regenerated",
+   "### 5.2 Method — an independent analytic detector",
+   "### 5.3 Schema — what CTP-2.0 actually consumes, and the mapping",
+   "### 5.4 ⚠️ The audit CSV's arc length cannot be used as-is",
+   "### 5.5 The detector is validated on G4 before it is trusted on G5",
+   "## 6. The payload builder",
+   "## 7. Faithfulness proof",
+   "## 8. Runtimes (measured, this machine, `.venv` Python 3.10.11)",
+   "## 9. The frozen trees are untouched",
+   "## 10. Exact commands to re-run after the geometry is finalised",
+   "# ---- the whole G5 run (payload -> crossings -> V5 -> board -> comparison)",
+   "# ---- the same, fully explicit (defaults shown)",
+   "# ---- partial runs",
+   "# ---- a different candidate geometry, isolated from the shipped numbers",
+   "# ---- re-prove the copy is faithful (must stay 36/36, one runtime-only diff)",
+   "# ---- frozen-tree proof and copy diff",
+   "## 11. The model-resolution caveat (must accompany every G5 number)",
+   "## 12. File map",
+   "## 13. Phase B — the actual G5 run (`03_best_partial`)",
+   "### 13.1 What was run",
+   "### 13.2 Headline numbers",
+   "### 13.3 Judgement: real result or floor artifact?",
+   "### 13.4 ⚠️ Provenance anomaly: two different `routes_l3d.json` hashes"
+  ]
+ },
+ {
+  "path": "experiments/G5_ANGLE45_NATIVE3D_20H_1024/05_ctp2_comparison/g5_ctp2_comparison.md",
+  "headings": [
+   "# CTP-2.0 on `G5_ANGLE45_NATIVE3D_20H_1024/03_best_partial` — G4 vs G5",
+   "## 1. Headline comparison",
+   "### 1.1 How much of the G5 improvement is a real model result?",
+   "## 2. Secondary metrics",
+   "## 3. Crossing statistics and angle distribution",
+   "### Angle distribution (same bins as the G5 project's own audit)",
+   "### Kernel resolution status of each crossing",
+   "## 4. Propagation loss (regenerated for G5)",
+   "## 5. Hotspots",
+   "### Residual small-angle events (θ < 45°)",
+   "## 6. Model-resolution caveat (must travel with every G5 number)",
+   "## 7. Geometry anomalies and independent audit agreement",
+   "### 7.1 What changed in the routes (G4 → G5)",
+   "### 7.2 Does the independent audit agree with the regenerated crossings?",
+   "## 8. Reproduce"
+  ]
+ },
+ {
+  "path": "experiments/G5_ANGLE45_NATIVE3D_20H_1024/05_ctp2_comparison/investigation/BASELINE_RERUN.md",
+  "headings": [
+   "# Baseline rerun — E1 geometry parse on the frozen G4 solution",
+   "## 1. How it was run (no frozen file modified)",
+   "### 1.1 The SHA lock, and how it is satisfied without editing the input",
+   "### 1.2 Hash check output (verbatim)",
+   "## 2. Reproduced numbers",
+   "### 2.1 Runtime",
+   "## 3. What E1 does **not** produce (important for the acceptance criteria in the task)",
+   "## 4. Bonus: E2 is geometry-independent and bit-reproducible",
+   "## 5. Read-only compliance check"
+  ]
+ },
+ {
+  "path": "experiments/G5_ANGLE45_NATIVE3D_20H_1024/05_ctp2_comparison/investigation/CTP_PROVENANCE.md",
+  "headings": [
+   "# CTP provenance: which crosstalk model versions actually exist",
+   "## 0. Bottom line",
+   "## 1. Where each version lives",
+   "### 1.1 CTP-1.0 (two byte-identical copies)",
+   "### 1.2 CTP-2.0 — full source, full outputs, present locally",
+   "### 1.3 CTP-2.0 is also on the upstream GitHub repository",
+   "### 1.4 Everything else that was searched (all negative)",
+   "## 2. Which numbers each model produces for the G4 baseline",
+   "### 2.1 CTP-2.0 (this is where the user's numbers come from)",
+   "### 2.2 CTP-1.0 (local, G4)",
+   "### 2.3 Why CTP-1.0's numbers are ~50 dB off — the audit trail already exists",
+   "## 3. Model-version strings that must not be confused"
+  ]
+ },
+ {
+  "path": "experiments/G5_ANGLE45_NATIVE3D_20H_1024/05_ctp2_comparison/investigation/PIPELINE_PARAMETERISATION.md",
+  "headings": [
+   "# Pipeline parameterisation — what must change to run the same optical model on G5",
+   "## 0. Executive summary",
+   "## 1. CTP-1.0 — every place the input geometry is referenced",
+   "### 1.1 Constants that define *where the geometry comes from*",
+   "### 1.2 Crossings are a *derived* quantity — do not inherit them",
+   "## 2. CTP-2.0 — every place the input geometry is referenced",
+   "### 2.1 Constants",
+   "### 2.2 CTP-2.0 has no hash lock — but it also has no crossing detector",
+   "## 3. What exactly must change for `03_best_feasible\\`",
+   "### 3.1 Input payload (blocker #1 — do this first)",
+   "### 3.2 Minimal edit set — CTP-1.0 (2 constants + 2 hash truths)",
+   "### 3.3 Minimal edit set — CTP-2.0 (1 constant, or 0 with a driver)",
+   "# experiments\\G5_...\\05_ctp2_comparison\\run_board_g5.py   (new file, outside both trees)",
+   "# then: routes = G.load_routes(G5 / \"routes_l3d.json\")   <-- explicit path, the only supported override",
+   "### 3.4 Minimal edit set — if you keep CTP-1.0 in the loop",
+   "## 4. Cache / intermediate invalidation",
+   "### 4.1 CTP-1.0",
+   "### 4.2 CTP-2.0",
+   "## 5. Per-stage runtime (measured, this machine)",
+   "### CTP-1.0 (`OpticalWaveguideRouter2D`)",
+   "### CTP-2.0 (`work\\1130-report-materials`)",
+   "## 6. Recommended exact command sequence (no frozen file touched)",
+   "### Step 0 — sandbox mirrors (copies only)",
+   "# (a) CTP-1.0 mirror for the geometry engine only (e1 + e4)",
+   "#    IMPORTANT: \"experiments\" must be the 3rd parent of src\\config.py, i.e. the",
+   "#    mirror root must be $M  ->  $M\\experiments\\CROSSTALK_PREDICTION_20H_1283_1024\\src\\config.py",
+   "#    then PROJECT_ROOT resolves to $M, not to $P.",
+   "# (b) CTP-2.0 mirror (full copy; kernels are reused, nothing is recomputed)",
+   "### Step 1 — build the G5 payload in `03_best_feasible\\`",
+   "# copy the 8 non-routes payload files from G4, keep only routes_l3d.json of G5",
+   "# then drop in the G5 routes_l3d.json and REGENERATE SHA256.json + crossing_stats.json",
+   "### Step 2 — point the mirrors at the new geometry (the only edits, in copies)",
+   "### Step 3 — run",
+   "# 3a geometry: lengths + loss  (0.6 s)",
+   "# 3b crossings + near approaches on G5  (243 s)  <-- the only expensive new step",
+   "# 3c CTP-2.0: near-approach coupling on G5 (21 s) then the board (2 s)",
+   "# 3d G4 reference numbers, for a like-for-like pair, from the *unmodified* G4 outputs",
+   "#    -> work\\1130-report-materials\\...\\outputs\\board\\board_summary_ctp2.json",
+   "### Step 4 — verify before believing",
+   "# crossings really are G5: angle_min must be >= 45 deg, not 5.1538",
+   "# forward-direction rule must still split 1283-ish events",
+   "# and assert: angle_min_deg -ge 45",
+   "### Why a mirror and not an env var"
+  ]
+ },
+ {
+  "path": "experiments/G5_ANGLE45_NATIVE3D_20H_1024/05_ctp2_comparison/investigation/RECOMMENDATION.md",
+  "headings": [
+   "# Recommendation — how to produce a defensible G4-vs-G5 crosstalk comparison",
+   "## 1. Which model to use, and what to call it",
+   "### 1.1 Why CTP-1.0 would actively mislead on G5",
+   "## 2. The physical situation CTP-2.0 will report for G5",
+   "### 2.1 ⚠️ The 45.0° handover artifact — check G5's minimum angle first",
+   "### 2.2 Order of magnitude to expect (floor-limited G5)",
+   "## 3. The defensible claim",
+   "## 4. Physical-model caveats that must accompany the numbers",
+   "## 5. Pre-flight checklist before believing a G5 number",
+   "## 6. One-paragraph summary for the report"
+  ]
+ },
+ {
+  "path": "experiments/G5_ANGLE45_NATIVE3D_20H_1024/07_reports/G5_REPORT.md",
+  "headings": [
+   "# G5 — 1024 通道 20 层原生三维光波导的 45° 最小交叉角硬约束全局优化",
+   "## 0. 结论摘要",
+   "## 1. G4 基线的交叉角度完整审计",
+   "### 1.1 角度分布",
+   "### 1.2 逐层违规",
+   "### 1.3 形态学结论（决定 G5 算法设计）",
+   "### 1.4 独立复核（从零实现的检测器）",
+   "## 2. 45° 硬约束的实现与一致性改造",
+   "## 3. 算法：三个候选族 + 违规驱动搜索",
+   "## 4. 局部修复实验（可行性上界）",
+   "## 5. 全局搜索",
+   "## 5b. 第二轮：共面冲突图 + 换层重分配（突破 134 的关键机制）",
+   "### 5b.1 实现：DSATUR 排序 + 精确三维/D56 过滤的换层重分配",
+   "## 5c. 第三轮：原子批量迁移 + 全局联合层分配",
+   "### 5c.1 `evaluate_batch` / `commit_batch`（原子语义）",
+   "### 5c.2 全局联合层分配（CP-SAT + 几何反馈）",
+   "### 5c.3 面向残余违规的同步修复",
+   "## 6. 独立验收",
+   "## 7. 与 G4 的几何对比",
+   "## 8. 未解决部分的结构性阻挡分析",
+   "## 9. CTP-2.0 光学串扰复算",
+   "# CTP-2.0 on `G5_ANGLE45_NATIVE3D_20H_1024/03_best_partial` — G4 vs G5",
+   "## 1. Headline comparison",
+   "### 1.1 How much of the G5 improvement is a real model result?",
+   "## 2. Secondary metrics",
+   "## 3. Crossing statistics and angle distribution",
+   "### Angle distribution (same bins as the G5 project's own audit)",
+   "### Kernel resolution status of each crossing",
+   "## 4. Propagation loss (regenerated for G5)",
+   "## 5. Hotspots",
+   "### Residual small-angle events (θ < 45°)",
+   "## 6. Model-resolution caveat (must travel with every G5 number)",
+   "## 7. Geometry anomalies and independent audit agreement",
+   "### 7.1 What changed in the routes (G4 → G5)",
+   "### 7.2 Does the independent audit agree with the regenerated crossings?",
+   "## 8. Reproduce",
+   "### 9.1 如何正确解读这 8 dB（独立复核结论）",
+   "## 10. 复现命令",
+   "# 1) 基线审计（G4 的 304 次 <45° 交叉 + 冲突图）",
+   "# 2) 搜索",
+   "# 3) 出件 + 对比表",
+   "# 4) 双验收",
+   "# 5) 图与报告",
+   "## 11. 交付文件"
+  ]
+ },
+ {
+  "path": "experiments/G5_ANGLE45_NATIVE3D_20H_1024/README.md",
+  "headings": [
+   "# G5_ANGLE45_NATIVE3D_20H_1024",
+   "## Headline",
+   "## Layout",
+   "## Reproduction",
+   "## Code"
+  ]
+ },
+ {
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/03_best_feasible/README.md",
+  "headings": [
+   "# 03_best_feasible — G6 FINAL DELIVERABLE (zero sub-45-degree crossings)"
+  ]
+ },
+ {
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/03_best_partial/README.md",
+  "headings": [
+   "# 03_best_partial — best pre-polish SA state (history trace, NOT the deliverable)"
+  ]
+ },
+ {
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/06_reports/G6_REPORT.md",
+  "headings": [
+   "# G6 — 面向 1024 通道 20 高度的交叉角感知 MultiArc 联合退火布线",
+   "## 0. 结论摘要",
+   "## 1. 本轮改变了什么（不是“把贪心换成退火”）",
+   "## 2. 起点与基线（冻结、只读）",
+   "## 3. 早期 MultiArc 生成阶段的角度感知（研究方案 A）",
+   "## 4. G6 退火内核",
+   "### 4.1 状态与邻域",
+   "### 4.2 能量、接受准则与温度调度",
+   "### 4.3 确定性收尾（last-mile polish）",
+   "## 5. 实验与结果",
+   "### 5.1 起点 A：早期构造（研究方案 A）",
+   "### 5.2 起点 B：G5 Warm Start（同一退火内核）",
+   "### 5.3 收尾：从 4 到 0",
+   "### 5.4 邻域消融（实验 B/C/D/E：固定起点、固定种子、固定 1500 移动预算）",
+   "### 5.5 之前卡住的 51 次：逐事件追踪",
+   "## 6. 独立验收",
+   "### 6.1 算法自检（`04_validation/selftest_best_feasible/`）",
+   "## 7. 讨论与限制",
+   "## 8. 交付与复现",
+   "## 9. 关键结论（对应任务书十问）"
+  ]
+ },
+ {
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/REPRODUCTION.md",
+  "headings": [
+   "# G6 复现说明（Reproduction）",
+   "## 0. 环境",
+   "## 1. 冻结基线（只读，仓库已附带）",
+   "# G5 51 违规解：Validator A + B 复核（约 60 s + 2 s）",
+   "# -> A PASS, B FAIL(51), min 6.122694 deg",
+   "## 2. 早期起点（研究方案 A）：角度感知 MultiArc 生成",
+   "# A0 对照：角度盲（复现冻结的 1365 次 <45 度）",
+   "# A1 G6：角度感知 MultiArc 候选选择（1365 -> 1166，-14.6%）",
+   "# 早期解的工程验收（A PASS / B FAIL 1166，中间状态，非最终解）",
+   "# 同一 G6 退火内核从早期起点继续搜索",
+   "## 3. Warm Start（研究方案 B）：G5 51 违规解 + MultiArc 退火",
+   "## 4. 确定性收尾：残余违规穷举修复",
+   "# -> N_bad = 0, hard_issues = 0, reaudit_matches = true",
+   "## 5. 最终双验收（Validator A + B）",
+   "# -> A pass = true, B pass = true, G6_ANGLE45_VALID_PASS = true",
+   "## 6. 算法自检（边界 / 一致 / 回滚 / 重生成）",
+   "# -> 7/7 PASS（含独立验证器 28 项解析自检、44.9/44.999/45.0/45.001/90 边界）",
+   "## 7. 51 次残余追踪 / 图 / 报告",
+   "## 8. 邻域消融（B/C/D/E，固定起点/种子/移动预算）",
+   "## 9. 完整可复现实验清单（实际执行记录）"
+  ]
+ },
+ {
+  "path": "experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/00_frozen_g6/README.md",
+  "headings": [
+   "# 00_frozen_g6 — 冻结的 G6 合法基线（只读）",
+   "## 为什么不用 assignment CSV 的高度",
+   "## 固定性验证"
+  ]
+ },
+ {
+  "path": "experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/06_reports/G7_REPORT.md",
+  "headings": [
+   "# G7 — 固定层分配下的 1024 通道三维光波导交叉数量优化",
+   "## 0. 结论摘要",
+   "## 1. 固定层 + 固定过渡契约",
+   "## 2. 交叉计数与 45° 判据的严格一致性",
+   "## 3. 算法：固定层 MultiArc 模拟退火",
+   "### 3.1 目标函数与接受准则",
+   "### 3.2 邻域（全部固定层）",
+   "## 4. 实验与结果",
+   "### 4.1 实验 A：仅 N1 单线路 MultiArc 退火（8 种子 × 480 s，平面正确版引擎）",
+   "### 4.2 实验 B：N1+N2+N3 多线路联合（4 种子 × 480 s）",
+   "### 4.3 实验 C：N1–N5 热点与整层走廊优化（4 种子 × 480 s）",
+   "### 4.4 决定性阶段：平面正确版引擎的续搜与收尾",
+   "### 4.5 固定层确定性收尾（greedy polish）",
+   "## 5. 20 层交叉分布（优化前后）",
+   "## 6. 科学分析",
+   "### 6.1 交叉下降的归因",
+   "### 6.2 残余交叉的可消除性探针",
+   "### 6.3 实现缺陷与诚实说明（重要）",
+   "## 7. 独立验收",
+   "## 8. 交付与复现",
+   "## 9. 最终问题回答"
+  ]
+ },
+ {
+  "path": "experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/REPRODUCTION.md",
+  "headings": [
+   "# G7 复现说明（Reproduction）",
+   "## 0. 环境",
+   "## 1. 冻结 G6 基线",
+   "# -> True",
+   "## 2. 固定层 MultiArc 交叉优化（主实验）",
+   "# 实验 A：仅 N1",
+   "# 实验 B：N1+N2+N3",
+   "# 实验 C：N1–N5（热点/整层）",
+   "## 3. 固定层确定性收尾",
+   "## 4. 最终验收（A + B + 固定结构）",
+   "# -> A pass, B pass, fixed structure pass, strictly better => G7_FIXED_LAYER_VALID_PASS",
+   "## 5. 分析、图与报告",
+   "## 6. 实际执行记录"
+  ]
+ },
+ {
+  "path": "experiments/R15_BENDING_MODE_MISMATCH_AUDIT/ppt_summary.md",
+  "headings": [
+   "# 组会补充两页",
+   "## 第 1 页｜R15 圆弧基模辐射低于检测限，曲率接头会转换模式",
+   "## 第 2 页｜单模接收需建模再耦合，整板长度模型保留为基线"
+  ]
+ },
+ {
+  "path": "experiments/R15_BENDING_MODE_MISMATCH_AUDIT/report.md",
+  "headings": [
+   "# R15 三维光波导垂直升降的辐射损耗与模式失配",
+   "## 工程判断",
+   "## 1. 冻结对象、参数与几何",
+   "## 2. 本征模与纯圆弧辐射",
+   "### 2.1 两种独立数值离散",
+   "### 2.2 模态结果",
+   "### 2.3 恒曲率传播",
+   "## 3. 曲率接头与单次升降",
+   "## 4. 四组完整结构与一上一下",
+   "## 5. 整板 M0、M1 与 M2",
+   "## 6. 数值可信度与实验验证范围",
+   "## 7. 复现与归档"
+  ]
+ },
+ {
+  "path": "experiments/engineering_feasibility_audit/ppt_summary.md",
+  "headings": [
+   "# 11 月 30 日组会可补充的 4 页",
+   "## 第 1 页｜绝大多数线路只需一上一下",
+   "## 第 2 页｜45°约束下的交叉负荷转移",
+   "## 第 3 页｜R15 升降主要改变基模份额，需验证端口接收条件",
+   "## 第 4 页｜1 mm/s 时理论纯刻写约 43.5 小时"
+  ]
+ },
+ {
+  "path": "experiments/engineering_feasibility_audit/report.md",
+  "headings": [
+   "# 1024 通道三维光波导布线工程可行性复核",
+   "## 1. 实验对象与原始证据",
+   "## 2. 升降结构与逐通道统计",
+   "### 2.1 源码和几何",
+   "### 2.2 统计结果",
+   "## 3. 逐层交叉",
+   "## 4. 真实长度与刻写时间",
+   "## 5. 升降光学损耗",
+   "### 5.1 模型和参考",
+   "### 5.2 单次升降及真实成对结构",
+   "### 5.3 逐通道筛查与可信范围",
+   "## 6. 复现与归档"
+  ]
+ },
+ {
+  "path": "专利/1024三维布线技术交底/公开披露与申请风险清单.md",
+  "headings": [
+   "# 公开披露与申请风险清单",
+   "## 1. 申请日前公开与优先权",
+   "## 2. 创造性、公开充分和权利要求范围",
+   "## 3. 需要取得的人工材料"
+  ]
+ },
+ {
+  "path": "专利/1024三维布线技术交底/多圆弧专利_候选审阅稿/多圆弧_几何算例与申请判断.md",
+  "headings": [
+   "# 多圆弧局部重构几何算例与申请判断",
+   "## 1. 现有实现及真实接入边界",
+   "## 2. 本次局部对照结果",
+   "### 复算步骤",
+   "## 3. 下一组最小真实试验",
+   "## 4. 申请判断与人工确认"
+  ]
+ },
+ {
+  "path": "专利/1024三维布线技术交底/权利要求技术依据与源码映射.md",
+  "headings": [
+   "# 权利要求技术依据与源码映射",
+   "## 1. 权利要求逐项支持",
+   "## 2. 实施例追溯与复现",
+   "## 3. 送审时的用语和缩限"
+  ]
+ },
+ {
+  "path": "专利/交叉冲突图_模拟退火_三维高度分配_正式重写版/附图_10图重绘草稿/图文对应说明.md",
+  "headings": [
+   "# 说明书附图图文对应与数据来源",
+   "## 与说明书的对应关系",
+   "## 20 高度实验数据",
+   "## 图 10 的几何与统计口径",
+   "## 重新生成附图"
+  ]
+ }
+]

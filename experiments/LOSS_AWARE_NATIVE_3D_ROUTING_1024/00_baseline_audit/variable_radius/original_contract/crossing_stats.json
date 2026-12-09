@@ -1,0 +1,169 @@
+{
+ "schema": "vbr_final_crossing_stats_v1",
+ "layout": "V2_multi_radius_s1",
+ "source": ".",
+ "routes_intact": 1024,
+ "routed_bodies": 1110,
+ "failed_bodies": 0,
+ "totals": {
+  "crossings": 1266,
+  "crossing_pairs": 1214,
+  "routes_with_crossings": 647,
+  "max_route_crossings": 17,
+  "p95_route_crossings": 8,
+  "mean_route_crossings": 2.47265625,
+  "min_crossing_angle_deg": 5.70214846
+ },
+ "angle_thresholds": {
+  "lt_15": 57,
+  "lt_30": 123,
+  "lt_45": 264,
+  "lt_60": 973
+ },
+ "per_plane": [
+  {
+   "z_mm": -0.325,
+   "plane_id": 2,
+   "label": "L2",
+   "crossings": 2
+  },
+  {
+   "z_mm": -0.275,
+   "plane_id": 3,
+   "label": "L3",
+   "crossings": 25
+  },
+  {
+   "z_mm": -0.175,
+   "plane_id": 5,
+   "label": "L5",
+   "crossings": 4
+  },
+  {
+   "z_mm": -0.125,
+   "plane_id": 6,
+   "label": "L6",
+   "crossings": 97
+  },
+  {
+   "z_mm": -0.075,
+   "plane_id": 7,
+   "label": "L7",
+   "crossings": 77
+  },
+  {
+   "z_mm": -0.025,
+   "plane_id": 20,
+   "label": "L20",
+   "crossings": 73
+  },
+  {
+   "z_mm": 0.025,
+   "plane_id": 1001,
+   "label": "Z1_INTERFACE",
+   "crossings": 76
+  },
+  {
+   "z_mm": 0.075,
+   "plane_id": 8,
+   "label": "L8",
+   "crossings": 68
+  },
+  {
+   "z_mm": 0.125,
+   "plane_id": 9,
+   "label": "L9",
+   "crossings": 97
+  },
+  {
+   "z_mm": 0.175,
+   "plane_id": 10,
+   "label": "L10",
+   "crossings": 77
+  },
+  {
+   "z_mm": 0.225,
+   "plane_id": 11,
+   "label": "L11",
+   "crossings": 79
+  },
+  {
+   "z_mm": 0.275,
+   "plane_id": 12,
+   "label": "L12",
+   "crossings": 46
+  },
+  {
+   "z_mm": 0.325,
+   "plane_id": 13,
+   "label": "L13",
+   "crossings": 45
+  },
+  {
+   "z_mm": 0.375,
+   "plane_id": 14,
+   "label": "L14",
+   "crossings": 72
+  },
+  {
+   "z_mm": 0.425,
+   "plane_id": 15,
+   "label": "L15",
+   "crossings": 96
+  },
+  {
+   "z_mm": 0.475,
+   "plane_id": 16,
+   "label": "L16",
+   "crossings": 69
+  },
+  {
+   "z_mm": 0.525,
+   "plane_id": 1002,
+   "label": "Z2_INTERFACE",
+   "crossings": 89
+  },
+  {
+   "z_mm": 0.575,
+   "plane_id": 17,
+   "label": "L17",
+   "crossings": 97
+  },
+  {
+   "z_mm": 0.625,
+   "plane_id": 18,
+   "label": "L18",
+   "crossings": 77
+  }
+ ],
+ "crossing_rule": "exact same-physical-plane D56 strict audit (identical definition to the frozen 1283-crossing baseline)",
+ "geometry": {
+  "planar_bodies": 2974,
+  "total_body_length_mm": 148929.276470884,
+  "mean_body_length_mm": 50.077093635,
+  "p95_body_length_mm": 206.79773156784688,
+  "max_body_length_mm": 278.01990816987245,
+  "cumulative_abs_sweep_rad": 2500.048400031,
+  "j_kappa": 150.115164513533,
+  "arc_count": 1800,
+  "radius_histogram": {
+   "15.0": 1211,
+   "17.5": 147,
+   "20.0": 60,
+   "22.5": 65,
+   "25.0": 222,
+   "30.0": 19,
+   "40.0": 17,
+   "50.0": 59
+  },
+  "min_radius_mm": 15.0,
+  "mean_radius_mm": 18.416666666666668
+ },
+ "baseline_reference": {
+  "crossings": 1283,
+  "crossing_pairs": 1221,
+  "routes_with_crossings": 647,
+  "max_route_crossings": 17,
+  "min_crossing_angle_deg": 5.153763467155521
+ }
+}

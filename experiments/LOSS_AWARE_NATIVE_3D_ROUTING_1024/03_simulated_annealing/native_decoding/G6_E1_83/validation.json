@@ -1,0 +1,59 @@
+{
+ "validation_pass": true,
+ "geometry_sha256": "ac4f6d4e60955ef606d101a18747ea330c385b1b422c8c524bb9c223ad0cf0d3",
+ "start": "G6",
+ "minimum_angle_policy_deg": 5,
+ "raw_fixed_R15_validator_pass": true,
+ "raw_violation_kinds": {},
+ "variable_radius_acceptance": false,
+ "radius": {
+  "checks": 3920,
+  "violations": [],
+  "radius_histogram": {
+   "15.0": 3920
+  },
+  "min_radius_mm": 15.0,
+  "pass_": true
+ },
+ "continuity": {
+  "checks": 9265,
+  "violations": [],
+  "pass_": true
+ },
+ "levels": {
+  "checks": 19,
+  "levels": 20,
+  "min_pitch_mm": 0.04999999999999993,
+  "distinct_levels": 20,
+  "unexpected_levels": [],
+  "violations": [],
+  "pass_": true
+ },
+ "changed_frozen_routes": [],
+ "g7_contract": null,
+ "independent_crossings": 10622,
+ "min_3d_clearance_mm": 0.062212557,
+ "optics": {
+  "routes": 1024,
+  "routed_fraction": 1.0,
+  "events": 10622,
+  "pairs": 7719,
+  "min_angle_deg": 5.570342403076007,
+  "mean_db": 1.7019345264143961,
+  "median_db": 1.538746685692426,
+  "p95_db": 3.2863195744214493,
+  "p99_db": 3.965420002962896,
+  "max_db": 5.5364577432960544,
+  "propagation_db": 0.781581492572051,
+  "planar_db": 1.2533982810203792e-05,
+  "lift_db": 0.15887251998081092,
+  "crossing_db": 0.7614679798787242,
+  "eta": 0.6870409881000663,
+  "equivalent_db": 1.6301735264251533,
+  "stress_low_db": 1.3166287579190252,
+  "stress_high_db": 2.0872277609269565,
+  "total_length_mm": 160067.88967875604,
+  "max_length_mm": 306.5110584764628,
+  "mean_length_mm": 156.3162985144102
+ }
+}

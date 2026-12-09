@@ -1,0 +1,13 @@
+fatal: not a git repository (or any of the parent directories): .git
+Traceback (most recent call last):
+  File "C:\Users\lihao\Desktop\Graduation Project\LOSS_AWARE_NATIVE_3D_ROUTING_1024\sources.py", line 55, in <module>
+    source_pack()
+  File "C:\Users\lihao\Desktop\Graduation Project\LOSS_AWARE_NATIVE_3D_ROUTING_1024\sources.py", line 50, in source_pack
+    manifest=dict(python=sys.version,packages={k:importlib.metadata.version(k) for k in ('numpy','scipy','shapely','psutil','matplotlib')},git={k:subprocess.check_output(['git','-C',str(repo),'rev-parse',rev],text=True).strip() for k,repo,rev in [('1217',REPO,'a1577233'),('1130',OLD,'8c753955'),('1109',PROJECT/'work/11.9-second-report-all-work','833a009b'),('engine',ROUTER,'HEAD')]},snapshot_sha256=sha(ROOT/'01_optical_model/source_snapshot.zip'))
+  File "C:\Users\lihao\Desktop\Graduation Project\LOSS_AWARE_NATIVE_3D_ROUTING_1024\sources.py", line 50, in <dictcomp>
+    manifest=dict(python=sys.version,packages={k:importlib.metadata.version(k) for k in ('numpy','scipy','shapely','psutil','matplotlib')},git={k:subprocess.check_output(['git','-C',str(repo),'rev-parse',rev],text=True).strip() for k,repo,rev in [('1217',REPO,'a1577233'),('1130',OLD,'8c753955'),('1109',PROJECT/'work/11.9-second-report-all-work','833a009b'),('engine',ROUTER,'HEAD')]},snapshot_sha256=sha(ROOT/'01_optical_model/source_snapshot.zip'))
+  File "C:\Users\lihao\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 421, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+  File "C:\Users\lihao\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', '-C', 'C:\\Users\\lihao\\Desktop\\Graduation Project\\OpticalWaveguideRouter2D', 'rev-parse', 'HEAD']' returned non-zero exit status 128.

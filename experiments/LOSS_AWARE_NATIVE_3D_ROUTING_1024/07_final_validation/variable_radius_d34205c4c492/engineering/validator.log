@@ -1,0 +1,58 @@
+==============================================================================
+[xyz] G1/G2/G3 independent validation: manual_policy=fully_optimizable
+==============================================================================
+[native3d] validating run_dir=C:\Users\lihao\Desktop\Graduation Project\LOSS_AWARE_NATIVE_3D_ROUTING_1024\07_final_validation\variable_radius_d34205c4c492
+[native3d] baseline_dir=C:\Users\lihao\Desktop\Graduation Project\1217-report-materials\experiments\variable_bend_radius_1024\00_baseline_frozen
+[native3d] out_dir=C:\Users\lihao\Desktop\Graduation Project\LOSS_AWARE_NATIVE_3D_ROUTING_1024\07_final_validation\variable_radius_d34205c4c492\engineering
+[model] source=layer_planes.json planes=20 body=18 interface=2 min_pitch=0.050000
+[assignment] 1024 rows from run
+[routes] 1024 records (1024 routed, 0 failed); baseline 1024 records
+[model] violations=0
+[coverage] routed=1024 identity_mismatches=0 violations=0
+[structure] routes=1024 junctions=3912 max_pos_gap=4.91e-10 max_z_gap=0 max_tangent_gap=1.01e-15 violations=0
+[metadata] native=39 mid=92 excursions=46 violations=0
+[radius] flat_arcs=1802 transitions=1956 min_sampled=14.99999998 violations=576
+[glass] samples=1203480 min_margin=-0.0 violations=0
+[clearance] running independent minimum 3D clearance scan ...
+[clearance] min_3d=0.062212557 violations=0
+[ports] port_pairs=1024 violations=0
+[crossings] events=1278 pairs=1230 violations=0
+[manual_frozen] policy=fully_optimizable 368 manual routes, mismatches=0 violations=0
+[synthetic] running in-memory consistency tests ...
+[synthetic] duckout_L6_L7_L6_accepted                     PASS
+[synthetic] z_offset_49um_rejected                        PASS
+[synthetic] radius_14_rejected                            PASS
+[synthetic] position_discontinuity_1e-3_rejected          PASS
+[synthetic] flat_overlap_rejected                         PASS
+[synthetic] complete_native_route_accepted                PASS
+[synthetic] two_excursions_accepted                       PASS
+[synthetic] 7 tests, 0 failed
+
+Native 3D validation: FAIL
+  run_dir      : C:\Users\lihao\Desktop\Graduation Project\LOSS_AWARE_NATIVE_3D_ROUTING_1024\07_final_validation\variable_radius_d34205c4c492
+  baseline_dir : C:\Users\lihao\Desktop\Graduation Project\1217-report-materials\experiments\variable_bend_radius_1024\00_baseline_frozen
+  routes       : records=1024 routed=1024 failed=0 (native=39, baseline=985)
+  parts        : transitions=1956 mid=92 excursions=46 flat_arcs=1802
+  crossings    : events=1278 pairs=1230 violations=0 heights=20 min_non_crossing=0.086853441
+  vs E5 baseline: 1283 -> 1278 crossings (-5), pairs 1221 -> 1230
+  clearance    : min_3d=0.062212557 (lower bound 0.05)
+  manual frozen: 368 routes, 0 mismatches
+  manual policy: fully_optimizable (0 contract violations)
+  [coverage       ] violations=0 offending_routes=0
+  [structure      ] violations=0 offending_routes=0
+  [native_metadata] violations=0 offending_routes=0
+  [radius         ] violations=576 offending_routes=375
+  [glass          ] violations=0 offending_routes=0
+  [clearance      ] violations=0 offending_routes=0
+  [ports          ] violations=0 offending_routes=0
+  [crossings      ] violations=0 offending_routes=0
+  [manual_frozen  ] violations=0 offending_routes=0
+  [model          ] violations=0 offending_routes=0
+  [synthetic      ] violations=0 offending_routes=0
+  violation_total=576 runtime=21.7s exit_code=1
+[native3d] wrote C:\Users\lihao\Desktop\Graduation Project\LOSS_AWARE_NATIVE_3D_ROUTING_1024\07_final_validation\variable_radius_d34205c4c492\engineering\validation.json
+[native3d] wrote C:\Users\lihao\Desktop\Graduation Project\LOSS_AWARE_NATIVE_3D_ROUTING_1024\07_final_validation\variable_radius_d34205c4c492\engineering\validator_consistency_tests.json
+
+[xyz] manual_policy=fully_optimizable contract_violations=0 validation_pass=False
+[xyz] summary: {"crossing_pairs": 1230, "crossings": 1278, "failed": 0, "mid_transitions": 92, "min_3d_clearance": 0.062212557, "policy": "fully_optimizable", "policy_violations": 0, "routed": 1024, "total_length": 155100.421821, "validation_pass": false, "violations": 576}
+[xyz] wrote C:\Users\lihao\Desktop\Graduation Project\LOSS_AWARE_NATIVE_3D_ROUTING_1024\07_final_validation\variable_radius_d34205c4c492\engineering\validation.json

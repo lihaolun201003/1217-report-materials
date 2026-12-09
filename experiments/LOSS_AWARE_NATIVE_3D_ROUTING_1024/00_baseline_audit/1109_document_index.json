@@ -1,0 +1,2943 @@
+[
+ {
+  "path": "README.md",
+  "headings": [
+   "# 11.9号第二次汇报的所有工作",
+   "## 一、目录结构",
+   "## 二、deepseek 交付文件（推荐先读）",
+   "## 三、研究方法与质量说明",
+   "## 四、未上传文件说明",
+   "## 五、主要参考文献（节选）",
+   "## 六、1024 通道三维布线实验数据（2026-10-30 补充）",
+   "## 七、Z1 多层 / 边缘 / 拓扑优化实验数据（2026-10-30 补充）",
+   "## 八、E1：Z1 优先抬升 + Z2 协同避让 + L6/L7 资源利用实验（2026-10-31 补充）",
+   "## 九、C4-SYMMETRIC：1024 通道严格四元旋转对称多层三维布线（2026-10-31 补充）",
+   "## 十、F1/F2/F3：1024 通道分层策略与邻边专项优化实验（2026-10-31 补充）",
+   "## 十一、F2 reworked：Z1 非对称 + Z2 严格 C4 的真实联合优化（2026-10-31 补充）",
+   "## 十二、全新人工布线 CSV 的 1024 通道多层实验战役（2026-11-01 补充）",
+   "### 输入审计",
+   "### 2D 严格 C4 布线（phase2_2d）",
+   "### 5L–15L 三维层扫（相同 2D 输入、同一 crossing-lift 算法）",
+   "### 角部与 U 型瓶颈（独立分析）",
+   "### 历史方法迁移",
+   "## 十三、Bundle-aware Native 3D Routing 研究（自动线束分组 + 三维联合布线）",
+   "### P0 自动线束分组（已完成）",
+   "### P1 线束级三维走廊与分层",
+   "### P2 Rip-up & Reroute（未突破 992/1024）",
+   "### P3 Native 3D 搜索原型",
+   "### 与旧逐条布线的实际对照（15L，392 布局输入）",
+   "## 十四、修订版 Z2 CSV 实验（1000/1024 新纪录，2026-11-02）"
+  ]
+ },
+ {
+  "path": "chatgpt/docs/research/01_光电路交换与光纤重排调研.md",
+  "headings": [
+   "# OCS 与 Fiber Shuffle：固定三维玻璃互联的应用位置",
+   "## 1. 核心判断",
+   "## 2. OCS 的工作原理与系统层次",
+   "## 3. Google Jupiter 与 Apollo：两个层面分别读",
+   "### 3.1 Jupiter 的网络层结论",
+   "### 3.2 Apollo 的器件层结论",
+   "## 4. Fiber Shuffle 的定义和拓扑",
+   "## 5. 商业方案及反面证据",
+   "## 6. 应用实例A：OCS外围固定映射",
+   "## 7. 应用实例B：AI集群Spine–Leaf固定转置",
+   "## 8. 真正的比较应如何做",
+   "## 本文引用来源"
+  ]
+ },
+ {
+  "path": "chatgpt/docs/research/02_HBM与GPU及CPU互联调研.md",
+  "headings": [
+   "# HBM、GPU、CPU与光互联：层级、通道口径及适用性",
+   "## 1. 应用判断先行",
+   "## 2. HBM结构及产品点",
+   "## 3. 1024位为何不等于1024根光波导",
+   "## 4. 各互联层级必须分开",
+   "## 5. CPO、光中介层、光背板分别是什么",
+   "## 6. 内存池化与存算分离：支持与反证",
+   "## 7. 光传播到底占多少时延",
+   "## 8. 两篇直接光内存研究的准确使用",
+   "## 9. 最终适用性矩阵",
+   "## 本文引用来源"
+  ]
+ },
+ {
+  "path": "chatgpt/docs/research/03_产业技术与光子设计工具调研.md",
+  "headings": [
+   "# 产业、制造技术与光子EDA基础",
+   "## 1. 技术路线必须分开比较",
+   "### 条件完整的数值锚点",
+   "## 2. 飞秒激光直写：对路由真正有影响的物理",
+   "### 工艺参数的证据分工",
+   "## 3. 加工时间必须纳入千通道评价",
+   "## 4. 企业和产品所提供的技术基础",
+   "## 5. 光子EDA能做什么",
+   "## 6. 自动布线研究已覆盖哪些问题",
+   "## 7. 并购时间线的核实与产品归属",
+   "## 8. 可落实的工程工具链",
+   "## 本文引用来源"
+  ]
+ },
+ {
+  "path": "chatgpt/docs/research/04_相关研究对照与创新空间分析.md",
+  "headings": [
+   "# 直接相关工作对照与研究空白审查",
+   "## 分类表",
+   "## 补充的直接方法对照",
+   "## 必须精读的六组工作",
+   "## 假设逐项检验",
+   "## 研究边界的可证伪表达",
+   "## 本文引用来源"
+  ]
+ },
+ {
+  "path": "chatgpt/docs/research/05_研究意义与1024通道论证.md",
+  "headings": [
+   "# 研究意义与1024通道规模论证",
+   "## 1. 建议采用的研究定位",
+   "## 2. 从应用到科研问题的证据链",
+   "## 3. 1024从哪里来：必须分清三种依据",
+   "### 3.1 直接工程数量依据：CPO物理纤数",
+   "### 3.2 应用拓扑依据：32组×32组转置",
+   "### 3.3 算法可扩展性依据",
+   "## 4. 路由复杂度的定量解释",
+   "## 5. 为什么光，为什么玻璃，为什么三维",
+   "## 6. 固定拓扑为什么仍需自动布线",
+   "## 7. 贡献分级：证据、假设、实验",
+   "## 8. 可验收的结果与局限",
+   "## 本文引用来源"
+  ]
+ },
+ {
+  "path": "chatgpt/docs/research/06_毕业论文第一章绪论初稿.md",
+  "headings": [
+   "# 第1章 绪论（初稿）",
+   "## 1.1 研究背景与意义",
+   "## 1.2 国内外研究现状",
+   "### 1.2.1 光互联与固定光学重排",
+   "### 1.2.2 三维玻璃波导及制造技术",
+   "### 1.2.3 自动布线与光子EDA",
+   "## 1.3 现有研究与本课题之间需要解决的问题",
+   "## 1.4 本文研究内容",
+   "## 1.5 论文组织结构",
+   "## 本文引用来源"
+  ]
+ },
+ {
+  "path": "chatgpt/docs/research/07_毕业论文第二章提纲与初稿.md",
+  "headings": [
+   "# 第2章 相关理论与关键技术：详细提纲及段落初稿",
+   "## 2.1 三维玻璃波导的形成与导模",
+   "### 2.1.1 折射率改性与波导截面",
+   "### 2.1.2 模场与端面匹配",
+   "## 2.2 路径表示与三维微分几何",
+   "### 2.2.1 端点、切向与连续性",
+   "### 2.2.2 长度、曲率和扭率",
+   "### 2.2.3 最小距离与体积边界",
+   "## 2.3 弯曲、传播与交叉损耗",
+   "### 2.3.1 统一损耗预算",
+   "### 2.3.2 参数标定实验",
+   "## 2.4 串扰与波导近距耦合",
+   "### 2.4.1 耦合模近似及适用域",
+   "### 2.4.2 三维交叉与测试矩阵",
+   "## 2.5 层分配与真正三维路由",
+   "## 2.6 自动路由基本理论",
+   "### 2.6.1 搜索状态与代价",
+   "### 2.6.2 多路径竞争与局部重布",
+   "### 2.6.3 连通性和几何验证分离",
+   "## 2.7 加工轨迹与运动约束",
+   "## 2.8 评价指标与实验设计",
+   "## 本文引用来源"
+  ]
+ },
+ {
+  "path": "chatgpt/docs/research/08_毕业答辩问答库.md",
+  "headings": [
+   "# 答辩问题库（32问）",
+   "## Q01 这个系统到底有什么用？",
+   "## Q02 1024通道从哪里来？",
+   "## Q03 为什么不是512或2048？",
+   "## Q04 为什么不能用传统光纤？",
+   "## Q05 为什么不直接买已有Shuffle Box？",
+   "## Q06 为什么不用硅光或聚合物波导？",
+   "## Q07 为什么采用玻璃？",
+   "## Q08 为什么需要真正三维？",
+   "## Q09 为什么不能仅使用二维优化？",
+   "## Q10 OCS和本系统有什么关系？",
+   "## Q11 HBM和本系统有什么直接关系？",
+   "## Q12 是否真的能够连接GPU和HBM？",
+   "## Q13 HBM的1024位接口是否对应1024根光波导？",
+   "## Q14 哪些工作已经实现1024及以上通道？",
+   "## Q15 与已有玻璃Shuffle研究有什么区别？",
+   "## Q16 你的创新是否只是软件可视化？",
+   "## Q17 为什么要自动路由？固定拓扑不是画一次就够了吗？",
+   "## Q18 如何证明布线满足物理约束？",
+   "## Q19 如何验证损耗模型？",
+   "## Q20 如何验证三维串扰？",
+   "## Q21 如何判断加工可行性？",
+   "## Q22 加工时间过长怎么办？",
+   "## Q23 算法是否只适用于某一张连接表？",
+   "## Q24 这项工作是科研创新还是工程集成？",
+   "## Q25 最小弯曲半径为什么不能直接引用一篇论文？",
+   "## Q26 怎样与已有EDA工具公平比较？",
+   "## Q27 1024通道是不是有1024×1024条连接？",
+   "## Q28 固定拓扑能实现任意全连接网络吗？",
+   "## Q29 如何证明算法比手工或简单连线更好？",
+   "## Q30 如果几何都合格，为什么还可能加工失败？",
+   "## Q31 光互联能否消除远端内存延迟？",
+   "## Q32 这项课题最终怎样验收，什么结果算尚未完成？",
+   "## 本文引用来源"
+  ]
+ },
+ {
+  "path": "chatgpt/docs/research/09_开题与阶段汇报提纲.md",
+  "headings": [
+   "# 开题／阶段汇报PPT内容安排",
+   "## 关键图表的取材与重绘清单",
+   "## 开题与阶段汇报的不同侧重",
+   "## 本文引用来源"
+  ]
+ },
+ {
+  "path": "chatgpt/docs/research/11_核心事实与证据台账.md",
+  "headings": [
+   "# 核心事实与证据台账",
+   "## E01 Jupiter由Clos向聚合块直接连接演进，OCS+SDN提供动态拓扑",
+   "## E02 论文报告5倍速率/容量、capex降30%、功耗降41%、平均块级路径1.4",
+   "## E03 Palomar为136×136、毫秒量级；代表插损通常<2dB；最大整机功耗108W",
+   "## E04 Shuffle Box为固定被动重排，面向AI/HPC和Spine–Leaf",
+   "## E05 Molex自动FlexPlane制造；系列72–6400纤、1–6RU",
+   "## E06 EZ Shuffle最多256纤，41×84×9.5mm，可堆叠",
+   "## E07 51.2Tb/s、100Gb/s单向lane、512radix示例给1024 Tx/Rx纤",
+   "## E08 传统250µm间距；新研究165µm间距配80µm包层，单排24纤",
+   "## E09 贡献者演示称所讨论3D直写玻璃损耗高于optical-flex",
+   "## E10 IOX论文摘要报告>1024互联、传播0.034dB/cm",
+   "## E11 4芯19µm芯距FI/FO，1550nm，α约0.2dB/cm、0.1dB/facet、组装平均0.63dB",
+   "## E12 Toward over1000为系统目标；原理器件IL2.1dB、XT<-54.2dB",
+   "## E13 256条真3D波导由1×256线阵到16×16阵列；工具约束等光程、半径和间距",
+   "## E14 8路真3D路径匹配已有实制；写入顺序/深度被讨论",
+   "## E15 2021三维FI/FO摘要明确automatic 3D routing",
+   "## E16 2025玻璃3D直写实现folded Clos并表征400Gb/s流量",
+   "## E17 84-channel silica interposer采用激光写入和刻蚀自对准结构",
+   "## E18 121波导fan-out约7dB实测吞吐损耗，约1.7dB是理想耦合估计",
+   "## E19 IOX玻璃连接器工艺：被动对准相对主动对准平均增加0.19dB",
+   "## E20 APR采用x/y/orientation曲率A*，考虑间距、交叉、端口与损耗",
+   "## E21 LiDAR2 v1有1024与8195 nets；部分表格仍有DRV",
+   "## E22 国内JLT2025路由研究多损耗与几何，当前讨论单波导限制",
+   "## E23 2026四路紧凑FI/FO尚未完整组装；1310nm、2.5×2mm²、IL<0.54dB",
+   "## E24 808nm熔石英多扫90° R10mm，最小弯曲损耗1.028dB/cm",
+   "## E25 1152空间芯来自288根4芯MCF；576FIFO为两端合计",
+   "## E26 Intel OCI每方向64×32Gb/s；8纤×8λ；双向8对纤；最远100m",
+   "## E27 HBM2E 16GB、3.2Gb/s/pin、410GB/s；HBM3 6.4Gb/s/pin、819GB/s",
+   "## E28 HBM3E官方>9.2Gb/s、>1.2TB/s、24/36GB",
+   "## E29 HBM4初版JESD270-4已发布；Micron2026-03声称36GB12H量产、>11Gb/s、>2.8TB/s",
+   "## E30 H100 18NVLink/900GB/s双向；当前NVIDIA表Blackwell1800、Rubin3000GB/s",
+   "## E31 PCIe5每lane32GT/s；x16编码后约63.015GB/s单方向",
+   "## E32 CXL4于2025-11发布128GT/s，光连接可经retimer实现",
+   "## E33 Ou2025光HBM为模型：6组×48纤=288，含96TX/96RX/96供光",
+   "## E34 Pond在158工作负载模型/评估中，8–16socket小池给DRAM降7%、性能差1–5%",
+   "## E35 反方强调DIMM容量离散、交换/布线成本、复杂度及调度替代",
+   "## E36 OCM以2纤承载4DDR4通道；1.02pJ/bit与最高5.5倍为模型/仿真",
+   "## E37 femto公开源码支持xyz弯曲与PGM导出",
+   "## E38 光子EDA已有曲线/半径/间距/场模拟/交互路由等能力",
+   "## E39 Zemax完成收购2021-10-01；Ansys完成2025-07-17；OSG/RSoft转Keysight2025-10-17",
+   "## E40 自由成形聚合物光线键合早已有芯片间3D互联实验",
+   "## 理论计算与自行构造：不可标为实验",
+   "## 完整文献与访问清单",
+   "### Jupiter2022",
+   "### Apollo2022",
+   "### Brusberg2025",
+   "### Fanout2026",
+   "### Li2023Review",
+   "### Jiang2021",
+   "### Yoo2016",
+   "### Routing2021",
+   "### Castro2025",
+   "### Djogo2019",
+   "### Thomson2012",
+   "### GlassCPO2023",
+   "### Grenier2023",
+   "### Charles2012",
+   "### Minz2007",
+   "### PROTON2015",
+   "### Deng2025",
+   "### LiDAR2025Formal",
+   "### APR2024",
+   "### LiDAR2025",
+   "### Placement2025",
+   "### Yu2026Compact",
+   "### Xiao2025",
+   "### Kopp2023",
+   "### Matching2021",
+   "### Delay2025",
+   "### OptHBM2025",
+   "### Pond2023",
+   "### AgainstCXL2023",
+   "### OCM2022",
+   "### Rao2016",
+   "### Abali2015",
+   "### CXLIntro2023",
+   "### USConec165",
+   "### Davis1996",
+   "### Gattass2008",
+   "### PhotonicWire2012",
+   "### CorningShuffle",
+   "### MolexShuffle",
+   "### MolexFlex",
+   "### USConecEZ",
+   "### Castro2026",
+   "### CorningFiber",
+   "### CorningPatch",
+   "### IntelOCI2024",
+   "### IntelHotChips2024",
+   "### SamsungHBM2E",
+   "### SKHBM3",
+   "### MicronHBM3E",
+   "### JEDECHBM4",
+   "### MicronHBM4",
+   "### JEDECSPHBM4",
+   "### HopperGuide",
+   "### NVLinkCurrent",
+   "### RubinCurrent",
+   "### PCIE5",
+   "### CXL4",
+   "### CXL4QA",
+   "### LumericalFDE",
+   "### LumericalBent",
+   "### LumericalCompact",
+   "### OpticStudio",
+   "### OptoCompiler",
+   "### OptSim",
+   "### KLayout",
+   "### KLayout25D",
+   "### Gdsfactory",
+   "### IPKISS",
+   "### Femto",
+   "### AnsysZemax2021",
+   "### SynopsysAnsys2025",
+   "### KeysightOSG2025",
+   "### LingThesis2023",
+   "### Brusberg2020Multimode"
+  ]
+ },
+ {
+  "path": "chatgpt/docs/research/12_未决问题与验证清单.md",
+  "headings": [
+   "# 未决问题与补证顺序",
+   "## 1. 优先级最高的缺口",
+   "## 2. 建议先后顺序",
+   "## 3. 不能通过“措辞包装”解决的争议",
+   "## 4. 本项目状态登记模板"
+  ]
+ },
+ {
+  "path": "chatgpt/docs/research/13_重点论文阅读记录.md",
+  "headings": [
+   "# 16篇可访问论文的重点阅读记录"
+  ]
+ },
+ {
+  "path": "chatgpt/docs/research/sources/eda/femto_README.md",
+  "headings": [
+   "## <img src=\"https://mir-s3-cdn-cf.behance.net/project_modules/disp/511fdf30195555.560572b7c51e9.gif\" alt=\"femto logo\" width=\"32\"> Table of Contents",
+   "## Installation",
+   "## Usage",
+   "# SWG",
+   "# MZI",
+   "# CIRCUIT",
+   "# Add waveguides to circuit",
+   "# Make a plot of the circuit",
+   "# Export G-Code file",
+   "## Documentation",
+   "## Issues"
+  ]
+ },
+ {
+  "path": "chatgpt/docs/research/sources/三维玻璃波导证据分类.md",
+  "headings": [
+   "# 玻璃三维互联与路由文献分类、证据抽取记录",
+   "## 最重要的边界结论",
+   "## 分类表",
+   "## 已精读全文的重点记录",
+   "### G05：2016三维设计工具的能力边界",
+   "### G12：玻璃包装性能不只由中心线决定",
+   "### G17：复现应绑定版本",
+   "### G18：2026弯曲工艺的机会与不能混同的指标",
+   "### 工程反面证据：IEEE802.3托管演示",
+   "## 仍需补证的高优先级问题",
+   "## 可复用文件"
+  ]
+ },
+ {
+  "path": "chatgpt/docs/research/sources/光子设计工具证据分类.md",
+  "headings": [
+   "# 光子 EDA 与三维路由：证据分级记录",
+   "## 最影响课题定位的发现",
+   "## 原论文分类",
+   "### EDA-P01：Charles 等，2012，真正三维直写设计与实测",
+   "### EDA-P02：Zhou、Zhu、Gu，2024，APR",
+   "### EDA-P03：Zhou 等，2025，LiDAR 2.0",
+   "### EDA-P04：Deng 等，2025，二维多损耗 A*",
+   "### EDA-P05：Chuang、Chang，2021，匹配约束",
+   "### EDA-P06：Wu 等，2025，时延匹配",
+   "### EDA-P07：Zhou 等，2025，路由感知布局 Apollo",
+   "### EDA-P08：von Beuningen 等，PROTON+",
+   "### EDA-P09：Vanden Kerchove 等，2023，Aurora（排除混淆用）",
+   "### EDA-P10：Ling，2023，ULI路由工具候选（需补全文）",
+   "## 软件及企业原始资料分类",
+   "## 并购事实与准确日期",
+   "## 建议本项目怎样作公平对照",
+   "## 尚待核实"
+  ]
+ },
+ {
+  "path": "chatgpt/docs/research/sources/计算系统互联证据分类.md",
+  "headings": [
+   "# 系统互联资料：证据分类与技术抽取",
+   "## 一、最重要的纠偏",
+   "## 二、HBM与接口资料",
+   "### SYS01 — HBM2E产品基准（B；RCS 6/10）",
+   "### SYS02 — HBM3产品基准（B；RCS 6/10）",
+   "### SYS03 — HBM3E（B；RCS 7/10）",
+   "### SYS04 — HBM4标准与官方可达性（C；RCS 6/10）",
+   "### SYS05 — HBM4量产和样品（B；RCS 7/10）",
+   "### SYS06 — SPHBM4后续标准线索（C；RCS 5/10）",
+   "## 三、光I/O、GPU与协议层级",
+   "### SYS07 — Intel OCI官方演示（B；RCS 9/10）",
+   "### SYS08 — Intel Hot Chips补充（B；RCS 7/10）",
+   "### SYS09 — H100 NVLink（B；RCS 6/10）",
+   "### SYS10 — NVLink4/5/6当前规格（B；RCS 7/10）",
+   "### SYS11 — Rubin产品页与历史版本差异（B；RCS 5/10）",
+   "### SYS12 — PCIe口径（B；RCS 5/10）",
+   "### SYS13 — CXL综述（A；RCS 7/10）",
+   "### SYS14 — CXL4.0（B；RCS 6/10）",
+   "## 四、系统论文精读与正反证",
+   "### SYS15 — 多栈光HBM（A；RCS 9/10）",
+   "### SYS16 — Pond支持性系统证据（A；RCS 8/10）",
+   "### SYS17 — Google反证（A；RCS 9/10）",
+   "### SYS18 — 早期光内存经济性反证（A/C；RCS 7/10）",
+   "### SYS19 — 工作负载特异性支持（A；RCS 7/10）",
+   "### SYS20 — OCM：DDR光内存系统原论文（A；RCS 8/10）",
+   "## 五、可用于报告的计算（均为推导，不是实验）",
+   "## 六、直接应用判断",
+   "## 七、存档完整性"
+  ]
+ },
+ {
+  "path": "chatgpt/docs/research/最终审查记录.md",
+  "headings": [
+   "# 最终审查记录",
+   "## 自动发现的问题",
+   "## 不能由本审查证明的事项"
+  ]
+ },
+ {
+  "path": "chatgpt/docs/research/检索方法与执行记录.md",
+  "headings": [
+   "# 检索方法、访问层级与流程记录",
+   "## 1. 范围与策略",
+   "## 2. 来源、筛选和去重",
+   "## 3. 技能标准流程的适配与未执行部分",
+   "## 4. 重点全文阅读的边界",
+   "## 5. 研究停止条件与质量复核"
+  ]
+ },
+ {
+  "path": "chatgpt/docs/research/阅读指南与文件目录.md",
+  "headings": [
+   "# 1024通道三维玻璃光波导自动布线：研究资料包",
+   "## 核心结论",
+   "## 交付文件",
+   "## 最值得优先读的文献",
+   "## 仍存在的争议与限制"
+  ]
+ },
+ {
+  "path": "deepseek/.work/BRIEF.md",
+  "headings": [
+   "# 共享调研 BRIEF（所有子任务必读）",
+   "## 0. 项目背景",
+   "## 1. 工作目录与文件",
+   "## 2. 风格与诚实性规则（最重要）",
+   "## 3. 已核验的关键事实（可直接引用，不需要重复查）",
+   "### 3.1 OCS / Jupiter（已读全文，PDF: research.google pubtools/6752.pdf）",
+   "### 3.2 玻璃波导 / 1024 通道（关键对照工作）",
+   "### 3.3 HBM / 互联 / 标准",
+   "### 3.4 商业产品",
+   "## 4. 可用的检索工具与配方（在本机 curl 可用！）",
+   "# 1) Crossref 按 DOI 核验元数据（标题/作者/年/卷期页）",
+   "# 2) Crossref 检索（找论文，rows 最多 20）",
+   "# 3) OpenAlex 取摘要/作者/引用数/开放获取链接（支持 | 批量）",
+   "# 4) 取任意网页正文（对 403 的厂商/期刊页有效）；下载 PDF 后用 pypdf 抽文本",
+   "# 5) 用本目录 lib.py 一行取摘要字典",
+   "## 5. 引用格式（统一）",
+   "## 6. 交付质量要求"
+  ]
+ },
+ {
+  "path": "deepseek/.work/audit_final.md",
+  "headings": [
+   "# 交付物清单",
+   "# DOI 可解析性检查（共 163 个 DOI）",
+   "# 禁用/高风险表述扫描",
+   "# 陈旧计算残留扫描",
+   "# 交叉引用检查",
+   "# 完成"
+  ]
+ },
+ {
+  "path": "deepseek/.work/audit_report.md",
+  "headings": [
+   "# 交付物清单",
+   "# DOI 可解析性检查（共 120 个 DOI）",
+   "# 禁用/高风险表述扫描",
+   "# 陈旧计算残留扫描",
+   "# 交叉引用检查",
+   "# 完成"
+  ]
+ },
+ {
+  "path": "deepseek/.work/bib_audit.md",
+  "headings": [
+   "# BibTeX 生成审计"
+  ]
+ },
+ {
+  "path": "deepseek/.work/hbm_draft/02.md",
+  "headings": [
+   "# 02 HBM、GPU/CPU 互联与光互联：分层指标、量化辨析与应用判断",
+   "## 0. 问题界定与结论先行",
+   "## 1. HBM：封装内\"宽而慢\"的并行存储接口",
+   "### 1.1 结构：TSV 堆叠 + 逻辑基片 + 2.5D 中介层",
+   "### 1.2 各代指标表（官方口径优先，推算一律标注）",
+   "### 1.3 \"1024 位\"究竟由什么构成",
+   "### 1.4 PHY 与封装距离限制：位宽是被封装\"逼\"出来的",
+   "## 2. 核心辨析：HBM 的 1024/2048 位接口 ≠ 1024 根光波导",
+   "### 2.1 三种\"通道\"概念必须区分",
+   "### 2.2 换算框架：把带宽拆成\"空间 × 波长 × 速率 × 方向\"",
+   "### 2.3 计算示例 A：把一个 HBM4 堆栈\"搬到光域\"需要多少光通道",
+   "### 2.4 计算示例 B：1024 根波导究竟能承载多少带宽",
+   "### 2.5 为什么\"HBM 1024 位 → 1024 根光波导\"是量纲错误",
+   "### 2.6 可写入论文的规范表述（建议直接采用）",
+   "## 3. GPU/CPU 互联的分层结构与\"禁止跨层比较\"",
+   "### 3.1 分层定义",
+   "### 3.2 各层代表技术的官方指标（按层归档）",
+   "### 3.3 跨层比较的五个陷阱",
+   "### 3.4 归一化示例：把不同层的数字放到同一\"坐标\"上（仅防错，不排名）",
+   "### 3.5 延迟与能耗：为什么必须单独列",
+   "## 4. 光 I/O chiplet、CPO 与光背板",
+   "### 4.1 光 I/O chiplet：把光引擎搬进封装",
+   "### 4.2 CPO：定义、优势与挑战",
+   "### 4.3 玻璃基板与玻璃波导 CPO：与本项目最相关的证据",
+   "### 4.4 光背板与光中介层",
+   "### 4.5 对本项目的含义",
+   "## 5. 内存池化与存算分离：正反证据",
+   "### 5.1 概念分层：先分清\"扩展\"、\"池化\"与\"解耦\"",
+   "### 5.2 支持方证据（官方能力 + 学术评估）",
+   "### 5.3 反方证据（成本、复杂度、效用）",
+   "### 5.4 光的内存互连：研究进展而非量产",
+   "### 5.5 小结",
+   "## 6. B5 应用判断：HBM/GPU/CPU 是否适合本项目直接应用",
+   "### 6.1 判断标准",
+   "### 6.2 逐项判断",
+   "### 6.3 明确结论（B5）",
+   "### 6.4 论文可用与禁用表述",
+   "### 6.5 若必须与 HBM 建立联系，唯一可辩护的写法",
+   "## 7. 局限与待核实",
+   "## 本文件引用文献"
+  ]
+ },
+ {
+  "path": "deepseek/.work/ocs_draft/01.md",
+  "headings": [
+   "# OCS 与 Fiber Shuffle 深度调研",
+   "## 0 摘要与核心结论",
+   "## 1 光路交换（OCS）：原理、实现技术与网络架构",
+   "### 1.1 OCS 的基本原理与技术边界",
+   "### 1.2 实现技术谱系与关键指标",
+   "### 1.3 网络架构与拓扑：从 Clos 到直连 + OCS",
+   "### 1.4 关键工程约束",
+   "## 2 Google Jupiter–Apollo 案例研究",
+   "### 2.1 十年演进的量化结果",
+   "### 2.2 Palomar OCS 的硬件与光路",
+   "### 2.3 DCNI、SDN 与流量/拓扑工程",
+   "### 2.4 经济性与能效",
+   "### 2.5 Apollo：从\"演进\"到\"大规模生产部署\"",
+   "### 2.6 案例的可迁移结论与边界",
+   "## 3 Fiber Shuffle：概念、产品、连接器与研究现状",
+   "### 3.1 定义与语义边界",
+   "### 3.2 产品形态与厂商动向",
+   "### 3.3 连接器与密度：MPO/MT 标准及其扩展",
+   "### 3.4 研究现状：从万芯光纤 shuffler 到玻璃波导 shuffle",
+   "### 3.5 应用场景与真实案例边界",
+   "## 4 三维直写玻璃波导 Shuffle 与传统光纤组件的对比",
+   "### 4.1 三条技术路线",
+   "### 4.2 对比维度与公开证据",
+   "### 4.3 逐项分析",
+   "### 4.4 玻璃波导（尤其是飞秒直写）的不足与风险（必须正视）",
+   "## 5 两个应用实例",
+   "### 5.1 真实案例 A：Google Jupiter/Apollo 的 DCNI 光层（已部署）",
+   "### 5.2 真实案例 B：面向 CPO 的玻璃波导 shuffle 与光纤线束（已公开演示/供货）",
+   "### 5.3 构造示例（非真实部署）：1024 通道三维玻璃波导 shuffle 用于 51.2 Tb/s CPO 交换机",
+   "## 6 是否真的需要 1024 通道？",
+   "### 6.1 \"1024\"的数量级来源",
+   "### 6.2 支持\"需要 1024 量级\"的证据",
+   "### 6.3 反对\"必须 1024 通道\"的证据与限制",
+   "### 6.4 评估与写作建议",
+   "## 7 局限与待核实",
+   "## 本文件引用文献"
+  ]
+ },
+ {
+  "path": "deepseek/.work/refs_pool.md",
+  "headings": [
+   "# A_OCS",
+   "## 2018 | Realization and Application of Large-Scale Fast Optical Circuit Switch for Data Center Networking",
+   "## 2012 | A Petabit Bufferless Optical Switch for Data Center Networks",
+   "## 2006 | A high port-count wavelength-selective switch using a large scan-angle, high fill-factor, two-axis MEMS scanner array",
+   "## 2009 | High-speed optical switch fabrics with large port count",
+   "## 2018 | Design and Verification of Large-Scale Optical Circuit Switch Using ULCF AWGs for Datacenter Application",
+   "## 2012 | Large-Scale Photonic Node Architecture that Utilizes Interconnected Small Scale Optical Cross-connect Sub-Systems",
+   "## 2012 | Low Latency and Large Port Count Optical Packet Switch with Highly Distributed Control",
+   "## 2015 | Optical packet switch with energy-efficient hybrid optical/electronic buffering for data center and HPC networks",
+   "## 2017 | Large-Scale Optical Switch Utilizing Multistage Cyclic Arrayed-Waveguide Gratings for Intra-Datacenter Interconnection",
+   "## 2009 | Large Scale, All-Fiber Optical Cross-Connect Switches for Automated Patch-Panels",
+   "## 2015 | Virtual Machine Migration over Optical Circuit Switching Network in a Converged Inter/Intra Data Center Architecture",
+   "## 2017 | Toward exa-scale optical circuit switch interconnect networks for future datacenter/HPC",
+   "## 2019 | Dual-Buffer-Based Optical Datacenter Switch Design",
+   "## 2017 | Realization and Application of Large-scale Fast Optical Circuit Switch for Data Center Networking",
+   "## 2014 | Novel large-port-count optical-switch architecture for optical interconnection in datacenter",
+   "## 2021 | Acceleration and Efficiency Warranty for Distributed Machine Learning Jobs over Data Center Network with Optical Circuit Switching",
+   "## 2020 | High-Throughput Optical Circuit Switch for Intra-Datacenter Networks Based on Spatial Super-Channels",
+   "## 2010 | A hybrid NoC combining SDM-based circuit switching with packet switching for real-time applications",
+   "## 2017 | Hybrid Circuit and Packet Switching SDM Network Testbed Using Joint Spatial Switching and Multi-Core Fibers",
+   "## 2006 | Virtual topology reconfiguration on optical WDM networks considering traffic grooming",
+   "## 2014 | A 256-Radix Crossbar Switch Using Mux-Matrix-Mux Folded-Clos Topology",
+   "## 2013 | Seamlessly transformable hybrid packet and circuit switching for eff icient optical networks",
+   "## 1997 | Optical smart-pixel-based Clos crossbar switch",
+   "## 2014 | High degree optical cross-connect based on multicast switch",
+   "## 2015 | 1.3 μm SDN-enabled Optical Packet Switch Architecture for High Performance and Programmable Data Center Network",
+   "## 2015 | Large-Port-Count MEMS Silicon Photonics Switches",
+   "## 2015 | An optical circuit switching network architecture and reconfiguration schemes for datacenter",
+   "## 2014 | Modular Hybrid Dilated Mach-Zehnder Switch with Integrated SOAs for Large Port Count Switches",
+   "## 2016 | Experimental demonstration of 2,160×2,160 optical circuit switch for intra-datacenter networking",
+   "## 2025 | Three-Stage Optical Circuit Switch Architectures for Intra-Datacenter Networking",
+   "## 2014 | DyCaPPON: Dynamic circuit and packet passive optical network",
+   "## 2015 | Large Scale Optical Cross-connect: architecture, performance analysis, and feasibility demonstration",
+   "## 2022 | Traffic Tolerance of Nanosecond Scheduling on Optical Circuit Switched Data Center Network",
+   "## 2018 | OCBridge: An Efficient Topology Reconfiguration Strategy in Optical Data Center Network",
+   "## 2017 | Highly Reliable Large-Scale Optical Cross-Connect Architecture Utilizing MxM Wavelength-Selective Switches",
+   "## 2015 | Large port count optical switch systems for future datacenters",
+   "## 2016 | Investigation of Dynamic Optical Crosstalk Performance of a Large-Scale 3D MEMS Optical Circuit Switch",
+   "## 2005 | Cost Effective High Voltage Driver for Large Channel Count Optical MEMS Switch Applications",
+   "## 2018 | Large-Scale Optical Circuit Switch Architecture for Intra-Datacenter Networking",
+   "## 2021 | FSS:A Fast Switch System Based on AWGR for Optical Datacenter Network",
+   "## 2013 | Novel flat datacenter network architecture based on scalable and flow-controlled optical switch system",
+   "## 2019 | Cross-layer hybrid and optical packet switching",
+   "## 2009 | Self-management of hybrid optical and packet switching networks",
+   "## 2008 | Optical Packet Switching and Optical Burst Switching",
+   "## 1994 | Optical cross-connect system using photonic switch matrices",
+   "## 2018 | Intra-Data Center Network Optimization by Means of Application-Based Traffic Modeling and Optical Circuit Switching",
+   "## 2013 | MMTD net -A Novel Optical Circuit Switch Architecture for Data Center Networks",
+   "## 2013 | Flow controlled scalable optical packet switch for low latency flat data center network",
+   "## 2020 | Large Port Count Optical Switch Photonic Integrated Circuits",
+   "## 2025 | Mercury: A Reconfigurable Datacenter Network with Collaborative Optical Timeslot Switching and Optical Circuit Switching",
+   "## 2008 | A demonstration of 280Gbps hybrid optical network testbed combining circuit and packet switching [PDF Not Yet Available In IEEE Xplore]",
+   "## 2009 | Dynamic virtual topology reconfiguration algorithms for WDM optical networks",
+   "## 2004 | Applying optical reconfiguration on ATM switch fabrics",
+   "## 2023 | Reconfiguration Penalty-Aware Topology Control in Optical Communication Satellite Networks",
+   "## 2015 | Large-scale optical switch with simplified sub-switch connections for datacenter application",
+   "## 2002 | A sub-grouped wavelength conversion switch architecture for scalable and large-capacity optical cross-connect",
+   "## 2022 | Stratosphere: A Fast Virtual Circuit Switch Layer for Data Center Network",
+   "## 2021 | Experimental Demonstration of a Nanoseconds Optical Switch based Disaggregated Data Center Network",
+   "## 2011 | optical integrated circuit filter-coupler-switch-modulator",
+   "## 2020 | FOSphere: A Scalable and Modular Low Radix Fast Optical Switch Based Data Center Network",
+   "## 2015 | Silicon Photonic MEMS Switch: A New Path to High Port Count Switches",
+   "## 2006 | All-optical controllable 4×4 photonic switch matrix with scale-up capability for large-port-count optical cross connects",
+   "## 2023 | Fast and high-port-count optical switch using electro-optic silicon-photonic switch and filter circuit",
+   "## 2016 | Low-loss and large-scale optical switch utilizing asymmetric-port-count cyclic AWGs",
+   "## 2026 | High-port-count optical circuit switch architecture enabling IM/DD transmission through static chromatic dispersion compensation",
+   "## 2024 | 11,520×11,520 Optical Circuit Switch for Intra- and Inter-datacenter Converged Networks",
+   "## 2024 | Intra-datacenter Optical Circuit Switch Architecture with Multi-band Transmission Technologies",
+   "## 2023 | Optical Switch Architecture for Intra-datacenter Networks",
+   "## 1982 | Hybrid Techniques: Combining Circuit and Packet Switching",
+   "## 2014 | Hybrid access network architecture for datacenter based on asynchronous optical packet switching",
+   "## 1982 | Circuit Switching/Message Switching/Packet Switching—A Quick Comparison",
+   "## 1982 | Hybrid gridnet :",
+   "## 1982 | Quantitative Tradeoffs—Packet, Circuit, and Message Switching",
+   "## 2008 | Optical packet switching",
+   "## 2002 | Scalable Electro-optical Clos Switch Architectures",
+   "## 2017 | Topology-Adaptive Reconfigurable Network with Optical Circuit Switch for HPC Systems",
+   "## 2002 | A terabit electro-optical Clos switch architecture",
+   "## 2025 | Thermoelectric Generator Circuit With Tree Topology and Evolutionary Reconfiguration",
+   "## 1989 | Self-Routing Optical Switch Using Ring Topology",
+   "## 1994 | 18 kW Switch Mode Rectifier Circuit Topology",
+   "## 2004 | The effect of optical cross connect switch time in interdomain all-optical network",
+   "## 2003 | Switch element reliability required to maintain large-scale photonic cross-connect switch reliability",
+   "## 2016 | How the multiflow property with multicast switch-based optical cross-connect improves superchannel economics",
+   "# A_Shuffle",
+   "## 2012 | Optical Interconnect Opportunities in Supercomputers and High End Computing",
+   "## 2007 | Integration technologies for pluggable backplane optical interconnect systems",
+   "## 2014 | Three-Dimensional Molded Interconnect Devices (3D-MID)",
+   "## 1974 | Nd-glass laser with three-dimensional optical waveguide",
+   "## 2006 | Array waveguide evanescent ribbon coupler for card-to-backplane optical interconnects",
+   "## 1980 | Parametric difference frequency generation in a three-dimensional LiNbO3 optical waveguide",
+   "## 1998 | Design of an optical interconnect for photonic backplane applications",
+   "## 2011 | Shuffle Exchange Network in Multistage Interconnection Network: A Review and Challenges",
+   "## 2018 | Multimode and single-mode fiber compatible graded-index multicore fiber for high density optical interconnect application",
+   "## 2006 | Three Dimensional Optical Interconnect on Organic Circuit Board",
+   "## 2011 | Photolithography-free polymer optical waveguide arrays for optical backplane bus",
+   "## 1990 | Polymer Waveguide-Based Optical Backplane for Fine-Grained Computing",
+   "## 2011 | MPO-type single-mode multi-fiber connector: Low-loss and high-return-loss intermateability of APC-MPO connectors",
+   "## 2010 | Design and performance of ultra-high-density optical fiber cable with rollable optical fiber ribbons",
+   "## 2020 | Fabrication and transmission of optical polymer waveguide backplane for high - performance computers",
+   "## 2008 | High-density and Low-cost 10-Gbps x 12ch Optical Modules for High-end Optical Interconnect Applications",
+   "## 2002 | Fiber Optic Cabling",
+   "## 2017 | High-Capacity Transmission Using High-Density Multicore Fiber",
+   "## 2014 | High Density Optical Interconnects for High Performance Computing",
+   "## 2007 | Optical Backplane Connectors Using Three-Dimensional Waveguide Arrays",
+   "## 2006 | Demonstration of high-speed transmission through waveguide-embedded optical backplane",
+   "## 1988 | Three‐dimensional finite‐element formulation for deterministic waveguide problems",
+   "## 2017 | MCF-enabled Ultra-High-Density 256-core MT Connector and 96-core Physical-Contact MPO Connector",
+   "## 2012 | Polymer optical waveguide-based bi-directional optical bus architecture for high-speed optical backplane",
+   "## 2014 | Polymer waveguide with tunable optofluidic couplers for card-to-backplane optical interconnects",
+   "## 2015 | Ultra low crossing loss meshed waveguide based on polynorbornene for backplane architecture",
+   "## 2006 | High-performance self-routing algorithm for multiprocessor systems with shuffle interconnections",
+   "## 2005 | Design of a compact alignment tolerant optical interconnect for photonic backplane applications",
+   "## 2003 | Optimal routing in the shuffle-exchange networks for multiprocessor systems",
+   "## 1995 | Novel stepped ferrule for angled convex polished optical-fiber connector",
+   "## 2011 | Fiber and Copper Cabling in Data Centers",
+   "## 2021 | DATA CENTER TELECOMMUNICATIONS CABLING AND TIA STANDARDS",
+   "## 2002 | Fiber optic cables",
+   "## 2003 | Microresonator fabrication and integration for high density chip to chip optical interconnect",
+   "## 2013 | Low-loss optical interlayer transfer for three-dimensional optical interconnect",
+   "## 1982 | Nonlinear optical phenomenon in a three‐dimensional LiNbO<sub>3</sub> optical waveguide",
+   "## 2022 | 84-fiber MPO connector employing solid refractive index matching material formed on perpendicular polished MT ferrule end",
+   "## 1986 | Optical fiber interconnect to a single-mode laser diode",
+   "## 2015 | High-density multi-lane connectivity for optical interconnect",
+   "## 2005 | Flip chip mountable optical waveguide amplifier for optical backplane systems",
+   "## 2025 | Athermal Polymer Arrayed Waveguide Grating Router for Optical Backplane",
+   "## 2012 | A simple card to backplane polymeric optical high speed interconnect coupler for computer motherboards",
+   "## 1996 | &lt;title&gt;Compact and extensible optical interconnect module for a free-space optical backplane&lt;/title&gt;",
+   "## 1993 | &lt;title&gt;Graded index polymer channel waveguide array for backplane optical interconnects&lt;/title&gt;",
+   "## 2018 | Three Dimensional Silicon Optical Waveguide Structure Bent by Ion Implantation for Surface Coupling",
+   "## 2016 | Optical see-through head mounted type Maxwellian display using waveguide and holographic optical element",
+   "## 1994 | Comparison between optical interconnection processors: folded perfect-shuffle versus three-dimensional butterfly",
+   "## 2021 | Efficient bidirectional marching solver for optical propagation in three-dimensional waveguide structures",
+   "## 1991 | Optoelectronic Shuffle-Exchange Network for Multiprocessor Architectures",
+   "## 2026 | To Shuffle or not to Shuffle: Auditing DP-SGD with Shuffling",
+   "## 2011 | Shuffle Exchange Network in Multistage Interconnection Network: A Review",
+   "## 2002 | Symmetrically multi-connected optical WAN network architectures: Multi-dual ring connected and multi-shuffle connected shuffle networks",
+   "## 2021 | FIBER CABLING FUNDAMENTALS, INSTALLATION, AND MAINTENANCE",
+   "## 2014 | Data Center Telecommunications Cabling",
+   "## 2002 | Optical fiber theory",
+   "## 2024 | 96-Core MPO-APC Connector using 4-core fiber with SMF Standard Insertion Loss Grade",
+   "## 2017 | Novel MT/MPO Single-Mode Multifiber Connector Technologies for Optical Fiber Communications",
+   "## 2014 | High Bandwidth Density Optical Interconnect Using Rectangular Array Multicore Fiber",
+   "## 2008 | High-Density Optical Interconnect Based on Precisely Fabricated Mirror Attached Waveguide",
+   "## 2025 | High Speed Optical Interconnect Technologies for AI/ML Applications",
+   "## 2011 | high-density interconnect system",
+   "## 2026 | High Density Interconnect for a High Pin Count Optical IC",
+   "## 2013 | Optical Interconnect for Volume Servers",
+   "## 2007 | Compact waveguide array connectors for optical backplane",
+   "## 2004 | Optical PCB using waveguide-embedded backplane",
+   "## 2013 | A polymer waveguide-based 40 Gb/s optical bus backplane for board-level optical interconnects",
+   "## 2004 | Integrated silicon optical bench with passive alignment features for three-dimensional optical interconnect",
+   "## 1998 | Optical Fabrication of Three-Dimensional Waveguide Structures in Photorefractive Material. Optical Fabrication of Three-Dimensional Waveguide Structures in Photorefractive Material.",
+   "## 2015 | Vectorial and Three‐Dimensional Beam Propagation Techniques",
+   "## 2005 | Surface mount connectors with three-dimensional waveguide arrays for board-to-board optical interconnects",
+   "## 1992 | Optimization of the alignability of planar-optical backplane interconnect packages",
+   "## 1993 | High-speed optical interconnect for backplane applications",
+   "## 2005 | Plastic-Based Passive Optical Alignment",
+   "## 1989 | Optical backplane interconnect switch for data processors and computers",
+   "## 2003 | Optical backplane interconnect for data processors",
+   "## None | Monolithic Plasmonic Waveguide Architecture for Passive and Active Optical Circuits",
+   "## 2013 | Shuffle",
+   "## 1985 | Token bus interconnection network for tightly-coupled multiprocessor systems",
+   "## 2020 | Bag Shuffle",
+   "## 2009 | Shuffle Network Switching Networks",
+   "## 2020 | Side Shuffle",
+   "## 2020 | Ickey Shuffle",
+   "## 2014 | Straight-Leg Shuffle",
+   "## 2014 | Timed Shuffle",
+   "## 2002 | Fiber optic communications and the data cabling revolution",
+   "## 2005 | Shuffle Along",
+   "## 2017 | Cabling",
+   "## 2002 | Attenuation within optical fiber",
+   "## 2002 | Abbreviations",
+   "## 2002 | Optical fiber highways",
+   "## 2002 | Index",
+   "## 2002 | Preface",
+   "## 1991 | Accurate measurement of structural parameters of single fiber connector ferrule",
+   "## 1995 | Optical fiber, fiber coating, and connector ferrule geometry :",
+   "## 1984 | Optical Connector using a press-shaped ferrule",
+   "## 2005 | Fibre optic connector interfaces",
+   "## 2002 | Fibre optic connector interfaces",
+   "## 2006 | Fibre optic connector interfaces",
+   "## 2015 | Fibre optic connector interfaces",
+   "## 2001 | Fibre optic connector interfaces",
+   "## 2015 | Multi-core fiber connector using V-groove ferrule",
+   "# B_HBM",
+   "## 2017 | HBM (High Bandwidth Memory) DRAM Technology and Architecture",
+   "## 2009 | Integrated GHz silicon photonic interconnect with micrometer-scale modulators and detectors",
+   "## 2014 | HBM: Memory solution for bandwidth-hungry processors",
+   "## 2022 | Hello bytes, bye blocks",
+   "## 2023 | Memory Pooling With CXL",
+   "## 2024 | Present and Future, Challenges of High Bandwith Memory (HBM)",
+   "## 2018 | Welcome to zombieland",
+   "## 2020 | ThymesisFlow: A Software-Defined, HW/SW co-Designed Interconnect Stack for Rack-Scale Memory Disaggregation",
+   "## 2022 | Enabling CXL Memory Expansion for In-Memory Database Management Systems",
+   "## 2017 | Datacenter Interconnect and Networking: from Evolution to Holistic Revolution",
+   "## 2005 | Design of a High-Speed Optical Interconnect for Scalable Shared-Memory Multiprocessors",
+   "## 2019 | Beyond 1Tb/s Datacenter Interconnect Technology: Challenges and Solutions (Invited)",
+   "## 2025 | Electronic Chip Package and Co-Packaged Optics (CPO) Technology for Modern AI Era: A Review",
+   "## 2022 | SPACX: Silicon Photonics-based Scalable Chiplet Accelerator for DNN Inference",
+   "## 2022 | Evaluating Emerging CXL-enabled Memory Pooling for HPC Systems",
+   "## 2007 | Optical Interconnect Opportunities for Future Server Memory Systems",
+   "## 2023 | A Case Against CXL Memory Pooling",
+   "## 2002 | Development of JEDEC standard thermal measurement test boards",
+   "## 2015 | Electrical performance of high bandwidth memory (HBM) interposer channel in terabyte/s bandwidth graphics module",
+   "## 2014 | High-Bandwidth Memory Interface",
+   "## 2004 | RAPID: Reconfigurable and Scalable All-Photonic Interconnect for Distributed Shared Memory Multiprocessors",
+   "## 2014 | An exact measurement and repair circuit of TSV connections for 128GB/s high-bandwidth memory(HBM) stacked DRAM",
+   "## 1995 | Maximizing Memory Bandwidth for Streamed Computations",
+   "## 2014 | A Reconfigurable and Redundant Optically-Connected Memory System using a Silicon Photonic Switch",
+   "## 2012 | Optical Interconnect Architecture for Servers using High Bandwidth Optical Mid-plane",
+   "## 2016 | Advanced Modulation for Datacenter Interconnect",
+   "## 2019 | High Bandwidth Memory (HBM) and High Bandwidth NAND (HBN) with the Bumpless TSV Technology",
+   "## 2024 | Design and Analysis of Twin Tower High Bandwidth Memory (HBM) Architecture for Large Memory Capacity and High Bandwidth System",
+   "## 2002 | High-speed, high-bandwidth DRAM memory bus with crosstalk transfer logic (XTL) interface",
+   "## 2016 | Bandwidth allocation in the NEPHELE hybrid optical interconnect",
+   "## 2017 | Efficient Bandwidth Allocation in the NEPHELE Optical/Electrical Datacenter Interconnect",
+   "## 2023 | Machine Learning Accelerators in 2.5D Chiplet Platforms with Silicon Photonics",
+   "## 2024 | Synchronization for CXL Based Memory",
+   "## 2015 | High bandwidth memory interface design based on DDR3 SDRAM and FPGA",
+   "## 2010 | Performance Evaluation of a Multicore System with Optically Connected Memory Modules",
+   "## 2018 | Techno-Economic Evaluations of 400G Optical Interconnect Implementations for Datacenter Networks",
+   "## 1996 | Development of JEDEC standard thermal measurement test boards",
+   "## 2016 | FFT-based universal filtered multicarrier technology for low overhead and agile datacenter interconnect",
+   "## 2021 | Signal Integrity Design and Analysis of a Spiral Through-Silicon Via (TSV) Array Channel for High Bandwidth Memory (HBM)",
+   "## 2016 | Silicon Photonics for Microwave Photonics Applications",
+   "## 2009 | Silicon photonic interconnect with micrometer-scale devices",
+   "## 2020 | Efficient TSV Fault Detection Scheme For High Bandwidth Memory Using Pattern Analysis",
+   "## 2020 | Evaluating the JEDEC Standard JEP173, Dynamic R<sub>DSON</sub> Test Method for GaN HEMTs",
+   "## 2025 | On-Package Memory with Universal Chiplet Interconnect Express (UCIe): A Low Power, High Bandwidth, Low Latency and Low Cost Approach",
+   "## 2025 | Optically Connected Multi-Stack HBM Modules for Large Language Model Training and Inference",
+   "## 2026 | Unlocking the Potential of Co-Packaged Optics in AI and HPC: Opportunities and Challenges",
+   "## 2005 | Design of a high-speed optical interconnect for scalable shared memory multiprocessors",
+   "## 2012 | Optically-Connected Memory with Error Correction for Increased Reliability in Large-Scale Computing Systems",
+   "## 2014 | Scalability of silicon photonic enabled optically connected memory",
+   "## 2018 | Optically connected and reconfigurable GPU architecture for optimized peer-to-peer access",
+   "## 2021 | Electrical design challenges in High Bandwidth Memory and Advanced Interface Bus interfaces on HD-FOWLP technology",
+   "## 2005 | Reproducibility of JEDEC Standard Current and Voltage Ramp Test Procedures for Thin-Dielectric Breakdown Characterization",
+   "## 2016 | Design of the printed circuit board for board level drop impact base on the JEDEC standard",
+   "## 2011 | Wavelength-Striped Multicasting of Optically-Connected Memory for Large-Scale Computing Systems",
+   "## 2021 | Optical Interconnect Ecosystems and Challenges in Co-Packaged Optics",
+   "## 2024 | Photonic Chiplet Integration on Optical Interposer: Can Hybrid Bonding Realize Passive Optical Coupling?",
+   "## 2017 | Reconfigurable All-Photonic Inter-Rack Interconnect for Data-Centers",
+   "## 2022 | Tutorial: HBM DRAM and 3D Stacked Memory",
+   "## 1996 | IEEE Standard for High-Bandwidth Memory Interface Based on Scalable Coherent Interface (SCI) Signaling Technology (RamLink)",
+   "## 2004 | JEDEC - 2004 ROCS Workshop (formerly the GaAs REL Workshop) Proceedings - Cover",
+   "## 2002 | Development of the JEDEC forced convection standard",
+   "## 2002 | Bulk synchronous parallel computing using a high bandwidth optical interconnect",
+   "## 2025 | Metal interconnection of high bandwidth memory in wafer level packaging",
+   "## 2023 | Loopback Interconnect Datacenter Optical Network for Intra- and Inter-Pod Switching in Datacenters",
+   "## 2024 | High-Density MDM-WDM Silicon Photonic Transmitter Chiplet Based on MRMs and Dual-Mode GC for Single-Fiber 4×56-Gbps Signaling",
+   "## 2022 | High Throughput Memory with Silicon Photonics in Chiplet-based Architectures for Irregular Workloads",
+   "## 2025 | Optical Pitch Transformer Chiplet: Enhancing Packaging Beachfront Density",
+   "## 2014 | Silicon Photonics 8×8 Broadband Optical Switch",
+   "## 2025 | Compute-Enabled CXL Memory Expansion for Efficient Retrieval Augmented Generation",
+   "## 2026 | Compute Express Link (CXL): a new high-speed interconnect standard for server memory expansion",
+   "## 2022 | A reconfigurable rack-scale interconnect architecture based on PCIe fabric",
+   "## 2013 | TSV Interface for DRAM",
+   "## 2024 | Optimizing High Bandwidth Memory (HBM) Wafer Surface Treatment: Navigating Cleaning Challenges",
+   "## 2026 | Challenges and Innovations in High-Bandwidth DRAM: The Case for Z Angle Memory",
+   "## 2016 | Signal and Power Integrity Design of 2.5D HBM (High Bandwidth Memory Module) on SI Interposer",
+   "## 2012 | Session 2 overview: High-bandwidth DRAM &amp; PRAM: Memory subcommittee",
+   "## 2026 | Power Distribution Network (PDN) Design and Analysis for Multi-Stack 3D Heterogeneous Integrated High Bandwidth Memory (3D-HI-HBM) Module",
+   "## 2024 | Memory Chip-to-Chip Integration for High Bandwidth Memory Processor Interface",
+   "## 2013 | Tutorial: High-Bandwidth Memory Interface Design",
+   "## 2013 | Transceiver Design",
+   "## 2013 | Clock Generation and Distribution",
+   "## 2025 | Time-Efficient Eye-Opening Estimation Method for High-Bandwidth Memory Interface Design with Equalizers",
+   "## 2017 | Design and SI/PI analysis of high bandwidth memory (HBM) interface in 2.1D system in package",
+   "## 2013 | An Introduction to High-Speed DRAM",
+   "## 2022 | Overcoming Design Challenges for High Bandwidth Memory Interface with CoWoS",
+   "## None | Video for Evaluating the JEDEC Standard JEP173, Dynamic R&lt;inf&gt;DSON&lt;/inf&gt; Test Method for GaN HEMTs",
+   "## 2004 | JEDEC",
+   "## 2006 | JEDEC and IPC release tin whisker acceptance testing standard and mitigation practices guideline",
+   "## 2002 | Low cost multi-chip modules based on single and double sided chip-on-board modules following Jedec standard specifications",
+   "## 2024 | A Burn-In-Test Based on a Modified JEDEC Thermal Cycling Standard for Carbon Nanotube Based Thermal Interface Material",
+   "## 2025 | Applicability Evaluation of IPC-JEDEC-9707 Standard for Bend Testing on Large CPU Sockets vs. Classical BGA Components",
+   "## 2005 | Tales of the JEDEC Knight",
+   "## 2004 | [Blank page]",
+   "## 2012 | High-bandwidth optical interconnect technologies for next-generation server systems",
+   "## 2017 | Computing architectures exploiting optical interconnect and optical memory technologies",
+   "## 2026 | Configurable Hierarchical Wafer scale Switch Architecture for Scalable High-Bandwidth Interconnect Systems",
+   "## 2020 | A Hybrid Two-Segment Microring Structure Combining Optical Pre-Emphasis and Modulation for High Bandwidth Electronic-Optical Interconnect",
+   "## 2018 | High-Speed Ge/Si Electro-Absorption Optical Modulator for High-Bandwidth Optical Interconnect",
+   "## 2000 | Realisation and application of a parallel high-bandwidth interconnect over a single multimode fibre by angle division multiplexing",
+   "## 2025 | Design Space Exploration of a Direct Cached Memory Access Controller Optimized for HBM Memory Systems using TAPRE-HBM",
+   "## 2026 | Silicon photonics PAM4 modulator for optically connected memory links",
+   "## 2026 | Silicon photonics PAM4 modulator for optically connected memory links (Erratum)",
+   "## 2025 | Demonstration of Optically Connected Disaggregated Memory with Nonblocking Switch Based on Dual-Microring Resonators",
+   "## 2005 | Optically Connected Processing Cores",
+   "## 2022 | Optical Interconnect Technologies for Datacenter Networks",
+   "## 2024 | LIDON: Loopback interconnect datacenter optical network",
+   "## 2022 | Discrete Multitone for Metro Datacenter Interconnect",
+   "## 2016 | Collisions free scheduling in the NEPHELE hybrid electrical/optical datacenter interconnect",
+   "## 2022 | Flexible Data Center Interconnect Based on Optical Aggregation and Electrical Disaggregation",
+   "## 2025 | Overview of advanced optical interconnect technologies, processes, and equipment in co-packaged optics",
+   "## 2026 | Workload-aware co-thermal optimization of photonic placement in co-packaged optics",
+   "## 2024 | None",
+   "## 2026 | Photonic Interconnects &amp; Co-Packaged Optics",
+   "## 2025 | Co-Packaged Optics (CPO) Technology for Modern AI Era: A Review",
+   "## 2023 | None",
+   "## 2024 | SABIC to Demo Resins Suited for Micro-Lens Arrays in Co-packaged Optics",
+   "## 2025 | LC<sup>2</sup>PO: Linear Coherent Co-packaged Optics for Scaling AI Infrastructure",
+   "## 2026 | Low-Loss Optical Interconnect Designs in Optimized Glass for Co-Packaged Optics",
+   "## 2026 | Photonic Fabric™ Chiplets for Co-Packaged Optics in AI Data Centers",
+   "## 2025 | Demonstration of Co-Packaged Optics Assembly for Fiber-Based Optical Interconnect",
+   "## 2025 | High-Density Optical Packaging Technology for Co-Packaged Optics",
+   "## 2025 | Optical Streaming Links: A New Architecture for Chiplet to Chiplet Communication",
+   "## 2025 | Optical Pitch Transformer Chiplet for Glass Interposer: Concept and Feasibility Study",
+   "## None | Silicon photonic chiplet-based CPU/GPU system design",
+   "## 2010 | Silicon Photonics: The Enabling Technology for Green Optical Processing",
+   "## 2018 | Integrated silicon photonics for quantum optical communications (Conference Presentation)",
+   "## None | Hybrid Silicon photonics based on magneto-optical materials",
+   "## 2025 | Enabling 3D Heterogeneous Integration of Silicon Photonics Chiplet Through UBM-Free Au-SnAg Bonding for 2Tb/s Optical Interconnects",
+   "## 2024 | Synergizing CXL with Unified Memory for Scalable GPU Memory Expansion",
+   "## 2023 | COMPSYS 2023 Invited Speaker Efficient Resilience Training of Large-Scale Recommendation Models using CXL Persistent Memory Pooling",
+   "## 2026 | IBEX: Internal Bandwidth‑Efficient Compression Architecture for Scalable CXL Memory Expansion",
+   "## 2025 | PAMM: Adaptive Memory Management for CXL-/UB-Based Heterogeneous Memory Pooling Systems",
+   "## 2024 | Is CXL the Way Forward for Server Memory?",
+   "## 2026 | CXL-Tracer: Accurate, Full-System Memory Tracing on Commercial Hardware via CXL Memory",
+   "## 2025 | Evaluating CXL Memory Pooling for Scalable LLM Inference",
+   "## 2023 | Design, Modeling, and Analysis of Memory Allocation Policies for Rack-Scale Memory Disaggregation",
+   "## 2021 | None",
+   "## 2017 | Enabling high performance rack-scale optical switching through global synchronisation",
+   "## 2025 | Discrete Harmonic Attractors in Multi-Scale Coherent Systems: From Photonic Magnetic Torque to Cryptographic Memory Architecture",
+   "## 2026 | A Flexible-Topology Rack-Scale Interconnect Architecture for Heterogeneous LLM Workloads",
+   "## 2025 | Discrete Harmonic Attractors in Multi-Scale Coherent Systems: From Photonic Magnetic Torque to Cryptographic Memory Architecture",
+   "## 2017 | EMI: A Rack-scale Memory Interconnection Network Architecture",
+   "## None | Integrated photonic and plasmonic circuits for optical interconnect applications",
+   "## None | Plasmo-photonic integrated circuits for interconnect and sensing applications"
+  ]
+ },
+ {
+  "path": "deepseek/.work/rw_citation_verification.md",
+  "headings": [
+   "# 04_Related_Work_Comparison.md 引用核验报告",
+   "## 0. 结论摘要（先看这里）",
+   "## 1. 核验方法（可复现命令）",
+   "# 1) Crossref 逐条核验（41 条 DOI，每条间隔 1 s 防 429；脚本已写入 rw_04_crossref.json）",
+   "# 输出：Low-Loss Three-Dimensional Fan-in/Fan-out Devices for Multi-Core Fiber Integration",
+   "#       ['Optical Fiber Communication Conference (OFC) 2021'] {'date-parts': [[2021]]}",
+   "# 2) OpenAlex 摘要（用于逐条比对关键数字）",
+   "# 3) Ling 2021 摘要原文独立复核（经 r.jina.ai 取 Optica 摘要页；PDF 仍不可得）",
+   "# 输出：We demonstrate a 3D fan-in/fan-out device for multi-core fiber integration",
+   "#        fabricated by ultrafast laser inscription using an automatic 3D waveguide routing algorithm.",
+   "# 4) 关键全文核验（arXiv 预印本，用于 LiDAR 规模/运行时间）",
+   "# 输出：<title>[2505.17239] LiDAR 2.0: Hierarchical Curvy Waveguide Detailed Routing ...</title>",
+   "## 2. 总体统计",
+   "## 3. 参考文献逐条核验（表 A，42 条）",
+   "## 4. 正文关键声明与原文对照（表 B，44 条）",
+   "## 5. 发现的问题（按严重度）",
+   "### 5.1 严重（3 条，必须改）",
+   "### 5.2 中等（4 条）",
+   "### 5.3 轻微（5 条）",
+   "## 6. 与 task-4 验收项的符合性检查",
+   "## 7. 补充与修订清单（详见 `.work/rw_missing_refs.md`）",
+   "## 8. 待核实（无法在本次解决）",
+   "## 9. 附：核验脚本与中间数据"
+  ]
+ },
+ {
+  "path": "deepseek/.work/rw_draft/04_draft.md",
+  "headings": [
+   "# 04 直接相关论文对照与创新空间（relatedwork-researcher 独立草稿，供 Lead 合并）",
+   "## 0. 检索范围、纳入标准与证据分级",
+   "### 0.1 检索策略",
+   "### 0.2 一条必须坚持的区分",
+   "## 1. 直接相关论文对照总表（20 项）",
+   "### 1.1 五条结构性观察",
+   "## 2. 逐篇十问（20 篇）",
+   "### 2.1 器件与工艺（6 篇）",
+   "### 2.2 三维结构与扇出（5 篇）",
+   "### 2.3 自动布线、EDA 与系统（9 篇）",
+   "## 3. 十个假设的逐条检验",
+   "### H1 需求假设：1024 量级通道数是当前 AI/HPC 光互连的真实系统需求。",
+   "### H2 二维不足假设：二维平面布线无法支撑 1024 通道，因此必须采用真三维。",
+   "### H3 三维收益假设：真三维布线相比二维能减少交叉并降低损耗。",
+   "### H4 低损耗假设：飞秒直写玻璃波导能达到 1024 通道互连所需的损耗水平。",
+   "### H5 损耗模型假设：已有可用损耗模型能支撑自动布线的代价函数。",
+   "### H6 EDA 空白假设：现有公开 EDA/布线工具不支持\"大尺寸＋真三维＋fs-laser 工艺约束＋加工路径输出\"的自动布线。",
+   "### H7 自动化增益假设：自动布线相对人工设计能显著提升规模、可布率或设计效率。",
+   "### H8 计算可行性假设：10³ 规模的三维多约束自动布线可在可接受时间内完成。",
+   "### H9 加工时间假设：1024 通道 fs 直写的加工时间在可接受范围（小时—数十小时）。",
+   "### H10 技术路线假设：玻璃波导 Shuffle 相对光纤 Shuffle 具有密度/成本优势，且与 CPO 封装兼容。",
+   "## 4. 三类贡献评估（系统/算法/物理）",
+   "### 4.1 系统类：面向 1024 通道的\"连接表→三维路径→损耗评估→加工路径\"工具链",
+   "### 4.2 算法类：三维曲率约束搜索与可标定物理代价",
+   "### 4.3 物理类：深度相关损耗、三维交叉/串扰模型、加工时间模型",
+   "### 4.4 三类贡献的边界（哪些只是工程集成）",
+   "## 5. \"空白\"的精确表述与差异化定位",
+   "### 5.1 可以说的空白（附检索边界）",
+   "### 5.2 不能说的空白（有直接反例）",
+   "### 5.3 与四类最近工作的定位差异",
+   "### 5.4 论文/答辩建议表述（三条）",
+   "## 6. 局限与待核实",
+   "## 本文件引用文献"
+  ]
+ },
+ {
+  "path": "deepseek/.work/rw_draft/part1.md",
+  "headings": [
+   "# 04 直接相关论文对照与创新空间（relatedwork-researcher 独立草稿，供 Lead 合并）",
+   "## 0. 检索范围、纳入标准与证据分级",
+   "### 0.1 检索策略",
+   "### 0.2 一条必须坚持的区分",
+   "## 1. 直接相关论文对照总表（20 项）",
+   "### 1.1 五条结构性观察"
+  ]
+ },
+ {
+  "path": "deepseek/.work/rw_draft/part2.md",
+  "headings": [
+   "## 2. 逐篇十问（20 篇）",
+   "### 2.1 器件与工艺（6 篇）",
+   "### 2.2 三维结构与扇出（5 篇）",
+   "### 2.3 自动布线、EDA 与系统（9 篇）",
+   "## 3. 十个假设的逐条检验",
+   "### H1 需求假设：1024 量级通道数是当前 AI/HPC 光互连的真实系统需求。",
+   "### H2 二维不足假设：二维平面布线无法支撑 1024 通道，因此必须采用真三维。",
+   "### H3 三维收益假设：真三维布线相比二维能减少交叉并降低损耗。",
+   "### H4 低损耗假设：飞秒直写玻璃波导能达到 1024 通道互连所需的损耗水平。",
+   "### H5 损耗模型假设：已有可用损耗模型能支撑自动布线的代价函数。",
+   "### H6 EDA 空白假设：现有公开 EDA/布线工具不支持\"大尺寸＋真三维＋fs-laser 工艺约束＋加工路径输出\"的自动布线。",
+   "### H7 自动化增益假设：自动布线相对人工设计能显著提升规模、可布率或设计效率。",
+   "### H8 计算可行性假设：10³ 规模的三维多约束自动布线可在可接受时间内完成。",
+   "### H9 加工时间假设：1024 通道 fs 直写的加工时间在可接受范围（小时—数十小时）。",
+   "### H10 技术路线假设：玻璃波导 Shuffle 相对光纤 Shuffle 具有密度/成本优势，且与 CPO 封装兼容。"
+  ]
+ },
+ {
+  "path": "deepseek/.work/rw_draft/part3.md",
+  "headings": [
+   "## 4. 三类贡献评估（系统/算法/物理）",
+   "### 4.1 系统类：面向 1024 通道的\"连接表→三维路径→损耗评估→加工路径\"工具链",
+   "### 4.2 算法类：三维曲率约束搜索与可标定物理代价",
+   "### 4.3 物理类：深度相关损耗、三维交叉/串扰模型、加工时间模型",
+   "### 4.4 三类贡献的边界（哪些只是工程集成）",
+   "## 5. \"空白\"的精确表述与差异化定位",
+   "### 5.1 可以说的空白（附检索边界）",
+   "### 5.2 不能说的空白（有直接反例）",
+   "### 5.3 与四类最近工作的定位差异",
+   "### 5.4 论文/答辩建议表述（三条）",
+   "## 6. 局限与待核实",
+   "## 本文件引用文献"
+  ]
+ },
+ {
+  "path": "deepseek/.work/rw_missing_refs.md",
+  "headings": [
+   "# 04 文件补充/修订清单（可直接粘贴 · 供 Lead 合并）",
+   "## 一、必补文献（3 条，缺 1 条则 task-4 验收不通过）",
+   "### 1. [Urata2023] Google Apollo——OCS 大规模生产部署（**task-4 强制项，04 现缺**）",
+   "### 2. [Yeary2023] 玻璃基板 CPO（102.4 Tb/s）",
+   "### 3. [Skryabin2024] fs 直写低损耗多扫描波导（0.07 dB/cm + 0.2 dB/facet + 25 通道干涉仪）",
+   "## 二、建议补文献（10 条，提升证据密度）",
+   "## 三、须修订的既有条目（4 条，old → new）",
+   "### 3.1 [Yu2025] → [Yu2026]（年份与标签统一）",
+   "### 3.2 [Weigel2024]（表内年份 2023 → 2024）",
+   "### 3.3 [Nash2010]（删除过时备注）",
+   "### 3.4 [Zhou2025b]（标【摘要】→【全文】，并补规模数据）",
+   "## 四、三处\"严重问题\"的替换文本",
+   "### 4.1 替换 S1（规模表述）",
+   "### 4.2 替换 S2（Corning 证据边界）",
+   "### 4.3 补 S3（Google Apollo：新增段落 + 总表行）",
+   "## 五、可补入正文的定量增强（已有文献，不新增 DOI）",
+   "## 六、引用格式与核验记录"
+  ]
+ },
+ {
+  "path": "deepseek/docs/research/01_光交换与光纤重排调研.md",
+  "headings": [
+   "# OCS 与 Fiber Shuffle 深度调研",
+   "## 0 摘要与核心结论",
+   "## 1 光路交换（OCS）：原理、实现技术与网络架构",
+   "### 1.1 OCS 的基本原理与技术边界",
+   "### 1.2 实现技术谱系与关键指标",
+   "### 1.3 网络架构与拓扑：从 Clos 到直连 + OCS",
+   "### 1.4 关键工程约束",
+   "## 2 Google Jupiter–Apollo 案例研究",
+   "### 2.1 十年演进的量化结果",
+   "### 2.2 Palomar OCS 的硬件与光路",
+   "### 2.3 DCNI、SDN 与流量/拓扑工程",
+   "### 2.4 经济性与能效",
+   "### 2.5 Apollo：从\"演进\"到\"大规模生产部署\"",
+   "### 2.6 案例的可迁移结论与边界",
+   "## 3 Fiber Shuffle：概念、产品、连接器与研究现状",
+   "### 3.1 定义与语义边界",
+   "### 3.2 产品形态与厂商动向",
+   "### 3.3 连接器与密度：MPO/MT 标准及其扩展",
+   "### 3.4 研究现状：从万芯光纤 shuffler 到玻璃波导 shuffle",
+   "### 3.5 应用场景与真实案例边界",
+   "## 4 三维直写玻璃波导 Shuffle 与传统光纤组件的对比",
+   "### 4.1 三条技术路线",
+   "### 4.2 对比维度与公开证据",
+   "### 4.3 逐项分析",
+   "### 4.4 玻璃波导（尤其是飞秒直写）的不足与风险（必须正视）",
+   "## 5 两个应用实例",
+   "### 5.1 真实案例 A：Google Jupiter/Apollo 的 DCNI 光层（已部署）",
+   "### 5.2 真实案例 B：面向 CPO 的玻璃波导 shuffle 与光纤线束（已公开演示/供货）",
+   "### 5.3 构造示例（非真实部署）：1024 通道三维玻璃波导 shuffle 用于 51.2 Tb/s CPO 交换机",
+   "## 6 是否真的需要 1024 通道？",
+   "### 6.1 \"1024\"的数量级来源",
+   "### 6.2 支持\"需要 1024 量级\"的证据",
+   "### 6.3 反对\"必须 1024 通道\"的证据与限制",
+   "### 6.4 评估与写作建议",
+   "## 7 局限与待核实",
+   "## 本文件引用文献"
+  ]
+ },
+ {
+  "path": "deepseek/docs/research/03_产业技术与光电子设计自动化.md",
+  "headings": [
+   "# 产业技术、飞秒激光直写与光电子 EDA 调研",
+   "## 0. 结论提要",
+   "## 1. 产业与技术对照（C1）",
+   "### 1.1 比较方法与\"条件不可比\"原则",
+   "### 1.2 制造与几何能力对照",
+   "### 1.3 光学性能对照",
+   "### 1.4 加工效率、通道规模与成本",
+   "### 1.5 关键公司与产品",
+   "### 1.6 对本项目的含义",
+   "## 2. 飞秒激光直写（C2）",
+   "### 2.1 物理原理",
+   "### 2.2 单次/多次扫描、玻璃内部三维加工与布线几何",
+   "### 2.3 加工速度与大规模加工时间量级",
+   "### 2.4 哪些参数可引用文献、哪些必须以本课题组真实工艺为准",
+   "## 3. 直接相关研究（C3）",
+   "### 3.1 三篇必读文献的逐篇分析",
+   "### 3.2 其他直接相关论文的逐篇分析",
+   "### 3.3 研究空白的精确表述",
+   "## 4. 光电子 EDA（C4）",
+   "### 4.1 工具能力调查",
+   "### 4.2 两起并购的核实",
+   "### 4.3 核心判断：现有光子 EDA 能做什么，空白在哪里",
+   "### 4.4 对本项目 EDA 的功能需求（由空白点反推）",
+   "## 5. 制造与性能限制",
+   "## 本文件引用文献",
+   "## 局限与待核实"
+  ]
+ },
+ {
+  "path": "deepseek/docs/research/04_相关工作对照与创新空间.md",
+  "headings": [
+   "# 现有工作对照与创新空间：面向 1024 通道三维光波导自动布线的证据化评估",
+   "## 0. 范围、方法与证据分级",
+   "### 0.1 三个必须回答的问题",
+   "### 0.2 检索策略与纳入标准",
+   "### 0.3 证据分级（全文统一使用）",
+   "### 0.4 与前序文档的分工",
+   "## 1. 直接相关工作对照表",
+   "### 1.1 总表（25 项，按证据链分组）",
+   "### 1.2 读表须知：三个口径陷阱",
+   "### 1.3 五条结构性观察（不按通道数排序）",
+   "## 2. 逐篇十问",
+   "### 2.1 玻璃波导与共封装光学工艺",
+   "### 2.2 飞秒直写三维器件与工艺",
+   "### 2.3 三维与多层波导结构",
+   "### 2.4 自动布线与光子设计自动化",
+   "### 2.5 需求侧：可重构网络与光纤 shuffle",
+   "## 3. 能力空白检验",
+   "### 3.1 假设一：现有高密度光互连普遍依赖人工设计",
+   "### 3.2 假设二：已存在成熟的自动布线方法可迁移",
+   "### 3.3 假设三：多数算法仅适用于二维",
+   "### 3.4 假设四：不存在专门的三维光波导布线工作",
+   "### 3.5 假设五：已有三维系统未考虑真实曲率",
+   "### 3.6 假设六：现有工作只针对单一连接表调优",
+   "### 3.7 假设七：现有工作缺乏多拓扑适应能力",
+   "### 3.8 假设八：尚无工作同时考虑损耗、串扰、最小间距与制造效率",
+   "### 3.9 假设九：1024 规模的路径生成与约束检测在计算上可行",
+   "### 3.10 假设十：本项目能形成完整的工程设计工具链",
+   "## 4. 贡献评估",
+   "### 4.1 系统创新：端到端的三维布线工具链",
+   "### 4.2 算法创新：三维曲率约束搜索与物理代价",
+   "### 4.3 物理建模与器件结构创新",
+   "### 4.4 三类贡献的边界",
+   "## 本文件引用文献",
+   "## 局限与待核实"
+  ]
+ },
+ {
+  "path": "deepseek/docs/research/05_研究意义论证.md",
+  "headings": [
+   "# 05 研究意义论证：从应用需求到 1024 通道三维玻璃波导自动布线",
+   "## 0. 论证方法与边界",
+   "### 0.1 本项目的技术定位（先划清边界，避免夸大）",
+   "### 0.2 三类证据与三种禁止",
+   "## 1. 行业需求：AI/HPC 集群把\"互联带宽\"变成系统瓶颈",
+   "### 1.1 最新一代系统的互联指标（按层级排列，禁止跨层比较）",
+   "### 1.2 为什么\"节点带宽\"增长必然转化为\"互联通道数\"增长",
+   "## 2. 为什么不能一直用铜互联",
+   "### 2.1 铜的物理限制（定性 + 工程事实）",
+   "### 2.2 但铜不会被完全取代（反一边倒的结论）",
+   "## 3. 为什么需要\"固定拓扑光互联\"（Shuffle/光背板），而不只是 OCS",
+   "### 3.1 OCS 解决了什么、又留下了什么",
+   "### 3.2 被动固定 Shuffle 的功能定位",
+   "### 3.3 现有实现方式及其痛点",
+   "## 4. 为什么是玻璃波导、为什么是三维",
+   "### 4.1 玻璃作为光互连介质的三条硬理由",
+   "### 4.2 为什么需要\"真正三维\"",
+   "### 4.3 飞秒直写 vs 离子交换：坐标定位",
+   "## 5. 为什么需要自动布线，而不是人工设计",
+   "### 5.1 人工设计在 1024 规模下不可行（复杂度论证）",
+   "### 5.2 已有自动布线方法的适用性边界",
+   "### 5.3 固定拓扑下自动布线的工程价值",
+   "### 5.4 加工时间的量级问题（必须提前回答的质疑）",
+   "## 6. 为什么研究 1024 通道：定量论证",
+   "### 6.1 直接证据：1024 量级在光互联中确实存在",
+   "### 6.2 关键辨析：HBM 的 1024 位接口 ≠ 1024 根光波导",
+   "### 6.3 1024 作为研究规模目标的诚实解释",
+   "## 7. 应用场景分级：哪一个是本项目\"最可信\"的应用？",
+   "### 场景 A（最可信，有真实系统与产品支撑）：OCS/CPO 系统中的固定 Shuffle 与玻璃光互连",
+   "### 场景 B（较可信）：多芯光纤/光纤阵列的扇入扇出与高密度光背板",
+   "### 场景 C（研究性，部分真实）：GPU 集群光背板 / 光 scale-up 网络",
+   "### 场景 D（不推荐作为直接应用）：HBM/芯片级光互连",
+   "## 8. 研究价值、局限与可能的创新点",
+   "### 8.1 研究价值（分层陈述，避免夸大）",
+   "### 8.2 局限（必须主动写进论文）",
+   "### 8.3 可能的创新点评估（三类分开评估，证据/假设/实验三列）",
+   "## 9. 结论（可直接用于答辩的 60 秒版本）",
+   "## 本文件引用文献",
+   "## 局限与待核实"
+  ]
+ },
+ {
+  "path": "deepseek/docs/research/06_毕业论文第1章绪论初稿.md",
+  "headings": [
+   "# 06 毕业论文第 1 章《绪论》初稿",
+   "# 第 1 章 绪论",
+   "## 1.1 研究背景与意义",
+   "### 1.1.1 高性能计算与人工智能集群对互联带宽的需求",
+   "### 1.1.2 光互联在数据中心与先进封装中的发展",
+   "### 1.1.3 高密度固定光互联的需求与挑战",
+   "### 1.1.4 研究意义",
+   "## 1.2 国内外研究现状",
+   "### 1.2.1 光交换与固定光互联（OCS 与 Fiber Shuffle）",
+   "### 1.2.2 玻璃光波导与飞秒激光直写",
+   "### 1.2.3 自动布线与光子 EDA",
+   "### 1.2.4 研究现状小结",
+   "## 1.3 现有研究存在的问题",
+   "## 1.4 本文研究内容",
+   "### 1.4.1 研究目标",
+   "### 1.4.2 主要研究内容",
+   "### 1.4.3 技术路线",
+   "### 1.4.4 已完成工作与当前进度",
+   "### 1.4.5 预期成果",
+   "## 1.5 论文组织结构",
+   "## 本章引用文献（与 05 文件共用，最终以 10_参考文献.bib 为准）",
+   "## 待补充与待核实"
+  ]
+ },
+ {
+  "path": "deepseek/docs/research/07_毕业论文第2章相关理论与关键技术.md",
+  "headings": [
+   "# 07 毕业论文第 2 章《相关理论与关键技术》详细提纲与段落初稿",
+   "## 0. 本章定位、逻辑主线与符号约定",
+   "### 0.1 本章要回答的四个问题（与第 1 章的分工）",
+   "### 0.2 本章的分析主线（建议在正文中画成一张\"约束—代价\"关系图）",
+   "### 0.3 符号与单位约定",
+   "### 0.4 证据状态与参数标定约定",
+   "## 2.1 三维玻璃光波导的导波、模式与传播损耗",
+   "### 2.1.1 写作提纲（建议展开为约 5 页）",
+   "### 2.1.2 段落初稿",
+   "### 2.1.3 本节证据状态",
+   "## 2.2 飞秒激光直写（FsDLW）的物理机制与工艺窗口",
+   "### 2.2.1 写作提纲（建议展开为约 6 页）",
+   "### 2.2.2 段落初稿",
+   "### 2.2.3 本节证据状态",
+   "## 2.3 弯曲波导与弯曲损耗",
+   "### 2.3.1 写作提纲（建议展开为约 5 页）",
+   "### 2.3.2 段落初稿",
+   "### 2.3.3 本节证据状态",
+   "## 2.4 光路交叉与串扰",
+   "### 2.4.1 写作提纲（建议展开为约 5 页）",
+   "### 2.4.2 段落初稿",
+   "### 2.4.3 本节证据状态",
+   "## 2.5 多层布线与三维升降",
+   "### 2.5.1 写作提纲（建议展开为约 3.5 页）",
+   "### 2.5.2 段落初稿",
+   "### 2.5.3 本节证据状态",
+   "## 2.6 三维几何建模与路径表示",
+   "### 2.6.1 写作提纲（建议展开为约 4 页）",
+   "### 2.6.2 段落初稿",
+   "### 2.6.3 本节证据状态",
+   "## 2.7 自动布线的算法理论基础",
+   "### 2.7.1 写作提纲（建议展开为约 5 页）",
+   "### 2.7.2 段落初稿",
+   "### 2.7.3 本节证据状态",
+   "## 2.8 加工约束与评价指标",
+   "### 2.8.1 写作提纲（建议展开为约 4 页）",
+   "### 2.8.2 段落初稿",
+   "### 2.8.3 本节证据状态",
+   "## 2.9 本章小结、待标定参数清单与后续章节接口",
+   "### 2.9.1 本章小结（可直接改写为正文的收尾段）",
+   "### 2.9.2 待课题组标定参数清单（本章的核心交付之一）",
+   "### 2.9.3 本章与后续章节的接口",
+   "## 本文件引用文献",
+   "## 待核实与局限（不要藏进正文当事实）"
+  ]
+ },
+ {
+  "path": "deepseek/docs/research/08_答辩问题库.md",
+  "headings": [
+   "# 08 答辩问题库：1024 通道三维光波导自动布线系统",
+   "## 0. 使用说明（先读这一节）",
+   "### 0.1 三条口径红线（任何回答都不能越线）",
+   "### 0.2 证据分级（沿用 05/11 的分级，全文一致）",
+   "### 0.3 30 秒回答的三句结构",
+   "### 0.4 关于\"系统完成度\"的诚实说明（本文的重要约定）",
+   "### 0.5 本文引用的其他并行文件",
+   "## A. 定位与价值（Q01–Q04）",
+   "### Q01｜\"你这个系统到底有什么用？谁会用？\"",
+   "### Q02｜\"加工完就不能改线，固定拓扑的东西有价值吗？为什么不直接全用 OCS？\"",
+   "### Q03｜\"你的最终交付物是什么？论文、软件还是器件？做到什么程度了？\"",
+   "### Q04｜\"和人工设计比，你能省多少时间？有没有量化？\"",
+   "## B. 规模与需求（Q05–Q08）",
+   "### Q05｜\"1024 这个数字从哪来？为什么不是 512 或 2048？\"",
+   "### Q06｜\"1024 通道本身算你的创新点吗？\"",
+   "### Q07｜\"哪些已有工作实现了 1024+ 通道？\"",
+   "### Q08｜\"有没有真实产品明确需要 1024 条独立玻璃波导？\"",
+   "## C. 技术路线选择（Q09–Q16）",
+   "### Q09｜\"为什么不用传统光纤做 Shuffle？\"",
+   "### Q10｜\"为什么不用已有的 Shuffle Box？直接买 Corning 的产品不就行了？\"",
+   "### Q11｜\"为什么不用硅光？\"",
+   "### Q12｜\"为什么不用聚合物波导？\"",
+   "### Q13｜\"为什么选玻璃？玻璃到底好在哪？\"",
+   "### Q14｜\"为什么必须是'真正的三维'？二维不行吗？\"",
+   "### Q15｜\"为什么不能只做二维优化？二维 EDA 不是很成熟吗？\"",
+   "### Q16｜\"IOX 玻璃波导已经成熟，还做到了 >1024，为什么用飞秒直写？\"",
+   "## D. 与 OCS / HBM / GPU 的关系辨析（Q17–Q20）",
+   "### Q17｜\"OCS 和你的系统是什么关系？OCS 普及了，你这套还有意义吗？\"",
+   "### Q18｜\"HBM 和你的系统是什么关系？\"",
+   "### Q19｜\"你的波导能真的连接 GPU 和 HBM 吗？\"",
+   "### Q20｜\"HBM 是 1024 位接口，是不是正好对应 1024 根光波导？\"",
+   "## E. 创新性与工作定位（Q21–Q26）",
+   "### Q21｜\"你的创新是不是只是'软件可视化'？不就是把连接图画出来吗？\"",
+   "### Q22｜\"Corning 已经在玻璃波导上做到 >1024 通道 Shuffle 了，你的工作区别在哪？\"",
+   "### Q23｜\"为什么一定要自动路由？请个有经验的工程师手工设计不行吗？\"",
+   "### Q24｜\"Ling 等 2021 已经发了'自动三维波导布线算法'，你和它有什么不同？\"",
+   "### Q25｜\"商业光子 EDA 已经很成熟，为什么不直接用？你的工作是不是重复造轮子？\"",
+   "### Q26｜\"你的工作最终算科研创新，还是只是工程集成？\"",
+   "## F. 物理建模与验证（Q27–Q32）",
+   "### Q27｜\"你怎么证明你的布线结果真的满足物理约束？\"",
+   "### Q28｜\"你的损耗模型怎么建立、怎么验证？\"",
+   "### Q29｜\"三维串扰你怎么验证？\"",
+   "### Q30｜\"你怎么判断一个布线结果是'可加工'的？\"",
+   "### Q31｜\"1024 通道加工时间太长怎么办？要加工几天吗？\"",
+   "### Q32｜\"最小间距、最小弯曲半径、层间距这些参数你从哪来？凭什么可信？\"",
+   "## G. 算法与规模（Q33–Q35）",
+   "### Q33｜\"你的算法是不是只对一张连接表有效？换一种 Shuffle 还灵吗？\"",
+   "### Q34｜\"1024 规模算法跑得动吗？计算复杂度是多少？\"",
+   "### Q35｜\"你的路径怎么表示？曲率连续性怎么保证？\"",
+   "## H. 数据、方法与局限（Q36–Q38）",
+   "### Q36｜\"你有没有实测数据？论文里的损耗、串扰数字是测出来的还是估出来的？\"",
+   "### Q37｜\"你的 benchmark 连接表从哪来？别人能复现吗？怎么和已有工具比？\"",
+   "### Q38｜\"你这项工作最大的局限是什么？如果加工结果和模型不符，怎么办？\"",
+   "## 附录 A｜答不上来时的诚实话术",
+   "## 附录 B｜必须提前准备的数据表",
+   "### B1. 三条红线卡（一页，背熟）",
+   "### B2. 1024 规模证据表",
+   "### B3. 技术路线对比表（答辩主打）",
+   "### B4. 关键参数表（**答辩前必须向导师确认设备参数**）",
+   "### B5. 加工时间敏感性表（用真实参数重算）",
+   "### B6. 算法性能表（实验后填写）",
+   "### B7. 链路预算表（模型标定后填写）",
+   "### B8. 关键文献对照表（5–8 篇，答辩前背熟）",
+   "### B9. 风险与处置表",
+   "### B10. 待核实清单（照 12 文件的 P0 抄，答辩前逐项确认）",
+   "## 附录 C｜与 01–04、07 文件的一致性索引（答辩前核对）",
+   "### C1. 并行文件状态（本文写作时点：2026-10-28）",
+   "### C2. 问题—主要依据对照表",
+   "### C3. 已并入本文的 01/02/03 关键要点",
+   "### C4. 答辩前必须核对的四处文件间一致性",
+   "## 本文件引用文献",
+   "## 局限与待核实"
+  ]
+ },
+ {
+  "path": "deepseek/docs/research/09_开题与阶段汇报幻灯片方案.md",
+  "headings": [
+   "# 09 开题/阶段汇报 PPT 逐页方案（23 页正文 + 8 页备用）",
+   "## 目录",
+   "## 0. 汇报总体设计",
+   "### 0.1 一页纸：这份 PPT 要证明什么",
+   "### 0.2 三条口径红线与六条禁止表述",
+   "### 0.3 证据分级与页面标记规范",
+   "### 0.4 页面写法规范",
+   "### 0.5 时长总表与三档版本",
+   "### 0.6 本文件与其他文件的对应关系",
+   "## 1. 逐页方案（S01–S23）",
+   "### 第 0 部分　开场（S01–S02）",
+   "#### S01｜1024 通道三维光波导自动布线系统 ★",
+   "#### S02｜汇报路线图：八个环节，缺一环后面都不成立 ★",
+   "### 第 1 部分　应用需求（S03–S05）",
+   "#### S03｜单机架聚合带宽已到 10² TB/s，系统带宽只能靠\"堆通道数\"实现 ★",
+   "#### S04｜光互联已经从机架间推进到封装内与玻璃基板",
+   "#### S05｜防雷页：HBM 的 1024/2048 位不是 1024 根光波导 ★",
+   "### 第 2 部分　物理端口（S06–S08）",
+   "#### S06｜OCS 越普及，\"固定连接层\"越关键——而它至今仍靠人工 ★",
+   "#### S07｜固定 Shuffle 不是一种产品，而是四类功能",
+   "#### S08｜现存两条实现路线：光纤 Shuffle 卖产品，玻璃波导 Shuffle 卖器件——都没卖\"设计流程\"",
+   "### 第 3 部分　连接规模（S09–S10）",
+   "#### S09｜\"1024\"这个量级在四类证据里都出现了——但四类口径完全不同 ★",
+   "#### S10｜诚实表述：1024 是\"研究规模目标\"，不是产品规格 ★",
+   "### 第 4 部分　路由复杂度（S11–S13）",
+   "#### S11｜1024 条连接，最坏要检查 52.4 万对交叉——人工不可能保证完备 ★",
+   "#### S12｜二维受三约束耦合限制，三维是\"必要的自由度\"——但它不自动更优 ★",
+   "#### S13｜加工时间是量级问题：1024 通道可能要跑数小时到上百小时",
+   "### 第 5 部分　技术选择（S14–S15）",
+   "#### S14｜为什么是玻璃 + 飞秒直写：换的是几何自由度，不是\"更先进\" ★",
+   "#### S15｜现有工具的分工是\"仿真—版图—验证\"，没有一个覆盖\"连续深度 + 工艺约束 + 写入时间\"",
+   "### 第 6 部分　研究问题（S16–S17）",
+   "#### S16｜先例必须承认：三维自动布线不是空白，空白只在\"四者同时成立\"处 ★",
+   "#### S17｜三个可验证的研究问题，以及我不主张什么 ★",
+   "### 第 7 部分　方法（S18–S20）",
+   "#### S18｜系统是一条四层流水线，可视化只是输出层",
+   "#### S19｜算法核心：先拓扑骨架、后几何细化，在三维连续空间里边布边检查 ★",
+   "#### S20｜物理评价要回答两个问题：链路预算够不够、加工是否可行",
+   "### 第 8 部分　验证计划与收尾（S21–S23）",
+   "#### S21｜当前进度与已完成工作（作者自填；开题版可隐藏）",
+   "#### S22｜验证分三层：算法层、模型层、系统层，都有失败判据 ★",
+   "#### S23｜风险、局限与 30 秒总结 ★",
+   "## 2. 图表清单与可直接实现的数据表结构（F01–F24）",
+   "### 2.1 数据类图表（可直接录入 Excel/脚本绘制）",
+   "#### F01｜加速器互联域聚合带宽演进（柱状图）— 用于 S03",
+   "#### F02｜通道 / 链路数量级阶梯（散点）— 用于 S04",
+   "#### F03｜HBM 位宽 ↔ 光通道数换算（三栏示意）— 用于 S05",
+   "#### F04｜Jupiter DCNI 结构与扩容阶段 — 用于 S06",
+   "#### F05｜固定 Shuffle 四类功能 — 用于 S07",
+   "#### F06｜三种实现路线对照与痛点 — 用于 S08",
+   "#### F07｜\"1024\"证据矩阵 — 用于 S09",
+   "#### F08｜1024 的\"能证明 / 不能证明\"两栏 — 用于 S10",
+   "#### F09｜两两交叉检测对数曲线（log–log）— 用于 S11",
+   "#### F10｜二维三约束与二维/三维对照 — 用于 S12",
+   "#### F11｜加工时间敏感性矩阵 — 用于 S13",
+   "#### F12｜四条技术路线定性矩阵 — 用于 S14",
+   "#### F13｜工具/方法能力边界矩阵（按 `03` §4.1 表 5 定稿）— 用于 S15",
+   "#### F14｜相关工作定位散点（规模 × 自动化 × 维度）— 用于 S16",
+   "#### F15｜研究问题（RQ）表 — 用于 S17",
+   "#### F19｜链路预算项表（配套瀑布图）— 用于 S20",
+   "#### F20｜进度状态表 — 用于 S21",
+   "#### F21｜三层验证矩阵 — 用于 S22",
+   "#### F24｜风险矩阵 — 用于 S23",
+   "### 2.2 结构类图表（示意图/流程图，不含数据）",
+   "### 2.3 备用页图表（B1–B8 使用）",
+   "## 3. 开场 60 秒逐字稿",
+   "## 4. 结尾 30 秒逐字稿",
+   "## 5. 预判提问页（B1–B8）与应答要点",
+   "### B1｜口径页：四类\"1024\"与三个陷阱",
+   "### B2｜创新边界：我能主张什么、不能主张什么",
+   "### B3｜与 Corning / IOX 的区别",
+   "### B4｜与 Ling 等 2021 的关系",
+   "### B5｜人工设计与自动布线：能省多少时间",
+   "### B6｜三维是否必要？二维（或 2–4 层）行不行",
+   "### B7｜加工时间与设备参数",
+   "### B8｜答不上来时：诚实三句话 + 数据完成度",
+   "## 6. 附录",
+   "### 附录 A　三档时长方案与取舍",
+   "### 附录 B　版式与制图规范",
+   "### 附录 C　页面 ↔ 证据编号总索引（可追溯性自检）",
+   "### 附录 D　必须向导师/课题组补充的数据（按优先级）",
+   "### 附录 E　数字读法禁忌（每个数字怎么说才不越线）",
+   "### 附录 F　演示前检查清单",
+   "## 本文件引用文献",
+   "## 局限与待核实"
+  ]
+ },
+ {
+  "path": "deepseek/docs/research/11_证据台账.md",
+  "headings": [
+   "# 11 核心事实与证据台账（Evidence Ledger）",
+   "## 一、OCS 与固定光互联（供 01、05、06 使用）",
+   "## 二、玻璃波导与飞秒直写（供 03、04、06、07 使用）",
+   "## 三、HBM / GPU / 互联（供 02、05 使用）",
+   "## 四、EDA 与产业并购（供 03、05 使用）",
+   "## 五、本文推算与估算（必须随文标注假设）",
+   "## 六、证据缺口（尚无可信来源，不得在论文中断言）",
+   "## 七、直接相关工作补充证据（来自 04 文件，供答辩引用）",
+   "## 八、文献核验与审计记录（2026-10-28 终检）"
+  ]
+ },
+ {
+  "path": "deepseek/docs/research/12_待解决问题清单.md",
+  "headings": [
+   "# 12 尚不能确定的问题清单（Open Questions）",
+   "## A. 关于\"1024 通道\"的依据",
+   "### A1. 是否存在\"确切需要 1024 条独立玻璃波导\"的真实产品/系统？——【未核实】",
+   "### A2. 1024 端口光交换机（Hipoλaos）的细节是否可引用？——【仅有摘要】",
+   "### A3. 102.4 Tb/s ÷ 100 Gb/s = 1024 lane 的假设是否成立？",
+   "### A3b. LiDAR 2.0 的 1,024 net 基准如何影响本项目的\"规模\"论证？——【已核验，需改口径】",
+   "### A4. Ling 等（OFC 2021）的\"自动三维波导布线算法\"到底做了什么？——【全文未获取，最高优先级】",
+   "## B. 玻璃波导几何与光学参数（必须以本课题组工艺标定）",
+   "### B1. 玻璃波导的最小安全间距（横向）是多少？",
+   "### B2. 实际层间距（三维堆叠的垂直间距）是多少？",
+   "### B3. 三维弯曲损耗参数（弯曲半径—损耗曲线）？",
+   "### B4. 三维交叉损耗与串扰模型？",
+   "### B5. 串扰模型（邻近波导、交叉点、弯曲段）？",
+   "### B6. 偏振依赖与工作波长？",
+   "### B7. 热稳定性与长期可靠性（85 °C/5 年）？",
+   "## C. 加工设备与工艺",
+   "### C1. 加工设备参数（写入速度、加速度、定位精度、可加工玻璃厚度、物镜 NA/工作距离）？",
+   "### C2. 单次扫描 vs 多次扫描、写入参数（功率、重复频率、扫描速度、脉冲能量）？",
+   "### C3. 加工顺序/热积累对相邻波导的影响？",
+   "### C4. 加工时间是否真的可接受？",
+   "## D. 现有 EDA 工具能力边界",
+   "### D1. 商业光电子 EDA（Lumerical/Zemax/Synopsys/KLayout）能否做\"真正三维、大尺寸、飞秒直写约束\"的自动布线？",
+   "### D2. 是否存在可借鉴的\"三维路径规划\"通用算法与工具？",
+   "### D3. 光子 EDA 的 DRC 能否表达\"弯曲半径连续/曲率约束\"？",
+   "## E. 对照技术与竞争方案",
+   "### E1. 本项目与 Corning IOX 玻璃波导方案的定位差异是否有证据支撑？",
+   "### E2. 与光纤 Shuffle（Corning Shuffle Box）的成本/体积/损耗对比数据？",
+   "### E3. 硅光/聚合物/玻璃三种波导路线在\"固定 Shuffle\"场景的定量对比？",
+   "### E4. OCS 的切换时间、插入损耗、成本量级？",
+   "## F. HBM/GPU 相关（02 文件遗留）",
+   "### F1. HBM3/HBM3E 的官方规格来源？",
+   "### F2. 光互连 vs 铜互连的每比特能耗与交叉距离？",
+   "### F3. \"NVL72 使用 5000+ 铜缆\"等具体数字是否可靠？",
+   "## G. 方法学与论文表述",
+   "### G1. \"自动布线\"在固定拓扑下是否足以构成研究贡献？",
+   "### G2. 本项目的\"三维\"是否真的必要？二维能否完成 1024 通道？",
+   "### G3. 是否有可公开复现的基线连接表（benchmark netlist）？",
+   "## 优先级汇总",
+   "## 下一步建议（按周次）"
+  ]
+ },
+ {
+  "path": "docs/reports/BUNDLE_AWARE_NATIVE_3D.md",
+  "headings": [
+   "# Bundle-aware Native 3D Routing：线束感知的三维联合布线研究",
+   "## 一、研究动机与原有算法的局限",
+   "## 二、自动线束分组模型（P0，已完成）",
+   "## 三、线束级三维走廊与联合寻路（P1）",
+   "## 四、Rip-up & Reroute 联合优化（P2）",
+   "## 五、Native 3D 原型（P3）",
+   "## 六、实验设计与结果汇总（P4 / 消融）",
+   "## 七、最终需要回答的研究问题",
+   "## 八、失败分析与局限性",
+   "## 九、后续研究方向",
+   "## 十、交付物与复现"
+  ]
+ },
+ {
+  "path": "docs/reports/E1_z1_priority_z2_rerouting.md",
+  "headings": [
+   "# E1：Z1 优先抬升 + Z2 协同避让技术报告（1024 通道三维光波导）",
+   "# E1：Z1 优先抬升 + Z2 协同避让 + L6/L7 资源利用实验报告",
+   "## 一、摘要",
+   "## 二、基线（BASE）",
+   "## 三、E1-A：29 个回退 C2 对的阻挡来源诊断",
+   "### 3.1 方法",
+   "### 3.2 结果",
+   "### 3.3 结论",
+   "## 四、E1-B：移除 Z2 的诊断性实验（仅诊断，不是 1024 路成果）",
+   "## 五、E1-C：Z1 优先 + Z2 局部让路的完整 1024 路实验",
+   "### 5.1 组别与口径",
+   "### 5.2 总表（全部为真实完整 1024 路运行）",
+   "### 5.3 C3 的机制与实跑细节",
+   "## 六、E1-D：已抬升 Z1 波导的接入段专项优化",
+   "### 6.1 D1 接入段交叉贡献",
+   "### 6.2 D2（BASE 布局 + 非对称窗口）",
+   "### 6.3 D3（在 E1-C 最优布局上再优化）",
+   "## 七、十个必答问题",
+   "## 八、障碍分析（最终判断）",
+   "## 九、产物清单",
+   "## 十、方法与可信性说明"
+  ]
+ },
+ {
+  "path": "docs/reports/F1_F2_F3_layer_strategy.md",
+  "headings": [
+   "# F1/F2/F3：1024 通道三维光波导分层布线与邻边专项优化实验",
+   "## 一、总体目标与基线",
+   "## 二、固定几何与工艺参数",
+   "## 三、方法与实现（`four_side_1024/f123/`）",
+   "## 四、结果总表（全部为实际运行、冻结验证器实测）",
+   "## 五、F1：邻边 + NS 留 Z1，EW→L2",
+   "## 六、F2：邻边留 Z1，NS→L2，EW→L3（核心实验）",
+   "### 6.1 初始（严格预设分层）",
+   "### 6.2 局部优化（Z2 再优化 + Z1 窗口精修）",
+   "## 七、F3：Z1 邻边选择性抬升",
+   "## 八、验收问题回答",
+   "## 九、失败原因与局限（诚实记录）",
+   "## 十、文件清单"
+  ]
+ },
+ {
+  "path": "docs/reports/F2_reworked_Z1_asymmetric_Z2_C4.md",
+  "headings": [
+   "# F2 reworked：Z1 非对称 + Z2 严格 C4 的真实联合优化（1024 通道）",
+   "## 一、总体结果",
+   "## 二、上一轮 F2 违规的根因（问题 1 的答案）",
+   "## 三、本轮算法修复（问题 2/3/4 的答案）",
+   "## 四、目标分层完成情况（问题 3–8 的答案）",
+   "### Z1（最优合法解 4,960）",
+   "### Z2（严格 C4，128 个四元组）",
+   "### 交叉变化（问题 9–12 的答案）",
+   "## 五、F3 follow-up（问题 13 的答案）",
+   "## 六、图件与文件",
+   "## 七、局限与后续"
+  ]
+ },
+ {
+  "path": "docs/reports/NEW_MANUAL_CSV_1024_FULL_CAMPAIGN.md",
+  "headings": [
+   "# 全新人工布线 CSV 的 1024 通道多层光波导完整实验战役",
+   "## 一、执行摘要（最终回答）",
+   "## 二、输入与审计",
+   "## 三、2D 严格 C4 布线（phase2）",
+   "## 四、5L/7L/9L/11L/13L/15L 三层三维层扫（相同 2D 输入、同一算法）",
+   "## 五、最优合法方案",
+   "## 六、U 型线束与失败分类",
+   "## 七、历史算法迁移矩阵（A–H）",
+   "## 八、失败原因分类（严格区分三类）",
+   "## 九、结论与下一步",
+   "## 十、交付物与复现"
+  ]
+ },
+ {
+  "path": "docs/reports/NEW_MANUAL_CSV_1024_FULL_CAMPAIGN_Z2REV.md",
+  "headings": [
+   "# 修订版 Z2 CSV 的 1024 通道实验（1000/1024 新纪录）",
+   "## 一、结论摘要",
+   "## 二、输入变更与审计",
+   "## 三、2D 严格 C4 布线（phase-2）",
+   "## 四、15L 三维层扫结果",
+   "## 五、与旧版对比分析",
+   "## 六、复现命令",
+   "# 输入构建（修订版 Z2）",
+   "# 2D 布线 + 修复 + 合并",
+   "# 15L 三维层扫",
+   "# 汇总 / 图件 / 报告",
+   "## 七、文件清单",
+   "## 八、下一步建议"
+  ]
+ },
+ {
+  "path": "docs/reports/c4_symmetric_multilayer.md",
+  "headings": [
+   "# C4-SYMMETRIC 技术报告：1024 通道严格四元旋转对称多层三维光波导联合优化",
+   "# C4-SYMMETRIC：1024 通道严格四元旋转对称多层三维光波导联合优化",
+   "## 一、研究目标",
+   "## 二、C4 对称性定义与验证口径",
+   "## 三、现有 E1 方案的不对称审计（独立验证器）",
+   "## 四、算法设计（Phase 1–5）",
+   "## 五、四元组联合层分配结果",
+   "## 六、S 型升降窗口联合优化",
+   "## 七、Z1/Z2 协同避让",
+   "## 八、不同层数实验（完整 1024 路、严格 C4）",
+   "## 九、完整几何验证",
+   "## 十、交叉数量与层数权衡",
+   "## 十一、失败候选与局限",
+   "## 十二、最优方案与下一步",
+   "## 十三、验收问题回答",
+   "## 十四、产物与图件"
+  ]
+ },
+ {
+  "path": "docs/reports/manual_first_full_1024_report.md",
+  "headings": [
+   "# 人工优先 1024 通道完整布线结果（Phase 2 集成 + 一次完整运行）",
+   "## 1. 本轮完成的 Phase 2 接口修改",
+   "## 2. 完整运行结果",
+   "### 2.1 核心对照表（实测）",
+   "### 2.2 逐层路线数与交叉",
+   "### 2.3 为什么交叉比基线多",
+   "## 3. 失败与未达标原因（如实记录）",
+   "## 4. 复现",
+   "# 1) 人工优先 2D 重布（约 23 min，含 z2 retries/rr）",
+   "# 2) 3D L5-L15 抬升 + 冻结验证 + 交叉统计 + 对照表（约 10 min）",
+   "# 3) 汇总统计 + 逐层图"
+  ]
+ },
+ {
+  "path": "docs/reports/manual_group_15L_comparison.md",
+  "headings": [
+   "# 人工分组（L1–L4）与旧 15L 基线对比报告",
+   "## 1. 对比表（主结果）",
+   "## 2. 人工分组实际执行情况（必须如实说明）",
+   "## 3. 逐物理层唯一交叉对",
+   "## 4. 验证",
+   "## 5. 结论",
+   "## 6. 产物"
+  ]
+ },
+ {
+  "path": "docs/reports/manual_layers_20l_status_report.md",
+  "headings": [
+   "# L1–L20 人工分层方案：实现与执行状态（未完成，如实记录）",
+   "## 1. 已完成：确定性层分配（完整审计通过）",
+   "## 2. 已完成：固定层三维路径生成器（不使用交叉收益选层）",
+   "## 3. 真实执行到哪一步",
+   "## 4. 真实结果状态（不允许虚报）",
+   "## 5. 本次交付的产物",
+   "## 6. 下一步（修复运行终止问题后继续）"
+  ]
+ },
+ {
+  "path": "docs/reports/manual_u_geometry_fix_report.md",
+  "headings": [
+   "# 人工 U 型几何修复：真实深/浅嵌套 U 的生成与验证报告",
+   "## 1. 修改了哪些文件、哪些函数",
+   "### 新增 `four_side_1024/manual_c4_adapt/manual_u_geometry.py`",
+   "### 修改 `four_side_1024/manual_c4_adapt/compare_15L.py`",
+   "### 新增 `four_side_1024/manual_c4_adapt/phase1_metrics.py`",
+   "## 2. L1–L4 实际各布通多少条",
+   "## 3. 是否真正形成了深浅嵌套 U 型",
+   "## 4. 有哪些真实几何冲突",
+   "## 5. 完整方案是否能够执行",
+   "## 6. 如果完成 1024 通道实验，交叉数降低多少",
+   "## 7. 复现与产物"
+  ]
+ },
+ {
+  "path": "docs/reports/z1_edge_optimization.md",
+  "headings": [
+   "# Z1 边缘交叉专项优化报告（7 层 / 150 µm 层栈）",
+   "## 1. 目标与方法",
+   "## 2. 交叉溯源结果",
+   "## 3. 邻边整条抬升的可行性验证",
+   "## 4. 联合重布（本轮实际采用）",
+   "## 5. 结果",
+   "## 6. 图件与数据",
+   "## 7. 局限"
+  ]
+ },
+ {
+  "path": "docs/reports/z1_multilayer_150um.md",
+  "headings": [
+   "# Z1 专项多层扩展与交叉最小化：150 µm 层栈实验（2026-10-30）",
+   "## 1. 背景与目标",
+   "## 2. 数据与方法",
+   "### 2.1 固定层与重新生成几何",
+   "### 2.2 Z1 冲突分析与层分配",
+   "### 2.3 目标函数",
+   "## 3. 结果",
+   "## 4. 讨论",
+   "## 5. 局限与后续",
+   "## 6. 产物路径"
+  ]
+ },
+ {
+  "path": "docs/reports/z1_topology_global_7L.md",
+  "headings": [
+   "# 7 层全局分配与邻边拓扑重构：实验记录（2026-10-30）",
+   "## 摘要",
+   "## A：全局层开放",
+   "## B：邻边拓扑重构",
+   "## C/D",
+   "## 最终指标",
+   "## 结论与下一步",
+   "## 产物"
+  ]
+ },
+ {
+  "path": "experiments/E1_z1_priority_z2_rerouting/E1_A_blocker_analysis/E1_A_findings.md",
+  "headings": [
+   "# E1-A 阻挡诊断结果（真实数据）",
+   "## 1. 结论（必需）",
+   "## 2. 被 Z2 阻挡的候选清单（按 Z2 路线 id 汇总）",
+   "## 3. 关键证据：pair 1_EW 的旧网格 vs 细网格",
+   "## 4. 细网格最小合法窗口（对称 a_in=a_out，0.5 mm 步长）",
+   "## 5. 方法说明"
+  ]
+ },
+ {
+  "path": "experiments/E1_z1_priority_z2_rerouting/E1_B1_remove_all_z2/E1_B1_findings.md",
+  "headings": [
+   "# E1_B1 诊断结果 (DIAGNOSTIC ONLY)",
+   "## 关键数字 (诊断世界 vs 同保留集合未抬升基线)",
+   "## 抬升窗口 (pair-together, 最近端口合法窗口)",
+   "## 剩余失败原因",
+   "## 交叉伙伴数变化最大的路线",
+   "## 说明"
+  ]
+ },
+ {
+  "path": "experiments/E1_z1_priority_z2_rerouting/E1_B2_remove_movable_z2/E1_B2_findings.md",
+  "headings": [
+   "# E1_B2 诊断结果 (DIAGNOSTIC ONLY)",
+   "## 关键数字 (诊断世界 vs 同保留集合未抬升基线)",
+   "## 抬升窗口 (pair-together, 最近端口合法窗口)",
+   "## 剩余失败原因",
+   "## 交叉伙伴数变化最大的路线",
+   "## 说明"
+  ]
+ },
+ {
+  "path": "experiments/E1_z1_priority_z2_rerouting/E1_D_early_lift/D2_baseline_asymmetric/D2_vs_BASE_comparison.md",
+  "headings": [
+   "# D2 refinement: exact deltas vs reference layout"
+  ]
+ },
+ {
+  "path": "experiments/E1_z1_priority_z2_rerouting/E1_D_early_lift/D3_e1c_best/D3_vs_E1C_best_comparison.md",
+  "headings": [
+   "# D3_vs_E1C_best refinement: exact deltas vs reference layout"
+  ]
+ },
+ {
+  "path": "experiments/E1_z1_priority_z2_rerouting/E1_D_early_lift/D3_e1c_best/z2_retune_extension/D3_z2retune_vs_E1C_best_comparison.md",
+  "headings": [
+   "# D3_z2retune_vs_E1C_best refinement: exact deltas vs reference layout"
+  ]
+ },
+ {
+  "path": "experiments/E1_z1_priority_z2_rerouting/experiment_report.md",
+  "headings": [
+   "# E1：Z1 优先抬升 + Z2 协同避让 + L6/L7 资源利用实验报告",
+   "## 一、摘要",
+   "## 二、基线（BASE）",
+   "## 三、E1-A：29 个回退 C2 对的阻挡来源诊断",
+   "### 3.1 方法",
+   "### 3.2 结果",
+   "### 3.3 结论",
+   "## 四、E1-B：移除 Z2 的诊断性实验（仅诊断，不是 1024 路成果）",
+   "## 五、E1-C：Z1 优先 + Z2 局部让路的完整 1024 路实验",
+   "### 5.1 组别与口径",
+   "### 5.2 总表（全部为真实完整 1024 路运行）",
+   "### 5.3 C3 的机制与实跑细节",
+   "## 六、E1-D：已抬升 Z1 波导的接入段专项优化",
+   "### 6.1 D1 接入段交叉贡献",
+   "### 6.2 D2（BASE 布局 + 非对称窗口）",
+   "### 6.3 D3（在 E1-C 最优布局上再优化）",
+   "## 七、十个必答问题",
+   "## 八、障碍分析（最终判断）",
+   "## 九、产物清单",
+   "## 十、方法与可信性说明"
+  ]
+ },
+ {
+  "path": "experiments/MANUAL_FIRST_1024_FULL/comparison.md",
+  "headings": [
+   "# 人工分组前后（15L）对比表",
+   "## 分层逐层交叉对（唯一对 / 交叉点）"
+  ]
+ },
+ {
+  "path": "experiments/MANUAL_GROUP_15L_COMPARISON/README.md",
+  "headings": [
+   "# 人工分组（L1–L4）与旧 15L 基线：完整 1024 通道对照 + 逐层布线图",
+   "## 1. 目的与规则",
+   "## 2. 关键结果（对比表）",
+   "## 3. 人工分组实际执行情况（如实）",
+   "## 4. 目录内容",
+   "## 5. 复现",
+   "# 逐层图（复用 campaign 冻结算图器）："
+  ]
+ },
+ {
+  "path": "experiments/MANUAL_GROUP_15L_COMPARISON/comparison.md",
+  "headings": [
+   "# 人工分组前后（15L）对比表",
+   "## 手工分组执行情况（本轮规则：L1–L4 人工、L5+ 旧算法、仅明确标记）",
+   "## 逐物理层唯一交叉对（基线 → 人工分组）"
+  ]
+ },
+ {
+  "path": "experiments/MANUAL_GROUP_15L_COMPARISON_FIXED/README.md",
+  "headings": [
+   "# 修复版：人工 U 型几何的真实生成与验证（L1–L4）",
+   "## 目的",
+   "## 代码修改",
+   "## 人工阶段结果（202 秒，单次运行）",
+   "## 目录内容",
+   "## 复现"
+  ]
+ },
+ {
+  "path": "experiments/NEW_MANUAL_CSV_1024_FULL_CAMPAIGN/00_input_audit/README.md",
+  "headings": [
+   "# 00_input_audit：新人工连接 CSV（section-2）输入审计",
+   "## 0. 结论速览",
+   "## 1. 输入与范围",
+   "## 2. 产物清单",
+   "## 3. 各阶段结果",
+   "### 3.1 CSV 完整性（`csv_integrity.json`）",
+   "### 3.2 Z2 C4 展开（`z2_c4_expansion.json` + `z2_expanded_512.csv`）",
+   "### 3.3 合并 1024（`combined_1024_audit.json` + `connectivity_1024_proposed.csv`）",
+   "### 3.4 老师要求 vs 实际拓扑（`teacher_coverage.json` / `teacher_coverage.md`）",
+   "### 3.5 旧 vs 新（`old_new_diff.json` / `old_new_diff.md`）",
+   "## 4. \"新人工连接 CSV 是否完整正确\"的明确结论",
+   "## 5. 复现",
+   "## 6. 环境",
+   "## 7. 目录内容"
+  ]
+ },
+ {
+  "path": "experiments/NEW_MANUAL_CSV_1024_FULL_CAMPAIGN/00_input_audit/old_new_diff.md",
+  "headings": [
+   "# 旧人工 CSV（10-22）vs 新 section-2 人工 CSV 差异审计",
+   "## 1. 文件清单与 campaign 等价性",
+   "## 2. 顶层连接类别变化",
+   "## 3. Z1 差异（旧 512 行 vs 新 512 行）",
+   "## 4. Z2 差异（旧 512 行 vs 新展开 512 行）",
+   "## 5. 合并 1024 表差异",
+   "## 6. 结论"
+  ]
+ },
+ {
+  "path": "experiments/NEW_MANUAL_CSV_1024_FULL_CAMPAIGN/00_input_audit/teacher_coverage.md",
+  "headings": [
+   "# 老师要求 vs 实际拓扑：双端口组覆盖审计",
+   "## 1. 老师目标与任务书预检",
+   "## 2. 每个连接器的跨边 / U 端点（从真实连接推导）",
+   "## 3. 配对约束的推导",
+   "## 4. 候选配对规则对比",
+   "### 4.1 每个角部 4 个端部连接器的 3 种配对（真实连接器中心距，mm）",
+   "## 5. 推荐配对规则 A 的 32 组明细",
+   "## 6. 与老师名义 48/16 的偏差",
+   "## 7. 图",
+   "## 8. 结论与不确定性"
+  ]
+ },
+ {
+  "path": "experiments/NEW_MANUAL_CSV_1024_FULL_CAMPAIGN/11_corner_radius_analysis/corner_r15_report.md",
+  "headings": [
+   "# 四角 R=15 mm 半径与几何模板可行性技术报告",
+   "## 0. 结论摘要",
+   "## 1. 输入与数据核验（复算，不引用 CSV 自带坐标结论）",
+   "### 1.1 权威端口模型",
+   "### 1.2 1024 条连接的构造与核对",
+   "### 1.3 结构校验（22 项全部通过）",
+   "## 2. 几何模板定义与解析条件（可复核不等式）",
+   "### 2.1 同边 U 型（same；`r15.u_geometry` 的 quarter_pair 族）",
+   "### 2.2 邻边 L 型（adjacent；单弧 90°）",
+   "### 2.3 对边 S 型（opposite；直连 / 短 S 双弧 / 90° 双弧）",
+   "### 2.4 垂直 S 型升降（3D 层切换的模板足迹，用于第 5 节\"需三维搜索\"判定）",
+   "## 3. 全板 1024 条逐连接分类结果",
+   "### 3.1 同边 U（368 条）",
+   "### 3.2 邻边 L（400 条）",
+   "### 3.3 对边 S（256 条）",
+   "### 3.4 垂直 S 升降可达层（3D 约束的几何量）",
+   "## 4. 结构性冲突的严格几何证据（单连接分析看不到的部分）",
+   "### 4.1 端口坐标/切向复算（任务 1）",
+   "### 4.2 同边 U 模板族容量（\"鸽巢\"证明）",
+   "### 4.3 邻边单弧 L 的刚性共线冲突",
+   "### 4.4 对边 S 的柔性",
+   "## 5. 任务 4：同边 U 端点间距瓶颈与\"0.125/0.375 mm 级间距\"",
+   "### 5.1 新 CSV 实测（真实值）",
+   "### 5.2 \"0.125/0.375 mm 级间距\"的来源（旧 campaign，只读对照）",
+   "### 5.3 对 U 模板的限制方式",
+   "## 6. 四角 16 个物理连接器专项",
+   "### 6.1 连接器选择（端口坐标最靠近四个角）",
+   "### 6.2 四角判定与余量（每角 128 条连接-角归属）",
+   "### 6.3 \"半径受限\"判定（区分三类失败原因）",
+   "### 6.4 与 phase-2 2D 布线的独立对照（只读引用 Lead 管线结果）",
+   "## 7. 复现与文件清单",
+   "## 8. 给主线的可执行建议",
+   "### 附：判定类别定义（与 JSON 中字段一致）"
+  ]
+ },
+ {
+  "path": "experiments/README.md",
+  "headings": [
+   "# experiments 索引",
+   "## Native 3D 系列（多高度主体 + 中途换层，2026-11-03 ~ 11-04）",
+   "## 近零交叉优化系列（1024 通道，2026-11-02 ~ 11-04）"
+  ]
+ },
+ {
+  "path": "experiments/auto_u_bundle_hybrid/README.md",
+  "headings": [
+   "# 自动 U 分组 + 自动目标层分配实验（基于冻结 Hybrid H 基线）",
+   "## 实验边界（未修改旧代码/旧结果）",
+   "## 算法",
+   "## 结果",
+   "## 为什么没有变好",
+   "## 局限（如实记录）",
+   "## 文件",
+   "## 复现",
+   "## 布线图"
+  ]
+ },
+ {
+  "path": "experiments/auto_u_bundle_hybrid/variants/README.md",
+  "headings": [
+   "# Auto U 层分配变体：实验图与指标",
+   "## 变体总表",
+   "## 图"
+  ]
+ },
+ {
+  "path": "experiments/bidirectional_1mm_1024_full/README.md",
+  "headings": [
+   "# 1 mm 玻璃双向 1024 通道三维布线实验",
+   "## 最终结果",
+   "## 目录",
+   "## 关键实现",
+   "## 复现"
+  ]
+ },
+ {
+  "path": "experiments/bidirectional_1mm_1024_full/comparison.md",
+  "headings": [
+   "# 1 mm 双向 1024 与旧 20 层单向对照",
+   "## 1. 主要指标",
+   "## 2. 共同成功集合口径",
+   "## 3. 新方案区域分布",
+   "## 4. 失败分类",
+   "## 5. 结论"
+  ]
+ },
+ {
+  "path": "experiments/bidirectional_1mm_1024_full/report.md",
+  "headings": [
+   "# 1 mm 玻璃内 Z1 向下 / Z2 向上双向三维分层布线实验（1024 通道）",
+   "## 0. 最终结果",
+   "## 1. 物理模型（Phase 1）",
+   "### 1.1 玻璃与接口",
+   "### 1.2 实际物理层",
+   "### 1.3 容量判断（问题 1 的第一部分）",
+   "## 2. 代码改造",
+   "## 3. Phase 2：只运行 Z1 512 条",
+   "### 3.1 结果",
+   "## 4. Phase 3：只运行 Z2 512 条",
+   "## 5. Phase 4：Z1/Z2 联合 world",
+   "## 6. Phase 5：失败修复",
+   "## 7. Phase 6：逐层统计",
+   "## 8. 与旧结果对照（含共同集合口径）",
+   "## 9. 科研问题回答",
+   "## 10. 结论与限制",
+   "## 11. 产物"
+  ]
+ },
+ {
+  "path": "experiments/bidirectional_1mm_50um_corrected_full/README.md",
+  "headings": [
+   "# 修正 50 μm 规则后的 1 mm 玻璃 1024 通道双向布线实验",
+   "## 结果摘要",
+   "## 新默认规则",
+   "## 目录",
+   "## 代码",
+   "## 复现"
+  ]
+ },
+ {
+  "path": "experiments/bidirectional_1mm_50um_corrected_full/clearance_rule_audit.md",
+  "headings": [
+   "# 50 μm 规则审计（0.08 / CLEARANCE / 层距 / 在线 world）",
+   "## 1. 结论",
+   "## 2. 使用点分类",
+   "## 3. 在线 world 与最终 validator 一致性修复",
+   "## 4. 最小测试",
+   "## 5. 旧 A/B 重新验证",
+   "## 6. 最终合法结果"
+  ]
+ },
+ {
+  "path": "experiments/bidirectional_1mm_50um_corrected_full/comparison.md",
+  "headings": [
+   "# 修正 50 μm 规则前后对照",
+   "## 规则修正的直接影响",
+   "## 结论"
+  ]
+ },
+ {
+  "path": "experiments/bidirectional_1mm_50um_corrected_full/report.md",
+  "headings": [
+   "# 修正 50 μm 分层模型后的 1024 通道双向三维布线实验",
+   "## 0. 规则修正",
+   "## 1. 最小几何测试",
+   "## 2. 关键修复：在线 world 与 validator 一致性",
+   "## 3. 18 层模型（6 Z1 + 12 独立 Z2）",
+   "## 4. 实验 A：旧 12 层 A/B 用新规则重新验证（不改几何）",
+   "## 5. 实验 B：从空 world 重建 18 层",
+   "## 6. 实验 C：B + R15 目标层恢复",
+   "## 7. 最终对照",
+   "## 8. 回答最终问题",
+   "## 9. 产物"
+  ]
+ },
+ {
+  "path": "experiments/bidirectional_1mm_target_first_1024/README.md",
+  "headings": [
+   "# 1024 通道双向第二轮：12 独立 Z2 目标层 + 目标层驱动 R15 重布",
+   "## 结果摘要",
+   "## 目录",
+   "## 代码",
+   "## 复现"
+  ]
+ },
+ {
+  "path": "experiments/bidirectional_1mm_target_first_1024/comparison.md",
+  "headings": [
+   "# 第二轮 A/B/C 与第一轮/旧 20L 对照",
+   "## 关键判定",
+   "## C 的恢复结构",
+   "## 共同成功集合",
+   "## 科学结论"
+  ]
+ },
+ {
+  "path": "experiments/bidirectional_1mm_target_first_1024/report.md",
+  "headings": [
+   "# 1024 通道双向第二轮：12 独立 Z2 目标层搜索 + 目标层驱动 R15 重新布线",
+   "## 0. 最终结论",
+   "## 1. 12 独立 Z2 层候选分配",
+   "## 2. 实验 A：12 独立层 + 冻结旧 XY",
+   "## 3. 实验 B：12 层 + 目标层 R15 重新布线",
+   "## 4. 实验 C：合法回退 + 目标层 R15 重布（最终合法结果）",
+   "### C 的逐层统计",
+   "## 5. 之前没有二维几何的 32 条线路",
+   "## 6. 新旧/第一轮对照",
+   "## 7. 回答科研问题",
+   "## 8. 代码与审计",
+   "## 9. 产物",
+   "## 10. 结论与限制"
+  ]
+ },
+ {
+  "path": "experiments/c4_symmetric_multilayer/audit_e1/audit_e1_summary.md",
+  "headings": [
+   "# E1 best solution — independent strict-C4 audit",
+   "## Headline numbers",
+   "### Layer inconsistency (61 orbits)",
+   "### Path-segment inconsistency (64 orbits)",
+   "## Why E1 fails strict C4",
+   "## Method and tolerances",
+   "## Validator sanity checks (positive controls)",
+   "## Deliverables in this directory",
+   "## Validator API",
+   "# routes/payload/path -> report dict, no disk write:",
+   "# -> report[\"symmetry_pass\"], report[\"maximum_xyz_deviation_mm\"], ...",
+   "# file -> report dict, optionally writes <out_dir>/c4_validation.json:"
+  ]
+ },
+ {
+  "path": "experiments/c4_symmetric_multilayer/experiment_report.md",
+  "headings": [
+   "# C4-SYMMETRIC：1024 通道严格四元旋转对称多层三维光波导联合优化",
+   "## 一、研究目标",
+   "## 二、C4 对称性定义与验证口径",
+   "## 三、现有 E1 方案的不对称审计（独立验证器）",
+   "## 四、算法设计（Phase 1–5）",
+   "## 五、四元组联合层分配结果",
+   "## 六、S 型升降窗口联合优化",
+   "## 七、Z1/Z2 协同避让",
+   "## 八、不同层数实验（完整 1024 路、严格 C4）",
+   "## 九、完整几何验证",
+   "## 十、交叉数量与层数权衡",
+   "## 十一、失败候选与局限",
+   "## 十二、最优方案与下一步",
+   "## 十三、验收问题回答",
+   "## 十四、产物与图件"
+  ]
+ },
+ {
+  "path": "experiments/code_bundle_aware_native3d/README.md",
+  "headings": [
+   "# Bundle-aware Native 3D Routing 代码（研究原型）",
+   "## 模块（`four_side_1024/bundle3d/`）",
+   "## Campaign 脚本（`outputs/manual_c4_new_connectivity/BUNDLE_AWARE_NATIVE_3D/`）",
+   "## 运行顺序",
+   "## 说明"
+  ]
+ },
+ {
+  "path": "experiments/code_c4/README.md",
+  "headings": [
+   "# C4 实验代码（严格四元旋转对称多层三维布线）",
+   "## 模块说明",
+   "## 关键几何定义",
+   "## 依赖",
+   "## 复现入口（工程根目录，Python 3.10）"
+  ]
+ },
+ {
+  "path": "experiments/code_e1/README.md",
+  "headings": [
+   "# E1 实验代码（Z1 优先抬升 + Z2 协同避让）",
+   "## 模块说明",
+   "## 依赖",
+   "## 复现入口（工程根目录，Python 3.10）"
+  ]
+ },
+ {
+  "path": "experiments/code_f123/README.md",
+  "headings": [
+   "# F1/F2/F3 实验代码（1024 通道分层策略，Z2 严格 C4）",
+   "## 关键约定",
+   "## 复现（工程根目录，Python 3.10）"
+  ]
+ },
+ {
+  "path": "experiments/code_f2fix/README.md",
+  "headings": [
+   "# F2 reworked 代码（Z1 非对称 + Z2 严格 C4 增量合法搜索）",
+   "## 关键点",
+   "## 复现"
+  ]
+ },
+ {
+  "path": "experiments/code_new_manual_campaign/README.md",
+  "headings": [
+   "# 新人工布线 CSV 战役代码（1024 通道 / 5–15 层 / 严格 C4）",
+   "## 运行顺序（项目根，Python 3.10）",
+   "## 关键实现注意"
+  ]
+ },
+ {
+  "path": "experiments/code_z2rev_campaign/README.md",
+  "headings": [
+   "# 修订版 Z2 CSV 战役代码（1000/1024）",
+   "## 运行顺序（项目根目录，Python 3.10）",
+   "## 结果（本版本）"
+  ]
+ },
+ {
+  "path": "experiments/fanout_first_21_height_rebalanced_1024/README.md",
+  "headings": [
+   "# fanout_first_21_height_rebalanced_1024",
+   "## Result",
+   "## Independent validation",
+   "## Contents"
+  ]
+ },
+ {
+  "path": "experiments/fanout_first_21_height_rebalanced_1024/assignment_diff_vs_baseline.md",
+  "headings": [
+   "# 21-height rebalanced 1024 assignment — diff vs the 18-layer baseline",
+   "## 1. Plane counts (baseline 18 planes -> new 21 planes)",
+   "## 2. Manual groups (fixed)",
+   "## 3. Z1 other (64 C4 opposite orbits, sorted by group_id)",
+   "## 4. Z2 other (whole baseline layer C4 groups remapped)",
+   "## 5. Direction changes",
+   "## 6. Direct routes (interface bodies)",
+   "## 7. Heights and pitch",
+   "## 8. Summary"
+  ]
+ },
+ {
+  "path": "experiments/fanout_first_21_height_rebalanced_1024/code/reheight21/SPEC.md",
+  "headings": [
+   "# 21-routing-height rebalanced 1024 experiment — contracts",
+   "## 1. Layer-plane model (21 routing heights)",
+   "## 2. Assignment (A)",
+   "## 3. Interface-direct routes (type B)",
+   "## 4. Fanout (B) and layer-wise 2D (C)",
+   "## 5. Assembly (D) / world",
+   "## 6. Deliverables in the new RUN_DIR",
+   "## 7. Evaluation (what the final report must show)",
+   "## 8. Ownership / write scopes"
+  ]
+ },
+ {
+  "path": "experiments/fanout_first_21_height_rebalanced_1024/comparison.md",
+  "headings": [
+   "# 21 路由高度 vs baseline 18 层：对比报告",
+   "## 0. 结论先行",
+   "## 1. 用户要求的对比表",
+   "## 2. 逐平面交叉数据（baseline vs new，按几何高度对齐）",
+   "## 3. 接口直连线路专项",
+   "## 4. 交叉变化归因（诚实说明）",
+   "## 4.1 图（plots/）",
+   "## 5. 文件"
+  ]
+ },
+ {
+  "path": "experiments/fanout_first_21_height_rebalanced_1024/report.md",
+  "headings": [
+   "# 21 路由高度重平衡 1024 通道 3D 布线实验报告",
+   "## 结论摘要",
+   "## 1. 实验设计：21 个路由高度（SPEC.md §1）",
+   "## 2. 方法与流程（A–E）",
+   "## 3. 严格独立验证结果（validate21.py）",
+   "## 4. 交叉统计（21 个高度，含 interface 平面）",
+   "## 5. 与 baseline 18 层实验的对比",
+   "## 6. Cost / benefit 讨论",
+   "## 7. 失败线路与耗时",
+   "## 8. 可复现性证据（tests.log）",
+   "## 9. 局限与注意事项（必须与数字一起阅读）",
+   "## 10. 关键输出文件"
+  ]
+ },
+ {
+  "path": "experiments/fanout_first_z2_manual_verified_1024/README.md",
+  "headings": [
+   "# fanout_first_z2_manual_verified_1024",
+   "## Final result",
+   "## Independent validation",
+   "## Contents"
+  ]
+ },
+ {
+  "path": "experiments/fanout_first_z2_manual_verified_1024/code/DESIGN.md",
+  "headings": [
+   "# Fanout-First Z2-Manual-Verified 1024 — system design and file contracts",
+   "## 0. Ground truth data (do not modify, do not regenerate connections)",
+   "## 1. Process model (single source of truth: `fanout1024/common.py`)",
+   "## 2. Route model (the 3D record consumed by `l3d.world.World`)",
+   "## 3. Module contracts (write scopes are disjoint — do not edit another's files)",
+   "### 3.1 `four_side_1024/fanout1024/verify.py` (owner: data-verifier)",
+   "### 3.2 `four_side_1024/fanout1024/assign.py` (owner: data-verifier)",
+   "### 3.3 `four_side_1024/fanout1024/fanout.py` (owner: fanout-planner)",
+   "### 3.4 `four_side_1024/fanout1024/layer2d.py` (owner: layer2d-router)",
+   "### 3.5 `four_side_1024/fanout1024/assemble.py` + `run_all.py` (owner: Lead)",
+   "### 3.6 `four_side_1024/fanout1024/validate_final.py`, `plots.py`, `report.py`,",
+   "## 4. Experiment output requirements (RUN_DIR)",
+   "## 5. Rules of engagement"
+  ]
+ },
+ {
+  "path": "experiments/fanout_first_z2_manual_verified_1024/comparison.md",
+  "headings": [
+   "# 与上一轮 809/1024 的对比（comparison）",
+   "## 0. 先读这一段：两轮不是同等约束的算法对比",
+   "## 1. 用户要求的对比表",
+   "## 2. 数字对比摘要",
+   "## 3. 结论"
+  ]
+ },
+ {
+  "path": "experiments/fanout_first_z2_manual_verified_1024/report.md",
+  "headings": [
+   "# Fanout-First + Z2 人工 U 验证 1024 通道 3D 布线实验报告",
+   "## 结论摘要",
+   "## 1. 方法与流程",
+   "## 2. 问题 1：Excel 的 112 条候选记录是否是真正的 Z2 线路？",
+   "## 3. 问题 2：Z1 四组和 Z2 四组的线路，有多少条能在满足 R15 和 50 µm 规则下完成两端升降？",
+   "## 4. 问题 3：完成升降之后，这八组在各自目标层重新二维布线，分别布通多少条？",
+   "## 5. 实验 A–E 结果汇总",
+   "## 6. 问题 4：全部 1024 条经过 Fanout-First + Layer-wise 2D + Joint Repair 后，最终合法布通多少条？",
+   "## 7. 问题 5：如果仍无法实现全部 1024 条，瓶颈主要出在什么环节？（7 类区分）",
+   "## 8. 严格独立验证细节",
+   "## 9. 可复现性与测试证据（`tests.log`）",
+   "## 10. 局限与注意事项（必须与数字一起阅读）",
+   "## 11. 与上一轮 809/1024 对比",
+   "## 12. 关键输出文件"
+  ]
+ },
+ {
+  "path": "experiments/manual_20l_fixed_assignment/README.md",
+  "headings": [
+   "# 2026-11-03 最终 L1–L20 人工指定分层实验（MANUAL_20L_FIXED_ASSIGNMENT_FULL）",
+   "## 一、结果摘要",
+   "## 二、目录内容",
+   "## 三、复现",
+   "# 1) 权威层分配",
+   "# 2) 从 checkpoint 重新组装、验证、交叉统计",
+   "# 3) 逐层图 / 专题图 / report.md / comparison.md",
+   "## 四、关键代码修改",
+   "## 五、诚实性说明"
+  ]
+ },
+ {
+  "path": "experiments/manual_20l_fixed_assignment/analysis/z2_order_experiment_REPORT.md",
+  "headings": [
+   "# Z2 L9–L20 fixed-layer lifting — independent prototype report (task-2)",
+   "## (a) Measured success counts",
+   "### Interface-plane (z=0.5) routes — measured, 68 assigned",
+   "## (b) Root cause / failure modes",
+   "## (c) Reusable scripts (all under `scratch/team_z2/`)",
+   "## (d) Is all 444 reachable?"
+  ]
+ },
+ {
+  "path": "experiments/manual_20l_fixed_assignment/code/README.md",
+  "headings": [
+   "# 本轮新增/修改代码说明",
+   "## 核心模块",
+   "## 与项目原代码的关系",
+   "## pipeline_scripts"
+  ]
+ },
+ {
+  "path": "experiments/manual_20l_fixed_assignment/comparison.md",
+  "headings": [
+   "# 旧 15L 基线 / 上一轮人工优先 / 本轮 L1–L20 固定分配 对比",
+   "## 1. 总体指标",
+   "## 2. 公平性口径：共同成功线路集合",
+   "## 3. 逐物理高度唯一交叉对",
+   "## 4. 分层利用情况",
+   "## 5. 结论"
+  ]
+ },
+ {
+  "path": "experiments/manual_20l_fixed_assignment/report.md",
+  "headings": [
+   "# 面向 1024 通道三维光波导的 L1–L20 人工指定分层实验报告",
+   "## 0. 结论摘要",
+   "## 1. 权威层定义及其校验",
+   "## 2. Z1 人工 U：256 条重新构造并真实抬升到 L2–L5",
+   "## 3. Z1 相对边连接：L7 / L8",
+   "## 4. Z2 的 12 层对称连接器分组与分配审计",
+   "### 4.1 分配规则",
+   "### 4.2 审计结果",
+   "## 5. 升降温与真实三维约束",
+   "## 6. 哪些线路需要调整 XY 主路径",
+   "## 7. 交叉统计",
+   "### 与旧方案的公平性说明",
+   "## 8. 与三种方案的对照",
+   "## 9. 主要物理瓶颈：为什么 Z2 只完成 162/444、接口 0/68",
+   "### 9.1 端口共轨 + z=0.5 平面穿越",
+   "### 9.2 顺序依赖性（独立复现实验）",
+   "### 9.3 硬上限",
+   "### 9.4 当前失败分类",
+   "## 10. 计算时间",
+   "## 11. 输出文件",
+   "## 12. 复现方式",
+   "# 1) 重新生成 1024 条权威层分配 + layer_stack.json",
+   "# 2) 用 Z1/Z2 checkpoint 重新组装、运行完整验证器、交叉统计",
+   "# 3) 重新生成逐层图、专题图、report.md、comparison.md",
+   "# 4) 单独运行验证器（可选）",
+   "## 13. 局限与下一步建议"
+  ]
+ },
+ {
+  "path": "experiments/manual_routing_csv/README.md",
+  "headings": [
+   "# 新人工布线 CSV（manual routing exports, section 2）",
+   "## 字段",
+   "## 来源与用途"
+  ]
+ },
+ {
+  "path": "experiments/native_3d_crossing_opt_1024/README.md",
+  "headings": [
+   "# NATIVE_3D_CROSSING_OPT_1024 — 多高度主体（中途换层）布线实验",
+   "## 组织",
+   "## 复现"
+  ]
+ },
+ {
+  "path": "experiments/native_3d_crossing_opt_1024/analysis/crossing_intervals_report.md",
+  "headings": [
+   "# Native 3D 同层交叉位置与中部换层区间分析（实验 B 输入）",
+   "## 1. 数据与口径",
+   "## 2. 交叉沿路径的分布",
+   "## 3. 候选估计结果",
+   "## 4. Top-30 候选（按 estimated_net 排序，W=真 3D 复核通过）",
+   "## 4.1 真 3D 复核通过的候选（top 15，可直接交给实验 B 精确评估）",
+   "## 5. 估计的边界与限制因素",
+   "## 5.1 估计精度：对精确 strict-D56 缓存的抽检",
+   "## 6. 结论：一次换层能否移除多个交叉？"
+  ]
+ },
+ {
+  "path": "experiments/native_3d_crossing_opt_1024/analysis/crossing_intervals_summary_for_lead.md",
+  "headings": [
+   "# 交叉区间分析 → Lead 摘要"
+  ]
+ },
+ {
+  "path": "experiments/native_3d_crossing_opt_1024/code/README.md",
+  "headings": [
+   "# Native 3D code snapshot"
+  ]
+ },
+ {
+  "path": "experiments/native_3d_crossing_opt_1024/comparison.md",
+  "headings": [
+   "# Native 3D 中途换层 vs E5 基线对比",
+   "## 结论"
+  ]
+ },
+ {
+  "path": "experiments/native_3d_crossing_opt_1024/report.md",
+  "headings": [
+   "# 1024 通道近零交叉三维光波导自动布线 —— Native 3D 中途换层实验（A/B/C）报告",
+   "## 0. 结论摘要",
+   "### 实验 A：单条线路中途换层 —— 成功",
+   "### 实验 B：一次换层批量消除交叉 —— 成功",
+   "### 实验 C：1024 通道全局自动优化",
+   "## 1. 技术突破：多高度主体路线",
+   "## 2. 实验 A 详细结果",
+   "## 3. 实验 B 详细结果",
+   "## 4. 实验 C 详细结果",
+   "## 5. 逐高度交叉对比（基线 vs Native 3D 最终）",
+   "## 6. 为什么仍存在剩余交叉 / 距离 0–9 的差距",
+   "## 7. 交付物",
+   "## 8. 独立 Validator 的正式结论与验证边界",
+   "## 9. 换层区间/交叉位置分析（analysis/crossing_intervals.*）"
+  ]
+ },
+ {
+  "path": "experiments/native_3d_joint_opt_1024/README.md",
+  "headings": [
+   "# NATIVE_3D_JOINT_OPT_1024 — Phase 2（D/E/F：多线联合让路 + 圆弧重构 + 全局优化）",
+   "## 目录",
+   "## 复现"
+  ]
+ },
+ {
+  "path": "experiments/native_3d_joint_opt_1024/SPEC.md",
+  "headings": [
+   "# SPEC — Phase 2 数据/接口/验收规范",
+   "## 数据模型（与 Phase-1 完全兼容）",
+   "## 文件",
+   "## 验收标准（必须全部满足）"
+  ]
+ },
+ {
+  "path": "experiments/native_3d_joint_opt_1024/analysis/arc_crossing_report.md",
+  "headings": [
+   "# E0 圆弧交叉分析报告（2440 交叉基线 → 圆弧区局部三维重建输入）",
+   "## 1. 输入与口径",
+   "## 2. 总体分类",
+   "### 2.1 “≈49% 的交叉落在圆弧段上”复核",
+   "## 3. 按物理高度（平面）分布",
+   "## 4. 交叉角度分布",
+   "## 5. 圆弧热点线路 Top-20",
+   "## 6. XY 热点",
+   "## 7. Top-10 线路的圆弧区重建区间",
+   "### 7.1 route 462（opposite，body L8 z=0.05 mm，自身弧上交叉 23，总交叉 23）",
+   "### 7.2 route 459（opposite，body L8 z=0.05 mm，自身弧上交叉 21，总交叉 21）",
+   "### 7.3 route 149（opposite，body L6 z=-0.15 mm，自身弧上交叉 19，总交叉 29）",
+   "### 7.4 route 435（opposite，body L8 z=0.05 mm，自身弧上交叉 18，总交叉 18）",
+   "### 7.5 route 5（opposite，body L7 z=-0.10 mm，自身弧上交叉 17，总交叉 27）",
+   "### 7.6 route 486（opposite，body L8 z=0.05 mm，自身弧上交叉 17，总交叉 17）",
+   "### 7.7 route 448（opposite，body L6 z=-0.15 mm，自身弧上交叉 16，总交叉 23）",
+   "### 7.8 route 427（opposite，body L6 z=-0.15 mm，自身弧上交叉 14，总交叉 29）",
+   "### 7.9 route 104（opposite，body L7 z=-0.10 mm，自身弧上交叉 13，总交叉 27）",
+   "### 7.10 route 112（opposite，body L7 z=-0.10 mm，自身弧上交叉 13，总交叉 21）",
+   "## 8. 重建区间可用性统计（Top-10）",
+   "## 9. 结论与对实验 E 的建议",
+   "## 10. 产物与复现"
+  ]
+ },
+ {
+  "path": "experiments/native_3d_joint_opt_1024/analysis/blocker_analysis_report.md",
+  "headings": [
+   "# D0 阻断分析报告：几何可行候选为何过不了真 3D 世界",
+   "## 0. 结论速览",
+   "## 1. 方法与口径（可复现）",
+   "## 2. 总体分布",
+   "### 2.1 阻断路由个数",
+   "### 2.2 候选分组（按硬口径）",
+   "### 2.3 违规类型",
+   "### 2.4 仅 near-miss 的候选（精确距离 ≥0.05 mm，被 guard 0.061 mm 余量拒绝）",
+   "### 2.5 对已接受 Native 布局（experiment_C）的敏感性",
+   "## 3. 机制解释（为什么几何可行 ≠ 真 3D 可行）",
+   "## 4. 每目标高度统计",
+   "## 5. joint rerouting 可能救回的候选",
+   "### 5.1 最高收益的 1–3 可移动 guard 阻断候选",
+   "### 5.2 物理上无硬阻断（仅 near-miss）的候选",
+   "## 6. Route 129（net=16）专门结论",
+   "## 7. 给 Lead 的四个数字",
+   "## 8. 产物与复现"
+  ]
+ },
+ {
+  "path": "experiments/native_3d_joint_opt_1024/analysis/blocker_analysis_summary_for_lead.md",
+  "headings": [
+   "# D0 阻断分析 → Lead 摘要",
+   "## 四个问题的答案",
+   "## 机制与建议",
+   "## 产物"
+  ]
+ },
+ {
+  "path": "experiments/native_3d_joint_opt_1024/comparison.md",
+  "headings": [
+   "# Phase-2 vs Phase-1 2440 基线对比"
+  ]
+ },
+ {
+  "path": "experiments/native_3d_joint_opt_1024/report.md",
+  "headings": [
+   "# 1024 通道近零交叉三维光波导自动布线 —— Phase 2（实验 D/E/F）报告",
+   "## 0. 结论摘要",
+   "## 1. 实验 D：多线路联合换层与让路",
+   "### D0 阻挡分析（为什么 11536 个几何可行候选大量被三维拒绝）",
+   "### D1/D2 联合重布尝试",
+   "## 2. 实验 E：圆弧区域整体重新布线",
+   "### E0 圆弧交叉统计（独立分析）",
+   "### E1/E2 三种方法",
+   "### E3 真实线路实验",
+   "## 3. 实验 F：全局联合交叉优化",
+   "## 4. 验证与合规",
+   "## 5. 距离个位数的剩余障碍（可验证结论）",
+   "## 6. 交付物"
+  ]
+ },
+ {
+  "path": "experiments/non_c4_crossing_opt_1024/analysis/analysis_summary_for_lead.md",
+  "headings": [
+   "# Crossing analysis - summary for the Lead"
+  ]
+ },
+ {
+  "path": "experiments/non_c4_crossing_opt_1024/analysis/crossing_source_report.md",
+  "headings": [
+   "# 交叉来源分析报告（baseline FANOUT_FIRST_21_HEIGHT_REBALANCED_1024）",
+   "## 0. 结论速览",
+   "## 1. 方法与可复现性",
+   "## 2. Q1-Q6 逐题回答",
+   "### Q1. Where do the 11890 same-height crossings physically come from?",
+   "### Q2. Which route families / family pairs generate the crossings and what is the per-route distribution?",
+   "### Q3. Why do L9/L14/Z2_INTERFACE have only 60 crossings when L15/L16/L19 have 1246-1476 with the same 12 orbits x 4 families composition?",
+   "### Q4. How many crossings are topologically forced, how many are avoidable by 2D re-pathing, and how many need height separation?",
+   "### Q5. Do fan-out / interface leads and lead-space conflicts cause the crossings?",
+   "### Q6. Which families can share a layer with zero/low crossings, and how should the 256 Z1 / 400 Z2 movable routes be distributed over the allowed planes?",
+   "## 3. 每层交叉表（21 个物理高度）",
+   "## 4. 族对交叉矩阵",
+   "## 5. 关键异常：L9/L14/Z2_INTERFACE（60）vs L15-L19（1246-1560）",
+   "### 5.1 三组同构成层的关键数字",
+   "### 5.2 为什么定是 60 而不是 0：端口配对（permutation）结构",
+   "## 6. 诚实分类：(A) 拓扑强制 / (B) 2D 重绕可避免 / (C) fanout、lead 空间冲突",
+   "### (A) 拓扑强制（forced，884 事件）",
+   "### (B) 2D 重绕可避免（avoidable，3868 事件）",
+   "### (C) fanout / lead 空间冲突",
+   "## 7. 新 C4-free 层分配建议（含定量下界）",
+   "## 8. 产物清单"
+  ]
+ },
+ {
+  "path": "experiments/non_c4_crossing_opt_1024/comparison.md",
+  "headings": [
+   "# 与 21 高度成功基线（E0）的对比",
+   "## 核心指标",
+   "## 交叉下降来源",
+   "## 诚实结论"
+  ]
+ },
+ {
+  "path": "experiments/non_c4_crossing_opt_1024/report.md",
+  "headings": [
+   "# 取消 C4 对称约束的 1024 通道近零交叉三维光波导自动布线研究报告",
+   "## 0. 结论摘要",
+   "## 1. 方法与执行顺序",
+   "## 2. 21 个物理高度与层分配",
+   "## 3. 正式取消 C4 绑定",
+   "## 4. 交叉来源分析（Phase 1–2）",
+   "## 5. 层分配优化与理论下界（Phase 3）",
+   "## 6. 交叉感知二维布线（Phase 4）",
+   "## 7. 与 21 高度成功基线的对比",
+   "## 8. 为什么离 0–9 仍有差距（可检验障碍分析）",
+   "## 9. 实验组记录",
+   "## 10. 后续工作",
+   "## 11. 可复现性",
+   "## 12. 拓扑下界的独立分析（\u0007nalysis/topology/）"
+  ]
+ },
+ {
+  "path": "experiments/u_depth_transition_joint_opt/README.md",
+  "headings": [
+   "# 自适应 U 型深度 + S 型升降位置联合优化实验",
+   "## 核心结果",
+   "## L7/L8 集成（A 方案）",
+   "## 目录",
+   "## 复现",
+   "## 代码说明"
+  ]
+ },
+ {
+  "path": "experiments/u_depth_transition_joint_opt/comparison.md",
+  "headings": [
+   "# 优化前后对比（原始基线 / 实验 A 固定深度 / 实验 B 自适应深度）",
+   "## 1. 核心对照表",
+   "## 2. 基线复现",
+   "## 3. 实验 A 的逐条恢复",
+   "## 4. 实验 B 的负结果",
+   "## 5. L7/L8 集成（A 方案）",
+   "## 6. 最终判断"
+  ]
+ },
+ {
+  "path": "experiments/u_depth_transition_joint_opt/report.md",
+  "headings": [
+   "# 自适应 U 型深度 + S 型升降位置联合优化实验报告",
+   "## 0. 最终结论",
+   "## 1. 基线复现（不是引用历史数字）",
+   "## 2. 实验 A：固定 U 深度，只调整升降位置",
+   "### 2.1 方法",
+   "### 2.2 结果",
+   "### 2.3 为什么 A 能恢复 8 条",
+   "## 3. 实验 B：允许加深 U 的联合搜索",
+   "### 3.1 方法",
+   "### 3.2 结果（负结果）",
+   "### 3.3 为什么没有加深成功",
+   "## 4. 逐条恢复清单与 blocker 变化",
+   "## 5. L7/L8 集成验证（A 方案）",
+   "## 6. 对照表（任务要求格式）",
+   "## 7. 可视化",
+   "## 8. 复现方式",
+   "# 基线复现（4 s）",
+   "# 实验 A（约 316 s）",
+   "# 实验 B（约 541 s）",
+   "# 汇总与验证",
+   "# L7/L8 集成",
+   "# 图和报告",
+   "## 9. 局限与下一步"
+  ]
+ },
+ {
+  "path": "experiments/z1_edge_optimization/experiment_report.md",
+  "headings": [
+   "# Z1 邻边连接与边缘交叉专项优化（7 层，150 µm 层栈）",
+   "## 0. 结论摘要",
+   "## 1. 第一阶段：交叉来源实测",
+   "### 1.1 按连接类别",
+   "### 1.2 邻边圆弧 vs 接入段",
+   "## 2. 第二阶段：邻边连接三维重布（实际尝试与边界）",
+   "## 3. 第三阶段：联合分层（本轮实际采用）",
+   "## 4. 第三阶段：9/11 层扩展",
+   "## 5. 回答用户的三个问题",
+   "### Q1. Z1 的 10,976 对交叉由哪些连接类别贡献？",
+   "### Q2. 邻边圆弧本体和接入段分别造成多少交叉？",
+   "### Q3. 对邻边连接提前抬升与联合重布后，全局交叉能下降多少？",
+   "## 6. 交付文件",
+   "## 7. 诚实边界"
+  ]
+ },
+ {
+  "path": "experiments/z1_multilayer_150um/README.md",
+  "headings": [
+   "# 150 µm 层栈多层 Z1 实验（2026-10-30）"
+  ]
+ },
+ {
+  "path": "experiments/z1_multilayer_150um/experiment_report.md",
+  "headings": [
+   "# 150 µm 层栈 Z1 专项多层扩展实验报告",
+   "## 0. 实验定位",
+   "## 1. 五组实验",
+   "## 2. 方法",
+   "## 3. 结果",
+   "## 4. 观察与讨论",
+   "## 5. 每组输出",
+   "## 6. 诚实边界"
+  ]
+ },
+ {
+  "path": "experiments/z1_topology_global_7L/experiment_report.md",
+  "headings": [
+   "# 7 层全局分配与邻边拓扑重构联合优化（2026-10-30）",
+   "## 0. 本轮结论（先给答案）",
+   "## 1. 本轮实际做的实验",
+   "### A：L2–L7 全局候选",
+   "### B：邻边拓扑重构",
+   "### C/D：联合与局部细化",
+   "## 2. 关键结论与原因",
+   "## 3. 与上一轮的关系",
+   "## 4. 交付文件",
+   "## 5. 诚实边界"
+  ]
+ },
+ {
+  "path": "g4_xyz_joint_1024/01_reports/answers.md",
+  "headings": [
+   "# G4 六问回答（基于真实接受解的几何与统计）",
+   "## 问题 1：原八组人工 U 是否存在更优分组？",
+   "## 问题 2：XY 重构是否解除高度可达性限制？",
+   "## 问题 3：解冻人工 U 与大邻域搜索分别贡献多少收益？",
+   "## 问题 4：哪些线路阻碍进一步下降？",
+   "## 问题 5：是否突破 1000？",
+   "## 问题 6：下一轮最值得扩大的搜索自由度？"
+  ]
+ },
+ {
+  "path": "g4_xyz_joint_1024/01_reports/comparison.md",
+  "headings": [
+   "# G4 实验总表与逐高度分布（comparison）",
+   "## 1. 总表（真实接受解）",
+   "## 2. 逐物理高度交叉分布（21 高度 × 各臂）",
+   "## 3. 合法性与独立验收",
+   "## 4. 预算与公平性（真实共享引擎计数）",
+   "## 5. 起点与公平性（从各臂 config.json / start_snapshot.json 实测，不引用声明值）",
+   "## 6. 渐进链收益拆分（`experiments\\xyz_joint_g4_1024\\08_progressive_chain\\progressive_chain.json`）",
+   "## 7. 机器可读数据与对照文件",
+   "## 8. Lead 补充结构分析（**探索性，非正式臂**，不进入任何臂的收益表）"
+  ]
+ },
+ {
+  "path": "g4_xyz_joint_1024/01_reports/failure_analysis.md",
+  "headings": [
+   "# G4 失败原因分析（SPEC_G4.md 第 6 节 8+ 类）",
+   "## 1. 数据源与可用性",
+   "## 2. 失败原因分类（SPEC 第 6 节定义）",
+   "## 3. 分臂 × 原因计数",
+   "## 4. “算法找不到解” vs “严格证明无解”",
+   "## 5. 预算耗尽证据（budget_ledger 真实计数）",
+   "## 6. 解读（负结果如实保留）",
+   "## 7. 后续需要的数据（若某类计数为 0）"
+  ]
+ },
+ {
+  "path": "g4_xyz_joint_1024/01_reports/report.md",
+  "headings": [
+   "# G4 最终报告：人工 U 动态重分组与大邻域 XY+Z 联合三维重布（1024）",
+   "## 0. 结论速览（先给答案）",
+   "## 1. 起点基线与独立几何口径审计（G4-1）",
+   "### 1.1 六个必需量（独立复算值，直接引用）",
+   "### 1.2 口径必须写清的三个事实",
+   "### 1.3 最终解的独立复算（正式终验 FINAL_AUDIT）",
+   "## 2. 实验设计与公平性",
+   "## 3. 各臂结果（真实接受解）",
+   "## 4. 六问回答（摘要）",
+   "## 5. 逐层可视化与逐高度统计（G4-5 核心交付）",
+   "### 5.1 交叉最集中的物理高度（G3 → G4 best，真实事件数）",
+   "### 5.2 交叉结构分解（Lead 补充分析，**探索性，非正式臂**）",
+   "### 5.3 交叉收益的阶段归属（真实 stage 统计）",
+   "### 5.4 渐进链收益拆分（`experiments\\xyz_joint_g4_1024\\08_progressive_chain\\progressive_chain.json`）",
+   "## 6. 失败原因分析摘要",
+   "## 7. 负结果、局限与不可宣称事项",
+   "## 8. 归档、MANIFEST 与 GitHub 状态（如实）"
+  ]
+ },
+ {
+  "path": "g4_xyz_joint_1024/04_geometry_audit/FINAL_AUDIT/FINAL_AUDIT_ADDENDUM.md",
+  "headings": [
+   "# G4 最终最佳解 · 独立第三方终验附页（FINAL_AUDIT_ADDENDUM）",
+   "## 0. 一行结论",
+   "## 1. 六个必需量（独立几何复算）",
+   "## 2. 三方交叉口径对比（G3 vs G4-best vs 冻结 pre-G4 基线）",
+   "## 3. 人工 U 迁移统计（`manual_group` 标签保留 / 合同 = fully_optimizable）",
+   "## 4. R15 / 玻璃 / 端口 / 连续性 / 结构摘要",
+   "## 5. 终验检查清单（`audit_metrics.json` → `independent_cross_checks`，16/16 = true，0 skipped）",
+   "## 6. 口径结论与限制（与基线报告一致，不得省略）",
+   "## 7. 本目录文件"
+  ]
+ },
+ {
+  "path": "g4_xyz_joint_1024/04_geometry_audit/FINAL_AUDIT/FINAL_AUDIT_SUMMARY.md",
+  "headings": [
+   "# G4 终验报告（G4_best_final）",
+   "## 运行对象",
+   "## 六个必需量（独立复算）",
+   "## 独立复核项",
+   "## 交叉 / R15 / 高度 / 玻璃",
+   "## 独立 Validator（frozen）",
+   "## 3D 净空分口径（独立复算）",
+   "## 口径结论（与基线一致）"
+  ]
+ },
+ {
+  "path": "g4_xyz_joint_1024/04_geometry_audit/GEOMETRY_CONTRACT_AUDIT.md",
+  "headings": [
+   "# G4-1 几何口径专项核查报告（G3 best_valid 独立审计）",
+   "## 0. 结论摘要（先给答案）",
+   "## 1. 审计方法与独立性",
+   "### 1.1 独立性",
+   "### 1.2 几何模型（直接从 JSON 原语反演）",
+   "### 1.3 数值误差上界（实测 + 理论）",
+   "### 1.4 候选对生成（保证不漏）",
+   "## 2. 六个必需量逐条回答",
+   "### 2.1 `minimum_distance_all_pairs_mm` = **0.0**",
+   "### 2.2 `minimum_clearance_non_crossing_mm` = **0.05**（分口径明细）",
+   "### 2.3 `allowed_crossing_count` = **1322**（全部属于允许类别）",
+   "### 2.4 `illegal_crossing_count` = **0**",
+   "### 2.5 `clearance_violation_count` = **0**",
+   "### 2.6 `crossing_exemption_policy`（D56 允许交叉的实际条件）",
+   "## 3. 50 µm 净空到底适用于哪些几何对象？",
+   "## 4. 独立复核清单（任务书要求项）",
+   "## 5. 独立 Validator 复跑（G3 best_valid）",
+   "# 等价于:",
+   "#   four_side_1024.fanout1024.xyzrouter.validate_xyz.validate_xyz(",
+   "#       run_dir = outputs/.../XYZ_JOINT_G123_1024/best_valid,",
+   "#       baseline_dir = experiments/xyz_joint_g123_1024/baseline_authoritative,",
+   "#       out_dir = experiments/xyz_joint_g4_1024/00_baseline_audit/baseline_revalidation,",
+   "#       manual_policy = 'fully_optimizable')",
+   "## 6. 为什么\"1322 次交叉 + 0 几何违规\"可以自洽",
+   "## 7. 与历史结论的对照、口径差异与风险（重要，请勿略过）",
+   "### 7.1 一致点（独立复算与历史 PASS 相互印证）",
+   "### 7.2 口径差异（不是矛盾，但必须写明）",
+   "### 7.3 矛盾分析（任务书要求）",
+   "## 8. 局限性与不可宣称事项",
+   "## 9. 交付物与复现",
+   "### 9.1 基线复现命令（本报告数值）",
+   "# 一次性完成：独立指标 + 6 个必需量 + 契约取证 + 独立 Validator 复跑（约 45–60 s）",
+   "### 9.2 任意 run 复用（G4 终验，Phase 2）",
+   "# A) 契约审计（可选 --revalidate 同时跑独立 Validator；约 25 s + 20–40 s）",
+   "# B) 或一键终验（同上 + 自动生成 FINAL_AUDIT_SUMMARY.md，约 45–90 s）"
+  ]
+ },
+ {
+  "path": "g4_xyz_joint_1024/05_figures/G3_baseline/G3_baseline_LAYERS.md",
+  "headings": [
+   "# G3_baseline"
+  ]
+ },
+ {
+  "path": "g4_xyz_joint_1024/05_figures/G4_best_1185/G4_best_LAYERS.md",
+  "headings": [
+   "# G4_best"
+  ]
+ },
+ {
+  "path": "g4_xyz_joint_1024/07_chain/README.md",
+  "headings": [
+   "# 08_progressive_chain — 逐步优化链（B 类补充结果）",
+   "## 1. 定位（重要）",
+   "## 2. 共同起点",
+   "## 3. 链段收益（真实运行）",
+   "## 4. 每段真实账本",
+   "## 5. 注记（终版）",
+   "## 6. 文件清单"
+  ]
+ },
+ {
+  "path": "g4_xyz_joint_1024/07_chain/progressive_chain.md",
+  "headings": [
+   "# 逐步优化链（G3 → best(G4a,G4b) → G4c → G4d）",
+   "## 链段收益表",
+   "## 归因规则与说明"
+  ]
+ },
+ {
+  "path": "g4_xyz_joint_1024/08_code/SPEC_G4.md",
+  "headings": [
+   "# G4 — 人工 U 动态重分组与大邻域 XY+Z 联合三维重布（SPEC / 写入契约）",
+   "## 0. 目标（来自任务书）",
+   "## 1. 不可改变的不变量（任何候选/最终解）",
+   "## 2. 共同起点（只读）",
+   "## 3. 共享引擎（Lead 提供，禁止修改）",
+   "### 3.1 联合事务用法（G4c/G4d/组级重布的核心）",
+   "# result: accepted / old_total / total / delta / gain / per_plane / reasons",
+   "### 3.2 预算与记账（公平实验核心）",
+   "## 4. 各臂语义（必须精确实现）",
+   "## 5. 邻域与搜索（G4c/G4d 最低要求）",
+   "## 6. 失败原因分类（所有臂统一字符串键）",
+   "## 7. 独立验收协议",
+   "## 8. 产物与归档",
+   "## 9. 写入范围（避免冲突）",
+   "## 10. 记录要求"
+  ]
+ },
+ {
+  "path": "g4_xyz_joint_1024/README.md",
+  "headings": [
+   "# G4 实验归档：人工 U 动态重分组与大邻域 XY+Z 联合三维重布（1024 通道）",
+   "## 一、结论速览",
+   "## 二、实验矩阵（全部独立 Validator PASS）",
+   "## 三、目录结构",
+   "## 四、关键几何口径（独立复算，不复用历史 PASS）",
+   "## 五、说明与局限"
+  ]
+ },
+ {
+  "path": "g4_xyz_joint_1024/fair_comparison.md",
+  "headings": [
+   "# G4 公平对照报告（C0 / G4a / G4b / G4c-frozen / G4c-free / G4d）",
+   "## 1. 实验设计与公平性契约核查",
+   "## 2. 主结果对照（所有数值来自真实产物）",
+   "## 2b. B 类链与 exploratory（单列报告，不与 A 类混算）",
+   "## 2c. 最终最佳合法解（07_best_valid）",
+   "## 3. 预算账本（实际用量，非估算）",
+   "### 3.1 关于 C0 的 D56 计数（重要，不得冒充同预算）",
+   "## 4. 公平性说明",
+   "### 4.1 独立验收一致性核查",
+   "## 5. 逐高度交叉分布摘要",
+   "## 6. 逐步优化链（08_progressive_chain）",
+   "## 7. 数据来源与缺失字段说明",
+   "### 7.1 各臂状态",
+   "## 8. 终版注记（Lead 要求补充）",
+   "## 后记（g4-report 补充注记，不改动上述 G4-4 原始内容）"
+  ]
+ }
+]

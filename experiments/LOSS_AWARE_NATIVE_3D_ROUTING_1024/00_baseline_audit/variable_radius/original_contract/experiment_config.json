@@ -1,0 +1,213 @@
+{
+ "schema": "vbr_experiment_config_v1",
+ "frozen": {
+  "board_mm": 150.0,
+  "width_mm": 0.05,
+  "edge_gap_mm": 0.03,
+  "clearance_mm": 0.08,
+  "sagitta_mm": 0.0005,
+  "frozen_radius_mm": 15.0,
+  "min_cross_angle_deg": 5.0
+ },
+ "height_model": {
+  "interface_z_mm": {
+   "z1": 0.025,
+   "z2": 0.525
+  },
+  "body_planes_mm": {
+   "2": -0.325,
+   "3": -0.275,
+   "4": -0.225,
+   "5": -0.175,
+   "6": -0.125,
+   "7": -0.075,
+   "20": -0.025,
+   "8": 0.075,
+   "9": 0.125,
+   "10": 0.175,
+   "11": 0.225,
+   "12": 0.275,
+   "13": 0.325,
+   "14": 0.375,
+   "15": 0.425,
+   "16": 0.475,
+   "17": 0.575,
+   "18": 0.625
+  },
+  "plane_labels": {
+   "2": "L2",
+   "3": "L3",
+   "4": "L4",
+   "5": "L5",
+   "6": "L6",
+   "7": "L7",
+   "20": "L20",
+   "1001": "Z1_INTERFACE",
+   "8": "L8",
+   "9": "L9",
+   "10": "L10",
+   "11": "L11",
+   "12": "L12",
+   "13": "L13",
+   "14": "L14",
+   "15": "L15",
+   "16": "L16",
+   "1002": "Z2_INTERFACE",
+   "17": "L17",
+   "18": "L18"
+  },
+  "body_plane_count": 18,
+  "distinct_physical_heights": 20,
+  "min_pitch_mm": 0.05,
+  "min_pitch_required_mm": 0.05
+ },
+ "baseline": {
+  "routes": 1024,
+  "crossings": 1283,
+  "crossing_pairs": 1221,
+  "movable_planar_bodies": 1110,
+  "frozen_leads": 1864,
+  "min_bend_radius_mm": 15.0
+ },
+ "protocol": {
+  "radius_candidates_mm": [
+   15,
+   17.5,
+   20,
+   22.5,
+   25,
+   30,
+   40,
+   50
+  ],
+  "min_bend_radius_mm": 15.0,
+  "no_fallback_rule": "a body that cannot be routed at the requested fixed radius is reported as FAILED, never silently routed at 15 mm",
+  "equal_budget_rule": "all variable-radius arms share the same candidate budget / pool / rounds and record actual evaluation counts",
+  "scoring": {
+   "crossing": 10.0,
+   "small_angle": 0.05,
+   "length": 0.02,
+   "sweep": 0.2,
+   "radius": 0.1,
+   "occupancy": 0.0002,
+   "blocking": 0.05,
+   "theta_ref": 45.0
+  }
+ },
+ "experiments": {
+  "E1_fixed_radius": {
+   "wall_seconds": 31.5,
+   "budget": 160,
+   "pool": 48,
+   "rounds": null,
+   "radii": [
+    15.0,
+    17.5,
+    20.0,
+    22.5,
+    25.0,
+    30.0,
+    40.0,
+    50.0
+   ],
+   "seeds": null,
+   "arms": [
+    "R15",
+    "R17.5",
+    "R20",
+    "R22.5",
+    "R25",
+    "R30",
+    "R40",
+    "R50"
+   ]
+  },
+  "E2_variable_radius": {
+   "wall_seconds": 350.3,
+   "budget": 90,
+   "pool": 16,
+   "rounds": 1,
+   "radii": [
+    15.0,
+    17.5,
+    20.0,
+    22.5,
+    25.0,
+    30.0,
+    40.0,
+    50.0
+   ],
+   "seeds": null,
+   "arms": [
+    "E0_frozen_baseline",
+    "F20_fixed_R20",
+    "V0_fixed_R15",
+    "V1_big_first",
+    "V2_multi_radius",
+    "V3_per_route",
+    "V4_per_segment",
+    "V5_continuous"
+   ]
+  },
+  "E4_joint_layer_radius": {
+   "wall_seconds": {
+    "batch1": 84.5,
+    "batch2": 181.0
+   },
+   "budget": 70,
+   "pool": 14,
+   "rounds": null,
+   "radii": [
+    15.0,
+    17.5,
+    20.0,
+    22.5,
+    25.0,
+    30.0,
+    40.0,
+    50.0
+   ],
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "arms": [
+    "J0",
+    "J1",
+    "J2",
+    "J3",
+    "J4"
+   ]
+  },
+  "E5_angle_constraint": {
+   "wall_seconds": 208.5,
+   "budget": 60,
+   "pool": 12,
+   "rounds": null,
+   "radii": [
+    15.0,
+    17.5,
+    20.0,
+    22.5,
+    25.0,
+    30.0,
+    40.0,
+    50.0
+   ],
+   "seeds": null,
+   "arms": [
+    "A_fixed_R15",
+    "B_variable"
+   ]
+  }
+ },
+ "environment": {
+  "python": "3.10.11 (project venv)",
+  "python_executable": "C:\\Users\\lihao\\Desktop\\Graduation Project\\OpticalWaveguideRouter2D\\.venv\\Scripts\\python.exe",
+  "router_checkout": "C:\\Users\\lihao\\Desktop\\Graduation Project\\OpticalWaveguideRouter2D",
+  "engine": "02_engine/vbr (this experiment)",
+  "frozen_payload": "00_baseline_frozen",
+  "note": "All frozen inputs are copied under 00_baseline_frozen with a SHA256SUMS.csv; no existing experiment was modified."
+ }
+}

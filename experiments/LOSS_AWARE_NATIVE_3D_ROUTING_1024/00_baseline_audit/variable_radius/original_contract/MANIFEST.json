@@ -1,0 +1,2234 @@
+{
+ "schema": "vbr_manifest_v1",
+ "experiment": "variable_bend_radius_1024",
+ "generated_by": "99_manifest/build_deliverables.py",
+ "file_count": 445,
+ "total_bytes": 27552593,
+ "files": [
+  {
+   "path": ".gitattributes",
+   "bytes": 277,
+   "sha256": "a9bc35da331c125b8efa0d4733382e2efc6f7f30e328642fae48ffd6563ac837"
+  },
+  {
+   "path": ".gitignore",
+   "bytes": 39,
+   "sha256": "eea3a39c4b92ee2e70bba1f74092fa326cdead6cb19a550054ab365df69165bd"
+  },
+  {
+   "path": "00_baseline_frozen/assignment_1024.csv",
+   "bytes": 130150,
+   "sha256": "5abb13315f3f31c1a5552cae95583cebd66009609c53443c3ea319392790335e"
+  },
+  {
+   "path": "00_baseline_frozen/BEST_VALID.json",
+   "bytes": 1751,
+   "sha256": "becea7753110c54bda4bb464d715a7587552f60c327dd03ff7e87c5edafd716b"
+  },
+  {
+   "path": "00_baseline_frozen/crossing_stats.json",
+   "bytes": 191949,
+   "sha256": "02ee0533bb338d8c020b1abaad7334be3809994cd2e95eb880a408086c05203d"
+  },
+  {
+   "path": "00_baseline_frozen/layer_planes.json",
+   "bytes": 7319,
+   "sha256": "40e3940260aad26afacd4858f09d39068e14b2117a6217cea4dd66a5e85a099f"
+  },
+  {
+   "path": "00_baseline_frozen/physical_layer_stack.json",
+   "bytes": 10360,
+   "sha256": "432cf953939b9d5c1dab804c1d0f792d9384c7373850ea16696b2b8681f4335a"
+  },
+  {
+   "path": "00_baseline_frozen/process_rules.json",
+   "bytes": 3063,
+   "sha256": "da223ccd107286d1122db08abc1a46ec569a2be1955ce779f943f17b2c3de592"
+  },
+  {
+   "path": "00_baseline_frozen/routes_l3d.json",
+   "bytes": 3790572,
+   "sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753"
+  },
+  {
+   "path": "00_baseline_frozen/SHA256.json",
+   "bytes": 1339,
+   "sha256": "3bb91398cb0c97e29691bd5bcc4e9164a1c7fbcaee9e9560b88ff31528652789"
+  },
+  {
+   "path": "00_baseline_frozen/SHA256SUMS.csv",
+   "bytes": 1216,
+   "sha256": "c5a46d0fe42cc0d2874931dbee5f353bf77de4eb8748825694ff3622669901bc"
+  },
+  {
+   "path": "00_baseline_frozen/validation/validation.json",
+   "bytes": 56718,
+   "sha256": "237a2e15e0d7c278714a29d74feab27d5b9979bf2271517718816ea4562c0db2"
+  },
+  {
+   "path": "00_baseline_frozen/validation/validator_consistency_tests.json",
+   "bytes": 3671,
+   "sha256": "1f40eef921365a704179fba2c06cc363eb73dbe3e6dcaa1622e82e4ebfd44e50"
+  },
+  {
+   "path": "00_baseline_frozen/validation.json",
+   "bytes": 56993,
+   "sha256": "b6526b6dc537d2f8c64e96f054eb130cd13194cea12570912d431cbe99162367"
+  },
+  {
+   "path": "00_baseline_frozen/validator_report.md",
+   "bytes": 3487,
+   "sha256": "7992cf3fc4b2d06c9aefc458fa27a80674dacf884e7b4377636ead790175622c"
+  },
+  {
+   "path": "01_audit/_research/BASELINE_HISTORY_AUDIT.md",
+   "bytes": 73393,
+   "sha256": "35463b2092290f002d24b0e046fc0c263578c5bf5445fc096709a90526549829"
+  },
+  {
+   "path": "01_audit/_research/R15_USAGE_AUDIT.md",
+   "bytes": 62130,
+   "sha256": "805158a43ba92a43c1c4efb96d73140a491d1d75e238be2394ef05eda55e3171"
+  },
+  {
+   "path": "01_audit/audit_crossing_events.csv",
+   "bytes": 96355,
+   "sha256": "498fff10656a20b5a02ad47f9969051dfe7f9f9513ac4f2dd5b5d3eebe1e8a79"
+  },
+  {
+   "path": "01_audit/audit_hash_check.csv",
+   "bytes": 1222,
+   "sha256": "9e0e855ab95392358554139978e78fe7387f8287d3aeb980380ebb339225a081"
+  },
+  {
+   "path": "01_audit/audit_parts.csv",
+   "bytes": 534978,
+   "sha256": "58179c26076aec83af3e3369bc6297aed70002ae4e611f4f0ccc8eb43b4f9c2d"
+  },
+  {
+   "path": "01_audit/audit_plane_crossings.csv",
+   "bytes": 732,
+   "sha256": "d8fd8841094dae90275b415a696b21539ce8029893ac98c8b5f8e53f6e8edcd2"
+  },
+  {
+   "path": "01_audit/audit_routes.csv",
+   "bytes": 46323,
+   "sha256": "f261eb172bfbe3973d62c63261d94046d7eb683b329664ca3fd362cc149fc4a6"
+  },
+  {
+   "path": "01_audit/extract_baseline.py",
+   "bytes": 31703,
+   "sha256": "9054f3667189e42df80318d6d88f4c685edddcb56e27440f57329ac8e1bd5578"
+  },
+  {
+   "path": "01_audit/inventory.json",
+   "bytes": 274399,
+   "sha256": "58d88c924f0d1d808e8c34b4c244ee9b46f62e6c19c7905c1b94c636b9cb2484"
+  },
+  {
+   "path": "01_audit/tasks_by_plane.json",
+   "bytes": 498679,
+   "sha256": "e5bbb25ab283b991b48cf4c3d971228aa6f3c1b8e6f1ebf4d28c73cac7354939"
+  },
+  {
+   "path": "02_engine/_calibrate2.py",
+   "bytes": 1748,
+   "sha256": "1c5f9cc2411ddcf9cc3b8aaa4ebb6722fefa87c859f77c50c67c72d730b78d89"
+  },
+  {
+   "path": "02_engine/bootstrap.py",
+   "bytes": 3618,
+   "sha256": "0b12742ac07878bc65c7c7e4e7913d7b96c656d707edc81f421fdd29c4b26003"
+  },
+  {
+   "path": "02_engine/selftest_experiment.py",
+   "bytes": 2728,
+   "sha256": "270cdb94edc96f5c5e156670319936c02eef15fc01421975e1afc2ab9ae5f768"
+  },
+  {
+   "path": "02_engine/selftest_geometry.py",
+   "bytes": 7729,
+   "sha256": "7e2e688f116b5f9efd2ca897d7ce8a1bd653c152c4c7dd2804bf6f4e84a0aa41"
+  },
+  {
+   "path": "02_engine/vbr/__init__.py",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "02_engine/vbr/experiment.py",
+   "bytes": 25158,
+   "sha256": "02aee7829c9b9e20aa209179c50a7d0cdc252bd21ea6d7929ef19f1b74bfa021"
+  },
+  {
+   "path": "02_engine/vbr/geometry.py",
+   "bytes": 27075,
+   "sha256": "8cae3be0dfc4627b6ec5ca181c2332e38d775641ed5a762e2a4e22ce3f6665f8"
+  },
+  {
+   "path": "02_engine/vbr/layer_assign.py",
+   "bytes": 9878,
+   "sha256": "216b104e6d2653989676b752068790bc6562a49b366266636eee1c3db7af49f2"
+  },
+  {
+   "path": "02_engine/vbr/patterns.py",
+   "bytes": 18124,
+   "sha256": "c5029874f1e93b4c312567190f811da085347da88fa291441d515ffce8b22beb"
+  },
+  {
+   "path": "02_engine/vbr/router.py",
+   "bytes": 47240,
+   "sha256": "303eb309e25c6d666645c89fd30cfcb5606281db9e1fc48985ef34cbe98af973"
+  },
+  {
+   "path": "02_engine/vbr/tasks.py",
+   "bytes": 21366,
+   "sha256": "c1f8a64920a3e2e5fe5e0bc08c9c203afd2cd029aa9ece14d805cfa3c39d5e31"
+  },
+  {
+   "path": "03_experiments/E1_fixed_radius/E1_fixed_radius_comparison.csv",
+   "bytes": 2820,
+   "sha256": "d128a3dfc8f75f3f551a828196dbfba9f4afff5b9ee7e4dca6f837ae0570dd3a"
+  },
+  {
+   "path": "03_experiments/E1_fixed_radius/E1_fixed_radius_comparison.json",
+   "bytes": 10391,
+   "sha256": "4117cce5fbbd8169d9c9dbb7cd79c2831de42a5cd58dd1d027c8269539ceddec"
+  },
+  {
+   "path": "03_experiments/E1_fixed_radius/R015p0/assembly.json",
+   "bytes": 26,
+   "sha256": "5e04d5ccd1e205afcd4156652ec5ae6e1f6e33a23695afe78893b8b9944cd173"
+  },
+  {
+   "path": "03_experiments/E1_fixed_radius/R015p0/failed_bodies.csv",
+   "bytes": 15,
+   "sha256": "85e0c7843ac6eee1cad78f42ebe0b28606e7cc87ac2814689b7d865e451d1536"
+  },
+  {
+   "path": "03_experiments/E1_fixed_radius/R015p0/layout_summary.json",
+   "bytes": 17822,
+   "sha256": "eeddf754b6d40603b4c3dbb6e5045230441708fa7b769660c4a7154f11d941d2"
+  },
+  {
+   "path": "03_experiments/E1_fixed_radius/R015p0/per_plane.csv",
+   "bytes": 415,
+   "sha256": "13a9ed9baeb3690f3d183cc37f1eb9002bd1dd7d8d98072eeb5cdc6013c004c3"
+  },
+  {
+   "path": "03_experiments/E1_fixed_radius/R015p0/per_route.csv",
+   "bytes": 4536,
+   "sha256": "8931a255fae65d3b9e212fa6835f62881e9aac1f23b389fe4df014e1ad7a4a7d"
+  },
+  {
+   "path": "03_experiments/E1_fixed_radius/R017p5/failed_bodies.csv",
+   "bytes": 1747,
+   "sha256": "3498db79252cdb121aa9b28a727dfbb5ec863af95bf7657169e4b7e1cb277649"
+  },
+  {
+   "path": "03_experiments/E1_fixed_radius/R017p5/layout_summary.json",
+   "bytes": 33186,
+   "sha256": "116cea88c128ee3b2cc5efd03c3093a407e13fd401e64ab61f5576ff8056977e"
+  },
+  {
+   "path": "03_experiments/E1_fixed_radius/R017p5/per_plane.csv",
+   "bytes": 428,
+   "sha256": "6c48354ab2495be4c1910e8bc3b20a8923183ca511d18fea1eeef8c7c69cde1f"
+  },
+  {
+   "path": "03_experiments/E1_fixed_radius/R017p5/per_route.csv",
+   "bytes": 4910,
+   "sha256": "859a663cc82defde381e9f2a3cac886e80be1994f070fda391ed2ec6104a7742"
+  },
+  {
+   "path": "03_experiments/E1_fixed_radius/R020p0/failed_bodies.csv",
+   "bytes": 4504,
+   "sha256": "e7a5848c7b2aa3bf9fee96701d21203e1fa27624382ca7a6a668a0242dcc8a2a"
+  },
+  {
+   "path": "03_experiments/E1_fixed_radius/R020p0/layout_summary.json",
+   "bytes": 53206,
+   "sha256": "e07f85c03294c765fe0dc159bff365b3cd520ef03dec8f4796a5d1a774e216d1"
+  },
+  {
+   "path": "03_experiments/E1_fixed_radius/R020p0/per_plane.csv",
+   "bytes": 432,
+   "sha256": "23e9c3e9c2a2944963a9c479f38edfbc94cff292b48b8995d89743c431a54b7d"
+  },
+  {
+   "path": "03_experiments/E1_fixed_radius/R020p0/per_route.csv",
+   "bytes": 5287,
+   "sha256": "3c631ce5ab49df8524604eab3ac07ac9ba00d36644d729a78d5471d2d5ca9fc1"
+  },
+  {
+   "path": "03_experiments/E1_fixed_radius/R022p5/failed_bodies.csv",
+   "bytes": 7045,
+   "sha256": "bae13411cc87d693c0d83b7174d9e35502ef5b85594897128d05572d66981008"
+  },
+  {
+   "path": "03_experiments/E1_fixed_radius/R022p5/layout_summary.json",
+   "bytes": 70760,
+   "sha256": "7c43d1e37c5182cca98cb01eeb61e628e78657abf845a72883b0fcc137bbe0b0"
+  },
+  {
+   "path": "03_experiments/E1_fixed_radius/R022p5/per_plane.csv",
+   "bytes": 433,
+   "sha256": "1fbedb50bb74a99237bb706eaea030870359b1534e6f3ef5e3809d196ba4ad56"
+  },
+  {
+   "path": "03_experiments/E1_fixed_radius/R022p5/per_route.csv",
+   "bytes": 5005,
+   "sha256": "c2403b74229a6cd4651ec79793396ab5ddad198e8ec4694e136683d3b015ab61"
+  },
+  {
+   "path": "03_experiments/E1_fixed_radius/R025p0/failed_bodies.csv",
+   "bytes": 8679,
+   "sha256": "eb86601044b57567f50607236b5045b7bab323123a97c4d35eb567ec16c356c0"
+  },
+  {
+   "path": "03_experiments/E1_fixed_radius/R025p0/layout_summary.json",
+   "bytes": 82747,
+   "sha256": "83e9bdc2203935e61ea6ac8a5460459064cd202657c2ab374042ae91edb3c7e5"
+  },
+  {
+   "path": "03_experiments/E1_fixed_radius/R025p0/per_plane.csv",
+   "bytes": 439,
+   "sha256": "cbf3a86d2342f2463be7eb7c9bcb7415588abb864a9a2b0821e36b595a9682be"
+  },
+  {
+   "path": "03_experiments/E1_fixed_radius/R025p0/per_route.csv",
+   "bytes": 5174,
+   "sha256": "22fa5952a42f202b83d60db08de8eb95b0f87d81d1c3f84962a76b12a53664a2"
+  },
+  {
+   "path": "03_experiments/E1_fixed_radius/R030p0/failed_bodies.csv",
+   "bytes": 13362,
+   "sha256": "49dba9ba1968a3e3401f713cb91a6f65f54c4a6a49551384c121fc2dd5f37fc4"
+  },
+  {
+   "path": "03_experiments/E1_fixed_radius/R030p0/layout_summary.json",
+   "bytes": 111057,
+   "sha256": "e84bb8ac177c1b1e08ea371547fe7e022e2528be091d1248512f4082ea92c488"
+  },
+  {
+   "path": "03_experiments/E1_fixed_radius/R030p0/per_plane.csv",
+   "bytes": 435,
+   "sha256": "f0ce1dec5140724241cc228ce0feb66b5889a09652f5fa89c6147c6fc464bbc6"
+  },
+  {
+   "path": "03_experiments/E1_fixed_radius/R030p0/per_route.csv",
+   "bytes": 4666,
+   "sha256": "52770adc014c84ec66fd0a00e157062bdb4fea9129de6cab07fe6f1c86728b97"
+  },
+  {
+   "path": "03_experiments/E1_fixed_radius/R040p0/failed_bodies.csv",
+   "bytes": 21351,
+   "sha256": "b6e9d24bfda6743d527c26b5f9a17946d14034e0315a083efc0551fc93297b9f"
+  },
+  {
+   "path": "03_experiments/E1_fixed_radius/R040p0/layout_summary.json",
+   "bytes": 169893,
+   "sha256": "5179a1c0bc76ab25d7a17c512dd554346664ee654f9cb39d55eec3ee985ba0fb"
+  },
+  {
+   "path": "03_experiments/E1_fixed_radius/R040p0/per_plane.csv",
+   "bytes": 424,
+   "sha256": "78e7e0fd6830c94b01a688927cce2003cbfd4efd37cf10f9929ecea8e1f6e26d"
+  },
+  {
+   "path": "03_experiments/E1_fixed_radius/R040p0/per_route.csv",
+   "bytes": 3520,
+   "sha256": "ffcb25df4ec881e618042065494f8ebc7f882da668af510d577184d77590b6b8"
+  },
+  {
+   "path": "03_experiments/E1_fixed_radius/R050p0/failed_bodies.csv",
+   "bytes": 24018,
+   "sha256": "02943e5b6e6e2680fe36c137e95297302e5e038ac54a9c39ffd3d723864e2ce7"
+  },
+  {
+   "path": "03_experiments/E1_fixed_radius/R050p0/layout_summary.json",
+   "bytes": 187888,
+   "sha256": "901414252ea7cdb0af38c274e46bc6316bfd207025535cf869ae5d813df3055b"
+  },
+  {
+   "path": "03_experiments/E1_fixed_radius/R050p0/per_plane.csv",
+   "bytes": 403,
+   "sha256": "3a8b4c094020dd02597826710aae313fbf286137634ceff6d6f4261bd5f072bf"
+  },
+  {
+   "path": "03_experiments/E1_fixed_radius/R050p0/per_route.csv",
+   "bytes": 3109,
+   "sha256": "5da90efae08e5e4643e1b8a37ec372f16625f7d05f22963d5a2105abbe64a13a"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/E0_frozen_baseline/assembly.json",
+   "bytes": 26,
+   "sha256": "5e04d5ccd1e205afcd4156652ec5ae6e1f6e33a23695afe78893b8b9944cd173"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/E0_frozen_baseline/layout_summary.json",
+   "bytes": 8500,
+   "sha256": "d5bcbef758044abefce35415dca50fd4de87dee13dac74f3147ad5cc07205c0f"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/E0_frozen_baseline/per_plane.csv",
+   "bytes": 415,
+   "sha256": "13a9ed9baeb3690f3d183cc37f1eb9002bd1dd7d8d98072eeb5cdc6013c004c3"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/E0_frozen_baseline/per_route.csv",
+   "bytes": 4536,
+   "sha256": "8931a255fae65d3b9e212fa6835f62881e9aac1f23b389fe4df014e1ad7a4a7d"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/E0_frozen_baseline/repaired_summary.json",
+   "bytes": 1102,
+   "sha256": "8c698a98e5aa480c41add6838022f8c06b904197b1766b2d2b859ef6e00e8b1b"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/E0_frozen_baseline/routes_l3d_repaired.repair.json",
+   "bytes": 976,
+   "sha256": "73a9741bd9a327aa151e8f7b352994920f0d609302b56daded10476948f3593e"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/E2_variable_radius_comparison.csv",
+   "bytes": 7174,
+   "sha256": "e9c32d4b074278d543242c55703cd7f7134e190d3f5ca955a4a2af2e8316c23b"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/E2_variable_radius_comparison.json",
+   "bytes": 21742,
+   "sha256": "56cef30baa9399f674a573a23c8e6e517a397022b970aede787d9fa267229796"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/F20_fixed_R20_s0/assembly.json",
+   "bytes": 28,
+   "sha256": "356f9a00addaa8fbb882326794292f573d6143b1ecf70bfcc0b9f0723b87fb07"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/F20_fixed_R20_s0/layout_summary.json",
+   "bytes": 11479,
+   "sha256": "e6320576272ea7a6e6cdde88e4994bb97e45a0fb53a7e1c53edfa5e7f245dc90"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/F20_fixed_R20_s0/per_plane.csv",
+   "bytes": 415,
+   "sha256": "ec1688099653bef28fdeebd0a92ac435879ab8d57fad831a7881168ca0d7249b"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/F20_fixed_R20_s0/per_route.csv",
+   "bytes": 4522,
+   "sha256": "d065231d93d291a3e41a8c61e7d2ec1691e5020a8af40c301b41873d6808c0c7"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/F20_fixed_R20_s0/repaired_summary.json",
+   "bytes": 931,
+   "sha256": "fadf449c492ffe726cb04a493db66e4c014526867bf12e4917c1305afae62ac8"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/F20_fixed_R20_s0/routes_l3d_repaired.repair.json",
+   "bytes": 809,
+   "sha256": "384092c8dce16645833f355f6f2266d01ef33f3cf1b61a877a57d8795979a222"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/F20_fixed_R20_s1/assembly.json",
+   "bytes": 28,
+   "sha256": "cd9bf97319fb9079dddcaf3ce8783620c5c2802e10735d5fc2c56321b749d50b"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/F20_fixed_R20_s1/layout_summary.json",
+   "bytes": 11480,
+   "sha256": "b2cdd61cea5d40073b9b3a1904c1a03fa0ea0533a49c7026b26f4918ab78ac90"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/F20_fixed_R20_s1/per_plane.csv",
+   "bytes": 415,
+   "sha256": "2c29549c54f27842705ae0f4ce6617ad57c9fe452d0ce93c1dc71e9dd8290c58"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/F20_fixed_R20_s1/per_route.csv",
+   "bytes": 4522,
+   "sha256": "cefd55f9a30c94fbeac4167d77079efb1cbe4a102fb89be258d7d7a9c70dd3c7"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/F20_fixed_R20_s1/repaired_summary.json",
+   "bytes": 931,
+   "sha256": "e8ee8dcfc3be727e9e5c7bd06033155bd201bf4c985abca4d70b340c0fed8c6c"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/F20_fixed_R20_s1/routes_l3d_repaired.repair.json",
+   "bytes": 809,
+   "sha256": "c20c12f682e92382dcc5e2749468dae5d057ed4a86e2860f3b10260e6d7200d9"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V0_fixed_R15_s0/assembly.json",
+   "bytes": 27,
+   "sha256": "345fbce99f8206d2a074505a0fa5b7b74a47ea798567660dad3699caa8c8dcfe"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V0_fixed_R15_s0/layout_summary.json",
+   "bytes": 11437,
+   "sha256": "b7d60b67e0f972b38ce18734f554d87feaa2d4079b06fcc23751231962ed20fb"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V0_fixed_R15_s0/per_plane.csv",
+   "bytes": 415,
+   "sha256": "37be8b76f86b1a54dbc1fe21fd15d6a46c64e604c58105e80200f82c399edbc5"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V0_fixed_R15_s0/per_route.csv",
+   "bytes": 4514,
+   "sha256": "19b86b51bd1ceb9a435f7c5a085b567d963d57a85c2ff0c2837e714481ad4620"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V0_fixed_R15_s0/repaired_summary.json",
+   "bytes": 925,
+   "sha256": "88f5d7fc5929dd04e4ba46d7d7fae61300425e7fbc12af847e51f4529f95ad94"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V0_fixed_R15_s0/routes_l3d_repaired.repair.json",
+   "bytes": 805,
+   "sha256": "17ca9b3344e47ad86494996a24339f62c865933495b8db3b9df944e19d8e93be"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V0_fixed_R15_s1/assembly.json",
+   "bytes": 27,
+   "sha256": "77f698b239e9f8c8b323adc1f889cde5a38b793e039a4838d95e4a6618946761"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V0_fixed_R15_s1/layout_summary.json",
+   "bytes": 11437,
+   "sha256": "b734bc408f4efdf7d6e43547db81db735be44256ac09b991399313a03db0f805"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V0_fixed_R15_s1/per_plane.csv",
+   "bytes": 415,
+   "sha256": "1c6a5e8064dc1c4093dce2889675c7469bc47277327d0886012c27bc7e094c71"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V0_fixed_R15_s1/per_route.csv",
+   "bytes": 4514,
+   "sha256": "06999751ef35c36b7244d3cdc58f69b52c016cd809b5326c797ce8665102deab"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V0_fixed_R15_s1/repaired_summary.json",
+   "bytes": 927,
+   "sha256": "e10441184089aaadf1b8c0cd602a0823dfca1185ce814aa105aaf31db4e9fcf1"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V0_fixed_R15_s1/routes_l3d_repaired.repair.json",
+   "bytes": 807,
+   "sha256": "09b18d0e818793c2d1907279df64e311997e8893772afa4badcd3f383f23a9a4"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V0_fixed_R15_s2/assembly.json",
+   "bytes": 27,
+   "sha256": "77f698b239e9f8c8b323adc1f889cde5a38b793e039a4838d95e4a6618946761"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V0_fixed_R15_s2/layout_summary.json",
+   "bytes": 11440,
+   "sha256": "074fe2b1621721c57d4de71009f6826a3ad5888fed125bc637115e246dc0f19c"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V0_fixed_R15_s2/per_plane.csv",
+   "bytes": 415,
+   "sha256": "1c6a5e8064dc1c4093dce2889675c7469bc47277327d0886012c27bc7e094c71"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V0_fixed_R15_s2/per_route.csv",
+   "bytes": 4514,
+   "sha256": "28ecfa8c3acff8f14280d12c9a4b132206f8d5c5eeac23347b8a39b2248f541c"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V0_fixed_R15_s2/repaired_summary.json",
+   "bytes": 927,
+   "sha256": "f40afe8aeedb3140d784bd3d071d5fb294797902aad9573821f52c18961538d3"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V0_fixed_R15_s2/routes_l3d_repaired.repair.json",
+   "bytes": 807,
+   "sha256": "65e6e0e8bdbbacb53a679fbf54154dbadf3e5826c318da715bfb203f5b280c83"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V1_big_first_s0/assembly.json",
+   "bytes": 28,
+   "sha256": "09c7901dc5490ba6990e6f17ed2c454171cc1247ae8ee0c32aeeeeb5b297b82e"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V1_big_first_s0/layout_summary.json",
+   "bytes": 11755,
+   "sha256": "8faade67a72cf86b2d9df22032a7740fdcd0c85071d0f09daa8e1abf2e0e8f10"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V1_big_first_s0/per_plane.csv",
+   "bytes": 414,
+   "sha256": "dc06594adca30663337bdd6b4e8e145d67b8f1cc78838282cfafbd25095f365c"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V1_big_first_s0/per_route.csv",
+   "bytes": 4533,
+   "sha256": "4021dea9d39877723b5bdcd85d43ef4d60e37be702e19a09a86863443a069d8d"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V1_big_first_s0/repaired_summary.json",
+   "bytes": 1091,
+   "sha256": "0a44b4ea8461b3070c5711ad878ce48acdd2502394031bdb61941a0d5d505734"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V1_big_first_s0/routes_l3d_repaired.repair.json",
+   "bytes": 971,
+   "sha256": "de2fef23c5bb865f0faee9bac083e6713a5b213913611044b46f26a5a7210a60"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V1_big_first_s1/assembly.json",
+   "bytes": 28,
+   "sha256": "041c88b93455c88406634bdc42f4a54ec4096cdb99df7aca44aa11591d8d1d6c"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V1_big_first_s1/layout_summary.json",
+   "bytes": 11750,
+   "sha256": "003b577614899f24720f9f141599654f35a4962dd55bc833407b5e015fc76233"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V1_big_first_s1/per_plane.csv",
+   "bytes": 414,
+   "sha256": "b4759d3e66029b4c2479cf180bf91b17aae0e09ce032a6d6c2b64316ad09fdfe"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V1_big_first_s1/per_route.csv",
+   "bytes": 4533,
+   "sha256": "e216c2e021e7493b3b071458ebae4a95c0fde3dc936601a1c426b50201f08dd8"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V1_big_first_s1/repaired_summary.json",
+   "bytes": 1091,
+   "sha256": "4bfa55d44bd5f258f8a7ec3677a43db88b5956fb4300d7a6c528123cf89c1a80"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V1_big_first_s1/routes_l3d_repaired.repair.json",
+   "bytes": 971,
+   "sha256": "301f7bad07b07fbc6073631457fc975fe90ef28c8dec0650e0f71b042fcf3996"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V2_multi_radius_s0/assembly.json",
+   "bytes": 28,
+   "sha256": "09c7901dc5490ba6990e6f17ed2c454171cc1247ae8ee0c32aeeeeb5b297b82e"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V2_multi_radius_s0/layout_summary.json",
+   "bytes": 11794,
+   "sha256": "1837dad688d17161c69286945505d469aa6c2e9018bbde8891cda3e26ebf77c0"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V2_multi_radius_s0/per_plane.csv",
+   "bytes": 414,
+   "sha256": "dc06594adca30663337bdd6b4e8e145d67b8f1cc78838282cfafbd25095f365c"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V2_multi_radius_s0/per_route.csv",
+   "bytes": 4533,
+   "sha256": "4021dea9d39877723b5bdcd85d43ef4d60e37be702e19a09a86863443a069d8d"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V2_multi_radius_s0/repaired_summary.json",
+   "bytes": 1103,
+   "sha256": "2e0951daefb5474baffeb6f4d7b95398d2214c478a99b42c32012578894e62bf"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V2_multi_radius_s0/routes_l3d_repaired.repair.json",
+   "bytes": 977,
+   "sha256": "04d8cb6728496d28fc9b9fbe7b2006b71d4187850ae181b8cdf9517522225230"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V2_multi_radius_s1/assembly.json",
+   "bytes": 28,
+   "sha256": "3df6dcdca28d6524c7d8cdbf46d218ad90c5a7a96f4de227b17256afcf38cb3d"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V2_multi_radius_s1/layout_summary.json",
+   "bytes": 11795,
+   "sha256": "2e72f8e7f1cc16061f3b9437a5dfb28e5b90e93531be9a3a019c4f9ec736ed81"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V2_multi_radius_s1/per_plane.csv",
+   "bytes": 414,
+   "sha256": "b4759d3e66029b4c2479cf180bf91b17aae0e09ce032a6d6c2b64316ad09fdfe"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V2_multi_radius_s1/per_route.csv",
+   "bytes": 4533,
+   "sha256": "a79a45efddd8a24dc9dc16f98c921f605e6f510060c1be92f67c141eebdf0083"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V2_multi_radius_s1/repaired_summary.json",
+   "bytes": 1103,
+   "sha256": "a19ff9e07a4230da6aef90871b03ae1edee59593d3411c657b3148876bd24dab"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V2_multi_radius_s1/routes_l3d_repaired.repair.json",
+   "bytes": 977,
+   "sha256": "959ed556062e760af26255d4503d10772f80aa47571e615dde594b6c6d60b895"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V2_multi_radius_s2/assembly.json",
+   "bytes": 28,
+   "sha256": "041c88b93455c88406634bdc42f4a54ec4096cdb99df7aca44aa11591d8d1d6c"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V2_multi_radius_s2/layout_summary.json",
+   "bytes": 11787,
+   "sha256": "4acbfce284d0f936ccfaa242dc56a2efc354029a5ef29f5f9658d158de2e89af"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V2_multi_radius_s2/per_plane.csv",
+   "bytes": 414,
+   "sha256": "b4759d3e66029b4c2479cf180bf91b17aae0e09ce032a6d6c2b64316ad09fdfe"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V2_multi_radius_s2/per_route.csv",
+   "bytes": 4533,
+   "sha256": "a79a45efddd8a24dc9dc16f98c921f605e6f510060c1be92f67c141eebdf0083"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V2_multi_radius_s2/repaired_summary.json",
+   "bytes": 1103,
+   "sha256": "8e07c0ab9e95c39f0462520f2a3f4e459c53899e5a3dbd59f56d3b0e06c8615b"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V2_multi_radius_s2/routes_l3d_repaired.repair.json",
+   "bytes": 977,
+   "sha256": "385ebd80a211980b7e6be4adf32483e237d5a4f1417dd9047fd47da634f9b0c9"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V3_per_route_s0/assembly.json",
+   "bytes": 28,
+   "sha256": "b4b2bc9b9ea1c72b13f73e3f8cf8f1603e5598bc4a3ecb6e657c6616907af0fa"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V3_per_route_s0/layout_summary.json",
+   "bytes": 11709,
+   "sha256": "3b907fbb1126f69fb32726e6127ba0bc4a740b0bc9e3db83ef57c049f5ef4566"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V3_per_route_s0/per_plane.csv",
+   "bytes": 414,
+   "sha256": "fd385f535386c50bb33859e0674c65f8cf65aae8ba830253cedc72487a119c0f"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V3_per_route_s0/per_route.csv",
+   "bytes": 4519,
+   "sha256": "b98d3d2b78c70a48a991865b6cd976e8b5ee6039d4c7e7ec08735bb534c25106"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V3_per_route_s0/repaired_summary.json",
+   "bytes": 1091,
+   "sha256": "191ae74ad64d5c870e5f629f51e73a13a59bb71789e7e4b4bae458750d072998"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V3_per_route_s0/routes_l3d_repaired.repair.json",
+   "bytes": 971,
+   "sha256": "07b6b10566a8accbe2bb921a5fdf86ac2f73a0b69850da303c9367567d7f66b1"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V3_per_route_s1/assembly.json",
+   "bytes": 28,
+   "sha256": "b4b2bc9b9ea1c72b13f73e3f8cf8f1603e5598bc4a3ecb6e657c6616907af0fa"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V3_per_route_s1/layout_summary.json",
+   "bytes": 11711,
+   "sha256": "2626c27cc70e44177201b314d98bd1933a475a6cafa18c3362acda9667aad1b2"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V3_per_route_s1/per_plane.csv",
+   "bytes": 414,
+   "sha256": "fd385f535386c50bb33859e0674c65f8cf65aae8ba830253cedc72487a119c0f"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V3_per_route_s1/per_route.csv",
+   "bytes": 4519,
+   "sha256": "2e9975099e0b7738eb1df0128d7d5874c265fdc2bc4707edaa657843c0dc8e86"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V3_per_route_s1/repaired_summary.json",
+   "bytes": 1091,
+   "sha256": "e24c5207090ecbe881f3291146740ca973551e1b78b91357ec06343587e099c9"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V3_per_route_s1/routes_l3d_repaired.repair.json",
+   "bytes": 971,
+   "sha256": "b08f311fa91037b03d2a06c2ca2ec8a03c4ea523e6d63074d59cbc05b55e98cf"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V4_per_segment_s0/assembly.json",
+   "bytes": 28,
+   "sha256": "03562b541f3d91c18e562e8da7d5473b27d6d6176d22833488e8bd36abdce15e"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V4_per_segment_s0/layout_summary.json",
+   "bytes": 11696,
+   "sha256": "0e5ee6ad744e85625cb2fcbda731734fcc0d0467950fad139262f2c379be18c6"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V4_per_segment_s0/per_plane.csv",
+   "bytes": 415,
+   "sha256": "00bf5b8dddcab8f000a106810b4284de902c9d7a70505f4bf06c0bfabd91da89"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V4_per_segment_s0/per_route.csv",
+   "bytes": 4536,
+   "sha256": "148b16c2b449901c4f8832ac676cd1289136bd85e4a01f5aed42a7208ec78a2c"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V4_per_segment_s0/repaired_summary.json",
+   "bytes": 1084,
+   "sha256": "08957473966c4abd30df46b32cdf16c426e50f4e21d99481962b6f05311ef684"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V4_per_segment_s0/routes_l3d_repaired.repair.json",
+   "bytes": 960,
+   "sha256": "60f07fcac037da060b00bfafeefc4a29ed4ef62301d13d552834d947ccc4c72f"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V4_per_segment_s1/assembly.json",
+   "bytes": 28,
+   "sha256": "03562b541f3d91c18e562e8da7d5473b27d6d6176d22833488e8bd36abdce15e"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V4_per_segment_s1/layout_summary.json",
+   "bytes": 11695,
+   "sha256": "160591489e6f37dc4eeaddaf89d6864364ee3abdd70490afc7306b119a1ae969"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V4_per_segment_s1/per_plane.csv",
+   "bytes": 415,
+   "sha256": "00bf5b8dddcab8f000a106810b4284de902c9d7a70505f4bf06c0bfabd91da89"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V4_per_segment_s1/per_route.csv",
+   "bytes": 4536,
+   "sha256": "c66b0479d807dd57d456eae2bb0f3944a0a6935729baaf6900f33b5b23a5116e"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V4_per_segment_s1/repaired_summary.json",
+   "bytes": 1084,
+   "sha256": "b5aadb30c118e1b899b623437913dc754d32e6abee133e815eb14e87498920a2"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V4_per_segment_s1/routes_l3d_repaired.repair.json",
+   "bytes": 960,
+   "sha256": "1c5f0d347b049f7b0543761aac3dea51dd1f04e9be333594ac0b1117b7daeb3f"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V4_per_segment_s2/assembly.json",
+   "bytes": 28,
+   "sha256": "6bb98dbb5574aa5bc89835c555b3e4147232f48b0787e8d715aa8f1c5caa0a8f"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V4_per_segment_s2/layout_summary.json",
+   "bytes": 11693,
+   "sha256": "110fd9e994f2c83adf099b7a016f0bb4440127192a73c61b0c4d10fcb6be5479"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V4_per_segment_s2/per_plane.csv",
+   "bytes": 415,
+   "sha256": "870a1e709e9d46f70f32fd8535d3aaf322162844c41e42d8fd4beca8c6383353"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V4_per_segment_s2/per_route.csv",
+   "bytes": 4535,
+   "sha256": "bd2972165dcb8c9badaa3a473f69c704af18b24b868732c117bb20d39fedf214"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V4_per_segment_s2/repaired_summary.json",
+   "bytes": 1084,
+   "sha256": "8af1c6a408561eac04f12f74e47bea0fbf86fa96e49f1d2b47553052a1129c14"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V4_per_segment_s2/routes_l3d_repaired.repair.json",
+   "bytes": 960,
+   "sha256": "880a3c71f9a5630acb290bf1cb7e8b97a84f1ad70ea74e8da10d1202525d2772"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V5_continuous_s0/assembly.json",
+   "bytes": 28,
+   "sha256": "09c7901dc5490ba6990e6f17ed2c454171cc1247ae8ee0c32aeeeeb5b297b82e"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V5_continuous_s0/layout_summary.json",
+   "bytes": 11796,
+   "sha256": "3add4dce7482a0d84eca98cca49520dfff9f2dd3d67cdc100a325b07aec89c25"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V5_continuous_s0/per_plane.csv",
+   "bytes": 414,
+   "sha256": "dc06594adca30663337bdd6b4e8e145d67b8f1cc78838282cfafbd25095f365c"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V5_continuous_s0/per_route.csv",
+   "bytes": 4533,
+   "sha256": "4021dea9d39877723b5bdcd85d43ef4d60e37be702e19a09a86863443a069d8d"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V5_continuous_s0/repaired_summary.json",
+   "bytes": 1095,
+   "sha256": "d0c02c4a91d10224ae3375a5644aaedf955e98d78e64e7d81cf9d188c8db552c"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V5_continuous_s0/routes_l3d_repaired.repair.json",
+   "bytes": 973,
+   "sha256": "a1340b7d9aebe93ce6ccf36cee4a10f754536c7244cc8045754c4f052fd924d2"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V5_continuous_s1/assembly.json",
+   "bytes": 28,
+   "sha256": "3df6dcdca28d6524c7d8cdbf46d218ad90c5a7a96f4de227b17256afcf38cb3d"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V5_continuous_s1/layout_summary.json",
+   "bytes": 11802,
+   "sha256": "55f8658df6b0d0371462a862f8a7c2141acf444fa44c40db02d46327b9c8d803"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V5_continuous_s1/per_plane.csv",
+   "bytes": 414,
+   "sha256": "b4759d3e66029b4c2479cf180bf91b17aae0e09ce032a6d6c2b64316ad09fdfe"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V5_continuous_s1/per_route.csv",
+   "bytes": 4533,
+   "sha256": "a79a45efddd8a24dc9dc16f98c921f605e6f510060c1be92f67c141eebdf0083"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V5_continuous_s1/repaired_summary.json",
+   "bytes": 1095,
+   "sha256": "7b1852e7d1962d71aa2e1b8c8904006acffd765222f46b1d6a25ab675120ac16"
+  },
+  {
+   "path": "03_experiments/E2_variable_radius/V5_continuous_s1/routes_l3d_repaired.repair.json",
+   "bytes": 973,
+   "sha256": "4690fa93151493e1e2c497cb94247383935cc7aa8488638367a85f59e886cd21"
+  },
+  {
+   "path": "03_experiments/E3_structures/E3_structure_routing_comparison.csv",
+   "bytes": 5806,
+   "sha256": "4dc8cfb6a9040300e53a514f430f0f233875de8040cbbe3a40aa3254eaa4f6d5"
+  },
+  {
+   "path": "03_experiments/E3_structures/E3_structure_routing_comparison.json",
+   "bytes": 21717,
+   "sha256": "bfae2f61ca6f2bbf151e8ac408905c1c037ccb32b839cc6b43306daa450a7ce5"
+  },
+  {
+   "path": "03_experiments/E3_structures/G0_R15/layout_summary.json",
+   "bytes": 235182,
+   "sha256": "68d16ca01c2fc3a945b332f77fc9ac1df4fa80cf6c13e320045200ec7616223d"
+  },
+  {
+   "path": "03_experiments/E3_structures/G0_R15/per_plane.csv",
+   "bytes": 332,
+   "sha256": "38581f16410e3e45eb4650f9979c11180b9a44368f21ee18175f7b8dae6c3113"
+  },
+  {
+   "path": "03_experiments/E3_structures/G0_R20/layout_summary.json",
+   "bytes": 266030,
+   "sha256": "665fb059795178e875b587cf126467541c30e1971ef81c26f917a9491ad1042e"
+  },
+  {
+   "path": "03_experiments/E3_structures/G0_R20/per_plane.csv",
+   "bytes": 328,
+   "sha256": "b94bd93175352e63e5ee9f278cfd46bb688363b828bc6833a297ba09a52d6084"
+  },
+  {
+   "path": "03_experiments/E3_structures/G0_R25/layout_summary.json",
+   "bytes": 287125,
+   "sha256": "6538555c2c7c1b4bcd87004672b7b95c37e7f15afcbb315fde54c22ddebbc4c6"
+  },
+  {
+   "path": "03_experiments/E3_structures/G0_R25/per_plane.csv",
+   "bytes": 328,
+   "sha256": "493ec3e31b29494c957a98c6ecb897ad81a664596e56443d4db02ed61ff4a613"
+  },
+  {
+   "path": "03_experiments/E3_structures/G1_R15/layout_summary.json",
+   "bytes": 148381,
+   "sha256": "dc1acc08132aadf1dc83b6dbc6bec0d6ad4cb8c8e14b3604e66596565643f254"
+  },
+  {
+   "path": "03_experiments/E3_structures/G1_R15/per_plane.csv",
+   "bytes": 444,
+   "sha256": "a05b67ce3d720baa1938f3f1f187418d4fb78ab90fea2e2f152f5b227f56fdad"
+  },
+  {
+   "path": "03_experiments/E3_structures/G1_R20/layout_summary.json",
+   "bytes": 168929,
+   "sha256": "f37441803980b236a44ad84aca7c7339a175a6e8614d76a6764535f2e65cd11c"
+  },
+  {
+   "path": "03_experiments/E3_structures/G1_R20/per_plane.csv",
+   "bytes": 447,
+   "sha256": "9d935f52821c408702d975a07b6f58dc2a8d225b47e337b719d9cd6e72755ee3"
+  },
+  {
+   "path": "03_experiments/E3_structures/G1_R25/layout_summary.json",
+   "bytes": 204748,
+   "sha256": "2a65c689a86289461efa59532176eada783826dfc8d83850391464615987a2bf"
+  },
+  {
+   "path": "03_experiments/E3_structures/G1_R25/per_plane.csv",
+   "bytes": 444,
+   "sha256": "108a5adecbda441e6d2d9ab27afa2d1f67467f85c73fd588cac993cccb8ee2f3"
+  },
+  {
+   "path": "03_experiments/E3_structures/G2_R15/layout_summary.json",
+   "bytes": 240370,
+   "sha256": "a67735c9ae8f3d543ecbbc87f73a242e58d97617e1f6cddf6641fa16b42ab378"
+  },
+  {
+   "path": "03_experiments/E3_structures/G2_R15/per_plane.csv",
+   "bytes": 280,
+   "sha256": "b8b46559c76b6b15311445507f9c79c9f6b70af74a9c43e03eac7977f743580c"
+  },
+  {
+   "path": "03_experiments/E3_structures/G2_R20/layout_summary.json",
+   "bytes": 240758,
+   "sha256": "8e25228c50ea97ae6316af68b2a8d842fb41d7a472ad6cbd642de39f69aec269"
+  },
+  {
+   "path": "03_experiments/E3_structures/G2_R20/per_plane.csv",
+   "bytes": 280,
+   "sha256": "df6371d2a1ec8a2690714a3cb83291cc052dd7d83108b2bf2dce87875ab5eb7b"
+  },
+  {
+   "path": "03_experiments/E3_structures/G2_R25/layout_summary.json",
+   "bytes": 252197,
+   "sha256": "22d0be2836731f9a0cb825c690171ed35e0637e3ca2769de099a955db900c226"
+  },
+  {
+   "path": "03_experiments/E3_structures/G2_R25/per_plane.csv",
+   "bytes": 264,
+   "sha256": "942052e7f88ed80e7fc41cd8a594023b9371d9d11ba26ddda3c04876657f53d9"
+  },
+  {
+   "path": "03_experiments/E3_structures/G3_R15/layout_summary.json",
+   "bytes": 200416,
+   "sha256": "6b3946905ddb3e89b36ed31f36cf8191396a3d470532f2d9ee679b7c537c8aad"
+  },
+  {
+   "path": "03_experiments/E3_structures/G3_R15/per_plane.csv",
+   "bytes": 344,
+   "sha256": "2176a4f52312fb3594c381de66596e7eabae676885411329a28fce3a06362c7e"
+  },
+  {
+   "path": "03_experiments/E3_structures/G3_R20/layout_summary.json",
+   "bytes": 231964,
+   "sha256": "baac0b24faa3abd9d24c4a4e1c97eed698c096a16010cdaa9e9f3142c6bd18fb"
+  },
+  {
+   "path": "03_experiments/E3_structures/G3_R20/per_plane.csv",
+   "bytes": 343,
+   "sha256": "628d058dd00088838c82823df9de812e131b86f10b9c7d86f16fb29f4bdb61c7"
+  },
+  {
+   "path": "03_experiments/E3_structures/G3_R25/layout_summary.json",
+   "bytes": 256185,
+   "sha256": "98e0d41f8776993410a0775205ab7882c20e65ac0449beabab73ca2a33182f8e"
+  },
+  {
+   "path": "03_experiments/E3_structures/G3_R25/per_plane.csv",
+   "bytes": 343,
+   "sha256": "6f787dd427a5b873a3523d5a6fd71e9939c603b4b2999d6742a7e4c267177315"
+  },
+  {
+   "path": "03_experiments/E3_structures/G4_R15/layout_summary.json",
+   "bytes": 167265,
+   "sha256": "2e3d633c33d97682224fe37e0f41dfc85e671b24698e983b46cbb3afed37ec84"
+  },
+  {
+   "path": "03_experiments/E3_structures/G4_R15/per_plane.csv",
+   "bytes": 440,
+   "sha256": "3a4a51b38184c84abc7eb592378562c549e2ebbc77e8cb3de8ed311861346a2b"
+  },
+  {
+   "path": "03_experiments/E3_structures/G4_R20/layout_summary.json",
+   "bytes": 191758,
+   "sha256": "c5281bdd574599a3a09448472e8adc7ab9d3f92a7805293d83eef31750a5f8eb"
+  },
+  {
+   "path": "03_experiments/E3_structures/G4_R20/per_plane.csv",
+   "bytes": 443,
+   "sha256": "2cb2d24fd55fe197e253d667c50ec814db14bff29a48f7946741d09abd0152a4"
+  },
+  {
+   "path": "03_experiments/E3_structures/G4_R25/layout_summary.json",
+   "bytes": 230763,
+   "sha256": "6bee58a3c74d2035350b46a63cd834c0f15581f3f212b2a93fb49fc5cc6f8af5"
+  },
+  {
+   "path": "03_experiments/E3_structures/G4_R25/per_plane.csv",
+   "bytes": 440,
+   "sha256": "70945b617671eec5cf581a2fb0fc9d839e4610bf79e65d81c686dd2f52776fe1"
+  },
+  {
+   "path": "03_experiments/E3_structures/G5_R15/layout_summary.json",
+   "bytes": 17817,
+   "sha256": "a2dc94629f133ece3190dfbdb03ba08dcbabd0b9a296b8cd1a1ec93163d2282b"
+  },
+  {
+   "path": "03_experiments/E3_structures/G5_R15/per_plane.csv",
+   "bytes": 427,
+   "sha256": "5ea209bbda76397141f443207758fa75e515dce81ed741afa6ba15d8cab3ce7f"
+  },
+  {
+   "path": "03_experiments/E3_structures/G5_R20/layout_summary.json",
+   "bytes": 49144,
+   "sha256": "f8d3cf24e5fdb734a2ec0890bb7d0c06868e290f750031a6c481dda08eff2d0c"
+  },
+  {
+   "path": "03_experiments/E3_structures/G5_R20/per_plane.csv",
+   "bytes": 440,
+   "sha256": "1c9033a0a6164e107da6451812ab9bf39f707f9b7a388778fe620ad83dc5231f"
+  },
+  {
+   "path": "03_experiments/E3_structures/G5_R25/layout_summary.json",
+   "bytes": 86010,
+   "sha256": "1c66aa85acaab440c3b50a54fa9c47ce88cfd8493dd7ad0902d5e2cde5973d7a"
+  },
+  {
+   "path": "03_experiments/E3_structures/G5_R25/per_plane.csv",
+   "bytes": 440,
+   "sha256": "836ae2f9050bbc29064cd84b97e362267182cba325ea5b70e20d309beeb09fca"
+  },
+  {
+   "path": "03_experiments/E3_structures/structure_feasibility.csv",
+   "bytes": 682666,
+   "sha256": "c5ddabebb4a4f645904f2179ab2d23ce64ff783a3b002df148a5a3b4c77ce4cb"
+  },
+  {
+   "path": "03_experiments/E3_structures/structure_feasibility_summary.json",
+   "bytes": 2184,
+   "sha256": "78adc8e839370af4105b3e60629d9f41cd7d269fe7df10d02e923ef586729551"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/E4_joint_comparison.csv",
+   "bytes": 5630,
+   "sha256": "896a99365dd7fc2d5fc7b5d0343e642376e8f196c23f3670d20af83ac31f6a58"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/E4_joint_comparison.json",
+   "bytes": 16500,
+   "sha256": "1e8f6db5b91c1236d17abe729682aa80ff4299a21dcf946a689518011223c4b9"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J0_original_fixedR15/assembly.json",
+   "bytes": 26,
+   "sha256": "5e04d5ccd1e205afcd4156652ec5ae6e1f6e33a23695afe78893b8b9944cd173"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J0_original_fixedR15/layout_summary.json",
+   "bytes": 8477,
+   "sha256": "d654bbcd4e633cd821a86368efa75d3ae4c13ce9ccdbadd2a0c64a4e17164d9b"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J0_original_fixedR15/per_plane.csv",
+   "bytes": 415,
+   "sha256": "13a9ed9baeb3690f3d183cc37f1eb9002bd1dd7d8d98072eeb5cdc6013c004c3"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J0_original_fixedR15/per_route.csv",
+   "bytes": 4536,
+   "sha256": "8931a255fae65d3b9e212fa6835f62881e9aac1f23b389fe4df014e1ad7a4a7d"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J0_original_fixedR15/repaired_summary.json",
+   "bytes": 1119,
+   "sha256": "d37cea21ebbb3ceb7049b1132031b6891fed7e4abffc1d0468270b30c8737372"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J0_original_fixedR15/routes_l3d_repaired.repair.json",
+   "bytes": 986,
+   "sha256": "c56d705ab1a4780c4fed331168f02e7930a253787dda4c0ee2fdb42685caeba2"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J1_original_adaptive_s0/assembly.json",
+   "bytes": 28,
+   "sha256": "04a0fa453da2f826cd5f3616e4064fe5d767586ed8166e042fb2811bf89164ca"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J1_original_adaptive_s0/layout_summary.json",
+   "bytes": 11779,
+   "sha256": "180e3bfea4137d04136361c93f20a15fb14893b2770edb1effe3eeae58130ab9"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J1_original_adaptive_s0/per_plane.csv",
+   "bytes": 414,
+   "sha256": "bcc16fb66a905e909d309eb6ac422225c680280e9d199c7add72654dce271a9e"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J1_original_adaptive_s0/per_route.csv",
+   "bytes": 4534,
+   "sha256": "9f07d1bf99331f2c629c86df8b567111fec9e2b1a4c90f9209466b17cbe090e5"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J1_original_adaptive_s0/repaired_summary.json",
+   "bytes": 1132,
+   "sha256": "19553ee8f7626d200ad7083560f38c97e83da7e19b0e771eb3dd89e245a5e7ff"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J1_original_adaptive_s0/routes_l3d_repaired.repair.json",
+   "bytes": 993,
+   "sha256": "df500c41d682d88595171ebff1f414284339afa0341c05a2bc2d30dfbab9b074"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J1_original_adaptive_s1/assembly.json",
+   "bytes": 28,
+   "sha256": "62a74e9422c6ad478f513eac4ed4ccafde328af1b9bc8b1c733fcb2aa89853ee"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J1_original_adaptive_s1/layout_summary.json",
+   "bytes": 11784,
+   "sha256": "a5f0520718c5193d466381262ee6428d02e59f2c0a76b112accaa72742cfe998"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J1_original_adaptive_s1/per_plane.csv",
+   "bytes": 414,
+   "sha256": "bcc16fb66a905e909d309eb6ac422225c680280e9d199c7add72654dce271a9e"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J1_original_adaptive_s1/per_route.csv",
+   "bytes": 4534,
+   "sha256": "9f07d1bf99331f2c629c86df8b567111fec9e2b1a4c90f9209466b17cbe090e5"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J1_original_adaptive_s1/repaired_summary.json",
+   "bytes": 1132,
+   "sha256": "221ad8406852503c3268eb3a822a6e03c30629738c0ff0978f1bb3dead83eb0d"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J1_original_adaptive_s1/routes_l3d_repaired.repair.json",
+   "bytes": 993,
+   "sha256": "4392adf5684de25ed9bb7a9fea6c90ef489778d061b94faf2bf47344e5c1f3df"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J1_original_adaptive_s2/assembly.json",
+   "bytes": 28,
+   "sha256": "5b93ff9bfef36d1e23b438ba6e421ef92be2bd6b420486532f027619b7391c94"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J1_original_adaptive_s2/layout_summary.json",
+   "bytes": 11778,
+   "sha256": "0cbfcae266d54a853773b3f44352399eee3abc8d32f04cfd8cd7ba2b15e481d9"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J1_original_adaptive_s2/per_plane.csv",
+   "bytes": 414,
+   "sha256": "bcc16fb66a905e909d309eb6ac422225c680280e9d199c7add72654dce271a9e"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J1_original_adaptive_s2/per_route.csv",
+   "bytes": 4534,
+   "sha256": "9f07d1bf99331f2c629c86df8b567111fec9e2b1a4c90f9209466b17cbe090e5"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J1_original_adaptive_s2/repaired_summary.json",
+   "bytes": 1132,
+   "sha256": "f82e06ec6e2356fd128fce84fc0e4acf0862b7282b27a95a5a48947da1904dca"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J1_original_adaptive_s2/routes_l3d_repaired.repair.json",
+   "bytes": 993,
+   "sha256": "a70add23b88e502aacc016b3ee48ac690aca4e093563f7546793dcc867a2c1a3"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J2_joint_fixedR15_s0/layout_summary.json",
+   "bytes": 34681,
+   "sha256": "b14e4f7ba35e2ce507ff9cb8581a778bf97065abbcb7acacf3ed836b964a81e4"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J2_joint_fixedR15_s0/per_plane.csv",
+   "bytes": 430,
+   "sha256": "d30b1e072d71927816f3b666e4082f188c9363e58c15395edd34abbca42dbeab"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J2_joint_fixedR15_s0/per_route.csv",
+   "bytes": 5012,
+   "sha256": "7a0ea1cef52507dfc17473a8d6720f1c96b680af1c76dc6ce5ca945d178f7633"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J2_joint_fixedR15_s1/layout_summary.json",
+   "bytes": 35027,
+   "sha256": "2ce68531eb66b1672261c82d7f75e859aab77a1ae34c6a7d55faa9bb2fc7b33a"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J2_joint_fixedR15_s1/per_plane.csv",
+   "bytes": 430,
+   "sha256": "4cbe16e718ea1dbb57aa8778e1a742066ece4d088e9b3b88f08cd44bbd52d272"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J2_joint_fixedR15_s1/per_route.csv",
+   "bytes": 5016,
+   "sha256": "71564053d8f38a8491733e74058e1b61062a68643e4a45e61c913ab1c14ca75f"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J2_joint_fixedR15_s2/layout_summary.json",
+   "bytes": 34588,
+   "sha256": "384b6ccacdef54a41c5605ef54b165d2cbcfc9238a90a01bd09ac2d7cf38757b"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J2_joint_fixedR15_s2/per_plane.csv",
+   "bytes": 431,
+   "sha256": "95d99c90e679a7c8935b4bfd39b21b603c1015df110888629e60fd648324feb7"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J2_joint_fixedR15_s2/per_route.csv",
+   "bytes": 5089,
+   "sha256": "ea4b4e3cc4d65f38a460a618fe08b909eb103e94ff5c812119d6aa1f7f911cc3"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J3_joint_adaptive_s0/layout_summary.json",
+   "bytes": 27014,
+   "sha256": "e202fbca50197b5ef750310b697f9403f1d13037453e0d115cdb54132015de89"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J3_joint_adaptive_s0/per_plane.csv",
+   "bytes": 424,
+   "sha256": "fac8c88a87874bb30fb592fadb5ce6d20df32da175d67ca659b876b9e002ab1b"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J3_joint_adaptive_s0/per_route.csv",
+   "bytes": 4946,
+   "sha256": "261c178a833af444c1049513e0cf71665a01cb6e2dbbdbb68491e496a864aa5c"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J3_joint_adaptive_s1/layout_summary.json",
+   "bytes": 26624,
+   "sha256": "af97322a0031d706d4afbf1439eae96b5a252d59b7c6d7597392d30ddaf93f99"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J3_joint_adaptive_s1/per_plane.csv",
+   "bytes": 426,
+   "sha256": "41be86b9c0a4394797dc78e7623ccce2422aa7c39cb05ba8b7cbeb5bac4f16ee"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J3_joint_adaptive_s1/per_route.csv",
+   "bytes": 4937,
+   "sha256": "cdd0e474703a5c6a10ba69dc7298040b96720a47ae9cc2d8cce90d6bab348d45"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J3_joint_adaptive_s2/layout_summary.json",
+   "bytes": 26977,
+   "sha256": "148d3db96694dfc583944cb27a6437a2691d85ddee9f28dd8a8781857cb795a4"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J3_joint_adaptive_s2/per_plane.csv",
+   "bytes": 424,
+   "sha256": "23ee94f429a8e33dc4e776b8be8bf694c8488503bedead48aeb5ce3b183a8ce2"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J3_joint_adaptive_s2/per_route.csv",
+   "bytes": 4888,
+   "sha256": "5be594368edfaaab1f6d0560f52ddb9448a6d478516d3d38f8967c7a511c1d92"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J4_joint_adaptive_segment_s0/layout_summary.json",
+   "bytes": 34713,
+   "sha256": "1c585b57eef4e93b6e4de1aee0078e97c6a001e43611841aad390f8fb161068a"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J4_joint_adaptive_segment_s0/per_plane.csv",
+   "bytes": 430,
+   "sha256": "2f33c7acc77b522f04820d317a682b9ec380ef879fe881e88872f0e3508aadb6"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J4_joint_adaptive_segment_s0/per_route.csv",
+   "bytes": 5015,
+   "sha256": "4fc26c6321a4f5ff0ac3629fa4e387ee1eb1fe15b067a4fdd9cc2a72f9b3d909"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J4_joint_adaptive_segment_s1/layout_summary.json",
+   "bytes": 34379,
+   "sha256": "5cf976072eef34301444b0c8612cdbf7961b4ac2b05bffb19de6893981d8884d"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J4_joint_adaptive_segment_s1/per_plane.csv",
+   "bytes": 433,
+   "sha256": "b45770f01c9695149fd26647b49f896d7a7b4b62cadd2ba049d782ef158bdea0"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J4_joint_adaptive_segment_s1/per_route.csv",
+   "bytes": 5013,
+   "sha256": "2d5ac4762336820ec4f23aef988f160bdb2151215200b3f93b2541f07cf5b990"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J4_joint_adaptive_segment_s2/layout_summary.json",
+   "bytes": 34751,
+   "sha256": "02ade57f63db17ac8d3235088c716411017097c757bf95a6e599398f70e630d8"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J4_joint_adaptive_segment_s2/per_plane.csv",
+   "bytes": 432,
+   "sha256": "ec3a0bfaebe8214aef147698c7f994a7b286500b87091bd2a543fe43591e9f4d"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/J4_joint_adaptive_segment_s2/per_route.csv",
+   "bytes": 5102,
+   "sha256": "0b618af1e3207ccb68061226d15ef63a63020528fd49fd1821e62fc78a4bf02b"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/layer_assignment.csv",
+   "bytes": 22748,
+   "sha256": "5cb46cedfe1a944bbd75fbc1e0843f7ec06f7b39663c049b7b523e6e9bb88798"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/layer_assignment_sa.json",
+   "bytes": 40403,
+   "sha256": "e6acc246aacd956ca2a9010d04d7ab4662a9328caf35dbfe547261f1bd159864"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/matched_subset.json",
+   "bytes": 6142,
+   "sha256": "ec64ffb07c445f4d6268254ddc03a889d5c26172cd33005b47d5e22e95400ef5"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/planes_optimized.json",
+   "bytes": 3679556,
+   "sha256": "1c21740deae7ccb61fa33f4e93874897cc22e607e05a1a033827f0cf25a2eb00"
+  },
+  {
+   "path": "03_experiments/E4_joint_layer_radius/planes_optimized_summary.json",
+   "bytes": 1116,
+   "sha256": "449ff4971334262c8b607a74b4a8689ff399068ee41d3dcb40bcc10f3b74a118"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/A_fixed_R15_theta05_s0/layout_summary.json",
+   "bytes": 13274,
+   "sha256": "81c1e143318acb28f53ebba3ee8cae0b573e7102e3433de669edef63a005b714"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/A_fixed_R15_theta05_s0/per_plane.csv",
+   "bytes": 415,
+   "sha256": "c407017e3cf2283e2fd0c66e87b04481efd371ceaccb29dffa98b15e061e997c"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/A_fixed_R15_theta05_s0/per_route.csv",
+   "bytes": 4528,
+   "sha256": "6e4916d1ce2c48416bb217614889ab61c1ffed9d0f88d0d5d819a8ca377a14b9"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/A_fixed_R15_theta05_s0/repaired_summary.json",
+   "bytes": 958,
+   "sha256": "30c68a2be7407200e3ca1c4fad86270614702500ce20d3d308b5e100c774c830"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/A_fixed_R15_theta05_s0/routes_l3d_repaired.repair.json",
+   "bytes": 823,
+   "sha256": "90ccd64ac16f9c2c636dbd748ef0ed029d5ac24f85d36d6455b03b8549d695a5"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/A_fixed_R15_theta05_s1/layout_summary.json",
+   "bytes": 13284,
+   "sha256": "3cfa5788ab7c9cf9f2d8cf6a3c940064a481cd64be7f4a79cbbae076a6f270f0"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/A_fixed_R15_theta05_s1/per_plane.csv",
+   "bytes": 415,
+   "sha256": "64fd6dd0645116127c64349b73a172671f9a6a7f01e210ada329e960b6093182"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/A_fixed_R15_theta05_s1/per_route.csv",
+   "bytes": 4528,
+   "sha256": "67a4e0e92be5d977c79325596a6ec1b4c52f92dbaef4d4c9826bd9eb7cc9dd58"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/A_fixed_R15_theta05_s1/repaired_summary.json",
+   "bytes": 958,
+   "sha256": "ccc1e4fb9635e63a14b8ff7b5d9f77324e319454de788c9014382d91fdb6aef1"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/A_fixed_R15_theta05_s1/routes_l3d_repaired.repair.json",
+   "bytes": 823,
+   "sha256": "cb63ff79370da0108f91cd05daf31a51d742a1ff15dbc4f3ced8dcce56230589"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/A_fixed_R15_theta15_s0/layout_summary.json",
+   "bytes": 29307,
+   "sha256": "ba90f5e5b23772c9edd2a129911055e6d57b13e13785ed86eb037a9dd1485bd7"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/A_fixed_R15_theta15_s0/per_plane.csv",
+   "bytes": 420,
+   "sha256": "5fd12681db745e4d34e505b4fb17e41300f6f1cd5f3ee6f09ee3f98143774319"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/A_fixed_R15_theta15_s0/per_route.csv",
+   "bytes": 4315,
+   "sha256": "42f75a584271181d7ac622527cfa75be0555c4e9faf3c18594e805cf19cdd08b"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/A_fixed_R15_theta15_s1/layout_summary.json",
+   "bytes": 29818,
+   "sha256": "a16575231caf35ea3fffb77b3c71048eb1cbc89cf465f94f50214bbb0b92f74b"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/A_fixed_R15_theta15_s1/per_plane.csv",
+   "bytes": 419,
+   "sha256": "14be159accf44bc91c7c34adbab7a2cab262bbd9f6b33f31a628f8fde2024af9"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/A_fixed_R15_theta15_s1/per_route.csv",
+   "bytes": 4306,
+   "sha256": "d2c90f59942ad789ea6937e0b60f22880912a6b8cf419818adee24a7b7140c37"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/A_fixed_R15_theta30_s0/layout_summary.json",
+   "bytes": 43870,
+   "sha256": "3382521dc2fab0c0a80f66fc6d3dc394eee0141a5932403f2d4c74bf05f4362c"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/A_fixed_R15_theta30_s0/per_plane.csv",
+   "bytes": 417,
+   "sha256": "3778acc92e63fff565373bca47bb1c719ba9f69320c70faae56099ae6170e912"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/A_fixed_R15_theta30_s0/per_route.csv",
+   "bytes": 3950,
+   "sha256": "cfebd4b4c7ae7fc3d0c7a5f34240a9b6a978489094652569a707beeee39dc315"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/A_fixed_R15_theta30_s1/layout_summary.json",
+   "bytes": 42797,
+   "sha256": "204c6b0e97fb082a0ef28b7bddf3d95c870ea4769905b61dfd1f78825dc59da6"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/A_fixed_R15_theta30_s1/per_plane.csv",
+   "bytes": 417,
+   "sha256": "2c43060fc22e6b47709e4122a3e6162f78680fb4100953f19a7fa3950af3d7aa"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/A_fixed_R15_theta30_s1/per_route.csv",
+   "bytes": 3974,
+   "sha256": "51d5a54fed2af30541d9146b9e81456e0befb55e6d8ee3fde89248238215d2ba"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/A_fixed_R15_theta45_s0/layout_summary.json",
+   "bytes": 66320,
+   "sha256": "10d2145a83a9425dd5b36cc5f8e0eaca657721d20bbd7dcf6122d3dc11f15484"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/A_fixed_R15_theta45_s0/per_plane.csv",
+   "bytes": 414,
+   "sha256": "05fbf8379a9376157d97563fcfda69ad9eecd433a7a3b5ab8387c348974d2589"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/A_fixed_R15_theta45_s0/per_route.csv",
+   "bytes": 3484,
+   "sha256": "23361ae61e4e47f3b5b0c11d173b818d92db64320fc911f86d1aee3fcd223ab8"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/A_fixed_R15_theta45_s1/layout_summary.json",
+   "bytes": 64340,
+   "sha256": "be51b6734385f347047d81d71e9adce9211c393273fcabe19b4b61dcace23025"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/A_fixed_R15_theta45_s1/per_plane.csv",
+   "bytes": 414,
+   "sha256": "8683636a0605b11c09a6c82dc55de10300d3f7580c54146ba9bbfd89fd1d2ed6"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/A_fixed_R15_theta45_s1/per_route.csv",
+   "bytes": 3525,
+   "sha256": "42e489cd536ea49bc59929561649802eeed360cbbb94f3cab3bc13032782a281"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/A_fixed_R15_theta60_s0/layout_summary.json",
+   "bytes": 118230,
+   "sha256": "b4cfc8814b255bff75e3a44f3ab7a23246c9f3420c3afe2764261ab6ca305985"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/A_fixed_R15_theta60_s0/per_plane.csv",
+   "bytes": 410,
+   "sha256": "2bca7bc59c69007679638aeb5401af710bee669e8e94f62ec07e2beafb46ad04"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/A_fixed_R15_theta60_s0/per_route.csv",
+   "bytes": 2343,
+   "sha256": "4cbd6093a48e521a89bd538286822e4c17542218f17812cdd8c4f052c78a37cd"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/A_fixed_R15_theta60_s1/layout_summary.json",
+   "bytes": 125294,
+   "sha256": "d14e6885f8ec369066848dcbcbefbbffa9215cc2ca803480c20da4ae0ea6cb18"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/A_fixed_R15_theta60_s1/per_plane.csv",
+   "bytes": 410,
+   "sha256": "39f83af123ef3c67de3f03b7a08a1387c3cd5de84e184ccb4428f746a88287ae"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/A_fixed_R15_theta60_s1/per_route.csv",
+   "bytes": 2282,
+   "sha256": "12e3893c54db0f4249e0b8362a4ad2cf8f37304ae114cb8413691e1aacbb9169"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/B_variable_theta05_s0/layout_summary.json",
+   "bytes": 13628,
+   "sha256": "5340469121c6226d63f2a17c9b721347632a042f69bc4b9c63f9358b0d569d3e"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/B_variable_theta05_s0/per_plane.csv",
+   "bytes": 414,
+   "sha256": "bcc16fb66a905e909d309eb6ac422225c680280e9d199c7add72654dce271a9e"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/B_variable_theta05_s0/per_route.csv",
+   "bytes": 4534,
+   "sha256": "9f07d1bf99331f2c629c86df8b567111fec9e2b1a4c90f9209466b17cbe090e5"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/B_variable_theta05_s0/repaired_summary.json",
+   "bytes": 1118,
+   "sha256": "d1f5a726c0c19a52ba0041e5a8ba286c4421babf4d0ef1fe329bad175f5b7a64"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/B_variable_theta05_s0/routes_l3d_repaired.repair.json",
+   "bytes": 985,
+   "sha256": "40e87e67a70040e0f62b608af7ee3281c9cd32a352ea0220498a46267bdd638d"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/B_variable_theta05_s1/layout_summary.json",
+   "bytes": 13626,
+   "sha256": "22c28fc27f3906353744806cc775421e9f65f9da81eb656ebac1933a1a312ab2"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/B_variable_theta05_s1/per_plane.csv",
+   "bytes": 414,
+   "sha256": "bcc16fb66a905e909d309eb6ac422225c680280e9d199c7add72654dce271a9e"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/B_variable_theta05_s1/per_route.csv",
+   "bytes": 4534,
+   "sha256": "9f07d1bf99331f2c629c86df8b567111fec9e2b1a4c90f9209466b17cbe090e5"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/B_variable_theta05_s1/repaired_summary.json",
+   "bytes": 1118,
+   "sha256": "4758f181db90258605fb783fab9732b361f83e06dca566c068ad30932e95fb20"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/B_variable_theta05_s1/routes_l3d_repaired.repair.json",
+   "bytes": 985,
+   "sha256": "895ccf50d6e8f179fad528e3ea219fea403c3a2cbe7dd236bd916e4566034211"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/B_variable_theta15_s0/layout_summary.json",
+   "bytes": 29067,
+   "sha256": "0a173fe39da71122737164ff3740297f4e4676bd67fc0943419c5b6c55e14e55"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/B_variable_theta15_s0/per_plane.csv",
+   "bytes": 415,
+   "sha256": "419f4752920938e7200eb80dc63a23652fb168657960a9b44b30d20ff55e10d7"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/B_variable_theta15_s0/per_route.csv",
+   "bytes": 4211,
+   "sha256": "6ba08bd09ef49c8d35bae019d6e175cdb247e3dab838178b3431e11eea574a0d"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/B_variable_theta15_s1/layout_summary.json",
+   "bytes": 29074,
+   "sha256": "03999d6d7728f0ae7e43db525ce4b2ad02e71967449024d3e74fdb72280bfe76"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/B_variable_theta15_s1/per_plane.csv",
+   "bytes": 415,
+   "sha256": "419f4752920938e7200eb80dc63a23652fb168657960a9b44b30d20ff55e10d7"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/B_variable_theta15_s1/per_route.csv",
+   "bytes": 4212,
+   "sha256": "5ddb6f9c9b529ababbfc1e321b37b869d3b07a5a810c1b9519d521446d2b0e61"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/B_variable_theta30_s0/layout_summary.json",
+   "bytes": 40992,
+   "sha256": "2ef9cf0d506d16273b2ca1b7fe014bed08aa819990058b0b29fe25e7a965e188"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/B_variable_theta30_s0/per_plane.csv",
+   "bytes": 416,
+   "sha256": "2a6e8d74a9671e29063af7742be39a934a317fea6dd62c42dd94c1efe01a20e4"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/B_variable_theta30_s0/per_route.csv",
+   "bytes": 3930,
+   "sha256": "6c534b7ccc88032c90fd782d32f26c08adc4e82a25684b0bcaa854b2a63479ec"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/B_variable_theta30_s1/layout_summary.json",
+   "bytes": 41189,
+   "sha256": "9dbcdaf90d73e850aac75e4c603f3ef6de6f922dbee01af5edee6389f300d783"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/B_variable_theta30_s1/per_plane.csv",
+   "bytes": 416,
+   "sha256": "0c75fce7591ee1ecf3ea8e2a9796db4ecc02b219af85c6081610edbebae1b74f"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/B_variable_theta30_s1/per_route.csv",
+   "bytes": 3932,
+   "sha256": "81fa72b40f6cc60d7793171285840e6fa0a4b4ecb416bb6be4122df0ac35d18b"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/B_variable_theta45_s0/layout_summary.json",
+   "bytes": 69387,
+   "sha256": "36f598c4bcaea09830242c0b24b1c6d9336928d068f861ecdc4d7b4dc4e72689"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/B_variable_theta45_s0/per_plane.csv",
+   "bytes": 413,
+   "sha256": "94a09499e094895a0339b4062acc780da344982800518e5e1834d67a5246fb72"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/B_variable_theta45_s0/per_route.csv",
+   "bytes": 3371,
+   "sha256": "0eb28703ba9889cd83a27bd6466b2363765937c4224edffd61f73781f8eaefc3"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/B_variable_theta45_s1/layout_summary.json",
+   "bytes": 65557,
+   "sha256": "d9970d0efcbc3795bbaad6c438f3ca3baa316a8804af2a013a4b7b33ab4dec39"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/B_variable_theta45_s1/per_plane.csv",
+   "bytes": 413,
+   "sha256": "790c98aca630be6fc08290acb263569e9b6fe84fc6d94a7b09b5129120cc4c74"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/B_variable_theta45_s1/per_route.csv",
+   "bytes": 3446,
+   "sha256": "f5f008accc2e7f309efae3569a5bb692fef595a22949ce93b81a5eec96afbf0d"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/B_variable_theta60_s0/layout_summary.json",
+   "bytes": 163978,
+   "sha256": "d57c0589b6af21eb7e013d72211808d9ad8552565190a584930fbd2d3a9ebbdc"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/B_variable_theta60_s0/per_plane.csv",
+   "bytes": 400,
+   "sha256": "e12eff6b110e1703faa77a0522c9fe89a6ffd18d99dbd33b952ace8b81586ab0"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/B_variable_theta60_s0/per_route.csv",
+   "bytes": 1157,
+   "sha256": "26d5aacfb2d86b030f15f5738f500bd33bf3d34c721e7d1161fb815918459977"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/B_variable_theta60_s1/layout_summary.json",
+   "bytes": 157240,
+   "sha256": "17fef969e8d191c492da437d07d3f391f7562016aa637959f4b0b73d4bc2d44f"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/B_variable_theta60_s1/per_plane.csv",
+   "bytes": 398,
+   "sha256": "0d1292b7507f0a0b5da2de36357b552356ac0195af795f82d6976859ebe68cea"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/B_variable_theta60_s1/per_route.csv",
+   "bytes": 1063,
+   "sha256": "c3822d2bbf0bc5d5eec20649a3cc55dd75df5c92014ab8d81eb0ea3e96fdd34c"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/E5_angle_comparison.csv",
+   "bytes": 8062,
+   "sha256": "7eb6a11d4135c598377f744396697bd0e7f197448369ecd56a78a3a0be8c13ae"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/E5_angle_comparison.json",
+   "bytes": 25341,
+   "sha256": "cad0ef3be36c8841443349465f4befdb997b6eebc0cc6a84af0152fdfaa61ea5"
+  },
+  {
+   "path": "03_experiments/E5_angle_constraint/matched_subset.json",
+   "bytes": 9432,
+   "sha256": "8a28a2bf83307138428de05fc2b3832036c75c0b255620ee7265476f55c48095"
+  },
+  {
+   "path": "03_experiments/run_e1_fixed_radius.py",
+   "bytes": 6738,
+   "sha256": "38f475ca5724d8ee286857ee004021efa658fde1e04b1bfef2c18941d57fe16e"
+  },
+  {
+   "path": "03_experiments/run_e2_variable_radius.py",
+   "bytes": 5756,
+   "sha256": "b31484cc8236d7fe8c87fff3f760da4fa9bc4e157842c6ca5702c1c9a67c84b5"
+  },
+  {
+   "path": "03_experiments/run_e3_structures.py",
+   "bytes": 10011,
+   "sha256": "15c61b9cec66e2ec1bbf49331ba3a86f700c0eabcbd132261bfc6c21ae29f3bf"
+  },
+  {
+   "path": "03_experiments/run_e4_joint.py",
+   "bytes": 9525,
+   "sha256": "2b6a7fc3ddf4a7489459705537998700fe0620ef979ba6d14e774f1bb2ecb7c8"
+  },
+  {
+   "path": "03_experiments/run_e5_angle_constraint.py",
+   "bytes": 5113,
+   "sha256": "3f35e11243d0979c27cc4bb79206e22350df7cddc7df657b2157389bce1fa62d"
+  },
+  {
+   "path": "04_validation/candidate_index.json",
+   "bytes": 61,
+   "sha256": "d354aacaa6883bd470215ba8d32861d7d0f2b8d73b80f80ad974c16a9fa16b2e"
+  },
+  {
+   "path": "04_validation/candidates/E1_R15_frozen_control/frozen/validation.json",
+   "bytes": 55334,
+   "sha256": "ba5d3eca909624ea3940fa267451c1360921e071e70c136198f2fa7f9300b716"
+  },
+  {
+   "path": "04_validation/candidates/E1_R15_frozen_control/frozen/validator_consistency_tests.json",
+   "bytes": 3671,
+   "sha256": "cc8140f632bae1a1e53d98b2a7327fc25f8ed316a0d4f8093c97ce0fd92d898c"
+  },
+  {
+   "path": "04_validation/candidates/E1_R15_frozen_control/logs/frozen_project_validator.log",
+   "bytes": 4577,
+   "sha256": "9561303ef8e702a164b5c1f998d7ece75421c0247b83bdc866d43c8b38f258e3"
+  },
+  {
+   "path": "04_validation/candidates/E1_R15_frozen_control/validation.json",
+   "bytes": 263077,
+   "sha256": "73079fabe55d89d5dab2b36948cf8dc3fb6eb622b8c69eda9da6629898c34a4f"
+  },
+  {
+   "path": "04_validation/candidates/E2_V2_multi_radius_final/frozen/validation.json",
+   "bytes": 142476,
+   "sha256": "956af9288fc44e22f463221cbf9041f9b6a66d5190be178efbeb16681e18a21c"
+  },
+  {
+   "path": "04_validation/candidates/E2_V2_multi_radius_final/frozen/validator_consistency_tests.json",
+   "bytes": 3671,
+   "sha256": "cc8140f632bae1a1e53d98b2a7327fc25f8ed316a0d4f8093c97ce0fd92d898c"
+  },
+  {
+   "path": "04_validation/candidates/E2_V2_multi_radius_final/logs/frozen_project_validator.log",
+   "bytes": 4608,
+   "sha256": "0abd9cf4d3ff1285614d257c84f1e958e9c59796d363daf6abe359278678e74b"
+  },
+  {
+   "path": "04_validation/candidates/E2_V2_multi_radius_final/validation.json",
+   "bytes": 264248,
+   "sha256": "8a61fc7b9807ef476f12c57ee0605b840c39b3fc79fcf334083b2033f2df9b9c"
+  },
+  {
+   "path": "04_validation/validate_candidate.py",
+   "bytes": 35530,
+   "sha256": "ef21d0e0f3c3fff7e87eae0c63a8a4490e188cf6d29711b20b8de5d269e355b1"
+  },
+  {
+   "path": "04_validation/validate_candidates.py",
+   "bytes": 8757,
+   "sha256": "c646ff694584735b7241c1ad957e382013334fe58ac2cf2c123f1dfa702a9f17"
+  },
+  {
+   "path": "05_figures/fig01_fixed_radius_vs_crossings.csv",
+   "bytes": 321,
+   "sha256": "846b6f0948ff3623675822b9ae90a1cdafa1affd424327e656728182ba5a313d"
+  },
+  {
+   "path": "05_figures/fig01_fixed_radius_vs_crossings.png",
+   "bytes": 115225,
+   "sha256": "85832a740467f51dd9b66812e9b96ce961b81fae845f98fab49d255963069fdc"
+  },
+  {
+   "path": "05_figures/fig01_fixed_radius_vs_crossings.svg",
+   "bytes": 68284,
+   "sha256": "e7b479dd5d42fe0c3d068184a63b7206869a0340ab974d00047eb5f8dfbe09da"
+  },
+  {
+   "path": "05_figures/fig02_fixed_radius_vs_completion.csv",
+   "bytes": 229,
+   "sha256": "59750f53baf6a6bdec220908ab947345b1ec41983b6321f67009b0f83c2f8fdb"
+  },
+  {
+   "path": "05_figures/fig02_fixed_radius_vs_completion.png",
+   "bytes": 67835,
+   "sha256": "f1242600cc48e41a5d0ba855b7b961d3949bfc401afd4dbd38cef66b24410d11"
+  },
+  {
+   "path": "05_figures/fig02_fixed_radius_vs_completion.svg",
+   "bytes": 49935,
+   "sha256": "a070688716b56c3ffd04b69dfe5af90ee2c724d56228134ed45b54d2fa927e24"
+  },
+  {
+   "path": "05_figures/fig03_fixed_radius_vs_length.csv",
+   "bytes": 476,
+   "sha256": "788a4d5cd87d598e811e15c154a854d359f0d82af0ceac3269e481824a6cac01"
+  },
+  {
+   "path": "05_figures/fig03_fixed_radius_vs_length.png",
+   "bytes": 118603,
+   "sha256": "cddf2d3d14c28cdbc7ef94dd738128ea126c9a99a909faa4df91509e35afa897"
+  },
+  {
+   "path": "05_figures/fig03_fixed_radius_vs_length.svg",
+   "bytes": 60039,
+   "sha256": "40c881936e9986bdb7eeeba390091d85e670e46ab1a75f10e892ab22a309f75d"
+  },
+  {
+   "path": "05_figures/fig04_variable_strategies.csv",
+   "bytes": 498,
+   "sha256": "0b2d94564dfe4599ad2dc6544ef2413fc8e6a62f3d31a1c9ce9a6d9a790055e8"
+  },
+  {
+   "path": "05_figures/fig04_variable_strategies.png",
+   "bytes": 167449,
+   "sha256": "249f86efa742e9ef6131ba021da985db6d2312cb41998f8a45a9c31fc38c16a0"
+  },
+  {
+   "path": "05_figures/fig04_variable_strategies.svg",
+   "bytes": 115717,
+   "sha256": "24c384072890db6cb3b43038221485fd140125921422d2175ca86813a378d165"
+  },
+  {
+   "path": "05_figures/fig05_structure_geometry.png",
+   "bytes": 121984,
+   "sha256": "25f99c2eb5dc727bd0e3fa2ae678ab0a2c7a1ec2df6a7df0cecfc16d6af51828"
+  },
+  {
+   "path": "05_figures/fig05_structure_geometry.svg",
+   "bytes": 99739,
+   "sha256": "e8aefdb429d72e05e325121aa94961522478cba64ffc035f260e50fe18401718"
+  },
+  {
+   "path": "05_figures/fig06_radius_distribution.csv",
+   "bytes": 103,
+   "sha256": "f4575d98d73b200db87c0d8b3af29a7965c1b49ab0d36eae670d4daa9cb57e95"
+  },
+  {
+   "path": "05_figures/fig06_radius_distribution.png",
+   "bytes": 58406,
+   "sha256": "1351df48dba44fae8dcd40ba6552b91520e908bcc48f46b81dc83cfe1ebc25ba"
+  },
+  {
+   "path": "05_figures/fig06_radius_distribution.svg",
+   "bytes": 50433,
+   "sha256": "00d504202fef9784952db6c325bf812512671ad935b0445fc3a45f493d425a47"
+  },
+  {
+   "path": "05_figures/fig07_per_layer_crossings.csv",
+   "bytes": 695,
+   "sha256": "a63115ea8b167bacd69702f2a54539b06e2ea08d34e9d155e2c6dfa8b7f8d5c0"
+  },
+  {
+   "path": "05_figures/fig07_per_layer_crossings.png",
+   "bytes": 71492,
+   "sha256": "f0aef7c551fbbbe449f8f0af7e1dc3f53b304caa373b6c330bd8757f73b02ea3"
+  },
+  {
+   "path": "05_figures/fig07_per_layer_crossings.svg",
+   "bytes": 74327,
+   "sha256": "f74f934c8963f684596620345bc8726a506f8d5aad22bcc2bec7cbc1e9f4e9b7"
+  },
+  {
+   "path": "05_figures/fig08_crossing_angle_distribution.csv",
+   "bytes": 74265,
+   "sha256": "7414c38a24b05e918f32b0aa35ef033bd39ff2645b595322d6867f067c71d8e4"
+  },
+  {
+   "path": "05_figures/fig08_crossing_angle_distribution.png",
+   "bytes": 70251,
+   "sha256": "c94ff19776ba837f5f60d0f605d5b0673339c119e22bf1c8040f9a88e05591ce"
+  },
+  {
+   "path": "05_figures/fig08_crossing_angle_distribution.svg",
+   "bytes": 57376,
+   "sha256": "f88f518aed1cc92dd3a94688790e060879a9b3c49090704466efd7562c4ea94e"
+  },
+  {
+   "path": "05_figures/fig09_pareto_crossings_vs_angle.csv",
+   "bytes": 1357,
+   "sha256": "821a08f354f9ed866936cc3a110c2ac44cbcad6d08bf909de57b74f77b836fea"
+  },
+  {
+   "path": "05_figures/fig09_pareto_crossings_vs_angle.png",
+   "bytes": 63289,
+   "sha256": "6c7dd71422ad55ef0eeb534f05dff5ac2e32f2c80acfd64da79788b8962442e5"
+  },
+  {
+   "path": "05_figures/fig09_pareto_crossings_vs_angle.svg",
+   "bytes": 58257,
+   "sha256": "29e97b3ce18ad6731f8522c0f06a4779bf88dea8055432e5bf9d04436c24aa17"
+  },
+  {
+   "path": "05_figures/fig10_local_zoom_before_after.csv",
+   "bytes": 38592,
+   "sha256": "48886adc56a7384dbc180118f51ea938051834d37cd34fb650a1187bdbe50bb3"
+  },
+  {
+   "path": "05_figures/fig10_local_zoom_before_after.png",
+   "bytes": 83421,
+   "sha256": "4adf4301b1e665f527831289e5bdccfeb8c6e16bfb530aae12b139903ab0355f"
+  },
+  {
+   "path": "05_figures/fig10_local_zoom_before_after.svg",
+   "bytes": 83668,
+   "sha256": "be4411c2361b542fa5ceeace15bfca6eb8c4b823c30f4124a9e8972e33ac9e9b"
+  },
+  {
+   "path": "05_figures/fig11_final_3d_layout.csv",
+   "bytes": 229,
+   "sha256": "dcddd37cc2c11ecf0a10e84ca62d9816491b5325fc525cab8a6718cd6dadc72d"
+  },
+  {
+   "path": "05_figures/fig11_final_3d_layout.png",
+   "bytes": 1693460,
+   "sha256": "bbe8347acd7b3a065e74cec648d01f4866000ca80e58e36434c34a94dd3a85a9"
+  },
+  {
+   "path": "05_figures/fig11_final_3d_layout.svg",
+   "bytes": 1994517,
+   "sha256": "c9f664701e0d568c01eff324fd1a115ba31ba8b3d2379c2d8cb5c9fc52258532"
+  },
+  {
+   "path": "05_figures/figure_index.json",
+   "bytes": 6433,
+   "sha256": "ee750eec58278207d642492ff3bf31e6ecc2cd6a56f967e7a198eed9934a2fbc"
+  },
+  {
+   "path": "05_figures/make_figures.py",
+   "bytes": 26526,
+   "sha256": "8179ca641478fda292e7603a38febccb59f7b8b378e6872734537dbc352b5cc5"
+  },
+  {
+   "path": "06_reports/analyze_matched.py",
+   "bytes": 4391,
+   "sha256": "b27d9a0a525f81ce7238fc6c1414c8d516f2f6a02d8ce10b9de9a9d57f28a041"
+  },
+  {
+   "path": "06_reports/build_report.py",
+   "bytes": 41278,
+   "sha256": "55fd6e8fb64ec3843430d084a7c6b8e0c9178e07f7d663cbf25732b5e88dcd0c"
+  },
+  {
+   "path": "07_logs/batch_repair.log",
+   "bytes": 18612,
+   "sha256": "497e3c34ad8a504d5fd5f048689204194a036c0e926e6a5b5c6ab78119bd331f"
+  },
+  {
+   "path": "07_logs/e1_fixed_radius.log",
+   "bytes": 1378,
+   "sha256": "ffde2a42dbb1b328c1ebcf3406ecf32de2300e271d609ae0a7d11bd3ce82ab28"
+  },
+  {
+   "path": "07_logs/e2_variable_radius.log",
+   "bytes": 3710,
+   "sha256": "5f0d70a8913e16c03a81152357a80e3fc792a5dee683649fa6a0f9bab7a3f882"
+  },
+  {
+   "path": "07_logs/e2_variable_radius_v2.log",
+   "bytes": 30,
+   "sha256": "728bc95107d6c420027dab87c6e13e9c328ad02a03ba0680299930de90616ff9"
+  },
+  {
+   "path": "07_logs/e3_part_a.log",
+   "bytes": 1212,
+   "sha256": "0d5bbd198feff846bc44f34337e021bb99a8b7fc139873fb1359635b1f0fcc6a"
+  },
+  {
+   "path": "07_logs/e3_part_b.log",
+   "bytes": 1460,
+   "sha256": "aaf4a4368f2830a739302a7057074c0881adcce13a888614d9b37fe5a612adbc"
+  },
+  {
+   "path": "07_logs/e4_joint.log",
+   "bytes": 2874,
+   "sha256": "4558c2b3532af2847aee805e2c92398c3015410334fea931a8e31bf4588d7129"
+  },
+  {
+   "path": "07_logs/e5_angle_constraint.log",
+   "bytes": 3786,
+   "sha256": "8d57637fe4954cd06382355cc12d9b51e8af676ee4302a8980d351064e0ab9ca"
+  },
+  {
+   "path": "07_logs/validate_A.log",
+   "bytes": 1778,
+   "sha256": "924169da8eaa4c5d3527bfdf2d8caee5d76480c13fd47c172e7bdb04a755433e"
+  },
+  {
+   "path": "07_logs/validate_A2.log",
+   "bytes": 1062,
+   "sha256": "55a2e3596145bdd8504b4ef67f48813fd33fb90cbab549294740d8d3e14ad44b"
+  },
+  {
+   "path": "07_logs/validate_B.log",
+   "bytes": 1434,
+   "sha256": "6161df7be8020801b8ee2e07294a904baebfd8c5baec2249706d2be587e9cf29"
+  },
+  {
+   "path": "07_logs/validate_B2.log",
+   "bytes": 1324,
+   "sha256": "f928a4cdf513fc4f7ca445c3522a69be0ccf565b1936665439e6cfad7dec7d7d"
+  },
+  {
+   "path": "07_logs/validate_C.log",
+   "bytes": 2100,
+   "sha256": "1d3897a22f251165064ebd7b89210075d401a96f599bc3852cea4d00928668c4"
+  },
+  {
+   "path": "07_logs/validate_C2.log",
+   "bytes": 1478,
+   "sha256": "d8ddee53a7bb0520a87e74ed5925311c027912a66cc17f49017e95cf02645e85"
+  },
+  {
+   "path": "07_logs/validate_C3.log",
+   "bytes": 4700,
+   "sha256": "42a8a0889d6131a0132186a22eb4f74646993bf0248db9faf9a5973fef7c7fa5"
+  },
+  {
+   "path": "07_logs/validate_C4.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "07_logs/validate_E1R15.log",
+   "bytes": 1446,
+   "sha256": "a0d1d516acc2424fdb968776c075383eaf1ae2ffa87db671a7acda0c82870a71"
+  },
+  {
+   "path": "07_logs/validate_final.log",
+   "bytes": 1452,
+   "sha256": "8b4ca6806c24b4d70b55febc33ff8a9688dcfb5166724012e8756c23faf6831b"
+  },
+  {
+   "path": "07_logs/validation_verdicts_first_round.log",
+   "bytes": 876,
+   "sha256": "bdac2df48cf076e40fdf53a7a0c71ecf59c6b9483da3a03166d06c51ff6b3e69"
+  },
+  {
+   "path": "99_manifest/annotate_repaired.py",
+   "bytes": 5143,
+   "sha256": "0049ae6dc3f926591ed3e3eaf907f1a751eabffbc29081264f4d025012f6a5db"
+  },
+  {
+   "path": "99_manifest/batch_repair.py",
+   "bytes": 4457,
+   "sha256": "d8444346a17805c7bc70fad0bbf2f2d0c78591b18e18550b384ee74cf0cc29f5"
+  },
+  {
+   "path": "99_manifest/batch_repair_summary.json",
+   "bytes": 29039,
+   "sha256": "e72dc0545f5b3636aa99ba726b8aa255e6820ab9c8b6a623152ef677a2ee6c2f"
+  },
+  {
+   "path": "99_manifest/build_deliverables.py",
+   "bytes": 21719,
+   "sha256": "422ccc99d94a1302a661cc7a52857f81aa623cadd1b80989edffbe2edce5be8b"
+  },
+  {
+   "path": "99_manifest/enrich_final_scheme.py",
+   "bytes": 2739,
+   "sha256": "34e4089aa855a24551bba1cb4e059d22ce285d0c157ae2a8d842228d0bdbf57f"
+  },
+  {
+   "path": "99_manifest/fix_e5_table.py",
+   "bytes": 3970,
+   "sha256": "bf02bfdf4f1b0ce613a676210593e03686823a2df8cacad7d162723e8f250763"
+  },
+  {
+   "path": "99_manifest/make_repaired_authoritative.py",
+   "bytes": 2260,
+   "sha256": "1ade8228f76ec9ec6cb43acb7c46a8cc975713863f7c9cd4f109b981e0cbd424"
+  },
+  {
+   "path": "99_manifest/prune_payloads.py",
+   "bytes": 3661,
+   "sha256": "43eefd31f35fb74c412a5030293347709f8b2478758b99c006f2f321259ca973"
+  },
+  {
+   "path": "99_manifest/pruned_payloads.csv",
+   "bytes": 20972,
+   "sha256": "4d7d738514d7f55b7bbc3ef97aec9949d0927d4645e19b60b980e30870c7f5d5"
+  },
+  {
+   "path": "99_manifest/repair_3d_clearance.py",
+   "bytes": 7443,
+   "sha256": "29c00e3d762daa945fef34f2015ef5303f0afba7f12169130eee9652f0a6b7d2"
+  },
+  {
+   "path": "baseline_audit.md",
+   "bytes": 66952,
+   "sha256": "a34ad4546595fc3531a44f5026f38da4d05a4c37ea32549815ae92198ac7bfcd"
+  },
+  {
+   "path": "comparison.csv",
+   "bytes": 27742,
+   "sha256": "28fbd1e59c6ce2e4d49d7ee89921e37e31d94fe678490bd789da390e4278ed96"
+  },
+  {
+   "path": "crossing_stats.json",
+   "bytes": 3112,
+   "sha256": "910b9e901c1f34f1c32c0fe61e5afb57277d318403661841cbf687ad28d2fcf2"
+  },
+  {
+   "path": "experiment_config.json",
+   "bytes": 3967,
+   "sha256": "8dd9198e3cb325051ed08607f208b93219614d45d01317cacd6d53d54fcac9c1"
+  },
+  {
+   "path": "final_scheme.json",
+   "bytes": 1828,
+   "sha256": "8968e93854f55f9755137571be21fb0dcaf5d328532f03d0886326862f225f57"
+  },
+  {
+   "path": "per_route.csv",
+   "bytes": 97003,
+   "sha256": "663cdae18a08131e8fc2458985e3d5b6a02a47cb476b2aa943abaeb4750711a8"
+  },
+  {
+   "path": "radius_distribution.csv",
+   "bytes": 183,
+   "sha256": "e41e2de83a9b196fdb6fccfc208c94532fdcf2c5319a0b2b57161040f0887ce7"
+  },
+  {
+   "path": "radius_distribution_body_level.csv",
+   "bytes": 98,
+   "sha256": "0cead2ac1ec2cd6919ad61cce2a01b36c1616e47ce2aeedd87c27f6caa2a0fb8"
+  },
+  {
+   "path": "README.md",
+   "bytes": 7593,
+   "sha256": "f4c9afb504565089654488581b85b29fedaf34f6036f221300e962db090790bb"
+  },
+  {
+   "path": "repair_3d.json",
+   "bytes": 16647,
+   "sha256": "bb0d137a688edcdd5208c54c53dfc4786100460802389cc3e077d97439add587"
+  },
+  {
+   "path": "report.md",
+   "bytes": 25945,
+   "sha256": "d3301213ecb394d32d4a3ded32570bfb69ecff83903deffbf5f1a520656fada6"
+  },
+  {
+   "path": "routes_l3d.json",
+   "bytes": 3761675,
+   "sha256": "047e45a649c5108c571fa46299a6c7633b3c1c930aacb7d73facbb0711fac745"
+  },
+  {
+   "path": "SPEC.md",
+   "bytes": 77505,
+   "sha256": "868b7eb1f42492552376c8a066b3f8012ca9017e12ccbf2b21297f957e9ae817"
+  },
+  {
+   "path": "validation.json",
+   "bytes": 6801,
+   "sha256": "c8190d214d7c8cbca921a62d3741c5adcddfcdde7beee35cbf247bf7f04bf603"
+  }
+ ]
+}
