@@ -1,0 +1,13 @@
+stage,geometry,channels,same_plane_crossings,lifts,no_lift,at_most_two,max_route_lifts,total_abs_dz_mm,length_mm,sha256
+variable_radius,../LOSS_AWARE_NATIVE_3D_ROUTING_1024/00_baseline_audit/variable_radius/routes_l3d.json,1024,1266,1950,92,988,6,354.400,155054.227597,1cc5ba38a8479a860252b2e3d14f54d366cb6c6feee177208f5d0297bb001510
+zero_crossing_native,support/zero_crossing_1024/result/routes_l3d.json,1024,0,8204,0,73,26,1188.600,157457.289270,d9b7b2634fe4d697783477807e6700051a7ea502e49bb709c8330f3daf43bd5a
+support/ten_ideas_1024/result,support/ten_ideas_1024/result/routes_ramp.json,1024,0,2993,40,472,8,514.600,132849.430859,01b9546026f80ed1822f68c02bb035a5872a7537cd58302f376ad8019ee9b74b
+runs/epsilon,runs/epsilon/routes_spatial.json,1024,0,2193,61,792,5,358.900,130757.725177,4ff7a35a70cf57c97b80a0870ea28298b4b46ce531e16c5b16962979574d126e
+runs/s1,runs/s1/routes_spatial.json,1024,0,1894,215,798,5,269.000,126822.198931,242645008e1402cf8741382ab6f2754728f8ce596a5bb13ec2251dc850e722e4
+runs/s2,runs/s2/routes_spatial.json,1024,0,1877,208,815,5,297.000,126726.838286,8afd30260e48203fb5e4e80a31bd193c19928575f8ee73174d010f4f958c54fa
+master/core,master/core/routes_ramp.json,1024,0,1833,208,845,4,290.900,126649.022120,63c8e4f0fca02f150dc16c3c74837de59ecf60a889183e38384d87b7bdf20f63
+master/hybrid,master/hybrid/routes_ramp.json,1024,0,1802,208,865,4,276.400,126267.212339,12e3f946abd662f3700bc6d8c290aa8c9d7aa6bd1c225618c12e8a028021e4aa
+master/large,master/large/routes_ramp.json,1024,0,1793,208,874,4,277.600,126236.674537,87ff808e97ac7df69c84ef17fb5d9b2757bc1b4d484dbe4e4f9740fe967cd2ec
+master/newest,master/newest/routes_ramp.json,1024,0,1780,209,882,4,273.400,126059.640370,86e79b08a5324abec8dc283f5a8f37a9af292e3e7dff171fcc43b767bbcb1a67
+master/slim,master/slim/routes_ramp.json,1024,0,1779,209,884,4,273.400,126072.909591,76e2c3df813cedc7cfbbe1f23cabdbffc19e5c27f143b7a2bd92f73ff95b5712
+result,result/routes_ramp.json,1024,0,1778,209,884,4,273.000,126056.637008,2085cb2507fa1202e3116ccbefea6fbcb6d74416edb3a10d66e3b21960f5d624

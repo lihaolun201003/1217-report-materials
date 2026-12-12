@@ -1,0 +1,24 @@
+{
+  "clearance_pass": true,
+  "routes": 1024,
+  "pieces": 39108,
+  "same_plane_required_mm": 0.08,
+  "other_required_mm": 0.05,
+  "guard_mm": 1e-09,
+  "method": "Swept XY boxes, exact half-micrometre monotone Z intervals, adaptive chord separating axes minus both circular sagittas and guard.",
+  "scope": "Distinct routes only. No same-plane crossing exemption. A clearance pass does not check netlist, continuity or self-intersection.",
+  "evidence": "One failing witness per route pair. Tags are [route ID, zero-based part, zero-based primitive or transition half, kind]. Lower bounds refer only to the final subarcs. Unresolved pairs prevent a pass.",
+  "counts": {
+    "xy_box_pairs": 465790,
+    "z_interval_exclusions": 453370,
+    "spatial_tests": 8605,
+    "chord_tests": 19098,
+    "subdivisions": 3339,
+    "same_plane_tests": 3815
+  },
+  "violation_pairs": 0,
+  "unresolved_pairs": 0,
+  "problems": [],
+  "geometry_sha256": "d9b7b2634fe4d697783477807e6700051a7ea502e49bb709c8330f3daf43bd5a",
+  "rules_sha256": "da223ccd107286d1122db08abc1a46ec569a2be1955ce779f943f17b2c3de592"
+}

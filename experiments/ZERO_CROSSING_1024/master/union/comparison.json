@@ -1,0 +1,85 @@
+{
+  "baseline": {
+    "lifts": 2993,
+    "length_mm": 132849.43085896474,
+    "travel_um": 514600,
+    "reversals": 1433,
+    "lift_counts": {
+      "0": 40,
+      "2": 432,
+      "3": 264,
+      "4": 150,
+      "5": 100,
+      "6": 31,
+      "7": 5,
+      "8": 2
+    },
+    "board_sha256": "01b9546026f80ed1822f68c02bb035a5872a7537cd58302f376ad8019ee9b74b",
+    "max_lifts": 8,
+    "no_lift": 40,
+    "at_most_two": 472,
+    "crossings": 0
+  },
+  "selected": {
+    "lifts": 1814,
+    "length_mm": 126464.53831289716,
+    "travel_um": 287000,
+    "reversals": 900,
+    "lift_counts": {
+      "0": 208,
+      "2": 651,
+      "3": 148,
+      "4": 17
+    },
+    "board_sha256": "8495df9dbb4069e42ae3785b574cb904d8a10360b54f9a17d78ec4c09ef1b072",
+    "max_lifts": 4,
+    "no_lift": 208,
+    "at_most_two": 859,
+    "crossings": 0
+  },
+  "difference": {
+    "lifts": {
+      "total_delta": -1179,
+      "increased": 74,
+      "unchanged": 306,
+      "decreased": 644,
+      "largest_increase": 3,
+      "largest_increase_id": 423,
+      "largest_decrease": -6,
+      "largest_decrease_id": 623
+    },
+    "length_mm": {
+      "total_delta": -6384.892546067445,
+      "increased": 63,
+      "unchanged": 0,
+      "decreased": 961,
+      "largest_increase": 4.319087743476132,
+      "largest_increase_id": 804,
+      "largest_decrease": -32.867287919214505,
+      "largest_decrease_id": 196
+    },
+    "travel_um": {
+      "total_delta": -227600,
+      "increased": 221,
+      "unchanged": 103,
+      "decreased": 700,
+      "largest_increase": 800,
+      "largest_increase_id": 780,
+      "largest_decrease": -1500,
+      "largest_decrease_id": 649
+    },
+    "reversals": {
+      "total_delta": -533,
+      "increased": 70,
+      "unchanged": 503,
+      "decreased": 451,
+      "largest_increase": 2,
+      "largest_increase_id": 156,
+      "largest_decrease": -4,
+      "largest_decrease_id": 612
+    }
+  },
+  "excess_over_global_lower_bound": 196,
+  "cost_of_fewer_direct_routes": 14,
+  "extra_lifts_beyond_first_pair": 182
+}

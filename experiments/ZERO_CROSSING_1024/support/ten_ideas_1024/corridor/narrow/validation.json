@@ -1,0 +1,43 @@
+{
+ "experimental_geometry_pass": true,
+ "routes": 1024,
+ "port_poses": 2048,
+ "distinct_levels": 20,
+ "max_position_error_mm": 1.6711213273047843e-12,
+ "max_unit_tangent_error": 2.5712115694532753e-13,
+ "min_3d_radius_mm": 15.0,
+ "max_route_lifts": 8,
+ "changed_routes": 7,
+ "same_plane_crossings": 0,
+ "clearance": {
+  "pass_": true,
+  "counts": {
+   "xy_pairs": 1081695,
+   "pieces": 22344,
+   "spatial_tests": 38476,
+   "chord_tests": 77102,
+   "subdivisions": 2554,
+   "coplanar_tests": 33396,
+   "self_tests": 122
+  },
+  "violations": 0,
+  "unresolved": 0,
+  "examples": []
+ },
+ "g3_compatible": false,
+ "optical_loss_evaluated": false,
+ "definition": "A lift is one monotone Z movement between horizontal plateaus. Each inclined biarc counts as one, including both half-arcs, as does a vertical S transition.",
+ "scope": "Custom G1, circular curvature, board, Z, self-intersection, identity, port and continuous inter-route audit. Horizontal same-level gap >=0.08 mm, all other distinct-route gaps >=0.05 mm, self-intersection tolerance 1e-5 mm.",
+ "old_lifts": 3023,
+ "lifts": 3016,
+ "skew_lifts": 14,
+ "old_length_mm": 132849.649561941,
+ "length_mm": 132849.60240753737,
+ "old_total_abs_dz_mm": 517.3000000000003,
+ "total_abs_dz_mm": 516.1000000000004,
+ "total_turning_rad": 2492.4969525760916,
+ "board_sha256": "f2db26a9047d12fd699dc02b3739e440525f5e8716cca9152c59bb08d48c8c5b",
+ "source_sha256": "07149698c58c607c67920afd77bb6a26b9bc224329748066ba0488c16f28915a",
+ "moves_sha256": "07c32cc3f8808de9dad64d6c3ee5475fe64e000aab6a1c2e28f476dcb464dcf9",
+ "baseline_for_port_audit": "8ffdd68374dbdef90646df1270c68c957fa2367d1f9ff22240896100485bfee2"
+}

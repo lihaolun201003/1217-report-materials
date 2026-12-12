@@ -2,6 +2,7 @@
 
 | 实验目录 | 内容 |
 |---|---|
+| [1024 路零交叉布线](ZERO_CROSSING_1024/) | 全通、0 次同层交叉、1778 次升降，含倾斜转弯、几何校验和候选库最优性证明 |
 | [RSoft 最终归档](RSoft_FINAL/) | 7 μm、1310 nm 光学数据库 v1.0，综合报告、只读 API 与工程结果 |
 | [RSoft Phase 1](RSoft_OPTICAL_VALIDATION_1024/) | 原生求解器验证、直波导模式、传播、弯曲、耦合及初始整板预算 |
 | [RSoft Phase 2](RSoft_OPTICAL_VALIDATION_PHASE2/) | R15 双圆弧与同层交叉的收敛和方向端口对照 |
