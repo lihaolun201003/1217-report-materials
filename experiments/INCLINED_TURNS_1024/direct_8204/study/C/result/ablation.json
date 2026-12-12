@@ -1,0 +1,81 @@
+{
+ "source_sha256": "a891a1647a050d60f9d8de44597740ba1fc874710ae7d5f03626d0c3d10b5d7c",
+ "settings": {
+  "grid": 8,
+  "step": 10,
+  "deep": false,
+  "maximum": 7
+ },
+ "initial_lifts": 2199,
+ "arms": {
+  "control": {
+   "saved_lifts": 18,
+   "lifts": 2181,
+   "selected": 17,
+   "families": {
+    "straight_bridge": 4,
+    "corner_ramp": 7,
+    "corner_short": 4,
+    "ramp": 1,
+    "short": 1
+   }
+  },
+  "biarc": {
+   "saved_lifts": 24,
+   "lifts": 2175,
+   "selected": 23,
+   "families": {
+    "straight_bridge": 3,
+    "corner_ramp": 6,
+    "corner_short": 4,
+    "ramp": 1,
+    "biarc": 8,
+    "short": 1
+   }
+  },
+  "through": {
+   "saved_lifts": 36,
+   "lifts": 2163,
+   "selected": 35,
+   "families": {
+    "straight_bridge": 4,
+    "turn_bridge": 19,
+    "corner_ramp": 6,
+    "corner_short": 4,
+    "ramp": 1,
+    "short": 1
+   }
+  },
+  "open": {
+   "saved_lifts": 40,
+   "lifts": 2159,
+   "selected": 39,
+   "families": {
+    "straight_bridge": 3,
+    "turn_bridge": 18,
+    "corner_ramp": 5,
+    "corner_short": 4,
+    "ramp": 1,
+    "biarc": 7,
+    "short": 1
+   }
+  }
+ },
+ "incremental_lifts_saved": 22,
+ "selected_turn_lifts": 25,
+ "selected_turn_travel_um": 2723.202705412429,
+ "incremental_length_saved_mm": 2.699539054214256,
+ "incremental_dz_saved_mm": 0.10000000004885123,
+ "windows": 2707,
+ "candidates": 62,
+ "window_eligibility": {
+  "neither": 2660,
+  "control_only": 18,
+  "turn_only": 24,
+  "both": 5
+ },
+ "selection_sha256": "929e9ace54aa17f542a1bfe59a9002d2a3cd5887bf01744a10ce5fbbadcceb16",
+ "control_sha256": "18d3130f3fd130b92734118ac81880eaf7fed54ab5626428bed065f2f55e259c",
+ "open_sha256": "f4eb6305a76b0caee36e974969e6a61d23fbd7b150e3c47c2b3ec26dc3e4b775",
+ "scope": "Same frozen input. Exact selection on the recorded discrete candidates only. Control permits slope changes on straight projections, including long ramps. Treatment also permits inclined arcs. Only control and open boards are exported and audited."
+}

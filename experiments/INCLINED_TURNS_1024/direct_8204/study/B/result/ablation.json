@@ -1,0 +1,73 @@
+{
+ "source_sha256": "d43d3a6907f576d58d6f6e2d0bbcc35b96ecee788a39f9fd51b47281cd1b24a8",
+ "settings": {
+  "grid": 8,
+  "step": 10,
+  "deep": false,
+  "maximum": 7
+ },
+ "initial_lifts": 2200,
+ "arms": {
+  "control": {
+   "saved_lifts": 21,
+   "lifts": 2179,
+   "selected": 21,
+   "families": {
+    "straight_bridge": 7,
+    "corner_ramp": 8,
+    "corner_short": 6
+   }
+  },
+  "biarc": {
+   "saved_lifts": 23,
+   "lifts": 2177,
+   "selected": 23,
+   "families": {
+    "corner_ramp": 7,
+    "straight_bridge": 6,
+    "corner_short": 6,
+    "biarc": 4
+   }
+  },
+  "through": {
+   "saved_lifts": 36,
+   "lifts": 2164,
+   "selected": 36,
+   "families": {
+    "straight_bridge": 7,
+    "corner_ramp": 8,
+    "turn_bridge": 15,
+    "corner_short": 6
+   }
+  },
+  "open": {
+   "saved_lifts": 38,
+   "lifts": 2162,
+   "selected": 38,
+   "families": {
+    "corner_ramp": 7,
+    "straight_bridge": 6,
+    "turn_bridge": 15,
+    "corner_short": 6,
+    "biarc": 4
+   }
+  }
+ },
+ "incremental_lifts_saved": 17,
+ "selected_turn_lifts": 19,
+ "selected_turn_travel_um": 1814.6564482877925,
+ "incremental_length_saved_mm": 0.2689817529753782,
+ "incremental_dz_saved_mm": 0.20000000002772822,
+ "windows": 2647,
+ "candidates": 68,
+ "window_eligibility": {
+  "neither": 2595,
+  "control_only": 28,
+  "turn_only": 19,
+  "both": 5
+ },
+ "selection_sha256": "a1235f77a07a5a756078978b9378e6914030d287ab154356402dc5e67d5b6743",
+ "control_sha256": "343dccde5f88f58aeb2976b25e3a9edd686bec91b0e3a919e41bd0ff36ddf181",
+ "open_sha256": "271b5e27f93b7069984bbb200244f6c87239092decb34f7ea9aefc4042ad6e40",
+ "scope": "Same frozen input. Exact selection on the recorded discrete candidates only. Control permits slope changes on straight projections, including long ramps. Treatment also permits inclined arcs. Only control and open boards are exported and audited."
+}

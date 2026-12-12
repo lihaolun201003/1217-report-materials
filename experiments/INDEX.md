@@ -1,5 +1,7 @@
 # 研究索引
 
+- [弯中升降与原板直接求解](INCLINED_TURNS_1024/) · [第 637 路图解](INCLINED_TURNS_1024/direct_8204/route.png) · [四组对照](INCLINED_TURNS_1024/direct_8204/results.csv) · [复现包](INCLINED_TURNS_1024/Direct-8204-to-2177.zip)
+
 - [1024 路零交叉布线](ZERO_CROSSING_1024/) · [逐路变化](ZERO_CROSSING_1024/result/vs_2993.csv) · [升降下界](ZERO_CROSSING_1024/proof/) · [复验](ZERO_CROSSING_1024/METHOD.md)
 
 - [交叉角度专项结题](RSoft_CROSSING_ANGLE_CONVERGENCE/) · [报告](RSoft_CROSSING_ANGLE_CONVERGENCE/FINAL_REPORT.md) · [图件](RSoft_CROSSING_ANGLE_CONVERGENCE/figures/)
