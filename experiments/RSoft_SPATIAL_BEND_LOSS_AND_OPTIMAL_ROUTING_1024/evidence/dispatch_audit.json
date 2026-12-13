@@ -1,0 +1,23 @@
+{
+  "freeze_utc": "2026-12-13T03:02:56+00:00",
+  "reason": "User scope change: no new native optical simulations, retries, controls or refinements. Preserve in-flight runs. 2026-12-13T03:02:56+00:00",
+  "native_at_stop": 15,
+  "last_recorded_start": "2026-12-13T03:01:32+00:00",
+  "post_stop_launches": 0,
+  "finished_after_stop": 15,
+  "sealed": true,
+  "recorded_queues": 32,
+  "distinct_explicit_jobs": 1577,
+  "plan_states": {
+    "prior_attempt_no_retry": 616,
+    "in_flight_before_stop": 14,
+    "cancelled_unstarted": 947
+  },
+  "scope": "Explicit leaf jobs only, deduplicated by queue target. Serial follow-ups and unmaterialized plans are stopped at the queue level. No synthetic attempt IDs.",
+  "sha256": {
+    "scope_freeze.json": "6bb71df0f30ffc34abacc16115cb38f09236f4b0b5c4b6b797c38678f9bdcd04",
+    "stopped_queues.csv": "cda62262f5c43aec2f347f8ec0b28c3da58107bcd28c87965c9e0a1426e116b8",
+    "frozen_jobs.csv": "271b5df83342d9a55730a96bf29084361a0e82d3db04c5968f931b306fff91ce",
+    "inflight_at_stop.csv": "9ccad8c5e9be3398b23fb37cfcbd3786fbe8faeea1270a5fd56b11f4ba2e5f2f"
+  }
+}

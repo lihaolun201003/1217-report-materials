@@ -1,0 +1,173 @@
+{
+  "utc": "2026-12-13T00:00:50+00:00",
+  "spec": {
+    "designs": {
+      "312": {
+        "board": "Z1778",
+        "source": 312,
+        "receiver": 324,
+        "L": 5750.0,
+        "points": [
+          [
+            -2.5110459965169696,
+            -49.99999999999999,
+            0.0,
+            26.423371999356018,
+            1.0
+          ],
+          [
+            -2.5110459965169696,
+            -49.99999999999999,
+            5750.0,
+            32.17337199935602,
+            1.0
+          ]
+        ],
+        "entry_mm": 27.424122519157514,
+        "exit_mm": 33.174122519157514,
+        "heading_difference_deg": 0.0,
+        "transverse_cross_dot": 0.0,
+        "active_kx_um_inv": 0.0,
+        "active_ky_um_inv": 0.0,
+        "input": "extended isolated Y-odd",
+        "complete_routes": false
+      },
+      "530": {
+        "board": "Z1778",
+        "source": 530,
+        "receiver": 666,
+        "L": 6000.0,
+        "points": [
+          [
+            -15.959433789696782,
+            47.651210226911715,
+            0.0,
+            27.381314134850715,
+            1.0
+          ],
+          [
+            -58.28958697166466,
+            39.91848962193207,
+            6000.0,
+            33.38146843593634,
+            1.0
+          ]
+        ],
+        "entry_mm": 22.467352796880107,
+        "exit_mm": 28.467352796880107,
+        "heading_difference_deg": 0.4109053939888876,
+        "transverse_cross_dot": 9.09196345835262e-06,
+        "active_kx_um_inv": 0.0,
+        "active_ky_um_inv": 0.0,
+        "input": "extended isolated Y-odd",
+        "complete_routes": false
+      }
+    },
+    "tiers": [
+      "C",
+      "M",
+      "F",
+      "pad"
+    ],
+    "selection": "312 direct contributor to victim 324 at initial 8-um integral; 530 vs 666 largest simple geometric overestimate",
+    "approximate": "green transfer assumes no longitudinal dephasing, odd-Y basis, isolated interval, no previous field",
+    "jobs": [
+      [
+        312,
+        "C",
+        true,
+        "4ec7adff586c66fbead7bce22cd24a3482e3d89bf0b7ea9eb0f9bf7bc5eaa406"
+      ],
+      [
+        312,
+        "C",
+        false,
+        "9f664b7dbf4efd7cf46b4b6c555d60b284bd8fdc155bb6819ab18b93760b1c9e"
+      ],
+      [
+        530,
+        "C",
+        true,
+        "1005ade9af3964f330c6525c5ae37c8ec6099f6e88d73ef4894e00cc1b8c9cdc"
+      ],
+      [
+        530,
+        "C",
+        false,
+        "f5d734f4ceaa8b9d9f52939a854638fb0d4be936c6f02b6dc8c4d73f510f07bb"
+      ],
+      [
+        312,
+        "M",
+        true,
+        "32b605756746f88e4fb4bfe4062c5243b6ae47c71d69a8d5a2b7bf4cb8fcb34b"
+      ],
+      [
+        312,
+        "M",
+        false,
+        "4fd6258de2649c68c7ea199ce4a212b3f83154b64b9a70ab2f31216713f27624"
+      ],
+      [
+        530,
+        "M",
+        true,
+        "e9157bcc1506dc9a3cd6e6c0a6065db6d4c2f7c5a0ca5c9dc6d70036389f2662"
+      ],
+      [
+        530,
+        "M",
+        false,
+        "fa12a28fe7e76e6153443051bbd083d25dd419afd7e94fc26cb309f229262eb9"
+      ],
+      [
+        312,
+        "F",
+        true,
+        "8990f503a844f8326a7f72b817186046f4ed64c34b5d56174aa271a9f69b1a02"
+      ],
+      [
+        312,
+        "F",
+        false,
+        "b5d8fd9fe25b62f46d56fe417737744b47a3ef1b42e469e5cde5dae41e9a75f0"
+      ],
+      [
+        530,
+        "F",
+        true,
+        "7b8233b10057d04a5679434ba2d0006785623f2216e8d997699408988323c28d"
+      ],
+      [
+        530,
+        "F",
+        false,
+        "022447f194776e50d0bf79c37a170b0bdc808068eb599516df46caa0a4cc51e3"
+      ],
+      [
+        312,
+        "pad",
+        true,
+        "7fa0016b453a8f6d9b67a05b06f1b92d5b4ce4dcda8150cfe8192162ff1b14dd"
+      ],
+      [
+        312,
+        "pad",
+        false,
+        "9b1c779221cabe58b5bb8db1bb938c3b90853b00c62c39c525e3064563fee9b0"
+      ],
+      [
+        530,
+        "pad",
+        true,
+        "69424e03c43712822bb62e42853c53bb961141cccaa0430e838d79f016196e0d"
+      ],
+      [
+        530,
+        "pad",
+        false,
+        "db82abf7e58eef5e12a676e83d785f41e32c3c4aca0f50fc5ff81ec66f94446e"
+      ]
+    ]
+  }
+}

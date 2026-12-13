@@ -1,0 +1,166 @@
+{
+  "registered": "2026-12-13T01:55:32+00:00",
+  "spec": {
+    "original_plan": "20fe6c10475798d5e147bdcab238ad8ffa2b07e364de747d7de460d2ebf54b00",
+    "primary": [
+      "Z1778_741",
+      "Z1778_235"
+    ],
+    "treatment": "6 mm after full field F. Same 193x193 interior. Extra PML widths and full transparent.",
+    "reason": "Post hoc. F 741 PML5 vs simple transparent terminal residual and near-invariant guided power.",
+    "jobs": [
+      {
+        "label": "Z1778_741_F_ftbc",
+        "design_sha256": "ba44d23c0c63bb59170326c623731104bebc2f37a7fd223377622e70c6fb0bd0",
+        "spec": {
+          "name": "Z1778_741",
+          "id": "0693711f4af8acc4113c",
+          "grid": "F",
+          "mode": "ftbc",
+          "length_um": 6000.0,
+          "original_monitor": "d674533a601d114b953853f49fa4e6eb87f1d42576ec5bb750ef9e1a646c2617",
+          "parent_field": "6a50c84753e21b7682a38e277883ac59fed04329f852dfb11c6503173c18f0eb",
+          "dx": 0.25,
+          "dz": 0.5,
+          "pad": 24,
+          "parent": "beam_mode/0693711f4af8acc4113c/F/9f20df8aacee0020/attempt-1797097683221810900",
+          "added_um": 6000,
+          "lead": 100
+        }
+      },
+      {
+        "label": "Z1778_235_F_ftbc",
+        "design_sha256": "ba44d23c0c63bb59170326c623731104bebc2f37a7fd223377622e70c6fb0bd0",
+        "spec": {
+          "name": "Z1778_235",
+          "id": "7a6d4befd1a35f7ebd51",
+          "grid": "F",
+          "mode": "ftbc",
+          "length_um": 6000.0,
+          "original_monitor": "a9ffa65d56c9a7334c732568f78ae19eb0a3d4450206d435acae40c6fa36dfe3",
+          "parent_field": "25b15f2abb71fb8ab634aed24248db3bec4dace1b29b829aefffa265dce26700",
+          "dx": 0.25,
+          "dz": 0.5,
+          "pad": 24,
+          "parent": "beam_mode/7a6d4befd1a35f7ebd51/F/40b8db3f40e24a1b/attempt-1797099272159751100",
+          "added_um": 6000,
+          "lead": 100
+        }
+      },
+      {
+        "label": "Z1778_741_F_pml25",
+        "design_sha256": "78a763ce1fb1cb63b3915bfd4a85996126cc05a496a12434c81b38c2f381b2ac",
+        "spec": {
+          "name": "Z1778_741",
+          "id": "0693711f4af8acc4113c",
+          "grid": "F",
+          "mode": "pml25",
+          "length_um": 6000.0,
+          "original_monitor": "d674533a601d114b953853f49fa4e6eb87f1d42576ec5bb750ef9e1a646c2617",
+          "parent_field": "6a50c84753e21b7682a38e277883ac59fed04329f852dfb11c6503173c18f0eb",
+          "dx": 0.25,
+          "dz": 0.5,
+          "pad": 24,
+          "parent": "beam_mode/0693711f4af8acc4113c/F/9f20df8aacee0020/attempt-1797097683221810900",
+          "added_um": 6000,
+          "lead": 100
+        }
+      },
+      {
+        "label": "Z1778_235_F_pml25",
+        "design_sha256": "78a763ce1fb1cb63b3915bfd4a85996126cc05a496a12434c81b38c2f381b2ac",
+        "spec": {
+          "name": "Z1778_235",
+          "id": "7a6d4befd1a35f7ebd51",
+          "grid": "F",
+          "mode": "pml25",
+          "length_um": 6000.0,
+          "original_monitor": "a9ffa65d56c9a7334c732568f78ae19eb0a3d4450206d435acae40c6fa36dfe3",
+          "parent_field": "25b15f2abb71fb8ab634aed24248db3bec4dace1b29b829aefffa265dce26700",
+          "dx": 0.25,
+          "dz": 0.5,
+          "pad": 24,
+          "parent": "beam_mode/7a6d4befd1a35f7ebd51/F/40b8db3f40e24a1b/attempt-1797099272159751100",
+          "added_um": 6000,
+          "lead": 100
+        }
+      },
+      {
+        "label": "Z1778_741_F_pml75",
+        "design_sha256": "212b9e325d9eea1dcb16473c7a5e90dc90a3e4276dfb52496c73246b26b3a00d",
+        "spec": {
+          "name": "Z1778_741",
+          "id": "0693711f4af8acc4113c",
+          "grid": "F",
+          "mode": "pml75",
+          "length_um": 6000.0,
+          "original_monitor": "d674533a601d114b953853f49fa4e6eb87f1d42576ec5bb750ef9e1a646c2617",
+          "parent_field": "6a50c84753e21b7682a38e277883ac59fed04329f852dfb11c6503173c18f0eb",
+          "dx": 0.25,
+          "dz": 0.5,
+          "pad": 24,
+          "parent": "beam_mode/0693711f4af8acc4113c/F/9f20df8aacee0020/attempt-1797097683221810900",
+          "added_um": 6000,
+          "lead": 100
+        }
+      },
+      {
+        "label": "Z1778_235_F_pml75",
+        "design_sha256": "212b9e325d9eea1dcb16473c7a5e90dc90a3e4276dfb52496c73246b26b3a00d",
+        "spec": {
+          "name": "Z1778_235",
+          "id": "7a6d4befd1a35f7ebd51",
+          "grid": "F",
+          "mode": "pml75",
+          "length_um": 6000.0,
+          "original_monitor": "a9ffa65d56c9a7334c732568f78ae19eb0a3d4450206d435acae40c6fa36dfe3",
+          "parent_field": "25b15f2abb71fb8ab634aed24248db3bec4dace1b29b829aefffa265dce26700",
+          "dx": 0.25,
+          "dz": 0.5,
+          "pad": 24,
+          "parent": "beam_mode/7a6d4befd1a35f7ebd51/F/40b8db3f40e24a1b/attempt-1797099272159751100",
+          "added_um": 6000,
+          "lead": 100
+        }
+      },
+      {
+        "label": "Z1778_741_F_pml100",
+        "design_sha256": "6b05268a828942c45460c60e76e49fca94003de50908d3b65ee22a8e40c2ef1c",
+        "spec": {
+          "name": "Z1778_741",
+          "id": "0693711f4af8acc4113c",
+          "grid": "F",
+          "mode": "pml100",
+          "length_um": 6000.0,
+          "original_monitor": "d674533a601d114b953853f49fa4e6eb87f1d42576ec5bb750ef9e1a646c2617",
+          "parent_field": "6a50c84753e21b7682a38e277883ac59fed04329f852dfb11c6503173c18f0eb",
+          "dx": 0.25,
+          "dz": 0.5,
+          "pad": 24,
+          "parent": "beam_mode/0693711f4af8acc4113c/F/9f20df8aacee0020/attempt-1797097683221810900",
+          "added_um": 6000,
+          "lead": 100
+        }
+      },
+      {
+        "label": "Z1778_235_F_pml100",
+        "design_sha256": "6b05268a828942c45460c60e76e49fca94003de50908d3b65ee22a8e40c2ef1c",
+        "spec": {
+          "name": "Z1778_235",
+          "id": "7a6d4befd1a35f7ebd51",
+          "grid": "F",
+          "mode": "pml100",
+          "length_um": 6000.0,
+          "original_monitor": "a9ffa65d56c9a7334c732568f78ae19eb0a3d4450206d435acae40c6fa36dfe3",
+          "parent_field": "25b15f2abb71fb8ab634aed24248db3bec4dace1b29b829aefffa265dce26700",
+          "dx": 0.25,
+          "dz": 0.5,
+          "pad": 24,
+          "parent": "beam_mode/7a6d4befd1a35f7ebd51/F/40b8db3f40e24a1b/attempt-1797099272159751100",
+          "added_um": 6000,
+          "lead": 100
+        }
+      }
+    ]
+  }
+}

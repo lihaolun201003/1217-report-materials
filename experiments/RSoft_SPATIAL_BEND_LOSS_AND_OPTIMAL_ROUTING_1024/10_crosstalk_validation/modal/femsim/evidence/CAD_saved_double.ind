@@ -1,0 +1,37 @@
+
+alpha = 0
+background_alpha = 0
+background_index = 1.5
+bc_type = BC_DIRICHLET
+boundary_max = 21
+boundary_max_y = 21
+boundary_min = -21
+boundary_min_y = -21
+delta = 0.0065
+dimension = 3
+eim = 0
+fem_float = 0
+fem_nev = 6
+fem_nev_output = 6
+free_space_wavelength = 1.31
+grid_size = 0.35
+grid_size_y = 0.35
+height = 7
+lambda = free_space_wavelength
+profile_type = PROF_STEPINDEX
+sim_tool = ST_FEMSIM
+structure = STRUCT_CHANNEL
+vector = 2
+width = 7
+
+
+segment 1
+	begin.x = 0
+	begin.z = 0
+	end.x = 0
+	end.z = 100
+end segment
+
+
+
+

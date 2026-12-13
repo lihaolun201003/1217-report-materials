@@ -1,0 +1,39 @@
+{
+  "board": "Z2188",
+  "source": "INCLINED_TURNS_1024/direct_8204/study/A/result/control/routes_ramp.json",
+  "source_sha": "59c8c6864969e1576b6efe864d11d9e6a3737983e8677a64b89004fb6816be8a",
+  "native_parser_attempted": 1013,
+  "partial_compatible": 505,
+  "unrepresentable": 519,
+  "full_G3_certified": false,
+  "original_structure_recheck": false,
+  "extended_route_count": 10,
+  "non_R15_xy_route_count": 215,
+  "reason_route_counts": {
+    "flat_arc_radius_not_r15": 208,
+    "mid_transition_not_in_excursion": 300,
+    "native_missing_excursions": 287,
+    "native_transition_count_not_two_fanout_plus_excursion": 300,
+    "non_R15_xy": 215,
+    "nonalternating": 8,
+    "router.flat_arc_radius_not_15": 208,
+    "unsupported.long_ramp": 7,
+    "unsupported.through_ramp": 3
+  },
+  "legacy_checks": {
+    "structure": {},
+    "native_metadata": {
+      "mid_transition_not_in_excursion": 300,
+      "native_missing_excursions": 287,
+      "native_transition_count_not_two_fanout_plus_excursion": 300
+    },
+    "radius": {
+      "flat_arc_radius_not_r15": 416
+    },
+    "glass": {}
+  },
+  "advanced_line_arc": 1024,
+  "max_replay_length_error_mm": 8.526512829121202e-14,
+  "profile_sha": "3afd35b193c32bf858f55f6897246bcd332b9fd74ea68c1db1e4a41bae6fe489",
+  "validator_sha": "9cf153c56d7adf4eb1460f5c4081740a2ed20cfde438a0e081e7641d597462d7"
+}

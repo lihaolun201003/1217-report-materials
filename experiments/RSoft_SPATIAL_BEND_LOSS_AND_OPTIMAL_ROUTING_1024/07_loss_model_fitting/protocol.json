@@ -1,0 +1,31 @@
+{
+  "utc": "2026-12-12T18:38:00+00:00",
+  "inputs": {
+    "07_loss_model_fitting/splits.json": "e624eebd07d933d59f528cd12c6bd69f74e56d83569b9b703504a4dfe403596d",
+    "07_loss_model_fitting/features.csv": "d033047e4b6e2f3f5e249c362ca6b59b6d27ae8eeebdb230432ef5bf36cba489",
+    "07_loss_model_fitting/real_priority/model_validation.csv": "86ed33ba6726bced8acf2d6857b179f54bcd730cf202e2ec2289f493f00efc2c",
+    "07_loss_model_fitting/real_priority/held_out_predictions.csv": "998604d66b2242be5fbe3f565853cce852c69646278f0227a2350ceefe16fadb",
+    "07_loss_model_fitting/propagator/full_route/declaration.json": "ef73f8745ff9de0c4a74aef7fee142394b29c2b5ff3102baf5c23c05975e60a6",
+    "07_loss_model_fitting/propagator/s24w_calibration.csv": "d33edd71e728a38506c21c6aceea2737181c3bd8f6adde554118f7a8d41faaa1",
+    "07_loss_model_fitting/propagator/s16w_calibration.csv": "d8a1ba976a88420cd8fe5ecf6a79adae1c67f7ab67ba73be2576e4e6f44cb3a8",
+    "04_parameter_sweep/initial.json": "87471e7fa691e58e357f2e6b58f4971f54284437d311e970fc0b8a1bfce70aa3",
+    "04_parameter_sweep/adaptive.json": "2f1aba4d9ed36c12a04ba75e3d7a34205be06abdf565282c05816aa7dbb75fbb",
+    "scripts/models.py": "8b2a8b36ab04271904e4786d05c7f37b931ed6bc3bffdb27ad824bd21665a814",
+    "scripts/modal_proxy.py": "30a6ff37431cd5ac6906a74caa46d04ec9bc6cdfff531946fbb83679849f96cf",
+    "scripts/sem.py": "130da037c96a92892d774c68899b9a89ce4c9e2fef109426dc7950e9c23940b7",
+    "scripts/sem_forward.py": "6aca16b3bbea8e0575df99052a5ecf03b778e65005bb23b4dc3cd3312f493d25",
+    "scripts/sweep.py": "cb71a7181cb2a203b49fdab81e05d3fb72ef0d63eac6848d648a2f7fa64d4208",
+    "scripts/validation_audit.py": "1b488a75fb119acada04e4d87c8c913a355e4e3d0357c2c83c2063b861edce28"
+  },
+  "already_started": {
+    "sweep": 0,
+    "adaptive": 0,
+    "sweepF": 0
+  },
+  "target_native": [
+    "sweep",
+    "adaptive"
+  ],
+  "main_predictor": "straight_s24w",
+  "note": "Real M endpoints and independent FFT scans inspected. No new native sweep endpoints at registration. No geometry surrogate fills the finite database."
+}

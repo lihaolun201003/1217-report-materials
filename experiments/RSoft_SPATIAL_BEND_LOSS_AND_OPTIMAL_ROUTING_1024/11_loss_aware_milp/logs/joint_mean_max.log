@@ -1,0 +1,60 @@
+basis 9427 edges 62871 cliques 15438 full F planar 9151
+O5 mean + 0.1 max 2026-12-13T03:18:24+00:00 812151009593 1394420792
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 9e+02]
+  Cost   [2e-02, 6e+03]
+  Bound  [1e+00, 9e+02]
+  RHS    [1e+00, 1e+00]
+Presolving model
+16257 rows, 9220 cols, 125019 nonzeros  0s
+13115 rows, 5648 cols, 78009 nonzeros  0s
+12888 rows, 5131 cols, 73843 nonzeros  0s
+
+Solving MIP model with:
+   12888 rows
+   5131 cols (5130 binary, 0 integer, 0 implied int., 1 continuous)
+   73843 nonzeros
+MIP-Timing:        0.54 - starting analytic centre calculation
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic; L => Sub-MIP;
+     P => Empty MIP; R => Randomized rounding; S => Solve LP; T => Evaluate node; U => Unbounded;
+     z => Trivial zero; l => Trivial lower; u => Trivial upper; p => Trivial point
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   327.58581       inf                  inf        0      0      0         0     0.5s
+         0       0         0   0.00%   105434.267024   inf                  inf        0      0      6      2850     0.9s
+         0       0         0   0.00%   106134.426764   inf                  inf     7972     25    233      3749     6.0s
+ L       0       0         0   0.00%   106143.887079   106229.04722       0.08%     7988     34    284      4042     7.9s
+
+43.1% inactive integer columns, restarting
+Model after restart has 2949 rows, 2058 cols (2057 bin., 0 int., 0 impl., 1 cont.), and 12826 nonzeros
+
+         0       0         0   0.00%   106148.713479   106229.04722       0.08%       28      0      0      6324    10.3s
+         1       0         1 100.00%   106229.04722    106229.04722       0.00%       28      3      0      6792    10.3s
+
+Solving report
+  Status            Optimal
+  Primal bound      106229.04722
+  Dual bound        106229.04722
+  Gap               0%
+  P-D integral      0.00192167453054
+  Solution status   feasible
+                    106229.04722 (objective)
+                    0 (bound viol.)
+                    2.77555756156e-15 (int. viol.)
+                    0 (row viol.)
+  Timing            10.32 (total)
+                    0.00 (presolve)
+                    0.00 (solve)
+                    0.00 (postsolve)
+  Max sub-MIP depth 1
+  Nodes             1
+  Repair LPs        0 (0 feasible; 0 iterations)
+  LP iterations     6792 (total)
+                    0 (strong br.)
+                    1297 (separation)
+                    2177 (heuristics)
+retained O5 {'lifts': 1815, 'mean_db': 0.7931162202714666, 'max_db': 1.3944207920416587, 'p95_db': 1.1708607767657289, 'worst_route_id': 610, 'changed': 543, 'guarded_routes': 45, 'sum_ndb': 812151009593, 'max_ndb': 1394420792, 'mean_hi_db': 0.805582214856458} ndb or counts 812151009593

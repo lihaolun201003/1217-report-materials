@@ -1,0 +1,22 @@
+{
+  "board": "R4",
+  "goal": "minimize max_s sum_i (cost(i,s) - O0(i,s)) with every scenario peak <= its O0 peak",
+  "reference": "O0",
+  "profiles": 32,
+  "allowed_options": 8318,
+  "lifts": 1778,
+  "root_lower": -2616703457,
+  "lower": -2615580019,
+  "upper": -2615580019,
+  "gap": 0,
+  "denominator": 1024000000000,
+  "units": "dB after division",
+  "proof": "8c3ed44972ac90150dcf2688a223cd966ccdbeec2fc0e6672e6890a6dbfa8533",
+  "certificate": "strict_bound.json.gz",
+  "solution": "817ca63543d457abb5128ad0d0e06d580e03f0ded423782eb900b728854e5e22",
+  "max_depth": 86,
+  "prices": 87497,
+  "states": 110977,
+  "leaves": 55489,
+  "tightens": 33536
+}

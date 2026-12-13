@@ -1,0 +1,15 @@
+{
+  "software": "BeamPROP 2020.03",
+  "deck_control": "pade_order = 2",
+  "label_remapping": {
+    "direct22": "ADI (2,2)",
+    "direct (xyz)": "ADI (2,2)",
+    "crossing F/M/U": "ADI (2,2)"
+  },
+  "cad_path": "Run > Go > Advanced > Pade / Wide-Angle Order > Opts > Wide-Angle Solver (3D)",
+  "alias": "pade_form = PADE_DIRECT",
+  "actual_symbol": "wa_solve = PADE_DIRECT",
+  "alias_identical_to_omission": true,
+  "max_powers_delta_with_default": 0.0,
+  "max_powers_delta_with_direct": 1.5999999999349868e-06
+}

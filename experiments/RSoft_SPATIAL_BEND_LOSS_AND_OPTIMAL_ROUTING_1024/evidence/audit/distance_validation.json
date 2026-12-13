@@ -1,0 +1,96 @@
+{
+  "baseline_sha256": "2085cb2507fa1202e3116ccbefea6fbcb6d74416edb3a10d66e3b21960f5d624",
+  "proof_sha256": "ba07754ba90c74519099e794993b133b79b7699eeff2ad7a3fe468f30234cc38",
+  "pin_reference_sha256": "d9b7b2634fe4d697783477807e6700051a7ea502e49bb709c8330f3daf43bd5a",
+  "historical_boards": 24,
+  "unique_options": 9427,
+  "nets": 1024,
+  "poses": 2048,
+  "levels": 20,
+  "geometry": {
+    "raw_curves": 108577,
+    "arcs": 60037,
+    "minimum_radius_mm": 15.0,
+    "largest_sweep_rad": 1.5707963267948966,
+    "maximum_endpoint_fit_error_mm": 4.021249644410974e-14,
+    "maximum_circle_error_mm": 2.4868995751603507e-14,
+    "largest_sweep_error_rad": 1.3877787807814457e-15,
+    "route_length_error_mm": 1.1368683772161603e-13,
+    "maximum_joint_error_mm": 2.619648720506117e-12,
+    "maximum_joint_tangent_error": 5.399107951823814e-13,
+    "maximum_port_position_error_mm": 7.97631694493609e-14,
+    "maximum_port_tangent_error": 5.34207648246778e-16
+  },
+  "forbidden_pairs": {
+    "active_curve_pairs": 245776,
+    "interval_tests": 574090,
+    "maximum_depth": 18,
+    "margin_trials_um": {
+      "0.1": {
+        "needing_check": 1173,
+        "improved": 350,
+        "witnessed_at_margin": 62048
+      },
+      "0.01": {
+        "needing_check": 436,
+        "improved": 155,
+        "witnessed_at_margin": 62590
+      },
+      "0.001": {
+        "needing_check": 142,
+        "improved": 60,
+        "witnessed_at_margin": 62789
+      },
+      "0.0001": {
+        "needing_check": 39,
+        "improved": 18,
+        "witnessed_at_margin": 62850
+      },
+      "1e-05": {
+        "needing_check": 9,
+        "improved": 6,
+        "witnessed_at_margin": 62868
+      },
+      "1e-06": {
+        "needing_check": 0,
+        "improved": 0,
+        "witnessed_at_margin": 62871
+      }
+    },
+    "confirmed": 62871,
+    "at_80_um": 40272,
+    "at_50_um": 22599,
+    "minimum_shortfall_um": 2.4325609165876116e-06,
+    "weakest_edge": [
+      6019,
+      6834
+    ]
+  },
+  "selected_boards": {
+    "active_curve_pairs": 248080,
+    "interval_tests": 368382,
+    "maximum_depth": 11,
+    "by_required_mm": {
+      "0.05": 125919,
+      "0.08": 122161
+    },
+    "solution_count": 74,
+    "different_options": 2343,
+    "distinct_co_selected_option_pairs": 1847648,
+    "distinct_pairs_needing_projection_including_self": 115886,
+    "route_pairs_per_board": 523776,
+    "unresolved": 0,
+    "violations": 0
+  },
+  "tolerance_mm": 2e-09,
+  "witness_guard_mm": 1e-09,
+  "method": "Full unsplit analytic curves, exact-form support extrema and interval bisection. Independent double precision cross-check, no field solver or MILP.",
+  "indexing": "Options use candidate_costs.csv index. Pieces zero-based in original order. A transition gives two circles. Parameters are fractions of each primitive length.",
+  "source_files": {
+    "scripts/distance_audit.py": "e0afecf7009b993e1eb4b62846f065228ac901a9d50b8ae2daf5d8b413fd0ca1",
+    "11_loss_aware_milp/candidate_costs.csv": "be15ca0bffd72a5a3d57a2545f57aa12c9b910e8e17b49527d2837e2e257f003",
+    "optimality_certificate.json": "fa818710dfddb3061cafb370279454201eb0fc5f664c5b7d2490a9346101375f",
+    "11_loss_aware_milp/robust32/R4/solution.json": "817ca63543d457abb5128ad0d0e06d580e03f0ded423782eb900b728854e5e22",
+    "evidence/audit/geometric_edges.csv.gz": "c4ff5fa6c307db25a24eb720a090ac9f61fd479703f27fb4012053f20ffcbb89"
+  }
+}

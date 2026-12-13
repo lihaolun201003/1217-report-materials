@@ -1,0 +1,367 @@
+{
+  "config": "straight_s24w",
+  "features": [
+    "length_mm",
+    "height_um",
+    "vertical_travel_um",
+    "theta_deg",
+    "spatial_deg",
+    "slope",
+    "curvature",
+    "jump2",
+    "plane_change_deg",
+    "integral_k2",
+    "arc_count",
+    "line_count",
+    "odd_phasor2",
+    "skew",
+    "long",
+    "through"
+  ],
+  "models": {
+    "angle_30_to_60__fund__jump_nnls": {
+      "integral_k2": 0.0,
+      "jump2": 1.7981531093256622,
+      "odd_phasor2": 1.5139870707941463
+    },
+    "angle_30_to_60__fund__inverse_distance": {
+      "k": 6,
+      "power": 2
+    },
+    "angle_30_to_60__fund__piecewise_ridge": {
+      "alpha": 3.0,
+      "fallback": "global if n<12"
+    },
+    "angle_30_to_60__fund__quadratic_ridge": {
+      "alpha": 12.0
+    },
+    "angle_30_to_60__fund__matern_gp": {
+      "nu": 1.5,
+      "scale": 3.0,
+      "noise": 0.16
+    },
+    "angle_30_to_60__fund__independent_M": {
+      "grid": "M"
+    },
+    "angle_30_to_60__fund__field_residual": {
+      "alpha": 20.0
+    },
+    "angle_30_to_60__fund__paraxial_s28w": {
+      "level": "s28w",
+      "calibration": "none"
+    },
+    "angle_30_to_60__fund__forward_h28w": {
+      "level": "h28w",
+      "calibration": "none"
+    },
+    "angle_30_to_60__fund__straight_s16w": {
+      "level": "s16w",
+      "calibration": "straight M only"
+    },
+    "angle_30_to_60__fund__straight_s24w": {
+      "level": "s24w",
+      "calibration": "straight M only"
+    },
+    "angle_30_to_60__guided__jump_nnls": {
+      "integral_k2": 0.05584020543421109,
+      "jump2": 1.5509108119053516,
+      "odd_phasor2": 0.5078861674628993
+    },
+    "angle_30_to_60__guided__inverse_distance": {
+      "k": 6,
+      "power": 2
+    },
+    "angle_30_to_60__guided__piecewise_ridge": {
+      "alpha": 3.0,
+      "fallback": "global if n<12"
+    },
+    "angle_30_to_60__guided__quadratic_ridge": {
+      "alpha": 12.0
+    },
+    "angle_30_to_60__guided__matern_gp": {
+      "nu": 1.5,
+      "scale": 3.0,
+      "noise": 0.16
+    },
+    "angle_30_to_60__guided__independent_M": {
+      "grid": "M"
+    },
+    "angle_30_to_60__guided__field_residual": {
+      "alpha": 20.0
+    },
+    "angle_30_to_60__guided__paraxial_s28w": {
+      "level": "s28w",
+      "calibration": "none"
+    },
+    "angle_30_to_60__guided__forward_h28w": {
+      "level": "h28w",
+      "calibration": "none"
+    },
+    "angle_30_to_60__guided__straight_s16w": {
+      "level": "s16w",
+      "calibration": "straight M only"
+    },
+    "angle_30_to_60__guided__straight_s24w": {
+      "level": "s24w",
+      "calibration": "straight M only"
+    },
+    "height_400_plus__fund__jump_nnls": {
+      "integral_k2": 0.0,
+      "jump2": 2.2306001219647102,
+      "odd_phasor2": 1.4340677968899909
+    },
+    "height_400_plus__fund__inverse_distance": {
+      "k": 6,
+      "power": 2
+    },
+    "height_400_plus__fund__piecewise_ridge": {
+      "alpha": 3.0,
+      "fallback": "global if n<12"
+    },
+    "height_400_plus__fund__quadratic_ridge": {
+      "alpha": 12.0
+    },
+    "height_400_plus__fund__matern_gp": {
+      "nu": 1.5,
+      "scale": 3.0,
+      "noise": 0.16
+    },
+    "height_400_plus__fund__independent_M": {
+      "grid": "M"
+    },
+    "height_400_plus__fund__field_residual": {
+      "alpha": 20.0
+    },
+    "height_400_plus__fund__paraxial_s28w": {
+      "level": "s28w",
+      "calibration": "none"
+    },
+    "height_400_plus__fund__forward_h28w": {
+      "level": "h28w",
+      "calibration": "none"
+    },
+    "height_400_plus__fund__straight_s16w": {
+      "level": "s16w",
+      "calibration": "straight M only"
+    },
+    "height_400_plus__fund__straight_s24w": {
+      "level": "s24w",
+      "calibration": "straight M only"
+    },
+    "height_400_plus__guided__jump_nnls": {
+      "integral_k2": 0.0617603428301045,
+      "jump2": 1.827472842219864,
+      "odd_phasor2": 0.44567807401283865
+    },
+    "height_400_plus__guided__inverse_distance": {
+      "k": 6,
+      "power": 2
+    },
+    "height_400_plus__guided__piecewise_ridge": {
+      "alpha": 3.0,
+      "fallback": "global if n<12"
+    },
+    "height_400_plus__guided__quadratic_ridge": {
+      "alpha": 12.0
+    },
+    "height_400_plus__guided__matern_gp": {
+      "nu": 1.5,
+      "scale": 3.0,
+      "noise": 0.16
+    },
+    "height_400_plus__guided__independent_M": {
+      "grid": "M"
+    },
+    "height_400_plus__guided__field_residual": {
+      "alpha": 20.0
+    },
+    "height_400_plus__guided__paraxial_s28w": {
+      "level": "s28w",
+      "calibration": "none"
+    },
+    "height_400_plus__guided__forward_h28w": {
+      "level": "h28w",
+      "calibration": "none"
+    },
+    "height_400_plus__guided__straight_s16w": {
+      "level": "s16w",
+      "calibration": "straight M only"
+    },
+    "height_400_plus__guided__straight_s24w": {
+      "level": "s24w",
+      "calibration": "straight M only"
+    },
+    "radius_40_plus__fund__jump_nnls": {
+      "integral_k2": 0.0,
+      "jump2": 2.4406490045845857,
+      "odd_phasor2": 1.1819596960348033
+    },
+    "radius_40_plus__fund__inverse_distance": {
+      "k": 6,
+      "power": 2
+    },
+    "radius_40_plus__fund__piecewise_ridge": {
+      "alpha": 3.0,
+      "fallback": "global if n<12"
+    },
+    "radius_40_plus__fund__quadratic_ridge": {
+      "alpha": 12.0
+    },
+    "radius_40_plus__fund__matern_gp": {
+      "nu": 1.5,
+      "scale": 3.0,
+      "noise": 0.16
+    },
+    "radius_40_plus__fund__independent_M": {
+      "grid": "M"
+    },
+    "radius_40_plus__fund__field_residual": {
+      "alpha": 20.0
+    },
+    "radius_40_plus__fund__paraxial_s28w": {
+      "level": "s28w",
+      "calibration": "none"
+    },
+    "radius_40_plus__fund__forward_h28w": {
+      "level": "h28w",
+      "calibration": "none"
+    },
+    "radius_40_plus__fund__straight_s16w": {
+      "level": "s16w",
+      "calibration": "straight M only"
+    },
+    "radius_40_plus__fund__straight_s24w": {
+      "level": "s24w",
+      "calibration": "straight M only"
+    },
+    "radius_40_plus__guided__jump_nnls": {
+      "integral_k2": 0.0,
+      "jump2": 1.9507747719063109,
+      "odd_phasor2": 0.4408407090496693
+    },
+    "radius_40_plus__guided__inverse_distance": {
+      "k": 6,
+      "power": 2
+    },
+    "radius_40_plus__guided__piecewise_ridge": {
+      "alpha": 3.0,
+      "fallback": "global if n<12"
+    },
+    "radius_40_plus__guided__quadratic_ridge": {
+      "alpha": 12.0
+    },
+    "radius_40_plus__guided__matern_gp": {
+      "nu": 1.5,
+      "scale": 3.0,
+      "noise": 0.16
+    },
+    "radius_40_plus__guided__independent_M": {
+      "grid": "M"
+    },
+    "radius_40_plus__guided__field_residual": {
+      "alpha": 20.0
+    },
+    "radius_40_plus__guided__paraxial_s28w": {
+      "level": "s28w",
+      "calibration": "none"
+    },
+    "radius_40_plus__guided__forward_h28w": {
+      "level": "h28w",
+      "calibration": "none"
+    },
+    "radius_40_plus__guided__straight_s16w": {
+      "level": "s16w",
+      "calibration": "straight M only"
+    },
+    "radius_40_plus__guided__straight_s24w": {
+      "level": "s24w",
+      "calibration": "straight M only"
+    },
+    "adaptive_grid__fund__jump_nnls": {
+      "integral_k2": 0.0,
+      "jump2": 2.5560782260347517,
+      "odd_phasor2": 1.146976261879506
+    },
+    "adaptive_grid__fund__inverse_distance": {
+      "k": 6,
+      "power": 2
+    },
+    "adaptive_grid__fund__piecewise_ridge": {
+      "alpha": 3.0,
+      "fallback": "global if n<12"
+    },
+    "adaptive_grid__fund__quadratic_ridge": {
+      "alpha": 12.0
+    },
+    "adaptive_grid__fund__matern_gp": {
+      "nu": 1.5,
+      "scale": 3.0,
+      "noise": 0.16
+    },
+    "adaptive_grid__fund__independent_M": {
+      "grid": "M"
+    },
+    "adaptive_grid__fund__field_residual": {
+      "alpha": 20.0
+    },
+    "adaptive_grid__fund__paraxial_s28w": {
+      "level": "s28w",
+      "calibration": "none"
+    },
+    "adaptive_grid__fund__forward_h28w": {
+      "level": "h28w",
+      "calibration": "none"
+    },
+    "adaptive_grid__fund__straight_s16w": {
+      "level": "s16w",
+      "calibration": "straight M only"
+    },
+    "adaptive_grid__fund__straight_s24w": {
+      "level": "s24w",
+      "calibration": "straight M only"
+    },
+    "adaptive_grid__guided__jump_nnls": {
+      "integral_k2": 0.07773038725618218,
+      "jump2": 1.9509391397582407,
+      "odd_phasor2": 0.4188945875400306
+    },
+    "adaptive_grid__guided__inverse_distance": {
+      "k": 6,
+      "power": 2
+    },
+    "adaptive_grid__guided__piecewise_ridge": {
+      "alpha": 3.0,
+      "fallback": "global if n<12"
+    },
+    "adaptive_grid__guided__quadratic_ridge": {
+      "alpha": 12.0
+    },
+    "adaptive_grid__guided__matern_gp": {
+      "nu": 1.5,
+      "scale": 3.0,
+      "noise": 0.16
+    },
+    "adaptive_grid__guided__independent_M": {
+      "grid": "M"
+    },
+    "adaptive_grid__guided__field_residual": {
+      "alpha": 20.0
+    },
+    "adaptive_grid__guided__paraxial_s28w": {
+      "level": "s28w",
+      "calibration": "none"
+    },
+    "adaptive_grid__guided__forward_h28w": {
+      "level": "h28w",
+      "calibration": "none"
+    },
+    "adaptive_grid__guided__straight_s16w": {
+      "level": "s16w",
+      "calibration": "straight M only"
+    },
+    "adaptive_grid__guided__straight_s24w": {
+      "level": "s24w",
+      "calibration": "straight M only"
+    }
+  }
+}

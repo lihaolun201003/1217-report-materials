@@ -1,0 +1,10 @@
+{
+  "log": "curveplus2.log",
+  "sha256": "b449297737a849367dfde7163b1399c39b75c95e03ebf50412da4dbfd6dbb7c3",
+  "failure": [
+    "assert len(out)==9 and all(abs(r['r723_minus_r743_guided'])<.0001 for r in out if not r['arc'])",
+    "AssertionError"
+  ],
+  "reason": "off-center linear mesh, diagnosis under original threshold",
+  "followup": "cross_mirror.py"
+}

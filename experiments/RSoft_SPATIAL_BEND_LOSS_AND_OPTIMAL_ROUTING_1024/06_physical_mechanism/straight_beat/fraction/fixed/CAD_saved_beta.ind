@@ -1,0 +1,102 @@
+
+alpha = 0
+background_alpha = 0
+background_index = 1.5
+bc_type = BC_STBC
+boundary_max = 24
+boundary_max_y = 24
+boundary_min = -24
+boundary_min_y = -24
+delta = 0.0065
+dimension = 3
+eim = 0
+field_output_format = OUTPUT_AMP_PHASE_3D
+free_space_wavelength = 1.31
+grid_size = 0.25
+grid_size_y = 0.25
+height = 7
+kbar_dynamic = 0
+launch_file = mix_10.dat
+launch_pathway = 1
+launch_type = LAUNCH_FILE
+monitor_output = 1
+pade_form = 1
+pade_order = 1
+pade_order_denominator = 0
+profile_type = PROF_STEPINDEX
+sim_tool = ST_BEAMPROP
+slice_display_mode = DISPLAY_CONTOURMAPXZ
+slice_output_both = 1
+slice_output_format = OUTPUT_NONE
+slice_step_size = 50
+step_size = 1
+structure = STRUCT_CHANNEL
+vector = 0
+width = 7
+
+
+segment 1
+	begin.x = 0
+	begin.z = 0
+	end.x = 0
+	end.z = 6000
+end segment
+
+
+pathway 1
+	1
+end pathway
+
+
+monitor 1
+	pathway = 1
+	monitor_type = MONITOR_FILE_POWER
+	monitor_tilt = 1
+	monitor_file = basis0.dat
+end monitor
+
+monitor 2
+	pathway = 0
+	monitor_type = MONITOR_TOTAL_POWER
+end monitor
+
+monitor 3
+	pathway = 1
+	monitor_type = MONITOR_FILE_POWER
+	monitor_tilt = 1
+	monitor_mode = 1
+	monitor_file = basis1.dat
+end monitor
+
+monitor 4
+	pathway = 1
+	monitor_type = MONITOR_FILE_POWER
+	monitor_tilt = 1
+	monitor_mode = 2
+	monitor_file = basis2.dat
+end monitor
+
+monitor 5
+	pathway = 1
+	monitor_type = MONITOR_FILE_PHASE
+	monitor_tilt = 1
+	monitor_file = basis0.dat
+end monitor
+
+monitor 6
+	pathway = 1
+	monitor_type = MONITOR_FILE_PHASE
+	monitor_tilt = 1
+	monitor_mode = 1
+	monitor_file = basis1.dat
+end monitor
+
+monitor 7
+	pathway = 1
+	monitor_type = MONITOR_FILE_PHASE
+	monitor_tilt = 1
+	monitor_mode = 2
+	monitor_file = basis2.dat
+end monitor
+
+

@@ -1,0 +1,85 @@
+{
+  "verified": {
+    "scope": {
+      "baseline_sha256": "2085cb2507fa1202e3116ccbefea6fbcb6d74416edb3a10d66e3b21960f5d624",
+      "release": "e9629879503dfdd9ee49d91f2e7c95dfa7af3d15cdacd8f13f3315b8c0c18379",
+      "planned_leaves": 1577,
+      "cancelled": 947,
+      "in_flight_completed": 15,
+      "post_stop_native_starts": 0,
+      "attempts": 2583,
+      "paired_frozen": 619,
+      "paired_additional": 10,
+      "native_xt_covered_directed": 0,
+      "historical_loss_rows": 24576,
+      "figures": 49,
+      "report_pages": 88,
+      "viewer_boards": 86
+    },
+    "budgets": {
+      "choices": 9427,
+      "guarded": 276,
+      "solutions": 74,
+      "selected_path_occurrences": 75776,
+      "checked_budgets": 151552,
+      "max_statistical_difference_db": 0.0
+    },
+    "numeric": {
+      "masks": 27,
+      "records": 24576,
+      "verified_catalogue_entries": 9427,
+      "reference_fields": 44,
+      "flagged_attempts": 32
+    },
+    "geometry": {
+      "boards": 74,
+      "confirmed_forbidden_edges": 62871,
+      "co_selected_pairs": 1847648,
+      "o6_screen": 1047552
+    },
+    "proof": {
+      "lower_cliques_for_lifts": 77,
+      "lift_lower": 1778,
+      "verified": 74,
+      "alternate_sum_proofs": 1,
+      "comparisons": {
+        "lift_front": 38,
+        "peak_choices": [
+          1394420792,
+          1414457147,
+          1422802555
+        ],
+        "cap_combinations": 114,
+        "certified_front_sources": 59,
+        "nondominated_triples": 53,
+        "common_options": 8318,
+        "robust_profiles": 32,
+        "minimum_gain_sum_ndb": {
+          "R3": 76174575,
+          "R4": 2615580019
+        }
+      },
+      "r4_tree_states": [
+        133191,
+        110977
+      ],
+      "nonzero_gaps": 0
+    }
+  },
+  "scope_note": "Immutable optical release, archive references and finite models only. Optical engines were not invoked.",
+  "inputs": {
+    "optimality_certificate.json": "fa818710dfddb3061cafb370279454201eb0fc5f664c5b7d2490a9346101375f",
+    "EXPERIMENT_STATUS.csv": "d5f3e746909825950161c173182adde00f0a15b3501f659aaba50a1f4b81c039",
+    "scripts/acceptance.py": "7c535df3d9451fe2c924410e9c2f88f80ddabec5cd170d038bbb81e942eb2341",
+    "evidence/audit/native_index.json": "36192716f1bbe36847e9a029497fecf7884d7729e9afe5662ffabc0793acfe4b",
+    "evidence/audit/distance_validation.json": "6020256530548c121045915570b15e43e99cfbde219f70fe793282d8a8916d6e",
+    "evidence/audit/report.json": "a57a639be47380ac8c74b0a0fae2380e36c379c503d5f0489e7d514503c65521",
+    "evidence/audit/independent_budget.json": "05e2970cab1c8ff8cdd8f57f682a45aff96934d041bb313a189079d9d241c9dc",
+    "evidence/dispatch_audit.json": "5e2f3a10e5c5736fbc8f3cbd97678161ad67e8555ca63675581e51f9e043a0b0",
+    "15_final_report/viewer_checks.json": "ac8c4c61df6836a951b357d0e1d0817983dbe04493e09ab8e80752f67620a4ab",
+    "evidence/audit/figure_replay.json": "3c30903a84ec30b8487a08c62e7242e26722dadf499e98328f6bd37953fcddd2",
+    "evidence/relative_opt_logs.csv": "ff72d5a765005c10f4f4d28a85f8ad976be74e559e00e623bf0146a7072640a9",
+    "evidence/supplemental_inventory.csv": "7adf10ccf39ceb32f0637582098978ba44994b1a046832b855d1dae122197b88",
+    "scripts/export_design.py": "af9cb614e64a6ac63a6594ab90a3df8a3a47e30ceefdf54ed70ad6d0488f13df"
+  }
+}

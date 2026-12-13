@@ -1,0 +1,107 @@
+{
+  "utc": "2026-12-12T23:22:09+00:00",
+  "spec": {
+    "method": "Rotate only curvature vector of indicated arc in the transported frame. Fixed length and angle, poses not fixed.",
+    "inputs": [
+      [
+        "Z2177",
+        637
+      ],
+      [
+        "Z1778",
+        741
+      ],
+      [
+        "Z2177",
+        139
+      ],
+      [
+        "Z2177",
+        697
+      ],
+      [
+        "Z2177",
+        897
+      ],
+      [
+        "Z1778",
+        593
+      ]
+    ],
+    "origin": "Post hoc. Real entrance orientation and some nominal losses already known.",
+    "metadata": "f2bdc1f9999d545ad957edc26cc8c2219cd3f576e28c7a8463f372391a9e6e75",
+    "algorithms": [
+      "130da037c96a92892d774c68899b9a89ce4c9e2fef109426dc7950e9c23940b7",
+      "6aca16b3bbea8e0575df99052a5ecf03b778e65005bb23b4dc3cd3312f493d25"
+    ],
+    "variations": "1022db00f452bdfb0833b5e97be38f07715968d35fd4c496f21218719b244a98",
+    "native": "139f9ae5dcb7dab2ee7a5acde5431d499163dba2567064796700792b6a0ee54a",
+    "jobs": [
+      {
+        "name": "plane_637_m90",
+        "t": "turnM",
+        "sha": "343af0a7afe366f6a352b5dd166a03c807c4141374213994c7336d6aa2805463"
+      },
+      {
+        "name": "plane_637_p90",
+        "t": "turnM",
+        "sha": "b188798103c4785c3965a1b564d1cefecaafd0f04485197d0748bbcf1c23a3ed"
+      },
+      {
+        "name": "plane_637_p90",
+        "t": "turnF",
+        "sha": "6754201b565e0b58361feca0cdc9f259afcc654e21b92df0e73a7d2ebadda382"
+      },
+      {
+        "name": "plane_637_aligned",
+        "t": "turnM",
+        "sha": "da2c22734a2e6f81d082641811d99db63eb3d1ef6d9db18ec52239f25fecedb4"
+      },
+      {
+        "name": "plane_637_aligned",
+        "t": "turnF",
+        "sha": "a3eb804b707f0ee9fe8478fa68d3f0d6315a6154f19d448f5478cca06e4461ef"
+      },
+      {
+        "name": "plane_741_m90",
+        "t": "turnM",
+        "sha": "5159b08df13207a87365115063e14ab683bbd9aa8b082721ce6122e838db3cf4"
+      },
+      {
+        "name": "plane_741_p90",
+        "t": "turnM",
+        "sha": "f99251db96469bde05d0d7d3d76bc9b645f3698fd5cae3267ac44967392d6b00"
+      },
+      {
+        "name": "plane_741_p90",
+        "t": "turnF",
+        "sha": "f74ebc1878214b98db410088706eab2c84386b88b593702dfd29e9ff67244f95"
+      },
+      {
+        "name": "plane_139_p90",
+        "t": "turnM",
+        "sha": "9ddef78c30c08a58e293da33caa0868c060a0184a2b34fa3973cc79955038baa"
+      },
+      {
+        "name": "plane_139_p90",
+        "t": "turnF",
+        "sha": "b2bc737a466786972e7767811d6347afae703c73c0bf858b9e369def9f17d509"
+      },
+      {
+        "name": "plane_697_p90",
+        "t": "turnM",
+        "sha": "fe4364a928c697fbebcdfb301b796cc3b8b93a89f80bdd81ac57ef4d505822da"
+      },
+      {
+        "name": "plane_897_p90",
+        "t": "turnM",
+        "sha": "a96ad595b57f09c7b1076d5196072d9fe306496d6ee1a1f1c5437e9044da6f3f"
+      },
+      {
+        "name": "plane_593_p90",
+        "t": "turnM",
+        "sha": "fabf5be6acd3002e83314c071c4e913ff90babc7869dc93e5057cd574af53671"
+      }
+    ]
+  }
+}

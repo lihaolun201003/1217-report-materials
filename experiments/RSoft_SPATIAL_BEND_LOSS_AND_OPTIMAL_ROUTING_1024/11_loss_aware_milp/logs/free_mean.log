@@ -1,0 +1,155 @@
+basis 9427 edges 62871 cliques 15438 full F planar 9151
+start 2026-12-13T03:12:32+00:00 {'tag': 'O3', 'cap': None, 'threshold': None, 'full_planar_F': False, 'cost': 'mean_cost_ndb', 'target': 'mean'}
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+00]
+  Cost   [2e-02, 6e+03]
+  Bound  [1e+00, 1e+00]
+  RHS    [1e+00, 1e+00]
+Presolving model
+16254 rows, 9219 cols, 125004 nonzeros  0s
+13117 rows, 5646 cols, 78014 nonzeros  0s
+12886 rows, 5127 cols, 73879 nonzeros  0s
+
+Solving MIP model with:
+   12886 rows
+   5127 cols (5127 binary, 0 integer, 0 implied int., 0 continuous)
+   73879 nonzeros
+MIP-Timing:        0.47 - starting analytic centre calculation
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic; L => Sub-MIP;
+     P => Empty MIP; R => Randomized rounding; S => Solve LP; T => Evaluate node; U => Unbounded;
+     z => Trivial zero; l => Trivial lower; u => Trivial upper; p => Trivial point
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   392.30359       inf                  inf        0      0      0         0     0.5s
+         0       0         0   0.00%   105434.267024   inf                  inf        0      0      8      2737     1.0s
+         0       0         0   0.00%   106055.605381   inf                  inf     7499     18    176      3246     6.3s
+ L       0       0         0   0.00%   106096.469374   106229.04722       0.12%     8721     35    249      3713    10.7s
+
+34.0% inactive integer columns, restarting
+Model after restart has 3759 rows, 2232 cols (2232 bin., 0 int., 0 impl., 0 cont.), and 16201 nonzeros
+
+         0       0         0   0.00%   106096.605772   106229.04722       0.12%       25      0      0      4914    12.7s
+
+24.4% inactive integer columns, restarting
+Model after restart has 1768 rows, 1341 cols (1341 bin., 0 int., 0 impl., 0 cont.), and 6863 nonzeros
+
+         0       0         0   0.00%   106155.163241   106229.04722       0.07%       10      0      0      5350    12.8s
+         1       0         1 100.00%   106229.04722    106229.04722       0.00%       10      1      0      5525    12.8s
+
+Solving report
+  Status            Optimal
+  Primal bound      106229.04722
+  Dual bound        106229.04722
+  Gap               0%
+  P-D integral      0.00263472951972
+  Solution status   feasible
+                    106229.04722 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            12.81 (total)
+                    0.00 (presolve)
+                    0.00 (solve)
+                    0.00 (postsolve)
+  Max sub-MIP depth 1
+  Nodes             1
+  Repair LPs        0 (0 feasible; 0 iterations)
+  LP iterations     5525 (total)
+                    0 (strong br.)
+                    995 (separation)
+                    1182 (heuristics)
+end 2026-12-13T03:12:45+00:00 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+retained O3 {'lifts': 1815, 'mean_db': 0.7931162202714666, 'max_db': 1.3944207920416587, 'p95_db': 1.1708607767657289, 'worst_route_id': 610, 'changed': 540, 'guarded_routes': 45, 'sum_ndb': 812151009593, 'max_ndb': 1394420792, 'mean_hi_db': 0.805582214856458} ndb or counts 812151009593
+start 2026-12-13T03:12:45+00:00 {'tag': 'O7', 'cap': None, 'threshold': None, 'full_planar_F': False, 'cost': 'upper_cost_ndb', 'target': 'mean_upper_pressure'}
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+00]
+  Cost   [3e-02, 7e+03]
+  Bound  [1e+00, 1e+00]
+  RHS    [1e+00, 1e+00]
+Presolving model
+16254 rows, 9219 cols, 125004 nonzeros  0s
+13142 rows, 5648 cols, 78156 nonzeros  0s
+12899 rows, 5117 cols, 73958 nonzeros  0s
+
+Solving MIP model with:
+   12899 rows
+   5117 cols (5117 binary, 0 integer, 0 implied int., 0 continuous)
+   73958 nonzeros
+MIP-Timing:         0.4 - starting analytic centre calculation
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic; L => Sub-MIP;
+     P => Empty MIP; R => Randomized rounding; S => Solve LP; T => Evaluate node; U => Unbounded;
+     z => Trivial zero; l => Trivial lower; u => Trivial upper; p => Trivial point
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   1029.0433       inf                  inf        0      0      0         0     0.4s
+         0       0         0   0.00%   106299.265973   inf                  inf        0      0      2      2696     0.7s
+         0       0         0   0.00%   106968.6253     inf                  inf     5208     28    166      3067     5.8s
+         0       0         0   0.00%   107071.672718   inf                  inf     7349     45    205      3496    11.8s
+         0       0         0   0.00%   107130.268914   inf                  inf     8164     50    269      3923    17.5s
+ L       0       0         0   0.00%   107142.544759   107389.61999       0.23%     5498     54    304      4108    20.4s
+
+23.5% inactive integer columns, restarting
+Model after restart has 5379 rows, 3224 cols (3224 bin., 0 int., 0 impl., 0 cont.), and 26514 nonzeros
+
+         0       0         0   0.00%   107142.56766    107389.61999       0.23%       38      0      0      5233    22.2s
+
+12.3% inactive integer columns, restarting
+Model after restart has 3140 rows, 2145 cols (2145 bin., 0 int., 0 impl., 0 cont.), and 13653 nonzeros
+
+         0       0         0   0.00%   107205.042158   107389.61999       0.17%       17      0      0      5910    22.4s
+         0       0         0   0.00%   107235.272888   107389.61999       0.14%       17     16      4      6216    22.4s
+
+12.8% inactive integer columns, restarting
+Model after restart has 2188 rows, 1572 cols (1572 bin., 0 int., 0 impl., 0 cont.), and 8798 nonzeros
+
+         0       0         0   0.00%   107265.869445   107389.61999       0.12%       16      0      0      7211    23.1s
+
+11.0% inactive integer columns, restarting
+Model after restart has 1693 rows, 1189 cols (1189 bin., 0 int., 0 impl., 0 cont.), and 6462 nonzeros
+
+         0       0         0   0.00%   107309.175112   107389.61999       0.07%       11      0      0      7417    23.2s
+         0       0         0   0.00%   107329.71085    107389.61999       0.06%       11      7      4      7559    23.2s
+
+74.0% inactive integer columns, restarting
+Model after restart has 148 rows, 131 cols (131 bin., 0 int., 0 impl., 0 cont.), and 368 nonzeros
+
+         0       0         0   0.00%   107384.061666   107389.61999       0.01%        5      0      0      8263    23.5s
+
+38.2% inactive integer columns, restarting
+Model after restart has 36 rows, 32 cols (32 bin., 0 int., 0 impl., 0 cont.), and 72 nonzeros
+
+         0       0         0   0.00%   107388.875835   107389.61999       0.00%        1      0      0      8290    23.5s
+         1       0         1 100.00%   107389.61999    107389.61999       0.00%        1      0      0      8290    23.5s
+
+Solving report
+  Status            Optimal
+  Primal bound      107389.61999
+  Dual bound        107389.61999
+  Gap               0%
+  P-D integral      0.00554159744982
+  Solution status   feasible
+                    107389.61999 (objective)
+                    0 (bound viol.)
+                    7.12652159507e-13 (int. viol.)
+                    0 (row viol.)
+  Timing            23.47 (total)
+                    0.00 (presolve)
+                    0.00 (solve)
+                    0.00 (postsolve)
+  Max sub-MIP depth 2
+  Nodes             1
+  Repair LPs        0 (0 feasible; 0 iterations)
+  LP iterations     8290 (total)
+                    0 (strong br.)
+                    1484 (separation)
+                    2733 (heuristics)
+end 2026-12-13T03:13:08+00:00 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+retained O7 {'lifts': 1815, 'mean_db': 0.7932418347750185, 'max_db': 1.3944207920416587, 'p95_db': 1.1723232886578758, 'worst_route_id': 610, 'changed': 540, 'guarded_routes': 49, 'sum_ndb': 812279638842, 'max_ndb': 1394420792, 'mean_hi_db': 0.8054786739192153} ndb or counts 824810162123

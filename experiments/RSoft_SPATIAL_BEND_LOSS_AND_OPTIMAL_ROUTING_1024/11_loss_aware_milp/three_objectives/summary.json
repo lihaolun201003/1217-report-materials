@@ -1,0 +1,31 @@
+{
+  "integerization": "round each route at 1e9 per dB",
+  "min_lifts": 1778,
+  "first_free_optimum": 1815,
+  "rule": "All possible non-dominated peaks are drawn from the 9427 route costs. Higher peaks lose to the certified mean optimum at the same lift cap. O3 attains both global lower bounds at 1815.",
+  "bottleneck_net": 610,
+  "possible_efficient_peaks_ndb": [
+    1394420792,
+    1414457147,
+    1422802555
+  ],
+  "grid": 114,
+  "proofs": 59,
+  "new_proofs": 20,
+  "distinct_triples": 53,
+  "efficient_triples": 53,
+  "by_peak": {
+    "1394420792": 38,
+    "1414457147": 9,
+    "1422802555": 6
+  },
+  "sources": {
+    "11_loss_aware_milp/ceilings/profile_costs.csv.gz": "6ce6dd87372a25d8fd7a54828de53338b67e87f7322316f383111bad04ace56c",
+    "11_loss_aware_milp/selection_map.csv.gz": "b80247a8b8189df4fc49da791cbdc132da90356777f05a375c12de43988b60a5",
+    "11_loss_aware_milp/candidate_costs.csv": "be15ca0bffd72a5a3d57a2545f57aa12c9b910e8e17b49527d2837e2e257f003",
+    "11_loss_aware_milp/three_objectives/cap_grid.csv": "d9334aa480c44bbbaff45fd2de039f3241fae5ed7868aa1a01fe059305622003",
+    "11_loss_aware_milp/three_objectives/pareto.csv": "fd5034a0107a13e087d94d5c485224aadf80fdb29928b0c8966ebebfb9fa06aa",
+    "11_loss_aware_milp/three_objectives/profiles.csv": "483c15d778440a811f2f32c7add1218b51d5ca0ebe7bc50dc9094a104cc5b5bd",
+    "11_loss_aware_milp/three_objectives/changes.csv": "86609914246632657c117b155b81d0240408c0ec48bd60d7cf2be635e5698915"
+  }
+}

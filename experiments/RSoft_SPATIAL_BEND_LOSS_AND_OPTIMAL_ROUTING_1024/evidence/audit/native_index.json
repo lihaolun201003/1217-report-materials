@@ -1,0 +1,55 @@
+{
+  "solvers": {
+    "bsimw32.exe": {
+      "attempts": 2529,
+      "flagged": 14,
+      "index": 925,
+      "launcher_checks_ok": 2518
+    },
+    "femsim.exe": {
+      "attempts": 32,
+      "flagged": 18,
+      "launcher_checks_ok": 14
+    },
+    "fullwave.exe": {
+      "attempts": 22,
+      "launcher_checks_ok": 22
+    }
+  },
+  "attempts": 2583,
+  "files": 51521,
+  "logical_bytes": 18471942027,
+  "total_indexed_bytes": 18489429710,
+  "flagged": 32,
+  "by_disposition": {
+    "solver_timeout": 4,
+    "interrupted": 2,
+    "failed_exit_payload_diagnostic": 18,
+    "rechecked_vector_payload": 3,
+    "solver_error": 1,
+    "alignment_rejected": 2,
+    "index_rejected": 1,
+    "failed_gate": 1
+  },
+  "process_hours": 196.2426972222222,
+  "paired": {
+    "n": 619,
+    "references": 38,
+    "incident_sha256": "9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a"
+  },
+  "supplement": {
+    "n": 10,
+    "references": 7,
+    "worst_delta_db": 6.661338147750939e-16,
+    "input_to_release": false,
+    "channels": [
+      "fund",
+      "guided",
+      "window"
+    ]
+  },
+  "auxiliary": {
+    "files": 154887,
+    "logical_bytes": 108227281040
+  }
+}

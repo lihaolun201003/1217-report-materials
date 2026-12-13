@@ -1,0 +1,243 @@
+launch_pathway = 1
+launch_type = LAUNCH_FILE
+launch_file = basis0.dat
+sim_tool = ST_BEAMPROP
+dimension = 3
+eim = 0
+structure = STRUCT_CHANNEL
+profile_type = PROF_STEPINDEX
+free_space_wavelength = 1.31
+background_index = 1.5
+delta = 0.0065
+width = 7
+height = 7
+alpha = 0
+background_alpha = 0
+grid_size = 0.25
+grid_size_y = 0.25
+boundary_min = -24
+boundary_max = 24
+boundary_min_y = -24
+boundary_max_y = 24
+vector = 0
+step_size = 1.0
+bc_type = BC_STBC
+scheme = SCHEME_CN
+field_output_format = OUTPUT_AMP_PHASE_3D
+monitor_output = 1
+pade_order = 1
+pade_order_denominator = 0
+slice_display_mode = DISPLAY_CONTOURMAPXZ
+slice_step_size = 50
+slice_output_format = OUTPUT_NONE
+slice_output_both = 1
+
+user_profile 1
+	type = UF_EXPRESSION
+	expression = (0.493292307692308)*x+(-0)*y
+end user_profile
+
+
+user_profile 2
+	type = UF_EXPRESSION
+	expression = (-0)*x+(0.493292307692308)*y
+end user_profile
+
+
+user_profile 3
+	type = UF_EXPRESSION
+	expression = (-1.37683420220469e-16)*x+(-0.493292307692308)*y
+end user_profile
+
+
+user_profile 4
+	type = UF_EXPRESSION
+	expression = (-1.33493216480929e-16)*x+(-0.493292307692308)*y
+end user_profile
+
+
+user_profile 5
+	type = UF_EXPRESSION
+	expression = (1.27705658014266e-16)*x+(0.493292307692308)*y
+end user_profile
+
+
+user_profile 6
+	type = UF_EXPRESSION
+	expression = (-0.493292307692308)*x+(1.34814367904943e-16)*y
+end user_profile
+
+
+segment 1
+	begin.x = 0
+	begin.y = 0
+	begin.z = 0.000000000000
+	end.x = 0
+	end.y = 0
+	end.z = 156808.233666400047
+end segment
+
+
+segment 2
+	begin.x = 0
+	begin.y = 0
+	begin.z = 4843.014699935657
+	end.x = 0
+	end.y = 0
+	end.z = 9376.745018053894
+	profile_type = PROF_USER_1
+	combine_mode = COMBINE_ADD
+	begin.width = 64
+	end.width = 64
+	begin.height = 64
+	end.height = 64
+end segment
+
+
+segment 3
+	begin.x = 0
+	begin.y = 0
+	begin.z = 19724.083371474830
+	end.x = 0
+	end.y = 0
+	end.z = 21457.097875738389
+	profile_type = PROF_USER_2
+	combine_mode = COMBINE_ADD
+	begin.width = 64
+	end.width = 64
+	begin.height = 64
+	end.height = 64
+end segment
+
+
+segment 4
+	begin.x = 0
+	begin.y = 0
+	begin.z = 21457.097875738389
+	end.x = 0
+	end.y = 0
+	end.z = 23190.112380001949
+	profile_type = PROF_USER_3
+	combine_mode = COMBINE_ADD
+	begin.width = 64
+	end.width = 64
+	begin.height = 64
+	end.height = 64
+end segment
+
+
+segment 5
+	begin.x = 0
+	begin.y = 0
+	begin.z = 148062.789086843812
+	end.x = 0
+	end.y = 0
+	end.z = 149795.803591107368
+	profile_type = PROF_USER_4
+	combine_mode = COMBINE_ADD
+	begin.width = 64
+	end.width = 64
+	begin.height = 64
+	end.height = 64
+end segment
+
+
+segment 6
+	begin.x = 0
+	begin.y = 0
+	begin.z = 149795.803591107368
+	end.x = 0
+	end.y = 0
+	end.z = 151528.818095370923
+	profile_type = PROF_USER_5
+	combine_mode = COMBINE_ADD
+	begin.width = 64
+	end.width = 64
+	begin.height = 64
+	end.height = 64
+end segment
+
+
+segment 7
+	begin.x = 0
+	begin.y = 0
+	begin.z = 151799.561228171195
+	end.x = 0
+	end.y = 0
+	end.z = 156333.291546289431
+	profile_type = PROF_USER_6
+	combine_mode = COMBINE_ADD
+	begin.width = 64
+	end.width = 64
+	begin.height = 64
+	end.height = 64
+end segment
+
+
+pathway 1
+	1
+end pathway
+
+
+
+
+monitor 1
+	pathway = 1
+	monitor_type = MONITOR_FILE_POWER
+	monitor_mode = 0
+	monitor_tilt = 1
+	monitor_file = basis0.dat
+end monitor
+
+
+monitor 2
+	pathway = 0
+	monitor_type = MONITOR_TOTAL_POWER
+	monitor_mode = 0
+	monitor_tilt = 0
+end monitor
+
+
+monitor 3
+	pathway = 1
+	monitor_type = MONITOR_FILE_POWER
+	monitor_mode = 1
+	monitor_tilt = 1
+	monitor_file = basis1.dat
+end monitor
+
+
+monitor 4
+	pathway = 1
+	monitor_type = MONITOR_FILE_POWER
+	monitor_mode = 2
+	monitor_tilt = 1
+	monitor_file = basis2.dat
+end monitor
+
+
+monitor 5
+	pathway = 1
+	monitor_type = MONITOR_FILE_PHASE
+	monitor_mode = 0
+	monitor_tilt = 1
+	monitor_file = basis0.dat
+end monitor
+
+
+monitor 6
+	pathway = 1
+	monitor_type = MONITOR_FILE_PHASE
+	monitor_mode = 1
+	monitor_tilt = 1
+	monitor_file = basis1.dat
+end monitor
+
+
+monitor 7
+	pathway = 1
+	monitor_type = MONITOR_FILE_PHASE
+	monitor_mode = 2
+	monitor_tilt = 1
+	monitor_file = basis2.dat
+end monitor

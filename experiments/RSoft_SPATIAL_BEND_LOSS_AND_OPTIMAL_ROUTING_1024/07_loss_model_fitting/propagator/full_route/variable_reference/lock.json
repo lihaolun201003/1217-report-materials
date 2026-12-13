@@ -1,0 +1,34 @@
+{
+  "start": "2026-12-12T19:45:01+00:00",
+  "utc": "2026-12-12T19:45:03+00:00",
+  "frozen_inputs": {
+    "scripts/dynamic_comparator.py": "bdb04404c66c8df70a30475e5e636c03aee8a6f6b2b3ab48f93fcb28d79ed064",
+    "07_loss_model_fitting/propagator/full_route/locked_routes.csv": "e4298eba9c504043b51903cdfb85d317a8447a975107d9d27a0b3dea8c2dff22",
+    "07_loss_model_fitting/propagator/full_route/declaration.json": "ef73f8745ff9de0c4a74aef7fee142394b29c2b5ff3102baf5c23c05975e60a6",
+    "06_physical_mechanism/straight_beat/calibration.csv": "3cbacd6616c4b1bf809954a71275ecf7144b7465ac8253c76386b9d437ce678e",
+    "06_physical_mechanism/straight_beat/fraction/predictions.json": "1571a8069b0588eef4a5eb928038ab3431884eca1ae74a53a8caa719e31853c9",
+    "scripts/sem.py": "130da037c96a92892d774c68899b9a89ce4c9e2fef109426dc7950e9c23940b7",
+    "scripts/modal_proxy.py": "30a6ff37431cd5ac6906a74caa46d04ec9bc6cdfff531946fbb83679849f96cf",
+    "scripts/prospective.py": "b2a25702eb3b2a11a59edea84baae34b3f9c853c7d64993e3b75af726e8f9a43"
+  },
+  "predictions": "bd78ed8e1d2b46e30a387a6143ccf5e65535caffb6ab233a736efd34810a4916",
+  "preexisting": [
+    [
+      "LZ1778_610",
+      "historyM"
+    ],
+    [
+      "LZ1778_16",
+      "historyM"
+    ],
+    [
+      "LZ1778_116",
+      "historyM"
+    ]
+  ],
+  "completed_mixture_runs": [
+    "fraction_probe/fraction_M_automatic_10/512d70a58be81d78/attempt-1797104610696596100/execution.json"
+  ],
+  "rule": "Change straight phase only using predicted incident guided odd fraction, at fixed evolution for each straight section.",
+  "note": "Post-hoc algorithm motivated by #116 M after the earlier #610 and #16 M errors. Other uncompleted terminal labels used for prospective comparison. No change to either original lock or v3."
+}

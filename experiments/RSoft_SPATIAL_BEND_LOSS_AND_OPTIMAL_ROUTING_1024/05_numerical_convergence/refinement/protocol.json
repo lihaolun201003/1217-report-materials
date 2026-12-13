@@ -1,0 +1,330 @@
+{
+  "frozen_utc": "2026-12-12T22:04:48+00:00",
+  "spec": {
+    "rule_db": 0.005,
+    "grid": "49, max M/F/U span over both powers in the variable-reference modal model",
+    "boundary": "7, max absolute difference of default BC_PML vs BC_STBC over both powers",
+    "selection": "adaptive, not blind",
+    "source_sha256": "7275048d8af04f2527ea3a5bfc9c6a497805cb0f7abc34c6bc84383223fae30c",
+    "grid_decision_sha256": "658f953a23a896c5305f5adb645b2baf88ba7ee41d0a89d8e7056e7142bcc121",
+    "boundary_decision_sha256": "fc2692dcb9c4a0bf348e5ac1b8be0337d0a2ba47e84c92847343faad12a5054e",
+    "jobs": [
+      {
+        "id": "A_priority",
+        "tier": "X",
+        "settings": {
+          "dx": 0.175,
+          "dz": 0.375,
+          "pad": 24.5,
+          "length_um": 63382
+        },
+        "design_sha256": "5f479e6158661705fa8d8d3b4c6e20268a61df0f4335880905164b837d9148e0"
+      },
+      {
+        "id": "7a6d4befd1a35f7ebd51",
+        "tier": "X",
+        "settings": {
+          "dx": 0.175,
+          "dz": 0.375,
+          "pad": 24.5,
+          "length_um": 63380.263392207075
+        },
+        "design_sha256": "bbb66a5f3932198b4cb1ed78f0d46f1bb8bf8b59fc4e8a48851929e7588b3b19"
+      },
+      {
+        "id": "bebf02cfcb4d003fe710",
+        "tier": "X",
+        "settings": {
+          "dx": 0.175,
+          "dz": 0.375,
+          "pad": 24.5,
+          "length_um": 31965.97249309669
+        },
+        "design_sha256": "7d275fc9d829b7e787a82ca473af6ccdbc08a6597dd4b183fcd230bba4299cfc"
+      },
+      {
+        "id": "f8f3d16051d1a2133b44",
+        "tier": "X",
+        "settings": {
+          "dx": 0.175,
+          "dz": 0.375,
+          "pad": 24.5,
+          "length_um": 14338.88054452972
+        },
+        "design_sha256": "99536b85987a04e29ece774081cd7455bd0ad13074a080224d52d36acf2b197e"
+      },
+      {
+        "id": "Dfa8e1dc5f8dae92207d0",
+        "tier": "X",
+        "settings": {
+          "dx": 0.175,
+          "dz": 0.375,
+          "pad": 24.5,
+          "length_um": 31974.55912098672
+        },
+        "design_sha256": "f5e4a63c15e9408cbcf52de004e3e6b2b06a8e2cbd23987c3061669e720f43a7"
+      },
+      {
+        "id": "7af77ab6cc2effea94d0",
+        "tier": "X",
+        "settings": {
+          "dx": 0.175,
+          "dz": 0.375,
+          "pad": 24.5,
+          "length_um": 11793.690112708984
+        },
+        "design_sha256": "5e98f4d11f87d954e6c1d0512a0678a8534e36dce1e5ac238b5279199e63157f"
+      },
+      {
+        "id": "b07c0c16baf869e757d0",
+        "tier": "X",
+        "settings": {
+          "dx": 0.175,
+          "dz": 0.375,
+          "pad": 24.5,
+          "length_um": 52739.15259321421
+        },
+        "design_sha256": "da157b71964f4c8f6381596cd0561a63dc78f052888b6b7422f682c2cccbf466"
+      },
+      {
+        "id": "128d3afc96369b0500a8",
+        "tier": "X",
+        "settings": {
+          "dx": 0.175,
+          "dz": 0.375,
+          "pad": 24.5,
+          "length_um": 9461.20009743435
+        },
+        "design_sha256": "adca04eaaa81157b2565f91e9d6016d986ec15b1c5831b572588fbf697c34b1c"
+      },
+      {
+        "id": "daa64f97640d2f8c5140",
+        "tier": "X",
+        "settings": {
+          "dx": 0.175,
+          "dz": 0.375,
+          "pad": 24.5,
+          "length_um": 12237.72679015269
+        },
+        "design_sha256": "ea49725050e0392388c64010dddf1dc25bb3ae05d95eefd454a76f56201e9693"
+      },
+      {
+        "id": "92deb91aec530941cc9c",
+        "tier": "X",
+        "settings": {
+          "dx": 0.175,
+          "dz": 0.375,
+          "pad": 24.5,
+          "length_um": 11146.200997156917
+        },
+        "design_sha256": "513e7e3f5aa7e8d2c1b86bf7569e8406587f7de76d89d7bd2e795543cc570c3a"
+      },
+      {
+        "id": "ead485dad30f4fd5b874",
+        "tier": "X",
+        "settings": {
+          "dx": 0.175,
+          "dz": 0.375,
+          "pad": 24.5,
+          "length_um": 20452.74049850907
+        },
+        "design_sha256": "6abb61588ca7c3cd2f85ab86164d490c1e7b7efb7e21f295fe3d607036b9a97b"
+      },
+      {
+        "id": "A",
+        "tier": "pml5",
+        "settings": {
+          "dx": 0.25,
+          "dz": 1.0,
+          "pad": 24.0,
+          "bc": "BC_PML",
+          "length_um": 35248,
+          "pml_width_um": 5.0
+        },
+        "design_sha256": "f450441e6ecff6ba50b68231f98d4b21ce1c600f6c51e2cab4f8dc87c5f469ca"
+      },
+      {
+        "id": "V450",
+        "tier": "pml5",
+        "settings": {
+          "dx": 0.25,
+          "dz": 1.0,
+          "pad": 24.0,
+          "bc": "BC_PML",
+          "length_um": 5402.669632868137,
+          "pml_width_um": 5.0
+        },
+        "design_sha256": "d84be050993bdedf0606e69dec2a3de70af8610be9e1eb0cd2acae2b9376b2be"
+      },
+      {
+        "id": "D999fac2b514b316c357a",
+        "tier": "pml5",
+        "settings": {
+          "dx": 0.25,
+          "dz": 1.0,
+          "pad": 24.0,
+          "bc": "BC_PML",
+          "length_um": 19321.346839731214,
+          "pml_width_um": 5.0
+        },
+        "design_sha256": "688762b344ac72f9ed8c132196487e220f3412e61438666b8d56a4358f21f94e"
+      },
+      {
+        "id": "D1da265025613fe156a93",
+        "tier": "pml5",
+        "settings": {
+          "dx": 0.25,
+          "dz": 1.0,
+          "pad": 24.0,
+          "bc": "BC_PML",
+          "length_um": 35246.68113474575,
+          "pml_width_um": 5.0
+        },
+        "design_sha256": "aae7882d5ca9e7062b3f99b1d91d35568df74ada4e54e1305519751b6296a499"
+      },
+      {
+        "id": "1047088e67868a073437",
+        "tier": "pml5",
+        "settings": {
+          "dx": 0.25,
+          "dz": 1.0,
+          "pad": 24.0,
+          "bc": "BC_PML",
+          "length_um": 19309.18443040994,
+          "pml_width_um": 5.0
+        },
+        "design_sha256": "373c76443cacff83a727e4f569fc0798abab1f3c41bdbe4e7cc599184f60f585"
+      },
+      {
+        "id": "A",
+        "tier": "pml75",
+        "settings": {
+          "dx": 0.25,
+          "dz": 1.0,
+          "pad": 24.0,
+          "bc": "BC_PML",
+          "length_um": 35248,
+          "pml_width_um": 7.5
+        },
+        "design_sha256": "d730e903999eb1ff01b6efc494ed43d4cea1393aa60de4758f8aa35190657b7d"
+      },
+      {
+        "id": "V450",
+        "tier": "pml75",
+        "settings": {
+          "dx": 0.25,
+          "dz": 1.0,
+          "pad": 24.0,
+          "bc": "BC_PML",
+          "length_um": 5402.669632868137,
+          "pml_width_um": 7.5
+        },
+        "design_sha256": "4958bf0ad71f3b37661cafe17242e9476241f513df9c85625ba893921a180655"
+      },
+      {
+        "id": "D999fac2b514b316c357a",
+        "tier": "pml75",
+        "settings": {
+          "dx": 0.25,
+          "dz": 1.0,
+          "pad": 24.0,
+          "bc": "BC_PML",
+          "length_um": 19321.346839731214,
+          "pml_width_um": 7.5
+        },
+        "design_sha256": "0ebc8fbfebb8419b5466305e021b64761cfddcce5f00aea2627313ab75b75306"
+      },
+      {
+        "id": "D1da265025613fe156a93",
+        "tier": "pml75",
+        "settings": {
+          "dx": 0.25,
+          "dz": 1.0,
+          "pad": 24.0,
+          "bc": "BC_PML",
+          "length_um": 35246.68113474575,
+          "pml_width_um": 7.5
+        },
+        "design_sha256": "80b8324ec15f895f791e3125602362e2f80c4fce278c5799abd1a3dc15896bcf"
+      },
+      {
+        "id": "1047088e67868a073437",
+        "tier": "pml75",
+        "settings": {
+          "dx": 0.25,
+          "dz": 1.0,
+          "pad": 24.0,
+          "bc": "BC_PML",
+          "length_um": 19309.18443040994,
+          "pml_width_um": 7.5
+        },
+        "design_sha256": "47833b1ac5fb858a76de733a632fa498dd2c39d9fd1b9bb4046b439f885deeff"
+      },
+      {
+        "id": "A",
+        "tier": "pmlWide",
+        "settings": {
+          "dx": 0.25,
+          "dz": 1.0,
+          "pad": 30.0,
+          "bc": "BC_PML",
+          "length_um": 35248,
+          "pml_width_um": 7.5
+        },
+        "design_sha256": "42f77c0956944708639fafb0882eb6be9453dce6650e08b20e48374887016cff"
+      },
+      {
+        "id": "V450",
+        "tier": "pmlWide",
+        "settings": {
+          "dx": 0.25,
+          "dz": 1.0,
+          "pad": 30.0,
+          "bc": "BC_PML",
+          "length_um": 5402.669632868137,
+          "pml_width_um": 7.5
+        },
+        "design_sha256": "91866e02953da28fd40c03993c673e1f5711623444bdff8ff39bd0ba888f5266"
+      },
+      {
+        "id": "D999fac2b514b316c357a",
+        "tier": "pmlWide",
+        "settings": {
+          "dx": 0.25,
+          "dz": 1.0,
+          "pad": 30.0,
+          "bc": "BC_PML",
+          "length_um": 19321.346839731214,
+          "pml_width_um": 7.5
+        },
+        "design_sha256": "449776821dcbedd24338b753b9a2e58a18316a58910475c6b816b86072f52982"
+      },
+      {
+        "id": "D1da265025613fe156a93",
+        "tier": "pmlWide",
+        "settings": {
+          "dx": 0.25,
+          "dz": 1.0,
+          "pad": 30.0,
+          "bc": "BC_PML",
+          "length_um": 35246.68113474575,
+          "pml_width_um": 7.5
+        },
+        "design_sha256": "b39c5abd21134e5773e2528977c07c641ba5bbe34ae159dc3c33f7dfb22afb06"
+      },
+      {
+        "id": "1047088e67868a073437",
+        "tier": "pmlWide",
+        "settings": {
+          "dx": 0.25,
+          "dz": 1.0,
+          "pad": 30.0,
+          "bc": "BC_PML",
+          "length_um": 19309.18443040994,
+          "pml_width_um": 7.5
+        },
+        "design_sha256": "77180359e4d56aefcc0575d0056917fb5ee6ef45b181473788945c86bb9b378a"
+      }
+    ]
+  }
+}

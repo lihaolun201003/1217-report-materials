@@ -1,0 +1,42 @@
+fem_float = 0
+neff_tol = 1e-11
+sim_tool = ST_FEMSIM
+dimension = 3
+eim = 0
+structure = STRUCT_CHANNEL
+profile_type = PROF_STEPINDEX
+free_space_wavelength = 1.31
+background_index = 1.5
+delta = 0.0065
+width = 7
+height = 7
+alpha = 0
+background_alpha = 0
+grid_size = 0.35
+grid_size_y = 0.35
+boundary_min = -36.31992294419592
+boundary_max = 36.31992294419592
+boundary_min_y = -53.0
+boundary_max_y = 53.0
+vector = 2
+bc_type = BC_DIRICHLET
+fem_nev = 12
+fem_nev_output = 12
+
+segment 1
+	begin.x = 8.319922944195923
+	begin.y = -25.0
+	begin.z = 0.000000000000
+	end.x = 8.319922944195923
+	end.y = -25.0
+	end.z = 100.000000000000
+end segment
+
+segment 2
+	begin.x = -8.319922944195923
+	begin.y = 25.0
+	begin.z = 0.000000000000
+	end.x = -8.319922944195923
+	end.y = 25.0
+	end.z = 100.000000000000
+end segment

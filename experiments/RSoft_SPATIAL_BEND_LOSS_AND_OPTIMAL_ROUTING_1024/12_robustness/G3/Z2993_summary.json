@@ -1,0 +1,39 @@
+{
+  "board": "Z2993",
+  "source": "ZERO_CROSSING_1024/support/ten_ideas_1024/result/routes_ramp.json",
+  "source_sha": "01b9546026f80ed1822f68c02bb035a5872a7537cd58302f376ad8019ee9b74b",
+  "native_parser_attempted": 951,
+  "partial_compatible": 475,
+  "unrepresentable": 549,
+  "full_G3_certified": false,
+  "original_structure_recheck": false,
+  "extended_route_count": 34,
+  "non_R15_xy_route_count": 51,
+  "reason_route_counts": {
+    "flat_arc_radius_not_r15": 11,
+    "mid_transition_not_in_excursion": 472,
+    "native_missing_excursions": 435,
+    "native_transition_count_not_two_fanout_plus_excursion": 472,
+    "non_R15_xy": 51,
+    "nonalternating": 44,
+    "router.flat_arc_radius_not_15": 11,
+    "unsupported.long_ramp": 21,
+    "unsupported.skew_turn": 14
+  },
+  "legacy_checks": {
+    "structure": {},
+    "native_metadata": {
+      "mid_transition_not_in_excursion": 472,
+      "native_missing_excursions": 435,
+      "native_transition_count_not_two_fanout_plus_excursion": 472
+    },
+    "radius": {
+      "flat_arc_radius_not_r15": 17
+    },
+    "glass": {}
+  },
+  "advanced_line_arc": 1024,
+  "max_replay_length_error_mm": 8.526512829121202e-14,
+  "profile_sha": "3afd35b193c32bf858f55f6897246bcd332b9fd74ea68c1db1e4a41bae6fe489",
+  "validator_sha": "9cf153c56d7adf4eb1460f5c4081740a2ed20cfde438a0e081e7641d597462d7"
+}

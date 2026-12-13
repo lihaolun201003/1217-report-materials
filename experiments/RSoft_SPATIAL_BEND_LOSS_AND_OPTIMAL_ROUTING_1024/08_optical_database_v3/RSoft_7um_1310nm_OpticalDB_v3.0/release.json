@@ -1,0 +1,53 @@
+{
+  "name": "RSoft_7um_1310nm_OpticalDB_v3.0",
+  "parameters": {
+    "wavelength_nm": 1310.0,
+    "core_width_um": 7.0,
+    "core_height_um": 7.0,
+    "core_index": 1.5065,
+    "cladding_index": 1.5,
+    "frame": "parallel_transport",
+    "launch": "fundamental",
+    "profile": "step_index",
+    "polarization": "scalar"
+  },
+  "sha256": {
+    "library.csv": "8cd6c635d41e0d51eea8946021d6d5c11707b7da9c646a62d1c6df3ee392d0bd",
+    "frozen_crossings.csv": "1158095d19bcf12c4cf82aef5dd679e944833c1daa186250f8ec81353aa3e628",
+    "optical_model.py": "666cc1e24446aa3ce753acd4e112c2bb203ef36a6259feb181b5751133d87664"
+  },
+  "release_id": "e9629879503dfdd9ee49d91f2e7c95dfa7af3d15cdacd8f13f3315b8c0c18379",
+  "baseline_sha256": "2085cb2507fa1202e3116ccbefea6fbcb6d74416edb3a10d66e3b21960f5d624",
+  "tiers": {
+    "X": 9,
+    "U": 33,
+    "F": 8,
+    "M": 123,
+    "lab": 10,
+    "scalar_F": 13157,
+    "scalar_M_guarded": 257
+  },
+  "records": 13597,
+  "directed_route_aggregates": 5120,
+  "alpha_db_cm": 0.05,
+  "support": "finite, no extrapolation, exact registered geometries only. Isolated additive budgets.",
+  "sources": {
+    "numerical_convergence.csv": "fae7b0d415575c22043870939c255ea2af23fed354916f306537ccab5607c6e1",
+    "03_real_geometry_simulations/beam_pairs.csv": "e6ca6adc4441e70209071dadec7f3eaf27cd44139a5facc44b2ed2f73705272a",
+    "03_real_geometry_simulations/vertical_laboratory.csv": "a32141832bd0db25c4fcb5420548f9be75a1cbdd932ad5bf992996ca88c1e197",
+    "05_numerical_convergence/vertical_reconciliation.csv": "aebe68f80953047688cb87f20d29358f8a31a50ae04afc17ba59c10045b3f6b7",
+    "05_numerical_convergence/planar_checks.csv": "790c686b46942e53592b990efbaf72927b92adbffcfa26c8a3c540ffdeead0a8",
+    "05_numerical_convergence/symmetry/vertical_direction.csv": "6f72717ba0ffe3e35e937c18586d944819157677dd1f66cabca7be7225ddad58",
+    "05_numerical_convergence/symmetry/planar_direction.csv": "e5e397b69dc32a278308022dd9ab7759065afbd0cbb86ad028fbe5f9d6b240ee",
+    "05_numerical_convergence/symmetry/square_checks.csv": "385424d95a0f6aaf6fb3200714229d2dde12130e8c091b3829631c0dd372eb9b",
+    "01_geometry_extraction/spatial_hashes.json": "6e97bbf7d848451ce5a37d5168b3400482d3dce1cf9f22255aaac53af73468a1",
+    "01_geometry_extraction/planar_domains.csv": "5897422a16c78edc9da0f43423ce58d7dc9649a7b64a87bdd79651f0c2e79e9a",
+    "01_geometry_extraction/route_recipes.csv.gz": "16b5acd7eb00415545024c85b1230dddc8fd94b51434d51bc550b8b3af2a4695",
+    "03_real_geometry_simulations/planar_crossing/file_mode/node_validation.csv": "f06192cceca0638b200c89513e14584e7d160d1921c240de14f97c6a78948215",
+    "03_real_geometry_simulations/planar_blocks.csv": "b4d87320a54805414a875e2ce6cc4a3fc60d0655d6c0499fcc629ada29a608f3",
+    "06_physical_mechanism/coherent/h28w_blocks.csv.gz": "6b17f6e0a8b28d455a549c132c7cc45e448773f8a58b94cce159573e619fd228",
+    "06_physical_mechanism/coherent/s28w_blocks.csv.gz": "8491b3b6adcee895a597f83d92f9413f2eb2fa14646c35132b036ca4551a6d49",
+    "evidence/scope_freeze.json": "6bb71df0f30ffc34abacc16115cb38f09236f4b0b5c4b6b797c38678f9bdcd04",
+    "01_geometry_extraction/input_boards.csv": "c413bd856aaf255d231b7ea27750486827f21cc4118216553f8726d3fc5ab2c1"
+  }
+}

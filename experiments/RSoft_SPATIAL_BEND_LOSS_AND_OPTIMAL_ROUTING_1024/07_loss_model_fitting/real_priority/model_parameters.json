@@ -1,0 +1,115 @@
+{
+  "beat_rate_rad_um": 0.01612295806483868,
+  "features": [
+    "length_mm",
+    "height_um",
+    "vertical_travel_um",
+    "theta_deg",
+    "spatial_deg",
+    "slope",
+    "curvature",
+    "jump2",
+    "plane_change_deg",
+    "integral_k2",
+    "arc_count",
+    "line_count",
+    "odd_phasor2",
+    "skew",
+    "long",
+    "through"
+  ],
+  "models": {
+    "real_priority__fund__jump_nnls": {
+      "integral_k2": 0.0,
+      "jump2": 2.5613954930976353,
+      "odd_phasor2": 0.9090818053234774
+    },
+    "real_priority__fund__inverse_distance": {
+      "k": 6,
+      "power": 2
+    },
+    "real_priority__fund__piecewise_ridge": {
+      "alpha": 3.0,
+      "fallback": "global if n<12"
+    },
+    "real_priority__fund__quadratic_ridge": {
+      "alpha": 12.0
+    },
+    "real_priority__fund__matern_gp": {
+      "nu": 1.5,
+      "scale": 3.0,
+      "noise": 0.16
+    },
+    "real_priority__fund__independent_M": {
+      "grid": "M"
+    },
+    "real_priority__fund__independent_F": {
+      "grid": "F"
+    },
+    "real_priority__fund__field_residual": {
+      "alpha": 20.0
+    },
+    "real_priority__fund__paraxial_s28w": {
+      "level": "s28w",
+      "calibration": "none"
+    },
+    "real_priority__fund__forward_h28w": {
+      "level": "h28w",
+      "calibration": "none"
+    },
+    "real_priority__fund__straight_s16w": {
+      "level": "s16w",
+      "calibration": "straight M only"
+    },
+    "real_priority__fund__straight_s24w": {
+      "level": "s24w",
+      "calibration": "straight M only"
+    },
+    "real_priority__guided__jump_nnls": {
+      "integral_k2": 0.2323056967656645,
+      "jump2": 1.7597073342317544,
+      "odd_phasor2": 0.39080580162602063
+    },
+    "real_priority__guided__inverse_distance": {
+      "k": 6,
+      "power": 2
+    },
+    "real_priority__guided__piecewise_ridge": {
+      "alpha": 3.0,
+      "fallback": "global if n<12"
+    },
+    "real_priority__guided__quadratic_ridge": {
+      "alpha": 12.0
+    },
+    "real_priority__guided__matern_gp": {
+      "nu": 1.5,
+      "scale": 3.0,
+      "noise": 0.16
+    },
+    "real_priority__guided__independent_M": {
+      "grid": "M"
+    },
+    "real_priority__guided__independent_F": {
+      "grid": "F"
+    },
+    "real_priority__guided__field_residual": {
+      "alpha": 20.0
+    },
+    "real_priority__guided__paraxial_s28w": {
+      "level": "s28w",
+      "calibration": "none"
+    },
+    "real_priority__guided__forward_h28w": {
+      "level": "h28w",
+      "calibration": "none"
+    },
+    "real_priority__guided__straight_s16w": {
+      "level": "s16w",
+      "calibration": "straight M only"
+    },
+    "real_priority__guided__straight_s24w": {
+      "level": "s24w",
+      "calibration": "straight M only"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "scenarios": [
+    "width_minus",
+    "width_plus",
+    "contrast_minus",
+    "contrast_plus",
+    "lambda_minus",
+    "lambda_plus",
+    "pitch_minus",
+    "pitch_plus",
+    "xy_minus",
+    "xy_plus"
+  ],
+  "source_sha256": {
+    "12_robustness/priority_design.csv": "97b091489ae1eb23b94bab280fc6ba734c5c7859a0730142ffbd7f85f9f99ed7",
+    "12_robustness/library_design.csv": "8249ce5e71c862cfe0115993d0debfba346ec339b2213e9901553e523b974e4e",
+    "12_robustness/change_in_blocks.csv": "fad6d70d0fd612efa129141892a4006c0eb71073fc7efe99ea8a124dcdb9ed2b",
+    "12_robustness/excluded.csv": "0e53994eccf43b87cb5cd3abceb5aa7e2c9cdb55563697f8f4694142f08cf0e7",
+    "12_robustness/planar_response.csv.gz": "53f949e529bddd6789e60a0ef80307d42a231c3a5a9187e4f27d2a2b72d72af3",
+    "03_real_geometry_simulations/planar_blocks.csv": "b4d87320a54805414a875e2ce6cc4a3fc60d0655d6c0499fcc629ada29a608f3",
+    "01_geometry_extraction/route_recipes.csv.gz": "16b5acd7eb00415545024c85b1230dddc8fd94b51434d51bc550b8b3af2a4695",
+    "11_loss_aware_milp/candidate_costs.csv": "be15ca0bffd72a5a3d57a2545f57aa12c9b910e8e17b49527d2837e2e257f003"
+  },
+  "values_sha256": "c0ccaef35c5740bfee02552a24fee33b9df877cdc5f4a054fe8dccc45448b8aa",
+  "maxima_ndb": [
+    1405932343,
+    1365645977,
+    1430040906,
+    1488380730,
+    1467372843,
+    1393387215,
+    1419253336,
+    1435218224,
+    1423263013,
+    1431089266
+  ],
+  "missing": 1032,
+  "exceed_observed": 42,
+  "guarded": 276,
+  "rejected_union": 1095
+}

@@ -1,0 +1,88 @@
+Universal lower bound 1618
+Verified 24 boards, 9427 variants, 62871 witnesses. Exact minimum in this finite library: 1778
+{
+  "baseline": {
+    "lifts": 2993,
+    "length_mm": 132849.43085896474,
+    "travel_um": 514600,
+    "reversals": 1433,
+    "lift_counts": {
+      "0": 40,
+      "2": 432,
+      "3": 264,
+      "4": 150,
+      "5": 100,
+      "6": 31,
+      "7": 5,
+      "8": 2
+    },
+    "board_sha256": "01b9546026f80ed1822f68c02bb035a5872a7537cd58302f376ad8019ee9b74b",
+    "max_lifts": 8,
+    "no_lift": 40,
+    "at_most_two": 472,
+    "crossings": 0
+  },
+  "selected": {
+    "lifts": 1778,
+    "length_mm": 126056.63700799717,
+    "travel_um": 273000,
+    "reversals": 893,
+    "lift_counts": {
+      "0": 209,
+      "2": 675,
+      "3": 132,
+      "4": 8
+    },
+    "board_sha256": "2085cb2507fa1202e3116ccbefea6fbcb6d74416edb3a10d66e3b21960f5d624",
+    "max_lifts": 4,
+    "no_lift": 209,
+    "at_most_two": 884,
+    "crossings": 0
+  },
+  "difference": {
+    "lifts": {
+      "total_delta": -1215,
+      "increased": 66,
+      "unchanged": 302,
+      "decreased": 656,
+      "largest_increase": 3,
+      "largest_increase_id": 423,
+      "largest_decrease": -6,
+      "largest_decrease_id": 623
+    },
+    "length_mm": {
+      "total_delta": -6792.793850967491,
+      "increased": 49,
+      "unchanged": 0,
+      "decreased": 975,
+      "largest_increase": 4.069087743476132,
+      "largest_increase_id": 804,
+      "largest_decrease": -32.867287919214505,
+      "largest_decrease_id": 196
+    },
+    "travel_um": {
+      "total_delta": -241600,
+      "increased": 211,
+      "unchanged": 101,
+      "decreased": 712,
+      "largest_increase": 700,
+      "largest_increase_id": 425,
+      "largest_decrease": -1500,
+      "largest_decrease_id": 649
+    },
+    "reversals": {
+      "total_delta": -540,
+      "increased": 69,
+      "unchanged": 498,
+      "decreased": 457,
+      "largest_increase": 2,
+      "largest_increase_id": 423,
+      "largest_decrease": -4,
+      "largest_decrease_id": 612
+    }
+  },
+  "excess_over_global_lower_bound": 160,
+  "cost_of_fewer_direct_routes": 12,
+  "extra_lifts_beyond_first_pair": 148
+}
+Verified. General lift interval [1618, 1778], finite library optimum 1778.

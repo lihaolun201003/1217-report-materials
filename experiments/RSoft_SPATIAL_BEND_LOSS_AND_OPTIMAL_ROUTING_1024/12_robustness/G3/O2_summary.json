@@ -1,0 +1,38 @@
+{
+  "board": "O2",
+  "source": "RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/11_loss_aware_milp/O2/routes_ramp.json",
+  "source_sha": "225818a59f3a71c2a46e1f6e724be4587eb391b8a1c5570c416c1d06de4a6720",
+  "native_parser_attempted": 1009,
+  "partial_compatible": 493,
+  "unrepresentable": 531,
+  "full_G3_certified": false,
+  "original_structure_recheck": false,
+  "extended_route_count": 15,
+  "non_R15_xy_route_count": 422,
+  "reason_route_counts": {
+    "flat_arc_radius_not_r15": 420,
+    "mid_transition_not_in_excursion": 133,
+    "native_missing_excursions": 133,
+    "native_transition_count_not_two_fanout_plus_excursion": 133,
+    "non_R15_xy": 422,
+    "router.flat_arc_radius_not_15": 420,
+    "unsupported.skew_turn": 2,
+    "unsupported.through_ramp": 13
+  },
+  "legacy_checks": {
+    "structure": {},
+    "native_metadata": {
+      "mid_transition_not_in_excursion": 133,
+      "native_missing_excursions": 133,
+      "native_transition_count_not_two_fanout_plus_excursion": 133
+    },
+    "radius": {
+      "flat_arc_radius_not_r15": 850
+    },
+    "glass": {}
+  },
+  "advanced_line_arc": 1024,
+  "max_replay_length_error_mm": 8.526512829121202e-14,
+  "profile_sha": "3afd35b193c32bf858f55f6897246bcd332b9fd74ea68c1db1e4a41bae6fe489",
+  "validator_sha": "9cf153c56d7adf4eb1460f5c4081740a2ed20cfde438a0e081e7641d597462d7"
+}

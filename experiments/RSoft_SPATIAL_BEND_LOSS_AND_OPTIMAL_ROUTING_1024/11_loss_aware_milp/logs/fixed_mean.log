@@ -1,0 +1,57 @@
+basis 9427 edges 62871 cliques 15438 full F planar 9151
+start 2026-12-13T03:12:18+00:00 {'tag': 'O0', 'cap': None, 'threshold': None, 'full_planar_F': False, 'cost': 'lifts', 'target': 'reference'}
+retained O0 {'lifts': 1778, 'mean_db': 0.8041130909709608, 'max_db': 1.4272062917454522, 'p95_db': 1.182587231266325, 'worst_route_id': 610, 'changed': 0, 'guarded_routes': 0, 'sum_ndb': 823411805185, 'max_ndb': 1427206292, 'mean_hi_db': 0.8163420648615733} ndb or counts 1778
+start 2026-12-13T03:12:18+00:00 {'tag': 'O1', 'cap': 1778, 'threshold': None, 'full_planar_F': False, 'cost': 'mean_cost_ndb', 'target': 'mean'}
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 5e+00]
+  Cost   [2e-02, 6e+03]
+  Bound  [1e+00, 1e+00]
+  RHS    [1e+00, 2e+03]
+Presolving model
+16255 rows, 9219 cols, 134221 nonzeros  0s
+13152 rows, 5658 cols, 78989 nonzeros  0s
+12923 rows, 5141 cols, 74728 nonzeros  0s
+
+Solving MIP model with:
+   12923 rows
+   5141 cols (5141 binary, 0 integer, 0 implied int., 0 continuous)
+   74728 nonzeros
+MIP-Timing:        0.46 - starting analytic centre calculation
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic; L => Sub-MIP;
+     P => Empty MIP; R => Randomized rounding; S => Solve LP; T => Evaluate node; U => Unbounded;
+     z => Trivial zero; l => Trivial lower; u => Trivial upper; p => Trivial point
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   496.53685       inf                  inf        0      0      0         0     0.5s
+         0       0         0   0.00%   129293.989945   inf                  inf        0      0      6      2658     0.8s
+ R       0       0         0   0.00%   130243.17134    130243.17134       0.00%      679      7     16      2716     1.2s
+         1       0         1 100.00%   130243.17134    130243.17134       0.00%      679      7     16      2716     1.2s
+
+Solving report
+  Status            Optimal
+  Primal bound      130243.17134
+  Dual bound        130243.17134
+  Gap               0%
+  P-D integral      0
+  Solution status   feasible
+                    130243.17134 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            1.17 (total)
+                    0.00 (presolve)
+                    0.00 (solve)
+                    0.00 (postsolve)
+  Max sub-MIP depth 0
+  Nodes             1
+  Repair LPs        0 (0 feasible; 0 iterations)
+  LP iterations     2716 (total)
+                    0 (strong br.)
+                    58 (separation)
+                    0 (heuristics)
+end 2026-12-13T03:12:19+00:00 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+retained O1 {'lifts': 1778, 'mean_db': 0.7954613495800673, 'max_db': 1.4228025550908712, 'p95_db': 1.1778965276069444, 'worst_route_id': 610, 'changed': 452, 'guarded_routes': 41, 'sum_ndb': 814552422005, 'max_ndb': 1422802555, 'mean_hi_db': 0.8081738284806965} ndb or counts 814552422005

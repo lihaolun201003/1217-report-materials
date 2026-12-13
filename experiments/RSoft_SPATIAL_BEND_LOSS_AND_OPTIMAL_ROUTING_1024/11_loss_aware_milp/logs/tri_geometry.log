@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "<EXPERIMENT>\scripts\opt_geometry.py", line 88, in <module>
+    materialize([s for s in sys.argv[1:] if not s.startswith('--')],'--verify' in sys.argv,'--compact' in sys.argv)
+  File "<EXPERIMENT>\scripts\opt_geometry.py", line 19, in materialize
+    decisions={tag:jread(MILP/tag/'solution.json') for tag in tags}
+  File "<EXPERIMENT>\scripts\opt_geometry.py", line 19, in <dictcomp>
+    decisions={tag:jread(MILP/tag/'solution.json') for tag in tags}
+  File "<EXPERIMENT>\scripts\common.py", line 36, in jread
+    return json.loads(Path(p).read_text(encoding='utf-8-sig'))
+  File "<HOME>\AppData\Local\Programs\Python\Python310\lib\pathlib.py", line 1134, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+  File "<HOME>\AppData\Local\Programs\Python\Python310\lib\pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: '<EXPERIMENT>\\11_loss_aware_milp\\Q1798\\solution.json'

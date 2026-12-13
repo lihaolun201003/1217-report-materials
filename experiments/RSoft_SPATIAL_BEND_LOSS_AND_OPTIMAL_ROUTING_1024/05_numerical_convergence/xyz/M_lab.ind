@@ -1,0 +1,288 @@
+launch_pathway = 1
+launch_type = LAUNCH_FILE
+launch_file = basis0.dat
+sim_tool = ST_BEAMPROP
+dimension = 3
+eim = 0
+structure = STRUCT_CHANNEL
+profile_type = PROF_STEPINDEX
+free_space_wavelength = 1.31
+background_index = 1.5
+delta = 0.0065
+width = 7
+height = 7
+alpha = 0
+background_alpha = 0
+grid_size = 0.25
+grid_size_y = 0.25
+boundary_min = -24.0
+boundary_max = 198.0
+boundary_min_y = -24.0
+boundary_max_y = 74.0
+vector = 0
+step_size = 1.0
+bc_type = BC_STBC
+scheme = SCHEME_CN
+field_output_format = OUTPUT_AMP_PHASE_3D
+monitor_output = 1
+pade_order = 1
+pade_order_denominator = 0
+slice_display_mode = DISPLAY_CONTOURMAPXZ
+slice_step_size = 50
+slice_output_format = OUTPUT_NONE
+slice_output_both = 1
+
+user_taper 1
+	type = UF_EXPRESSION
+	expression = z+z*(1-z)*(-1.00000000026086+z*((-0.00110400687545342+z*((-0.00110403324239737+z*((-2.38740107822815e-06+z*(-2.48025061873439e-06))))))))
+	xpoints = 4097
+end user_taper
+
+user_taper 2
+	type = UF_EXPRESSION
+	expression = z+z*(1-z)*(-1.00000000026106+z*((-0.0011040068737375+z*((-0.00110403324731781+z*((-2.38739496923019e-06+z*(-2.48025378589667e-06))))))))
+	xpoints = 4097
+end user_taper
+
+user_taper 3
+	type = UF_EXPRESSION
+	expression = z+z*(1-z)*(-1.00000000247545+z*((-0.00393688763297762+z*((-0.00393713774396777+z*((-1.52603702511639e-05+z*(-1.61406524359657e-05))))))))
+	xpoints = 4097
+end user_taper
+
+user_taper 4
+	type = UF_EXPRESSION
+	expression = z+z*(1-z)*(-1.00000000227218+z*((-0.00378320331511154+z*((-0.00378343291358893+z*((-1.42814244011322e-05+z*(-1.50896250697878e-05))))))))
+	xpoints = 4097
+end user_taper
+
+user_taper 5
+	type = UF_EXPRESSION
+	expression = z+z*(1-z)*(-0.334002822467676+z*((-0.000165901899266367+z*((-0.000368677859807737+z*((-1.31755021284672e-07+z*(-8.22149991975491e-07))))))))
+	xpoints = 4097
+end user_taper
+
+user_taper 6
+	type = UF_EXPRESSION
+	expression = z+z*(1-z)*(0.998399185829715+z*((0.000495912935411796+z*((0.0011020496097728+z*((3.93815547649305e-07+z*(2.45758009438294e-06))))))))
+	xpoints = 4097
+end user_taper
+
+user_taper 7
+	type = UF_EXPRESSION
+	expression = z+z*(1-z)*(-0.334092558554481+z*((-0.00154239948643185+z*((-0.00131478580794418+z*((-2.5953664825562e-06+z*(-5.34180660508211e-06))))))))
+	xpoints = 4097
+end user_taper
+
+user_taper 8
+	type = UF_EXPRESSION
+	expression = z+z*(1-z)*(0.996147080062571+z*((5.96773267298963e-05+z*((0.0037783520674586+z*((-2.79373012617703e-08+z*(1.49165175707576e-05))))))))
+	xpoints = 4097
+end user_taper
+
+user_taper 9
+	type = UF_EXPRESSION
+	expression = z+z*(1-z)*(0.334538356132177+z*((-0.000906941487131814+z*((0.000374006033584981+z*((-3.42036446775997e-06+z*(8.221532321295e-07))))))))
+	xpoints = 4097
+end user_taper
+
+user_taper 10
+	type = UF_EXPRESSION
+	expression = z+z*(1-z)*(-0.999999999770808+z*((0.00271102392554362+z*((-0.00111797654770999+z*((1.02241494588975e-05+z*(-2.4575863614604e-06))))))))
+	xpoints = 4097
+end user_taper
+
+user_taper 11
+	type = UF_EXPRESSION
+	expression = z+z*(1-z)*(0.336957681021583+z*((-0.00420112442517367+z*((0.00135462273814382+z*((-2.3962582248296e-05+z*(5.34180262228197e-06))))))))
+	xpoints = 4097
+end user_taper
+
+user_taper 12
+	type = UF_EXPRESSION
+	expression = z+z*(1-z)*(-0.999999998036083+z*((0.00767596370923865+z*((-0.00386776731559064+z*((5.96380605237356e-05+z*(-1.49164773653489e-05))))))))
+	xpoints = 4097
+end user_taper
+
+user_taper 13
+	type = UF_EXPRESSION
+	expression = z+z*(1-z)*(1.00221290803061+z*((-0.00332915656415525+z*((0.00112607693014711+z*((-1.23083630090197e-05+z*(2.4802241896598e-06))))))))
+	xpoints = 4097
+end user_taper
+
+user_taper 14
+	type = UF_EXPRESSION
+	expression = z+z*(1-z)*(1.00221290803114+z*((-0.0033291565695833+z*((0.00112607695345836+z*((-1.230840123707e-05+z*(2.48024630952238e-06))))))))
+	xpoints = 4097
+end user_taper
+
+user_taper 15
+	type = UF_EXPRESSION
+	expression = z+z*(1-z)*(1.00790542887646+z*((-0.0119215068466558+z*((0.0040797627779731+z*((-7.98229876995591e-05+z*(1.614065570254e-05))))))))
+	xpoints = 4097
+end user_taper
+
+user_taper 16
+	type = UF_EXPRESSION
+	expression = z+z*(1-z)*(1.00759600955139+z*((-0.0114532719235922+z*((0.00391681496145096+z*((-7.46399566109741e-05+z*(1.50896398845488e-05))))))))
+	xpoints = 4097
+end user_taper
+
+segment 1
+	begin.x = 0
+	begin.y = 0
+	begin.z = 0.000000000000
+	end.x = 0
+	end.y = 0
+	end.z = 100.000000000000
+end segment
+
+segment 2
+	begin.x = 0.0
+	begin.y = 0.0
+	begin.z = 100.000000000000
+	end.x = 21.7245586337
+	end.y = 25.0
+	end.z = 1096.249481270517
+	position_taper = TAPER_USER_1
+	position_y_taper = TAPER_USER_2
+	begin.width = 7.0
+	end.width = 7.00666879614
+	width_taper = TAPER_USER_3
+	begin.height = 7.0
+	end.height = 7.00882995583
+	height_taper = TAPER_USER_4
+end segment
+
+segment 3
+	begin.x = 21.7245586337
+	begin.y = 25.0
+	begin.z = 1096.249481270517
+	end.x = 86.91153200652
+	end.y = 50.0
+	end.z = 2090.601352532443
+	position_taper = TAPER_USER_5
+	position_y_taper = TAPER_USER_6
+	begin.width = 7.00666879614
+	end.width = 7.0267388628
+	width_taper = TAPER_USER_7
+	begin.height = 7.00882995583
+	end.height = 7.0
+	height_taper = TAPER_USER_8
+end segment
+
+segment 4
+	begin.x = 86.91153200652
+	begin.y = 50.0
+	begin.z = 2090.601352532443
+	end.x = 152.09850537935
+	end.y = 25.0
+	end.z = 3084.953223794369
+	position_taper = TAPER_USER_9
+	position_y_taper = TAPER_USER_10
+	begin.width = 7.0267388628
+	end.width = 7.00666879614
+	width_taper = TAPER_USER_11
+	begin.height = 7.0
+	end.height = 7.00882995583
+	height_taper = TAPER_USER_12
+end segment
+
+segment 5
+	begin.x = 152.09850537935
+	begin.y = 25.0
+	begin.z = 3084.953223794370
+	end.x = 173.82306401305
+	end.y = -0.0
+	end.z = 4081.202705064887
+	position_taper = TAPER_USER_13
+	position_y_taper = TAPER_USER_14
+	begin.width = 7.00666879614
+	end.width = 7.0
+	width_taper = TAPER_USER_15
+	begin.height = 7.00882995583
+	end.height = 7.0
+	height_taper = TAPER_USER_16
+end segment
+
+segment 6
+	begin.x = 173.8230640130496
+	begin.y = -1.8189894035458565e-12
+	begin.z = 4081.202705064887
+	end.x = 173.8230640130496
+	end.y = -1.8189894035458565e-12
+	end.z = 4181.202705064887
+end segment
+
+pathway 1
+	1
+	2
+	3
+	4
+	5
+	6
+end pathway
+
+
+
+
+monitor 1
+	pathway = 1
+	monitor_type = MONITOR_FILE_POWER
+	monitor_mode = 0
+	monitor_tilt = 1
+	monitor_file = basis0.dat
+end monitor
+
+
+monitor 2
+	pathway = 0
+	monitor_type = MONITOR_TOTAL_POWER
+	monitor_mode = 0
+	monitor_tilt = 0
+end monitor
+
+
+monitor 3
+	pathway = 1
+	monitor_type = MONITOR_FILE_POWER
+	monitor_mode = 1
+	monitor_tilt = 1
+	monitor_file = basis1.dat
+end monitor
+
+
+monitor 4
+	pathway = 1
+	monitor_type = MONITOR_FILE_POWER
+	monitor_mode = 2
+	monitor_tilt = 1
+	monitor_file = basis2.dat
+end monitor
+
+
+monitor 5
+	pathway = 1
+	monitor_type = MONITOR_FILE_PHASE
+	monitor_mode = 0
+	monitor_tilt = 1
+	monitor_file = basis0.dat
+end monitor
+
+
+monitor 6
+	pathway = 1
+	monitor_type = MONITOR_FILE_PHASE
+	monitor_mode = 1
+	monitor_tilt = 1
+	monitor_file = basis1.dat
+end monitor
+
+
+monitor 7
+	pathway = 1
+	monitor_type = MONITOR_FILE_PHASE
+	monitor_mode = 2
+	monitor_tilt = 1
+	monitor_file = basis2.dat
+end monitor

@@ -1,0 +1,45 @@
+{
+  "route": "Z1778 / 118",
+  "status": "unconverged",
+  "registered": "2026-12-12T21:43:50+00:00",
+  "selection": "argmax predicted M/F/U spread and worst M/F/U fundamental on Z1778 only",
+  "sequence_sha256": "695f07663a811b65ffad5f6442c52867ff6c55ca22dd92fb4ac0ac37b7741b65",
+  "n_matched_samples": 7514,
+  "samples": "intersection of retained monitor stations; no interpolation",
+  "long_straight_mm": 104.74317386876186,
+  "exit_lift_start_mm": 146.22168379441067,
+  "midpoint_mm": 147.95469829867423,
+  "exit_lift_end_mm": 149.6877128029378,
+  "before_sample_mm": 146.22,
+  "before_delta_db": -7.93370611715527e-05,
+  "first_above_005_after_long_straight_mm": 146.24,
+  "max_abs_sampled_before_db": 0.0016159660235160606,
+  "exit_delta_fund_db": -0.16131018137466552,
+  "exit_delta_guided_db": -0.13818942858761363,
+  "exit_delta_window_db": -0.13352709152241993,
+  "grids": {
+    "M": {
+      "route_id": 118,
+      "grid": "M",
+      "main_input": 1.0,
+      "straight_end": 0.9999851,
+      "dx_um": 0.25,
+      "dz_um": 1.0,
+      "pad_um": 24.0,
+      "beat_um": 390.842596387869
+    },
+    "U": {
+      "route_id": 118,
+      "grid": "U",
+      "main_input": 1.0,
+      "straight_end": 0.9999756,
+      "dx_um": 0.2,
+      "dz_um": 0.5,
+      "pad_um": 26.0,
+      "beat_um": 390.58079780105373
+    }
+  },
+  "beat_slip_magnitude_deg": 64.66700543679713,
+  "largest_fund_model_error_db": 0.000252243098570748,
+  "comment": "Beat estimate extrapolates the straight calibration over the geometric interval. Entrance phase is not directly measured. M/U differ in transverse and longitudinal grids and window. No inferred continuum value."
+}

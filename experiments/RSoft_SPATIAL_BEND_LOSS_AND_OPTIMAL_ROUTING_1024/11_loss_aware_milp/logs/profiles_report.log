@@ -1,0 +1,36 @@
+eligible 9369 min worst 1394420792 restricted 1427206292 net 610
+5569 v3 1422802555 s24w 21440598 pass False
+5570 v3 1414457147 h28w_contrast_plus 16924265 pass False
+5571 v3 1414457147 h24w_scale_minus 144937 pass False
+5572 v3 1427206292 v3 0 pass True
+5573 v3 1423485541 h28w_contrast_minus 54978226 pass False
+5574 v3 1394420792 h28w_width_minus 22490048 pass False
+5575 v3 1478550325 h24w_scale_minus 118093703 pass False
+5576 v3 1478612756 h24w_width_minus 129170125 pass False
+5577 v3 1478953151 s24w 117092125 pass False
+5578 v3 1425803574 h28w_contrast_minus 98264145 pass False
+5579 v3 1482562299 h24w_width_plus 239017437 pass False
+O0 affected nets 0 peak increase 0 binding v3
+O1 affected nets 2 peak increase 63263113 binding h28w_width_plus
+O2 affected nets 3 peak increase 63263113 binding h28w_width_plus
+O3 affected nets 3 peak increase 81555979 binding h28w_width_plus
+O4 affected nets 3 peak increase 81555979 binding h28w_width_plus
+O5 affected nets 3 peak increase 81555979 binding h28w_width_plus
+O6 affected nets 1 peak increase 22490048 binding h28w_width_minus
+O7 affected nets 2 peak increase 22490048 binding h28w_width_minus
+R0 nominal lower max 1427206292 limit 0 excluded 58
+R1 nominal lower max 1394420792 limit 22490048 excluded 42
+R2 nominal lower max 1414457147 limit 0 excluded 57
+R3 nominal lower max 1427206292 limit 0 excluded 1109
+R0 fund 1778 0 [0.7954752 1.1778965 1.4272063 0.8079403] 610
+R0 guided 1778 0 [0.7396012 1.0915589 1.3055862 0.744305 ] 610
+R1 fund 1778 0 [0.795532  1.1778965 1.3944208 0.8079958] 610
+R1 guided 1778 0 [0.7396469 1.0915589 1.3020034 0.7443531] 610
+R2 fund 1778 0 [0.7954752 1.1778965 1.4272063 0.8079403] 610
+R2 guided 1778 0 [0.7396012 1.0915589 1.3055862 0.744305 ] 610
+R3 fund 1778 0 [0.8003502 1.1783735 1.4272063 0.8125372] 610
+R3 guided 1778 0 [0.7415443 1.0933294 1.3055862 0.7461221] 610
+{'board': 'R0', 'lifts': 1778, 'changed': 448, 'v3_mean_db': np.float64(0.7954752087216226), 'v3_max_db': np.float64(1.4272062917454522), 'v3_p95_db': np.float64(1.1778965276069444), 'worst_net': 610, 'guard_count': 44, 'min_mean_change_db': np.float64(-0.01033695400482737), 'max_mean_change_db': np.float64(-0.005510728991800162), 'max_peak_change_db': np.float64(0.0), 'n_positive_peaks': 0, 'n_positive_means': np.int64(0), 'profiles': 22}
+{'board': 'R1', 'lifts': 1778, 'changed': 452, 'v3_mean_db': np.float64(0.7955319995369297), 'v3_max_db': np.float64(1.3944207920416587), 'v3_p95_db': np.float64(1.1778965276069444), 'worst_net': 610, 'guard_count': 44, 'min_mean_change_db': np.float64(-0.010586543536258874), 'max_mean_change_db': np.float64(-0.005534123738814012), 'max_peak_change_db': np.float64(0.022490047601406493), 'n_positive_peaks': 9, 'n_positive_means': np.int64(0), 'profiles': 22}
+{'board': 'R2', 'lifts': 1778, 'changed': 447, 'v3_mean_db': np.float64(0.7954752087216226), 'v3_max_db': np.float64(1.4272062917454522), 'v3_p95_db': np.float64(1.1778965276069444), 'worst_net': 610, 'guard_count': 44, 'min_mean_change_db': np.float64(-0.010425405264711252), 'max_mean_change_db': np.float64(-0.005615693961072421), 'max_peak_change_db': np.float64(0.0), 'n_positive_peaks': 0, 'n_positive_means': np.int64(0), 'profiles': 22}
+{'board': 'R3', 'lifts': 1778, 'changed': 339, 'v3_mean_db': np.float64(0.8003501971122968), 'v3_max_db': np.float64(1.4272062917454522), 'v3_p95_db': np.float64(1.1783735476289579), 'worst_net': 610, 'guard_count': 0, 'min_mean_change_db': np.float64(-0.004844221469156751), 'max_mean_change_db': np.float64(-7.438922880442789e-05), 'max_peak_change_db': np.float64(0.0), 'n_positive_peaks': 0, 'n_positive_means': np.int64(0), 'profiles': 22}

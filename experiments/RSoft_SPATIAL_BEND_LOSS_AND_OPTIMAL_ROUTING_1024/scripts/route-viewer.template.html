@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>逐路对照 · 1024 通道三维光波导</title>
+<style>
+:root{color-scheme:light dark;--paper:#fff;--ink:#142f46;--sub:#466178;--grid:#dce5eb;--fine:#eaf0f4;--a:#00796e;--b:#b34c22;--ink2:#1f5685;--alt:#f0f6f8;--focus:#155bd4}
+@media(prefers-color-scheme:dark){:root{--paper:#101b26;--ink:#e7f3fb;--sub:#afc8db;--grid:#384c5e;--fine:#243745;--a:#65dfce;--b:#ffab75;--ink2:#95ceff;--alt:#1d2f3d;--focus:#8fbcff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 system-ui,"Microsoft YaHei UI","PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1300px,100%);margin:auto;padding:24px clamp(14px,3vw,40px) 36px}
+header,.row,.titleline,.toolbar,.actions{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{padding:0 0 18px;border-bottom:2px solid var(--ink)}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(23px,3vw,34px);font-weight:690;letter-spacing:.005em}h2{font-size:19px;font-weight:670}h3{font-size:16px}
+.small,small,.muted,footer{font-size:13px;color:var(--sub)}
+.kicker{font-weight:650;font-size:13px;letter-spacing:.06em;color:var(--a);margin-bottom:4px}
+#release{overflow-wrap:anywhere}
+.toolbar{padding:15px 0 16px;justify-content:flex-start;align-items:end;border-bottom:1px solid var(--grid)}
+.toolbar label,.choice{display:flex;flex-direction:column;gap:5px;font-size:13px;font-weight:540}
+.toolbar label.grow{flex:1 1 155px}.id{display:flex;gap:4px}
+button,select,input{font:inherit;font-size:14px;font-variant-numeric:tabular-nums;min-height:37px;color:var(--ink);background:var(--paper);border:1px solid var(--grid);padding:5px 10px;border-radius:5px;max-width:100%}
+select,button{cursor:pointer}select{min-width:100px}
+button:hover,select:hover{background:var(--alt)}
+button:disabled{opacity:.55;cursor:default}button:focus-visible,select:focus-visible,input:focus-visible,canvas:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
+input[type=number]{width:86px;text-align:center}input[type=range]{min-height:25px;padding:0;width:128px;accent-color:var(--a)}
+.a{color:var(--a)}.b{color:var(--b)}
+.actions{justify-content:flex-start;gap:6px;padding:10px 0 13px}
+.actions button,.tool{font-size:13px;min-height:31px;padding:4px 9px}
+#view{display:grid;grid-template-columns:minmax(0,1.48fr) minmax(355px,1fr);gap:24px}
+#view>section:nth-child(2){border-left:1px solid var(--grid);padding-left:24px}section{min-width:0}
+.titleline{align-items:center;min-height:37px;gap:5px 12px;margin-bottom:4px}
+.titleline label{display:flex;align-items:center;gap:7px}
+#rotation{display:flex;flex-wrap:wrap;gap:8px}
+#rotation label{display:flex;gap:8px;align-items:center}
+.status{margin:24px 0;padding:15px;background:var(--alt)}
+[hidden]{display:none!important}
+canvas{display:block;width:100%}
+#geometry{touch-action:none;height:320px;cursor:grab}
+#geometry:active{cursor:grabbing}
+#profile{height:151px}
+#diff{height:168px;cursor:crosshair}
+.keys{display:flex;gap:10px 20px;flex-wrap:wrap;padding:7px 0 11px;color:var(--sub);font-size:13px}
+.keys span{display:inline-flex;align-items:center;gap:6px}
+.keys i{width:21px;height:0;display:inline-block;border-top:3px solid var(--a)}.keys i.dash{border-top:3px dashed var(--b)}.keys i.special{border-color:var(--sub);border-width:6px}
+#profileBlock{border-top:1px solid var(--grid);padding-top:10px}
+table{font-size:14px;border-collapse:collapse;width:100%}
+th,td{text-align:right;line-height:1.4;padding:6px 0 6px 4px;border-bottom:1px solid var(--fine)}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+th{font-weight:540;color:var(--sub)}
+tr.total{background:var(--alt);font-weight:660}
+tr.total td{padding-top:9px;padding-bottom:9px}
+tr.total td:first-child{padding-left:6px}
+tr.total td:last-child{padding-right:5px}
+#bounds,#evidence{padding:9px 0 0}
+#bounds span,.metric span{display:block}
+#bounds span{font-size:13px}
+.evd{display:grid;grid-template-columns:22px 1fr;gap:4px 6px;padding:3px 0;font-size:13px}
+.evd strong{font-weight:650}
+.break{overflow-wrap:anywhere}
+#strip{margin-top:22px;padding-top:14px;border-top:1px solid var(--grid)}
+#strip .titleline{margin-bottom:12px}
+.indicators{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.metric{padding:0 10px 0 0;border-right:1px solid var(--grid)}
+.metric:last-child{border:0}
+.metric .number{font-size:clamp(14px,1.55vw,19px);font-weight:580;overflow-wrap:anywhere}
+#neighbor{border-top:1px solid var(--grid);margin-top:12px;padding-top:12px}
+#neighborText{margin:7px 0}
+footer{margin-top:22px;padding-top:13px;border-top:2px solid var(--ink);display:grid;gap:5px}
+#picked{font-weight:640}
+kbd{font-family:inherit}#azimuth{width:100px}
+@media (max-width:920px){#view{grid-template-columns:1fr}#view>section:nth-child(2){border-left:0;border-top:1px solid var(--grid);padding:13px 0 0}#geometry{height:285px}#values{font-size:15px}.indicators{grid-template-columns:repeat(2,minmax(0,1fr))}.metric:nth-child(2){border:0}.row{gap:6px}.actions{padding-bottom:7px}}
+@media(max-width:530px){.toolbar label.grow{flex-basis:100%;max-width:calc(100vw - 28px)}.toolbar .power{flex:1;min-width:100px}#values{font-size:13px}#geometry{height:250px}#rotation{gap:5px}.titleline{margin-top:7px}.keys{gap:6px 10px}#picked{font-size:15px}.indicators{gap:8px}#strip h2{max-width:100%}main{padding-top:15px}#release{max-width:100%}}
+@media(max-width:360px){.toolbar .power{flex-basis:100%}#values{font-size:12px}td,th{padding-left:2px}}
+@media(pointer:coarse){button,.actions button,.tool,select,input{min-height:44px}}
+@media print{body{font-size:11px;--paper:white;--ink:#142f46;--sub:#466178;--grid:#ccd6df;--fine:#dce5eb;--a:#00796e;--b:#b34c22;--alt:#f0f6f8}main{padding:0}button,#rotation,.actions{display:none}#view{grid-template-columns:minmax(0,1.25fr) minmax(280px,1fr)}#geometry{height:260px}#values{font-size:11px}section,table{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div><p class="kicker">三维光波导　/　1024 通道　/　1310 nm</p><h1>逐路损耗与空间路径</h1></div>
+<div class="muted" id="release"></div>
+</header>
+<p id="loading" class="status" role="status">正在校验数据结构并加载几何。</p>
+<div id="app" hidden>
+<div class="toolbar">
+<label class="grow"><span class="a">A　观察方案</span><select id="left"></select></label>
+<label class="grow"><span class="b">B　参照方案</span><select id="right"></select></label>
+<div class="choice"><label for="rid">通道号</label><div class="id">
+<button id="previous" type="button" aria-label="上一路">−</button><input type="number" id="rid" value="637" min="1" max="1024" step="1" inputmode="numeric">
+<button id="next" type="button" aria-label="下一路">+</button></div></div>
+<label class="power">接收功率<select id="scope"><option value="2">基模</option><option value="3">三导模合计</option></select></label>
+</div>
+<div class="actions">
+<button type="button" id="swap">交换 A 与 B</button>
+<button id="peak" type="button">A 最差通道</button><button type="button" id="gain">A 减损最多</button><button type="button" id="cost">A 增损最多</button>
+<button type="button" id="bottleneck">610 · 峰值优化</button><button type="button" id="front">1779 · 最低均值</button><button type="button" id="qfront">1779 · 保持最低峰值</button>
+<button type="button" id="six">637 · 倾斜双圆弧</button><button type="button" id="seven">741 · 穿弯长坡</button>
+</div>
+<div id="view">
+<section>
+<div class="titleline"><h2>三维中心线</h2><div class="row">
+<button type="button" class="tool" id="plan">俯视</button><button type="button" class="tool" id="iso">斜视</button>
+<label class="small" for="z">高度放大<select id="z"><option value="1">1 倍</option><option value="20">20 倍</option><option selected value="55">55 倍</option><option value="100">100 倍</option></select></label>
+</div></div>
+<canvas id="geometry" role="img" aria-label="两条路线叠加的正交投影，圆形标入口，方形标出口"></canvas>
+<div id="rotation" class="small"><label>方位角 <input id="azimuth" type="range" min="-180" max="180" value="-29"></label>
+<label>仰角 <input id="pitch" type="range" min="0" max="90" value="33"></label><span id="angle"></span></div>
+<div class="keys"><span><i></i>A 实线</span><span><i class="dash"></i>B 虚线</span><span><i class="special"></i>加粗为空间组合件</span><span>○ 入口　□ 出口</span></div>
+<div id="profileBlock">
+<div class="row"><h3>沿程高度</h3><span class="small">纵轴 μm　横轴为三维弧长 mm</span></div>
+<canvas id="profile" role="img" aria-label="两条路线沿实际弧长的物理高度，不受放大倍数影响"></canvas>
+</div>
+</section>
+<section>
+<div class="titleline"><h2 id="selected">逐路分项</h2><span id="picked" aria-live="polite" aria-atomic="true"></span></div>
+<table id="values" aria-label="逐路损耗分解和几何计数"><thead><tr><th>计量项</th><th class="a">A</th><th class="b">B</th><th>A − B</th></tr></thead><tbody id="body"></tbody></table>
+<div id="bounds" class="small"></div>
+<div id="evidence"></div>
+</section>
+</div>
+<section id="strip">
+<div class="titleline"><h2>全部通道的差值</h2><span class="small" id="stripLabel"></span></div>
+<div class="indicators" id="indicators"></div>
+<canvas id="diff" role="img" aria-label="按通道号排列的差值，点击可选中通道"></canvas>
+<p class="small" id="hover"></p>
+</section>
+<section id="neighbor"><h2>近邻与串扰覆盖</h2><div id="neighborText"></div>
+<p class="small">近邻按 100 μm 筛查。h28w 仅估算同向平行段对本路的入射贡献，保留前程和接收余段。全路绝对串扰未分辨。</p></section>
+<footer>
+<p id="caution">损耗采用 v3.0 孤立部件加性预算。压力区间反映已测试的数值与模型变化，没有统计置信含义。实际通道可能因模态传播历史而偏离加性值。</p>
+<p>长度与损耗采用原始表，近似绘制仅用于查看。位置按 1 nm 取整，高度放大仅作用于三维图。拖动三维图可旋转。叠合时虚线间隙显示另一条路径。</p>
+<p class="break" id="digest"></p>
+</footer>
+</div>
+</main>
+<script id="payload" type="application/octet-stream">@@GZIP_DATA@@</script>
+<script>
+'use strict';
+(async function(){
+const $ = id => document.getElementById(id);
+try{
+ const raw=atob($('payload').textContent.trim()), bytes=Uint8Array.from(raw,c=>c.charCodeAt(0));
+ if(!('DecompressionStream' in window)) throw new Error('浏览器缺少本地解压支持，请使用近期版本的 Edge、Chrome、Safari 或 Firefox。');
+ const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+ const D=JSON.parse(await new Response(stream).text());
+ const real=!!D.release, keys=D.keys, total=1024, pi=Math.PI, rad=pi/180;
+ const css=k=>getComputedStyle(document.body).getPropertyValue('--'+k).trim();
+ const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+ const signed=(v,n=4)=>Math.abs(v)<.5*10**-n?(0).toFixed(n):(v>0?'+':'−')+Math.abs(v).toFixed(n);
+ const fixed=(v,n=4)=>v==null?'—':Number(v).toFixed(n);
+ const line=(p,c)=>{const a=document.createElement('span');a.textContent=p;if(c)a.className=c;return a};
+ function require(ok,why){if(!ok)throw new Error(why)}
+ require(keys.length>=12 && D.geometry.length>0,'数据不完整');
+ for(const k of keys){
+    const rows=D.table[k];require(rows.length===total,'通道数量不匹配');
+    for(const r of rows){
+       require(D.geometry[r[0]]!=null,'缺少中心线');
+       if(real) for(const s of [2,3]){
+          const v=r[s];require(v.length===D.columns.length && v.every(Number.isFinite) && Math.abs(v[0]-v.slice(3,10).reduce((x,y)=>x+y,0))<1e-6,'分项和校验失败')
+       }
+    }
+    for(const id of ['left','right']){
+        const group=k[0]==='O'?'主优化方案':k[0]==='R'?'固定 1778 次的峰值压力对照':k[0]==='E'?'排除平面保守代价':k[0]==='P'?'均值前沿的中间点':k[0]==='Q'?'保持最低峰值':k[0]==='H'?'峰值上限取中间档':'历史与基准板';
+        let host=Array.from($(id).children).find(x=>x.label===group);
+        if(!host){host=document.createElement('optgroup');host.label=group;$(id).append(host)}
+        host.append(new Option(D.names[k],k))
+      }
+ }
+ const hash=new URLSearchParams(location.hash.slice(1));
+ $('left').value=keys.includes(hash.get('a'))?hash.get('a'):(keys.includes('O2')?'O2':'Z2177');
+ $('right').value=keys.includes(hash.get('b'))?hash.get('b'):(keys.includes('O2')?'Z1778':'Z2188');
+ $('scope').value=hash.get('s')==='3'?'3':'2';
+ $('scope').disabled=!real;
+ let picked=clamp(Math.round(Number(hash.get('i'))||(keys.includes('O2')?610:637)),1,total);
+ let A,B,scope,paths=[],delta=[],source=[],target=[],mapBottom,frame=0;
+ const metric=real?'损耗':'升降次数', unitName=real?'dB':'次';
+ function redraw(){if(!frame)frame=requestAnimationFrame(()=>{frame=0;three();heightChart();comparison()})}
+ function stroke(ctx,pts,color,width,dash=[]){
+    ctx.beginPath();ctx.strokeStyle=color;ctx.lineWidth=width;ctx.setLineDash(dash);
+    for(let i=0;i<pts.length;i++){const p=pts[i];if(!i)ctx.moveTo(...p);else ctx.lineTo(...p)}
+    ctx.stroke();ctx.setLineDash([])
+ }
+ function pen(name){
+    const el=$(name),w=el.clientWidth,h=el.clientHeight,dpr=clamp(window.devicePixelRatio||1,1,2.5);
+    el.width=Math.round(w*dpr);el.height=Math.round(h*dpr);const g=el.getContext('2d');
+    g.setTransform(dpr,0,0,dpr,0,0);g.font='12px system-ui, Microsoft YaHei UI, sans-serif';
+    g.lineJoin='round';g.lineCap='round';g.fillStyle=css('sub');return [g,w,h]
+ }
+ function decode(G){
+   const [data,length,lifts,parts]=G,groups=[];
+   let pos=data[0].map(x=>x*1e-6),s=0;
+   for(let j=1;j<data.length;j++){
+      const q=data[j],stop=q.slice(1,4).map(x=>x*1e-6),pts=[[...pos,s]];
+      if(q.length===4){
+         s+=Math.hypot(...pos.map((x,k)=>x-stop[k]))
+      }else{
+         const c=q.slice(4,7).map(x=>x*1e-6), n=q.slice(7,10), angle=q[10], u=pos.map((x,k)=>x-c[k]);
+         const v=[n[1]*u[2]-n[2]*u[1],n[2]*u[0]-n[0]*u[2],n[0]*u[1]-n[1]*u[0]];
+         const m=Math.max(8,Math.ceil(angle/(1.3*rad))),r=Math.hypot(...u);
+         for(let i=1;i<m;i++){
+            const t=angle*i/m;pts.push([...c.map((x,k)=>x+u[k]*Math.cos(t)+v[k]*Math.sin(t)),s+r*t])
+         }
+         s+=r*angle
+      }
+      pts.push([...stop,s]);groups.push([q[0],pts]);pos=stop
+   }
+   require(Math.abs(s-length)<.0002,'图形弧长校验失败');
+   return {length,lifts,parts,groups,flat:groups.flatMap(e=>e[1])}
+ }
+
+ function three(){
+    if(!paths.length)return;
+    const [g,w,h]=pen('geometry'),az=Number($('azimuth').value),pitch=Number($('pitch').value),scale=Number($('z').value);
+    const a=az*rad,b=pitch*rad;
+    const raw=([x,y,z])=>[x*Math.cos(a)-y*Math.sin(a),-(x*Math.sin(a)+y*Math.cos(a))*Math.sin(b)-z*scale*Math.cos(b)];
+    const all=paths.flatMap(p=>p.flat), uv=all.map(raw);
+    const bound=(list,i)=>[Math.min(...list.map(p=>p[i])),Math.max(...list.map(p=>p[i]))];
+    const [x0,x1]=bound(uv,0),[y0,y1]=bound(uv,1);
+    const mag=Math.min((w-64)/Math.max(1,x1-x0),(h-64)/Math.max(1,y1-y0));
+    const project=p=>{const [u,v]=raw(p);return [w/2+(u-(x0+x1)/2)*mag,h/2+(v-(y0+y1)/2)*mag]};
+    const [xm,xM]=bound(all,0),[ym,yM]=bound(all,1),[zm,zM]=bound(all,2);
+    const za=zm, label=(n,x,y)=>{g.fillStyle=css('sub');g.fillText(n,x,y)};
+    g.save();g.beginPath();g.rect(1,1,w-2,h-2);g.clip();
+    for(let j=0;j<=6;j++){
+       const x=xm+(xM-xm)*j/6,y=ym+(yM-ym)*j/6;
+       stroke(g,[[x,ym,za],[x,yM,za]].map(project),css('fine'),1);
+       stroke(g,[[xm,y,za],[xM,y,za]].map(project),css('fine'),1)
+    }
+    if(pitch!==90 && zM-zm>.008){
+       for(const q of paths[0].flat.filter((_,i,r)=>i===0||i===r.length-1)){
+          stroke(g,[project(q),project([q[0],q[1],za])],css('grid'),1.4)
+       }
+    }
+    g.restore();
+    paths.forEach((p,j)=>{
+        const color=css(j?'b':'a');
+        for(const [kind,pts] of p.groups){
+          const path=pts.map(project);
+          stroke(g,path,color,kind>1?(j?4.3:6):(j?2:3),j?[6,5]:[])
+        }
+    });
+    const head=project(paths[0].flat[0]),end=project(paths[0].flat.at(-1));
+    g.lineWidth=2;g.strokeStyle=css('ink');g.fillStyle=css('paper');
+    g.beginPath();g.arc(...head,5,0,pi*2);g.fill();g.stroke();
+    g.fillRect(end[0]-4.3,end[1]-4.3,8.6,8.6);g.strokeRect(end[0]-4.3,end[1]-4.3,8.6,8.6);
+    g.textAlign='left';label('入口',clamp(head[0]-11,5,w-34),head[1]<h/2?head[1]-12:head[1]+20);
+    label('出口',clamp(end[0]-11,5,w-34),end[1]<h/2?end[1]-12:end[1]+20);
+    const thumb=[w-46,42];
+    const triad=[[1,0,0],[0,1,0],[0,0,1/scale]];
+    const blocked=uv.some(([u,v])=>Math.hypot(w/2+(u-(x0+x1)/2)*mag-thumb[0],h/2+(v-(y0+y1)/2)*mag-thumb[1])<56);
+    if(w>390 && !blocked){
+      g.textAlign='center';
+      triad.forEach((q,j)=>{
+        const [dx,dy]=raw(q);
+        if(Math.hypot(dx,dy)<.27)return;
+        stroke(g,[thumb,[thumb[0]+dx*23,thumb[1]+dy*23]],css('sub'),1.35);
+        label('XYZ'[j],thumb[0]+dx*34,thumb[1]+dy*34+4)
+      })
+    }
+    $('angle').textContent=az+'° / '+pitch+'°';
+    $('geometry').setAttribute('aria-label','第 '+picked+' 路。A 和 B 中心线，横向高度比 1 比 '+scale+'，方位角 '+az+' 度，仰角 '+pitch+' 度。')
+ }
+ function heightChart(){
+    const [g,w,h]=pen('profile'), margin=46,right=w-17,top=13,base=h-26;
+    const points=paths.flatMap(p=>p.flat),zt=points.map(p=>p[2]*1000);
+    let y0=Math.floor((Math.min(...zt)+.0001)/25)*25,y1=Math.ceil((Math.max(...zt)-.0001)/25)*25;
+    if(y1-y0<49){y0-=25;y1+=25}
+    const length=Math.max(...paths.map(p=>p.length)),x1=Math.ceil(length/5)*5;
+    const x=s=>margin+(right-margin)*s/x1,y=z=>base-(base-top)*(z-y0)/(y1-y0);
+    g.textAlign='right';
+    [y0,(y0+y1)/2,y1].forEach(q=>{
+      stroke(g,[[margin,y(q)],[right,y(q)]],css('grid'),1);
+      g.fillText(String(q),margin-7,y(q)+4)
+    });
+    g.textAlign='center';
+    const step=x1/(w>480?5:2);
+    for(let q=0;q<=x1+.01;q+=step){
+       stroke(g,[[x(q),top],[x(q),base]],css('fine'),1);
+       g.fillText(Number(q.toFixed(1)).toString(),x(q),h-6)
+    }
+    paths.forEach((p,j)=>stroke(g,p.flat.map(q=>[x(q[3]),y(q[2]*1e3)]),css(j?'b':'a'),j?2:2.8,j?[6,4]:[]));
+    $('profile').setAttribute('aria-label','高度范围 '+Math.min(...zt).toFixed(1)+' 至 '+Math.max(...zt).toFixed(1)+' 微米，横轴为三维实际弧长。')
+ }
+ function comparison(){
+    if(!delta.length)return;
+    const [g,w,h]=pen('diff'),start=w>500?62:54,end=w-22,top=18,base=h-26;
+    const d=Math.max(...delta.map(Math.abs)),span=real?Math.max(.001,d):Math.max(1,d);
+    const x=i=>start+(end-start)*(i-1)/1023,y=z=>(base+top)/2-(base-top)*z/(2*span);
+    const ticks=[-span,0,span],labels=d>0?ticks.map(v=>signed(v,real?(span<.1?3:2):0)):['','0',''];
+    g.textAlign='right';
+    ticks.forEach((q,i)=>{
+        stroke(g,[[start,y(q)],[end,y(q)]],css(i===1?'sub':'grid'),1);
+        g.fillStyle=css('sub');g.fillText(labels[i],start-8,y(q)+4)
+    });
+    g.textAlign='center';g.fillStyle=css('sub');
+    for(let i of (w>480?[1,128,256,384,512,640,768,896,1024]:[1,256,512,768,1024])){
+        g.fillText(String(i),x(i),h-5)
+    }
+    g.lineWidth=1;
+    for(let i=0;i<delta.length;i++){
+        const p=x(i+1),q=y(delta[i]);g.fillStyle=css(delta[i]<0?'a':delta[i]>0?'b':'sub');
+        g.fillRect(p-.85,q-1,1.7,2.2)
+    }
+    const u=x(picked),v=y(delta[picked-1]);
+    stroke(g,[[u,top-2],[u,base+3]],css('ink'),1.35);
+    g.beginPath();g.arc(u,v,4,0,pi*2);g.fillStyle=css('paper');g.fill();g.lineWidth=2;g.strokeStyle=css('ink');g.stroke();
+    g.fillStyle=css('ink');g.fillText('#'+picked,clamp(u,start+13,end-12),11);
+    mapBottom=e=>clamp(Math.round(1+1023*(e.clientX-$('diff').getBoundingClientRect().left-start)/(end-start)),1,total)
+ }
+ function displayStats(){
+    const sorted=a=>[...a].sort((x,y)=>x-y);
+    const avg=a=>a.reduce((x,y)=>x+y,0)/total, quant=a=>{a=sorted(a);return a[971]*.15+a[972]*.85};
+    const mod=(label,v)=>{
+       const div=document.createElement('div');div.className='metric';
+       div.append(line(label,'small'),line(v,'number'));return div
+    };
+    function both(fn,n=4){return fixed(fn(source),n)+' / '+fixed(fn(target),n)}
+    const aStats=$('indicators');
+    aStats.replaceChildren(mod('A / B　均值',both(avg,real?4:2)),mod('A / B　P95',both(quant,real?4:2)),
+        mod('A / B　最大值',both(arr=>Math.max(...arr),real?4:0)),
+        mod('A 低 / 相同 / A 高',[delta.filter(v=>v<0).length,delta.filter(v=>v===0).length,delta.filter(v=>v>0).length].join(' / ')));
+    $('stripLabel').textContent=metric+'　A − B（'+unitName+'）　负值表示 A 较低';
+ }
+ function describe(i){
+    const x=i-1,n=real?5:0;
+    $('hover').textContent='第 '+i+' 路　A '+fixed(source[x],n)+'　B '+fixed(target[x],n)+'　差值 '+signed(delta[x],n)+' '+unitName+'　·　点击图中位置选路';
+ }
+ function row(k,a,b,d=4,cssName=''){
+    const t=document.createElement('tr');if(cssName)t.className=cssName;
+    [k,fixed(a,d),fixed(b,d),signed(a-b,d)].forEach((v,j)=>{
+      const td=document.createElement('td');td.textContent=v;t.append(td)
+    });
+    $('body').append(t)
+ }
+ function detail(el,j,text){
+    const p=document.createElement('div');p.className='evd';
+    const tag=document.createElement('strong');tag.className=j?'b':'a';tag.textContent=j?'B':'A';
+    p.append(tag,line(text,'break'));el.append(p)
+ }
+ function pick(i){
+    picked=clamp(Math.round(i)||1,1,total);$('rid').value=picked;
+    $('previous').disabled=picked===1;$('next').disabled=picked===total;
+    const j=picked-1,lines=[D.table[A][j],D.table[B][j]];
+    paths=lines.map(r=>decode(D.geometry[r[0]]));
+    const [x,y]=paths;
+    $('selected').textContent='第 '+picked+' 路';
+    $('picked').textContent='A − B　'+signed(delta[j],real?5:0)+' '+unitName;
+    $('body').replaceChildren();
+    row('三维弧长 mm',x.length,y.length,3);
+    row('逻辑升降 / 次',x.lifts,y.lifts,0);
+    row('空间组合件 / 个',x.parts.length,y.parts.length,0);
+    for(const k of ['evidence','bounds','neighborText'])$(k).replaceChildren();
+    if(real){
+       row('有向交叉 / 次',lines[0][1],lines[1][1],0);
+       const [l,r]=lines.map(e=>e[scope]);
+       ['传播','平面弧','普通升降','倾斜转弯','穿弯长坡','长坡','交叉'].forEach((tag,t)=>row(tag+' dB',l[t+3],r[t+3]));
+       row('合计 dB',l[0],r[0],5,'total');
+       $('bounds').append(line('局部压力区间合计 / dB','muted'));
+       [l,r].forEach((q,t)=>{
+          detail($('bounds'),t,fixed(q[1])+' 至 '+fixed(q[2]));
+          detail($('evidence'),t,'已收敛 '+q[10]+'　候选 '+q[11]+'　代理 '+q[12]+'　未收敛 '+q[13]+'　未分辨 '+q[14])
+       })
+    }
+    paths.forEach((p,j)=>{
+       if(p.parts.length)detail($('evidence'),j,'空间部件 '+p.parts.join(' · '))
+    });
+    [A,B].forEach((tag,t)=>{
+        const v=D.xt[tag]?.[j];
+        if(!v){detail($('neighborText'),t,'未提供该方案的近邻筛查表。');return}
+        const text='最近中心线距离 '+fixed(v[1],4)+' 至 '+fixed(v[2],4)+' μm　·　初筛 '+v[0]+' 路　·　';
+        detail($('neighborText'),t,text+(v[4]==null?'无可用同向段估算':v[3]+' 个源的条件累计 '+fixed(v[4],2)+' dB'))
+    });
+    $('diff').setAttribute('aria-label',metric+'差值，以通道号为横轴。第 '+picked+' 路差值 '+signed(delta[j],real?5:0)+' '+unitName+'。');
+    describe(picked);redraw();
+    try{history.replaceState(null,'','#'+new URLSearchParams({a:A,b:B,i:picked,s:scope}).toString())}catch(e){}
+ }
+ function sync(){
+    A=$('left').value;B=$('right').value;scope=Number($('scope').value);
+    const values=k=>D.table[k].map(q=>real?q[scope][0]:D.geometry[q[0]][2]);
+    source=values(A);target=values(B);delta=source.map((v,i)=>v-target[i]);
+    displayStats();pick(picked)
+ }
+ function choose(a,b,i){$('left').value=a;$('right').value=b;picked=i;sync()}
+ $('rid').onchange=e=>pick(Number(e.target.value));
+ $('rid').onkeydown=e=>{if(e.key==='Enter')pick(e.target.valueAsNumber)};
+ $('previous').onclick=()=>pick(picked-1);$('next').onclick=()=>pick(picked+1);
+ $('left').onchange=$('right').onchange=$('scope').onchange=sync;
+ $('swap').onclick=()=>choose(B,A,picked);
+ $('peak').onclick=()=>pick(1+source.indexOf(Math.max(...source)));
+ $('gain').onclick=()=>pick(1+delta.indexOf(Math.min(...delta)));
+ $('cost').onclick=()=>pick(1+delta.indexOf(Math.max(...delta)));
+ $('qfront').hidden=!keys.includes('Q1779');
+ $('qfront').onclick=()=>{choose('Q1779','O2',610);$('gain').click()};
+ $('front').hidden=!keys.includes('P1779');
+ $('bottleneck').hidden=!keys.includes('O2');
+ $('front').onclick=()=>{choose('P1779','O1',610);$('gain').click()};
+ $('bottleneck').onclick=()=>choose('O2','Z1778',610);
+ $('six').onclick=()=>choose('Z2177','Z2188',637);
+ $('seven').onclick=()=>choose('Z1778','variable_radius',741);
+ function setCamera(a,b){$('azimuth').value=clamp(a,-180,180);$('pitch').value=clamp(b,0,90);redraw()}
+ $('iso').onclick=()=>setCamera(-29,33);$('plan').onclick=()=>setCamera(0,90);
+ $('azimuth').oninput=$('pitch').oninput=$('z').onchange=redraw;
+ const canvas=$('geometry');let drag;
+ canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY,+$('azimuth').value,+$('pitch').value]};
+ canvas.onpointermove=e=>{if(drag)setCamera(drag[2]+(e.clientX-drag[0])*.5,drag[3]+(e.clientY-drag[1])*.36)};
+ canvas.onlostpointercapture=()=>{drag=null};
+ $('diff').onpointermove=e=>{if(mapBottom)describe(mapBottom(e))};
+ $('diff').onpointerleave=()=>describe(picked);$('diff').onclick=e=>{if(mapBottom)pick(mapBottom(e))};
+ if(real){
+    $('release').textContent='光学数据库 v3.0　/　'+keys.length+' 份整板';
+    $('digest').textContent='发布标识　'+D.release+'　·　输入摘要见 viewer_sources.json。';
+ }else{
+    $('release').textContent='仅几何预览';$('caution').textContent='仅显示几何计数，损耗未加载。';
+    $('peak').textContent='A 最多升降';$('gain').textContent='升降减少最多';$('cost').textContent='升降增加最多'
+ }
+ $('app').hidden=false;sync();$('loading').hidden=true;
+ new ResizeObserver(redraw).observe(document.querySelector('main'));
+ matchMedia('(prefers-color-scheme: dark)').addEventListener('change',redraw);
+ window.addEventListener('beforeprint',()=>{three();heightChart();comparison()});
+ window.addEventListener('afterprint',redraw);
+ // VIEWER_TEST_HOOK
+}catch(error){
+ $('app').hidden=true;$('loading').hidden=false;$('loading').textContent='无法读取数据。'+error.message;console.error(error);
+}
+})();
+</script>
+</body>
+</html>

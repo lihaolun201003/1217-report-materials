@@ -1,0 +1,75 @@
+basis 9427 edges 62871 cliques 15438 full F planar 9151
+prove P1779 2026-12-13T03:17:30+00:00 15438 target 814297107190
+P1779 node 1 LP 1 cuts 0 gap_ndb 94918139 frac 56 depth 0 elapsed 1.36
+P1779 node 1 LP 2 cuts 8 gap_ndb 88956486 frac 50 depth 0 elapsed 2.58
+P1779 node 1 LP 3 cuts 23 gap_ndb 86452561 frac 34 depth 0 elapsed 3.81
+P1779 node 1 LP 4 cuts 38 gap_ndb 84513812 frac 28 depth 0 elapsed 5.08
+P1779 node 1 LP 5 cuts 47 gap_ndb 36337080 frac 67 depth 0 elapsed 6.53
+P1779 node 2 LP 6 cuts 47 gap_ndb 0 frac 0 depth 1 elapsed 7.86
+P1779 node 3 LP 7 cuts 47 gap_ndb 35511999 frac 67 depth 1 elapsed 9.14
+P1779 node 4 LP 8 cuts 47 gap_ndb -1237622 frac 0 depth 2 elapsed 10.39
+P1779 node 5 LP 9 cuts 47 gap_ndb 12898208 frac 109 depth 2 elapsed 11.64
+P1779 node 5 LP 10 cuts 48 gap_ndb 12734819 frac 112 depth 2 elapsed 12.83
+P1779 node 5 LP 11 cuts 50 gap_ndb 12584117 frac 111 depth 2 elapsed 14.31
+P1779 node 5 LP 12 cuts 51 gap_ndb 12509038 frac 114 depth 2 elapsed 15.67
+P1779 node 6 LP 25 cuts 65 gap_ndb 7908672 frac 108 depth 3 elapsed 34.75
+P1779 node 7 LP 50 cuts 101 gap_ndb 7785186 frac 151 depth 4 elapsed 87.61
+P1779 node 19 LP 75 cuts 128 gap_ndb 7422760 frac 137 depth 6 elapsed 159.89
+P1779 node 44 LP 100 cuts 128 gap_ndb 3475563 frac 63 depth 7 elapsed 237.7
+certified P1779 2026-12-13T03:21:42+00:00 states 49 LPs 105 CG 128 bytes 131426
+prove P1780 2026-12-13T03:21:42+00:00 15438 target 814075473322
+P1780 node 1 LP 1 cuts 0 gap_ndb 88761023 frac 50 depth 0 elapsed 1.16
+P1780 node 1 LP 2 cuts 7 gap_ndb 86534326 frac 36 depth 0 elapsed 2.27
+P1780 node 1 LP 3 cuts 22 gap_ndb 83759966 frac 32 depth 0 elapsed 3.49
+P1780 node 1 LP 4 cuts 32 gap_ndb 83303017 frac 34 depth 0 elapsed 4.61
+P1780 node 1 LP 5 cuts 47 gap_ndb 50325654 frac 98 depth 0 elapsed 5.69
+P1780 node 2 LP 6 cuts 47 gap_ndb 49749465 frac 86 depth 1 elapsed 6.62
+P1780 node 3 LP 7 cuts 47 gap_ndb 45098300 frac 80 depth 2 elapsed 7.62
+P1780 node 4 LP 8 cuts 47 gap_ndb 41098756 frac 65 depth 3 elapsed 8.58
+P1780 node 5 LP 9 cuts 47 gap_ndb 24863922 frac 67 depth 4 elapsed 9.5
+P1780 node 6 LP 10 cuts 47 gap_ndb -14620934 frac 0 depth 5 elapsed 10.38
+P1780 node 7 LP 11 cuts 47 gap_ndb 24038841 frac 67 depth 5 elapsed 11.38
+P1780 node 8 LP 12 cuts 47 gap_ndb -15858556 frac 0 depth 6 elapsed 12.2
+P1780 node 21 LP 25 cuts 47 gap_ndb -14135887 frac 69 depth 8 elapsed 23.88
+P1780 node 46 LP 50 cuts 47 gap_ndb -215747792 frac 0 depth 12 elapsed 46.14
+P1780 node 71 LP 75 cuts 47 gap_ndb 29554381 frac 157 depth 4 elapsed 70.69
+P1780 node 96 LP 100 cuts 47 gap_ndb -43051815 frac 0 depth 9 elapsed 96.24
+P1780 node 120 LP 125 cuts 62 gap_ndb -15237909 frac 0 depth 8 elapsed 125.17
+P1780 node 145 LP 150 cuts 62 gap_ndb -8261162 frac 0 depth 8 elapsed 152.55
+P1780 node 170 LP 175 cuts 62 gap_ndb 16965139 frac 64 depth 7 elapsed 180.08
+P1780 node 195 LP 200 cuts 62 gap_ndb -9592104 frac 0 depth 9 elapsed 207.47
+P1780 node 220 LP 225 cuts 62 gap_ndb -15411897 frac 0 depth 9 elapsed 233.19
+P1780 node 245 LP 250 cuts 62 gap_ndb -9672772 frac 0 depth 10 elapsed 260.58
+P1780 node 270 LP 275 cuts 62 gap_ndb 16884471 frac 64 depth 8 elapsed 289.66
+P1780 node 295 LP 300 cuts 62 gap_ndb -8435150 frac 0 depth 10 elapsed 318.03
+P1780 node 320 LP 325 cuts 62 gap_ndb 15562773 frac 64 depth 10 elapsed 345.95
+P1780 node 345 LP 350 cuts 62 gap_ndb -9756848 frac 0 depth 12 elapsed 372.16
+P1780 node 370 LP 375 cuts 62 gap_ndb -15896889 frac 0 depth 13 elapsed 400.99
+P1780 node 395 LP 400 cuts 62 gap_ndb 20725859 frac 64 depth 11 elapsed 432.5
+Traceback (most recent call last):
+  File "<EXPERIMENT>\scripts\opt_bound.py", line 173, in <module>
+    ids=np.where(violations>1.e-5)[0]
+  File "<EXPERIMENT>\scripts\opt_bound.py", line 157, in prove
+    out['infeasible']='positive separation'
+  File "<EXPERIMENT>\scripts\opt_bound.py", line 155, in node
+    out,_=pricing(b,np.zeros(b.n,dtype=np.int64),keep,B,rhs,lam)
+  File "<EXPERIMENT>\scripts\opt_bound.py", line 155, in node
+    out,_=pricing(b,np.zeros(b.n,dtype=np.int64),keep,B,rhs,lam)
+  File "<EXPERIMENT>\scripts\opt_bound.py", line 155, in node
+    out,_=pricing(b,np.zeros(b.n,dtype=np.int64),keep,B,rhs,lam)
+  [Previous line repeated 3 more times]
+  File "<EXPERIMENT>\scripts\opt_bound.py", line 154, in node
+    lam=np.zeros(len(rhs));lam[ids]=aux.ineqlin.marginals
+  File "<EXPERIMENT>\scripts\opt_bound.py", line 155, in node
+    out,_=pricing(b,np.zeros(b.n,dtype=np.int64),keep,B,rhs,lam)
+  File "<EXPERIMENT>\scripts\opt_bound.py", line 154, in node
+    lam=np.zeros(len(rhs));lam[ids]=aux.ineqlin.marginals
+  File "<EXPERIMENT>\scripts\opt_bound.py", line 155, in node
+    out,_=pricing(b,np.zeros(b.n,dtype=np.int64),keep,B,rhs,lam)
+  File "<EXPERIMENT>\scripts\opt_bound.py", line 155, in node
+    out,_=pricing(b,np.zeros(b.n,dtype=np.int64),keep,B,rhs,lam)
+  File "<EXPERIMENT>\scripts\opt_bound.py", line 155, in node
+    out,_=pricing(b,np.zeros(b.n,dtype=np.int64),keep,B,rhs,lam)
+  File "<EXPERIMENT>\scripts\opt_bound.py", line 115, in node
+    if p==0:
+RuntimeError: node limit

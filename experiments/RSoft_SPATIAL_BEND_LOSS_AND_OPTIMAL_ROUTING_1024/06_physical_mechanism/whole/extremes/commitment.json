@@ -1,0 +1,91 @@
+{
+  "utc": "2026-12-12T21:43:50+00:00",
+  "commitment": {
+    "select": "argmax predicted M/F/U spread and worst M/F/U fundamental on Z1778 only",
+    "development": "610 M native already inspected. Stress selection, no new independent model training.",
+    "input_predictions": "4cf18274e7c88ebc27588a40221596b0a7119ea8a4668a65814089726d02de0a",
+    "screen_sha256": "97e53748c3959ed8f0a67f4fe552e50eb059150b5f703644ff75a329db0598d9",
+    "designs": "e00e32661db2e1190a7823bd810296edfd4292d4a6fa3685d594d68dcc0a8598",
+    "new_designs": [
+      {
+        "name": "A",
+        "tier": "extremeU",
+        "design_sha256": "518f916389526ecfd937942bee1cf8662e041662d1b31b41af010b8670065d75"
+      },
+      {
+        "name": "LZ1778_118",
+        "tier": "extremeM",
+        "design_sha256": "e6e27927de2cac40d73387659c1ee3c4bebec27b03623f79dd30f5b9136dfa0c"
+      },
+      {
+        "name": "LZ1778_118",
+        "tier": "extremeU",
+        "design_sha256": "2845eb9a38f04a1a7feae445ac1ea7bc89b45223c905b9e6f7fc30a6e6319cbe"
+      },
+      {
+        "name": "LZ1778_610",
+        "tier": "extremeU",
+        "design_sha256": "926b3877f5b765ac8a9527827f302b9a5b8dd0a1492f0dbd57cb1a8247b5a6fe"
+      },
+      {
+        "name": "LZ1778_118",
+        "tier": "extremeF",
+        "design_sha256": "e42d03620bf35c94595144145b08f0edb93c05ba1ee7c3ba80cfea87033bc098"
+      }
+    ],
+    "reuse": [
+      "historyM and historyF 610",
+      "historyM and historyF common straight"
+    ],
+    "device_predictions": [
+      {
+        "board": "Z1778",
+        "route_id": 118,
+        "scope": "fund",
+        "length_mm": 150.01005115635874,
+        "route_sha": "89059729119831681fed69c3b99c47147ff2dae792c17d2585d1a8cf65405585",
+        "sequence_sha": "695f07663a811b65ffad5f6442c52867ff6c55ca22dd92fb4ac0ac37b7741b65",
+        "M_db": 1.0766329837147925,
+        "F_db": 1.0735542088569794,
+        "U_db": 0.9156128430054082,
+        "range_db": 0.1610201407093843
+      },
+      {
+        "board": "Z1778",
+        "route_id": 610,
+        "scope": "fund",
+        "length_mm": 211.0235047305445,
+        "route_sha": "6ac1745ad57ae030a530588c28593a47d1e588316904492e620846869df40d5e",
+        "sequence_sha": "8eb7bb874bba65a42e38203befdf8591453f0bbab8e8ef44bd27f315a9d76992",
+        "M_db": 1.4325330269541883,
+        "F_db": 1.4319302388812547,
+        "U_db": 1.4053467745778512,
+        "range_db": 0.027186252376337094
+      },
+      {
+        "board": "Z1778",
+        "route_id": 118,
+        "scope": "guided",
+        "length_mm": 150.01005115635874,
+        "route_sha": "89059729119831681fed69c3b99c47147ff2dae792c17d2585d1a8cf65405585",
+        "sequence_sha": "695f07663a811b65ffad5f6442c52867ff6c55ca22dd92fb4ac0ac37b7741b65",
+        "M_db": 1.0046183332466954,
+        "F_db": 1.001822012686759,
+        "U_db": 0.8689217416814465,
+        "range_db": 0.13569659156524883
+      },
+      {
+        "board": "Z1778",
+        "route_id": 610,
+        "scope": "guided",
+        "length_mm": 211.0235047305445,
+        "route_sha": "6ac1745ad57ae030a530588c28593a47d1e588316904492e620846869df40d5e",
+        "sequence_sha": "8eb7bb874bba65a42e38203befdf8591453f0bbab8e8ef44bd27f315a9d76992",
+        "M_db": 1.3763286170855316,
+        "F_db": 1.3757067237618885,
+        "U_db": 1.3486612683504666,
+        "range_db": 0.027667348735064934
+      }
+    ]
+  }
+}

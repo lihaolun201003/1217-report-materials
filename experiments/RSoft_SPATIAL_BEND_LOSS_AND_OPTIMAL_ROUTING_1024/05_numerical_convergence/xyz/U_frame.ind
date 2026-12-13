@@ -1,0 +1,199 @@
+launch_pathway = 1
+launch_type = LAUNCH_FILE
+launch_file = basis0.dat
+sim_tool = ST_BEAMPROP
+dimension = 3
+eim = 0
+structure = STRUCT_CHANNEL
+profile_type = PROF_STEPINDEX
+free_space_wavelength = 1.31
+background_index = 1.5
+delta = 0.0065
+width = 7
+height = 7
+alpha = 0
+background_alpha = 0
+grid_size = 0.2
+grid_size_y = 0.2
+boundary_min = -24.0
+boundary_max = 24.0
+boundary_min_y = -24.0
+boundary_max_y = 24.0
+vector = 0
+step_size = 0.5
+bc_type = BC_STBC
+scheme = SCHEME_CN
+field_output_format = OUTPUT_AMP_PHASE_3D
+monitor_output = 1
+pade_order = 1
+pade_order_denominator = 0
+slice_display_mode = DISPLAY_CONTOURMAPXZ
+slice_step_size = 50
+slice_output_format = OUTPUT_NONE
+slice_output_both = 1
+
+user_profile 1
+	type = UF_EXPRESSION
+	expression = (-0.323564310535354)*x+(-0.372348543405481)*y
+end user_profile
+
+
+user_profile 2
+	type = UF_EXPRESSION
+	expression = (-0.324378672662302)*x+(0.371639311093762)*y
+end user_profile
+
+
+user_profile 3
+	type = UF_EXPRESSION
+	expression = (0.322748397723614)*x+(0.373055991233544)*y
+end user_profile
+
+
+user_profile 4
+	type = UF_EXPRESSION
+	expression = (0.325191480201619)*x+(-0.370928297697389)*y
+end user_profile
+
+
+segment 1
+	begin.x = 0
+	begin.y = 0
+	begin.z = 0.000000000000
+	end.x = 0
+	end.y = 0
+	end.z = 4187.933505924994
+end segment
+
+
+segment 2
+	begin.x = 0
+	begin.y = 0
+	begin.z = 100.000000000000
+	end.x = 0
+	end.y = 0
+	end.z = 1096.983376481249
+	profile_type = PROF_USER_1
+	combine_mode = COMBINE_ADD
+	begin.width = 64.0
+	end.width = 64.0
+	begin.height = 64.0
+	end.height = 64.0
+end segment
+
+
+segment 3
+	begin.x = 0
+	begin.y = 0
+	begin.z = 1096.983376481249
+	end.x = 0
+	end.y = 0
+	end.z = 2093.966752962497
+	profile_type = PROF_USER_2
+	combine_mode = COMBINE_ADD
+	begin.width = 64.0
+	end.width = 64.0
+	begin.height = 64.0
+	end.height = 64.0
+end segment
+
+
+segment 4
+	begin.x = 0
+	begin.y = 0
+	begin.z = 2093.966752962497
+	end.x = 0
+	end.y = 0
+	end.z = 3090.950129443746
+	profile_type = PROF_USER_3
+	combine_mode = COMBINE_ADD
+	begin.width = 64.0
+	end.width = 64.0
+	begin.height = 64.0
+	end.height = 64.0
+end segment
+
+
+segment 5
+	begin.x = 0
+	begin.y = 0
+	begin.z = 3090.950129443746
+	end.x = 0
+	end.y = 0
+	end.z = 4087.933505924994
+	profile_type = PROF_USER_4
+	combine_mode = COMBINE_ADD
+	begin.width = 64.0
+	end.width = 64.0
+	begin.height = 64.0
+	end.height = 64.0
+end segment
+
+
+pathway 1
+	1
+end pathway
+
+
+
+
+monitor 1
+	pathway = 1
+	monitor_type = MONITOR_FILE_POWER
+	monitor_mode = 0
+	monitor_tilt = 1
+	monitor_file = basis0.dat
+end monitor
+
+
+monitor 2
+	pathway = 0
+	monitor_type = MONITOR_TOTAL_POWER
+	monitor_mode = 0
+	monitor_tilt = 0
+end monitor
+
+
+monitor 3
+	pathway = 1
+	monitor_type = MONITOR_FILE_POWER
+	monitor_mode = 1
+	monitor_tilt = 1
+	monitor_file = basis1.dat
+end monitor
+
+
+monitor 4
+	pathway = 1
+	monitor_type = MONITOR_FILE_POWER
+	monitor_mode = 2
+	monitor_tilt = 1
+	monitor_file = basis2.dat
+end monitor
+
+
+monitor 5
+	pathway = 1
+	monitor_type = MONITOR_FILE_PHASE
+	monitor_mode = 0
+	monitor_tilt = 1
+	monitor_file = basis0.dat
+end monitor
+
+
+monitor 6
+	pathway = 1
+	monitor_type = MONITOR_FILE_PHASE
+	monitor_mode = 1
+	monitor_tilt = 1
+	monitor_file = basis1.dat
+end monitor
+
+
+monitor 7
+	pathway = 1
+	monitor_type = MONITOR_FILE_PHASE
+	monitor_mode = 2
+	monitor_tilt = 1
+	monitor_file = basis2.dat
+end monitor

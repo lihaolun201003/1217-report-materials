@@ -1,0 +1,77 @@
+catalogue and cliques verified 62871 15438 1394420792
+reduced problem 1532 437 198 nonzero 34062
+visited 1 depth 0 gap 1123355.21658668 LP frac 24 active 1532 prices 0 wall 0.05
+visited 2 depth 1 gap -18777948.10328569 LP frac 18 active 1531 prices 0 wall 0.06
+visited 3 depth 1 gap 448883.63474312 LP frac 34 active 1531 prices 1 wall 0.07
+visited 4 depth 2 gap 430257.83127996 LP frac 36 active 1102 prices 2 wall 0.07
+visited 5 depth 3 gap -569935.5817721 LP frac 20 active 1101 prices 2 wall 0.08
+visited 6 depth 3 gap 153298.77372789 LP frac 20 active 1101 prices 3 wall 0.08
+visited 7 depth 4 gap 143042.61113542 LP frac 20 active 857 prices 4 wall 0.08
+visited 8 depth 5 gap 65818.2078796 LP frac 20 active 841 prices 5 wall 0.09
+visited 2000 depth 40 gap -163398.21070026 LP frac 10 active 588 prices 1509 wall 6.78
+visited 4000 depth 39 gap -7261.05974045 LP frac 10 active 552 prices 2971 wall 13.62
+visited 6000 depth 49 gap -141081494.99999943 LP frac 0 active 555 prices 4467 wall 20.14
+visited 8000 depth 27 gap 2803.69855205 LP frac 14 active 552 prices 5904 wall 26.27
+visited 10000 depth 31 gap -1700749.00150387 LP frac 12 active 600 prices 7399 wall 31.9
+visited 12000 depth 9 gap 56438.87341881 LP frac 16 active 698 prices 9029 wall 37.95
+visited 14000 depth 31 gap -139.51182176 LP frac 14 active 614 prices 10714 wall 43.47
+visited 16000 depth 28 gap -17989468.4524501 LP frac 8 active 652 prices 12276 wall 49.03
+visited 18000 depth 18 gap 20812.0809186 LP frac 16 active 667 prices 13930 wall 54.38
+visited 20000 depth 35 gap -18447.9708512 LP frac 4 active 479 prices 15691 wall 59.79
+visited 22000 depth 48 gap -13530.0689813 LP frac 12 active 596 prices 17295 wall 65.26
+visited 24000 depth 44 gap -120358.4723046 LP frac 12 active 613 prices 18949 wall 70.33
+Traceback (most recent call last):
+  File "<EXPERIMENT>\scripts\robust_tree.py", line 151, in <module>
+    execute(a.limit,a.heuristic,a.phase)
+  File "<EXPERIMENT>\scripts\robust_tree.py", line 139, in execute
+    tree=search.node(np.ones(search.n,bool),0)
+  File "<EXPERIMENT>\scripts\robust_tree.py", line 135, in node
+    right=s.node(no,depth+1)
+  File "<EXPERIMENT>\scripts\robust_tree.py", line 135, in node
+    right=s.node(no,depth+1)
+  File "<EXPERIMENT>\scripts\robust_tree.py", line 135, in node
+    right=s.node(no,depth+1)
+  [Previous line repeated 6 more times]
+  File "<EXPERIMENT>\scripts\robust_tree.py", line 134, in node
+    left=s.node(yes,depth+1)
+  File "<EXPERIMENT>\scripts\robust_tree.py", line 134, in node
+    left=s.node(yes,depth+1)
+  File "<EXPERIMENT>\scripts\robust_tree.py", line 134, in node
+    left=s.node(yes,depth+1)
+  File "<EXPERIMENT>\scripts\robust_tree.py", line 135, in node
+    right=s.node(no,depth+1)
+  File "<EXPERIMENT>\scripts\robust_tree.py", line 134, in node
+    left=s.node(yes,depth+1)
+  File "<EXPERIMENT>\scripts\robust_tree.py", line 135, in node
+    right=s.node(no,depth+1)
+  File "<EXPERIMENT>\scripts\robust_tree.py", line 135, in node
+    right=s.node(no,depth+1)
+  File "<EXPERIMENT>\scripts\robust_tree.py", line 135, in node
+    right=s.node(no,depth+1)
+  [Previous line repeated 5 more times]
+  File "<EXPERIMENT>\scripts\robust_tree.py", line 134, in node
+    left=s.node(yes,depth+1)
+  File "<EXPERIMENT>\scripts\robust_tree.py", line 135, in node
+    right=s.node(no,depth+1)
+  File "<EXPERIMENT>\scripts\robust_tree.py", line 135, in node
+    right=s.node(no,depth+1)
+  File "<EXPERIMENT>\scripts\robust_tree.py", line 135, in node
+    right=s.node(no,depth+1)
+  [Previous line repeated 15 more times]
+  File "<EXPERIMENT>\scripts\robust_tree.py", line 134, in node
+    left=s.node(yes,depth+1)
+  File "<EXPERIMENT>\scripts\robust_tree.py", line 134, in node
+    left=s.node(yes,depth+1)
+  File "<EXPERIMENT>\scripts\robust_tree.py", line 134, in node
+    left=s.node(yes,depth+1)
+  [Previous line repeated 1 more time]
+  File "<EXPERIMENT>\scripts\robust_tree.py", line 135, in node
+    right=s.node(no,depth+1)
+  File "<EXPERIMENT>\scripts\robust_tree.py", line 135, in node
+    right=s.node(no,depth+1)
+  File "<EXPERIMENT>\scripts\robust_tree.py", line 135, in node
+    right=s.node(no,depth+1)
+  [Previous line repeated 1 more time]
+  File "<EXPERIMENT>\scripts\robust_tree.py", line 131, in node
+    assert active[split] and active[group].sum()>1
+AssertionError
