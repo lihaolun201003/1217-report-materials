@@ -1,0 +1,99 @@
+{
+  "target": "bpm_whole_Z1778_118_F",
+  "before": {
+    "state": "RUNNING",
+    "start_epoch": 1797685488.99613
+  },
+  "after": {
+    "state": "RUNNING",
+    "start_epoch": 1797685488.99613
+  },
+  "registered": "2026-12-19T13:09:55.431681+00:00",
+  "phase": "RUNNING before terminal result",
+  "preregistration": "late. M and U direct results already known, plus independent F and two short controls. No target monitor, terminal field or target progress used to fit F.",
+  "tolerance_db": 0.005,
+  "scopes": [
+    "fund",
+    "guided"
+  ],
+  "primary": "affine_arc",
+  "terminal_transfer": "same 32nd-order square-root transfer, M-calibrated differential response",
+  "held_out": "F only",
+  "negative_control": "unchanged M",
+  "reference_sha": "9b0085285e171a370a8069598654477c9be861f990aad11a0577f07293734ad4",
+  "ruler_row": 300420,
+  "ruler_db": {
+    "fund": 6.123595366291966e-05,
+    "guided": 6.123595366291966e-05
+  },
+  "observed_old": {
+    "label": "BP2020.03_M",
+    "cut_um": "146221",
+    "cut_0": "0.969447",
+    "cut_y": "0.02082602",
+    "cut_guided": "0.9902730200000003",
+    "Y_at_cut_deg": "3.045800000152667",
+    "fund_excess_db": "0.32683497103156944",
+    "guided_excess_db": "0.25667627810687693",
+    "source": "e302c7cb5ec23383987f25eacf0a6cdbe4638ebf66ea4fe67419cadcfebe5130"
+  },
+  "observed_controls": [
+    {
+      "label": "FFT_F",
+      "source": "137105043e7da706ce87eea0f94ee8e3e077e9cf0e52df2e1e4a730d83356b37"
+    },
+    {
+      "label": "FFT_U",
+      "source": "2db4aa968de0ff6a9aa04abdf6817ab2f6697f100226f2eabea2f8d27eb31d65"
+    },
+    {
+      "label": "FFT_M",
+      "source": "f981656ded7efb772b24fa73ed15ce1f2a8719bbaf0ac88f8939422b6de206c5"
+    },
+    {
+      "label": "BP2020.03_U",
+      "source": "dbd45791aeb2ab9f161de97a44fdd370e6aa3e9d4a18d346734e3b5b134ba9e1"
+    },
+    {
+      "label": "BP2020.03_M",
+      "source": "e302c7cb5ec23383987f25eacf0a6cdbe4638ebf66ea4fe67419cadcfebe5130"
+    },
+    {
+      "label": "BP2020.03_M",
+      "source": "e302c7cb5ec23383987f25eacf0a6cdbe4638ebf66ea4fe67419cadcfebe5130"
+    },
+    {
+      "label": "BP2020.03_M",
+      "source": "e302c7cb5ec23383987f25eacf0a6cdbe4638ebf66ea4fe67419cadcfebe5130"
+    },
+    {
+      "label": "BP2020.03_M",
+      "source": "e302c7cb5ec23383987f25eacf0a6cdbe4638ebf66ea4fe67419cadcfebe5130"
+    },
+    {
+      "label": "BP2020.03_M",
+      "source": "e302c7cb5ec23383987f25eacf0a6cdbe4638ebf66ea4fe67419cadcfebe5130"
+    }
+  ],
+  "source": {
+    "07_COMPLETE_ROUTE_PROPAGATION/jobs/whole_Z1778_118_F/case.json": "3c7c0e0835ff851145146031f322bce2bec584006fc794c6ed8227bcb8a7d703",
+    "07_COMPLETE_ROUTE_PROPAGATION/jobs/whole_Z1778_118_F/design.ind": "e42d03620bf35c94595144145b08f0edb93c05ba1ee7c3ba80cfea87033bc098",
+    "07_COMPLETE_ROUTE_PROPAGATION/phase118/beat_variation.csv": "dc1ebbcc062ff022df75017c844c3fbb624f5ef77ad800f263c100623b8c8454",
+    "07_COMPLETE_ROUTE_PROPAGATION/terminal_models/32/modal_response.csv": "625f316f387dd0c630d66cc9a21bdd6a042c15a594248beba4a47403b2957690",
+    "07_COMPLETE_ROUTE_PROPAGATION/reference_audit/predictions.csv": "4284957f20edc3bd2fa06586ed83ca5d01de0b936d7e918e68476a5dc308af76",
+    "07_COMPLETE_ROUTE_PROPAGATION/phase118/joint/launch.csv": "a01de69cf8e2e9ac1f3b0132815f5464beee23e133a99322582284961d03f9a2",
+    "07_COMPLETE_ROUTE_PROPAGATION/phase118/joint/stations.csv": "cbd38b4fe5ff49b6edbb6020c42558a9dbd5cad358cc1752c71c4848e02dde3a",
+    "06_SPATIAL_BEND_CONVERGENCE/beat118_joint.py": "15fd2e457b2bba75f566143af3204dfd749bfa1da74083c1dbd1ae20ae0e5c3a",
+    "06_SPATIAL_BEND_CONVERGENCE/freeze_118F.py": "30c48baf8b2ee640ee9b2ddb6e3b24b7637080225bfb90333f781587272a10bc"
+  },
+  "files": {
+    "calibration.csv": "a01de69cf8e2e9ac1f3b0132815f5464beee23e133a99322582284961d03f9a2",
+    "predictions.csv": "fd7db9267ab91c771847663024b1e8051240a65d384ac728ce71960fe11d1fd1",
+    "slopes.csv": "76b7240d03a9d21958c9c54678384f1921e3bcbc1a642d5eb5ddd58979722f11",
+    "states.csv": "3d8a49547dd00e80d48d28e0d4752b444c23e7a096a4e8c78e37464c71a17a9d",
+    "stations.csv": "0e69f65c962ce45eb99ca0845b57e9d6442a2320f5554af3dbbe567d10d76dd7"
+  },
+  "angles": "Y phase relative to fundamental in degrees, z=146221 um",
+  "conditions": "Nominal M and F have the same transverse pitch, half-width and source. U is a retrospective grid challenge. Hold pre-cut guided power and use two measured straight slopes. Across the 62 um arc retain M generated ratio and propagate only the input perturbation with the M straight slope. No fit to the target or U.",
+  "interpretation": "This is an after-start physical extrapolation. M and U use a different native release. The propagation charge is applied once to the physical length only."
+}

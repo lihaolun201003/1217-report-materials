@@ -1,0 +1,5 @@
+﻿id,status,evidence,reason
+cuop_same_Z2177_MW_active,CONVERGED,cuda_arithmetic.csv,仅测试同一离散算子的 CPU/GPU 算术一致性。保留对末端残差场与入射场的两种误差。
+cuop_same_Z1778_F_blank,CONVERGED,cuda_arithmetic.csv,仅测试同一离散算子的 CPU/GPU 算术一致性。保留对末端残差场与入射场的两种误差。
+cuop_wide_Z2177_FW_active,PARTIALLY_VALIDATED,cuda_stations.csv,同一离散开边界，独立标量。接收末端背景与±50 μm 位置扰动。共行面另列。
+cuop_wide_Z2177_FW_blank,PARTIALLY_VALIDATED,cuda_stations.csv,同一离散开边界，独立标量。接收末端背景与±50 μm 位置扰动。共行面另列。

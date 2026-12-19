@@ -1,0 +1,20 @@
+{
+  "key": "F12_skew",
+  "script": "controls.py",
+  "hashes": {
+    "code": "7df4e03d687b357b57b87af0d5b7406f8c325ef609a514f2432c8d22fa9cc735",
+    "library": "f072844ed26db96abcf604c17a3d7d79a8cd4aca0426d545a63fc515465063cf",
+    "observations": "7b5f51f5526b8ba04929ef463078542c74d14769137058fce802be5156241fa2"
+  },
+  "files": {
+    "F12_skew.pdf": "908943d554d4dc3933bcd512aca4260520fcc193b526800fee05ca52830d3d33",
+    "F12_skew.png": "40adf05938892d83ca43fa03a2ebb9efe4dadbca75b8ca777414f5e7d32846b4",
+    "F12_skew.svg": "c21504232c957f388e20ca321815f52d2ddf51ef3364a6e2461834bbe324bb22",
+    "sources/F12_skew/finite_O2.csv": "4ab5b24cd81027c9557342993c289d8dbe7b710d54361624d5a59404d703363e",
+    "sources/F12_skew/ideal.csv": "7361c82f2dd324888fe24c6233495c8f12f24ea0c7ca82cc5ebb2d9661eda598"
+  },
+  "subject": "有限倾角与局部积分截断敏感性",
+  "scope": "左图为最短中心距 50 μm、1% 奇模功率的标量直段试件，省去未通过数值筛查的读数。右图为 O2 实际入口和后程条件下的六个局部定向子域。标记分别采用受芯和源芯体积分，间距表示对有限端面选择的敏感性。右图所有读数均未获绝对串扰认证。",
+  "inputs": "04_INTERLAYER_COUPLING/skew/survey/summary.csv, skew/bare_O2/summary.csv",
+  "at": "2026-12-19T19:41:00"
+}

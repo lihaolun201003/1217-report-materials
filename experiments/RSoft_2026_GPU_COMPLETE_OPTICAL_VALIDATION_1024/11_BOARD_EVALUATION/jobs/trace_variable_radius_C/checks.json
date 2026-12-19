@@ -1,0 +1,16 @@
+{
+  "board": "variable_radius",
+  "tier": "C",
+  "directed": 190,
+  "panels": 12071,
+  "quadrature_stations": 70806,
+  "maximum_yaw_deg": 14.525878653083357,
+  "peak_absolute_odd_amplitude": 0.06476337599115353,
+  "largest_gap_sampling_um": 0.0012322396906512267,
+  "seconds": 1.6437489000018104,
+  "normalization": "first-order local matrix, equal-family transfer with axial phase and transported odd basis. Incoming and suffix fields at nearest station.",
+  "phase": "exp(+i beta (source relative station - receiver relative station)), receiver view is negative conjugate transpose of reverse source view",
+  "radial": "20 um raised cosine taper ending at 140, 180 or 220 um. No far clamp. Charts stop at first resolved outer crossing.",
+  "no_claim": "no cross-family or tilt within core, no radiation, no station-dependent modal evolution, no endpoint reflection, no unobserved neighbors",
+  "absolute_valid": false
+}

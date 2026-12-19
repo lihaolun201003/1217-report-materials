@@ -1,0 +1,24 @@
+{
+  "boards": [
+    "Z1778",
+    "Z2177",
+    "O2"
+  ],
+  "grids": "C",
+  "bases": [
+    28
+  ],
+  "nominal": "C h28w, 180 um window",
+  "directed": 1298,
+  "numerical_rows": 3,
+  "two_chart_internal": 0,
+  "draws": 4096,
+  "seed": 20261219,
+  "screening": "Latest grid, listed modal bases, both 140/220 tapers and opposite integration chart within 1 dB. Each complex difference below sqrt(0.1) times nominal norm. Requires at least two meshes and two bases.",
+  "status": "No numerical proxy is counted as a measured background. Conditional internal screens only.",
+  "scope": "Means and quantiles over receivers with at least one qualifying source, power sums and quantiles evaluated before converting to dB. Contrasts are second minus first.",
+  "phases": "One random phase per source, jointly assigned across the covered receiver ports and both integration charts. Optimized phases are receiver-specific.",
+  "missing": "phase calibration across devices, nonoverlapping neighborhoods, nonorthogonal cuts, all omitted pairs, depletion, radiation, reflection, polarization and measured background",
+  "elapsed_seconds": 9.798519600000873,
+  "absolute_valid": false
+}

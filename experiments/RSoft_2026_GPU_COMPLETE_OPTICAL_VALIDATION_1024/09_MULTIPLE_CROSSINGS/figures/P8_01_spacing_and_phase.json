@@ -1,0 +1,46 @@
+{
+  "caption": "正向标量 U 档，基模入射。上排给出两处相邻交叉的间距扫描，空心标记为实际间距。下排仅在切面改变奇 x 模相位，其余场量保留或投影。ΔL 为联合插损减去两项独立插损，灰带为 ±0.005 dB。相位处理是数值诊断。",
+  "details": {
+    "G": {
+      "event_pair": "535 / 542",
+      "guided_db": -0.004353444569329152,
+      "job": "p8_fft_GU_e",
+      "maximum_fund_db": 0.08805541665095838,
+      "minimum_fund_db": -0.08280455739593845,
+      "n_spacing_samples": 851,
+      "nominal_fund_db": -0.06338217706753412,
+      "nominal_um": 1825.8045935472182,
+      "phase_samples": 72
+    },
+    "V": {
+      "event_pair": "366 / 369",
+      "guided_db": 0.009733322160013833,
+      "job": "p8_fft_VU_e",
+      "maximum_fund_db": 0.04822340709012225,
+      "minimum_fund_db": -0.044904812370241236,
+      "n_spacing_samples": 851,
+      "nominal_fund_db": 0.03490661005110759,
+      "nominal_um": 1231.7522160073756,
+      "phase_samples": 72
+    }
+  },
+  "frozen_tables": {
+    "fft_spacing_samples.csv.gz": "figures/data/565b2f7c984cce4a_fft_spacing_samples.csv.gz",
+    "midpoint_interference.csv": "figures/data/3e5b83c623b25005_midpoint_interference.csv",
+    "midpoint_phase_diagnostics.csv.gz": "figures/data/ad58ac572a169425_midpoint_phase_diagnostics.csv.gz"
+  },
+  "matplotlib": "3.10.9",
+  "name": "P8_01_spacing_and_phase",
+  "numpy": "2.2.6",
+  "plot_script_sha": "0921c95a7823d35ff1011a2da89a626067b635fe1fffbd1b07df2f28b4cd85bb",
+  "products": {
+    "figures/P8_01_spacing_and_phase.pdf": "385d0d7d5a10bbdb04e977b3f1fa6e58d2b8d59fb6e07d5571ebc8c2db7de33b",
+    "figures/P8_01_spacing_and_phase.png": "dbe130c33c8ddc5e0c593bd8f759bb4531fc3573bbbd6f313769db81d9a1c8be",
+    "figures/P8_01_spacing_and_phase.svg": "3005998a28796e41688a8c861747dcae306bd937ba6ac4fb4b08cd59842ca97f"
+  },
+  "sources": {
+    "fft_spacing_samples.csv.gz": "565b2f7c984cce4a81f1eb1e474ed33e18d97c0dd4cf5ed039e55c0580a6bafc",
+    "midpoint_interference.csv": "3e5b83c623b2500576fef94ed68c07a324cf7a28bd106bdb22d9c91ea24b010d",
+    "midpoint_phase_diagnostics.csv.gz": "ad58ac572a16942501127a57d4d69f0a03aba76c9a972a99bb9d36559614f443"
+  }
+}

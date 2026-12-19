@@ -1,0 +1,83 @@
+{
+  "stopped_queues": 32,
+  "plan_references": 1733,
+  "unique_original_plan_targets": 1577,
+  "states": {
+    "prior_attempt_no_retry": 616,
+    "in_flight_before_stop": 14,
+    "cancelled_unstarted": 947
+  },
+  "cancelled_queue_references": 1064,
+  "cancelled_by_series": {
+    "beam_mode": 875,
+    "extremes": 2,
+    "matched_history": 26,
+    "oriented": 20,
+    "exposure_checks": 10,
+    "lab": 7,
+    "exit_control": 7
+  },
+  "cancelled_by_tier": {
+    "F": 147,
+    "isolated": 80,
+    "sweep": 136,
+    "adaptive": 51,
+    "sweepF": 41,
+    "route": 11,
+    "routeF": 3,
+    "M": 57,
+    "repeat": 10,
+    "X": 25,
+    "law149": 3,
+    "law151": 3,
+    "lead50": 3,
+    "tight": 3,
+    "historyF": 1,
+    "ftbc": 7,
+    "U": 131,
+    "C": 131,
+    "Z": 19,
+    "pml5": 5,
+    "pml75": 5,
+    "pmlWide": 5,
+    "extremeU": 1,
+    "extremeF": 1,
+    "matchF": 7,
+    "matchM": 19,
+    "semiX": 4,
+    "semiY": 2,
+    "semiXU": 7,
+    "semiYU": 7,
+    "pad": 8,
+    "parity": 7,
+    "edges": 7
+  },
+  "cancelled_disposition": {
+    "new_run_required": 933,
+    "casefold_recovered": 3,
+    "retain_repeat": 10,
+    "share_reference": 1
+  },
+  "unique_design_hashes_all": 1551,
+  "unique_execution_ids_all": 1571,
+  "unique_execution_ids_cancelled": 946,
+  "independently_required_legacy_specs": 943,
+  "dependency_edges": 1514,
+  "comparison_edges": 279,
+  "all_acyclic": true,
+  "inflight_ended": 15,
+  "serial_inflight": [
+    "xt_1778/continuous_propagate_F_blank_0/a9279a6d60266f76/attempt-1797130121887569800"
+  ],
+  "primary_and_supplemental_pairs": 629,
+  "basis": "HISTORICAL_REPO\\experiments\\RSoft_OPTICAL_VALIDATION_PHASE3\\00_baseline_audit\\reference_fields",
+  "basis_sha256": {
+    "basis0.dat": "9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a",
+    "basis1.dat": "db61ef9d8dc0e5dab188da049b5a1f735bc2e810bfeec95741fd918a502caf83",
+    "basis2.dat": "7aadbbc33a691302f7f05c5062429569aaf3c0f247dd2d5a459903822768814d"
+  },
+  "legacy_solver_sha256": "9e92f837f1be16680619d24a1b5adb4b916fcbe2dc9ab07af6fc8596ef97e082",
+  "source_frozen_sha256": "271b5df83342d9a55730a96bf29084361a0e82d3db04c5968f931b306fff91ce",
+  "compressed_inputs_sha256": "c4c0074196326e602905bad1390c0e4523931eac2506e4bbbe700a242e2bd445",
+  "scope": "The historical source identities are not 2026 cache identities. \"Exact\" concerns recorded deck, arguments, threads, solver binary, basis and external field files only."
+}

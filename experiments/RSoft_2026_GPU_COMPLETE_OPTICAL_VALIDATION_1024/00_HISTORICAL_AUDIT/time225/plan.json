@@ -1,0 +1,80 @@
+{
+  "spec": {
+    "id": "audit_time225_tmn",
+    "lane": "post",
+    "cmd": [
+      "python",
+      "-B",
+      "../time225.py",
+      "--measure"
+    ],
+    "cwd": "00_HISTORICAL_AUDIT/time225",
+    "expects": [
+      "validation.json",
+      "windows.csv",
+      "port_gates.csv",
+      "derived_control_tmn_prefix.txt",
+      "derived_pair_tmn_prefix.txt"
+    ],
+    "priority": 15.0,
+    "ram": 170,
+    "threads": 1,
+    "timeout": 360,
+    "deps": [
+      "p1h_z_578b7d665d9b394",
+      "angf_71d9a0357c8f75a",
+      "p1h_z_d12b6ed5ee998fc",
+      "angf_e9e4445f6599737"
+    ]
+  },
+  "checks": [
+    {
+      "id": "p1h_z_578b7d665d9b394",
+      "role": "control",
+      "ct_um": 150,
+      "legacy_ind_sha": "39c107eb83da61ba9d97ba549e1f5ddc1e74ce4f102ec83b825e34733bc37695",
+      "requested_ind_sha": "6b5e419a5254c18d7bbb5d038c77a92bc4a656ad575481c8b2e40202485cdba7",
+      "fields_manifest_sha": "f26a693a195c32ddd48ef473b63167ceccad0f56ddcd53ffd4db2df577aa7788",
+      "source_ind_225_legacy_sha": "8b0ae6fd81145d89e3f1edbc3419b34af059881f4f5135675e58e25adf8f8826",
+      "source_ind_225_hypothetical_GL_sha": "d9488380e9e4ac1a3ca515d7aa016df0c2eb63fa685ce3f2986180d0c4b017a3",
+      "archived_225_monitor_sha": "b4444ab2f7e1f6e2bb0246a619e99e9963b63004f3684bb9ed50eefd0e74b4f0",
+      "active_dir": "08_CROSSING_ANGLE_RESEARCH/reconstructed/p1h/p1h_z_578b7d665d9b394"
+    },
+    {
+      "id": "angf_71d9a0357c8f75a",
+      "role": "control",
+      "ct_um": 300,
+      "legacy_ind_sha": "cbe31fd29281c3f0d16e16e09fd61d224962d0fc851dd09d8393f0c525a8735c",
+      "requested_ind_sha": "cb2fa5d6e9bd98ea7cd11fca60cf18e8a912aa62aaef3cff26c809ebdcf70b9c",
+      "fields_manifest_sha": "f26a693a195c32ddd48ef473b63167ceccad0f56ddcd53ffd4db2df577aa7788",
+      "source_ind_225_legacy_sha": "8b0ae6fd81145d89e3f1edbc3419b34af059881f4f5135675e58e25adf8f8826",
+      "source_ind_225_hypothetical_GL_sha": "d9488380e9e4ac1a3ca515d7aa016df0c2eb63fa685ce3f2986180d0c4b017a3",
+      "archived_225_monitor_sha": "b4444ab2f7e1f6e2bb0246a619e99e9963b63004f3684bb9ed50eefd0e74b4f0",
+      "active_dir": "08_CROSSING_ANGLE_RESEARCH/declared/angf_71d9a0357c8f75a"
+    },
+    {
+      "id": "p1h_z_d12b6ed5ee998fc",
+      "role": "pair",
+      "ct_um": 150,
+      "legacy_ind_sha": "9ca3a1fc499a96a562af948e391584d5bc367b23fc017db7e38a4cad21b5a5c6",
+      "requested_ind_sha": "485a54a0d9ab950e4e98f9152f8a3cbfcc3b64eece9f7aa878c1bcbb57bbe3d5",
+      "fields_manifest_sha": "f26a693a195c32ddd48ef473b63167ceccad0f56ddcd53ffd4db2df577aa7788",
+      "source_ind_225_legacy_sha": "a623dd8a973241c67eaf8a97368ed866f421db84c76fdbf0402264f67996d36f",
+      "source_ind_225_hypothetical_GL_sha": "189325468724015e417463b78da0ceb9d5e94f41c6aa032ebef2e1038c79391f",
+      "archived_225_monitor_sha": "6a911181e4eb208df877637bc4959a9b3505b899e733ed835addc5965832d3e4",
+      "active_dir": "08_CROSSING_ANGLE_RESEARCH/reconstructed/p1h/p1h_z_d12b6ed5ee998fc"
+    },
+    {
+      "id": "angf_e9e4445f6599737",
+      "role": "pair",
+      "ct_um": 300,
+      "legacy_ind_sha": "907c2ae7c608b428eeb88ba4356e6e114d4865d609b856cc482336d354a8b686",
+      "requested_ind_sha": "8dc0e6d23060e810bfa693e13069b3c5f21b5f3e873122c890c1285455b0edbc",
+      "fields_manifest_sha": "f26a693a195c32ddd48ef473b63167ceccad0f56ddcd53ffd4db2df577aa7788",
+      "source_ind_225_legacy_sha": "a623dd8a973241c67eaf8a97368ed866f421db84c76fdbf0402264f67996d36f",
+      "source_ind_225_hypothetical_GL_sha": "189325468724015e417463b78da0ceb9d5e94f41c6aa032ebef2e1038c79391f",
+      "archived_225_monitor_sha": "6a911181e4eb208df877637bc4959a9b3505b899e733ed835addc5965832d3e4",
+      "active_dir": "08_CROSSING_ANGLE_RESEARCH/declared/angf_e9e4445f6599737"
+    }
+  ]
+}

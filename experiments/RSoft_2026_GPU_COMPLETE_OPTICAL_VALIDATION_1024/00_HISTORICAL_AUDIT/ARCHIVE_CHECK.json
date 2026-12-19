@@ -1,0 +1,254 @@
+{
+  "updated_utc": "2026-12-19T08:31:21+00:00",
+  "expected_groups": 8,
+  "completed_groups": 8,
+  "entries": 308954,
+  "observed_logical_bytes": 159294663158,
+  "matching": 308954,
+  "receipts": [
+    {
+      "label": "P1-4",
+      "started_utc": "2026-12-19T07:56:18+00:00",
+      "finished_utc": "2026-12-19T07:57:48+00:00",
+      "elapsed_s": 90.295,
+      "index": "WORKSPACE\\experiments\\RSoft_FINAL\\archive\\phase_file_sha256.csv",
+      "index_sha256": "96a481900b93298a275c23e335f3f468871bbb2ffcbdc3a6a026803bb2f49e05",
+      "result_sha256": "ed7bab0451764f357119323b5e8ec52a7f0c83b4a1cef32773102da88dcb34b9",
+      "entries": 28272,
+      "expected_logical_bytes": 9938926434,
+      "observed_logical_bytes": 9938926434,
+      "status": {
+        "ok": 28272
+      },
+      "groups": {
+        "1": {
+          "ok": 12561
+        },
+        "2": {
+          "ok": 4022
+        },
+        "3": {
+          "ok": 11033
+        },
+        "4": {
+          "ok": 656
+        }
+      }
+    },
+    {
+      "label": "P5",
+      "started_utc": "2026-12-19T07:57:48+00:00",
+      "finished_utc": "2026-12-19T08:00:32+00:00",
+      "elapsed_s": 164.397,
+      "index": "SOURCE_REPO\\experiments\\RSoft_OPTICAL_VALIDATION_PHASE5\\archive\\native_file_index.csv",
+      "index_sha256": "e6ba549d1e244f1ae7394155bdce700355f5b1d49b3d27c47974833cf399a298",
+      "result_sha256": "81a5701489925ad2ec1f352d14bbc79ed395e3f910679282153bb51e996bc4cf",
+      "entries": 32690,
+      "expected_logical_bytes": 12755541265,
+      "observed_logical_bytes": 12755541265,
+      "status": {
+        "ok": 32690
+      },
+      "groups": {
+        "B": {
+          "ok": 493
+        },
+        "D": {
+          "ok": 6344
+        },
+        "E": {
+          "ok": 335
+        },
+        "F": {
+          "ok": 96
+        },
+        "G": {
+          "ok": 789
+        },
+        "H": {
+          "ok": 1377
+        },
+        "I": {
+          "ok": 2587
+        },
+        "J": {
+          "ok": 1840
+        },
+        "K": {
+          "ok": 1377
+        },
+        "L": {
+          "ok": 3991
+        },
+        "P": {
+          "ok": 13461
+        }
+      }
+    },
+    {
+      "label": "crossing",
+      "started_utc": "2026-12-19T08:00:32+00:00",
+      "finished_utc": "2026-12-19T08:01:55+00:00",
+      "elapsed_s": 82.285,
+      "index": "HISTORICAL_REPO\\experiments\\RSoft_CROSSING_ANGLE_CONVERGENCE\\evidence\\native_file_inventory.csv",
+      "index_sha256": "b9aed5c6f72f1418e4dadcd81bed9795429a52c172501e6ae75aa684c8e1e6fa",
+      "result_sha256": "2ff36a6bb6ee3135b2a4ce1b102b3fff6ed55eca54b182e6a574960f0718da56",
+      "entries": 16696,
+      "expected_logical_bytes": 7393740315,
+      "observed_logical_bytes": 7393740315,
+      "status": {
+        "ok": 16696
+      },
+      "groups": {
+        "p0": {
+          "ok": 4153
+        },
+        "p1": {
+          "ok": 5238
+        },
+        "p2": {
+          "ok": 7046
+        },
+        "p3": {
+          "ok": 97
+        },
+        "p3-prepared": {
+          "ok": 3
+        },
+        "p4-prepared": {
+          "ok": 159
+        }
+      }
+    },
+    {
+      "label": "sp3d-native",
+      "started_utc": "2026-12-19T08:01:55+00:00",
+      "finished_utc": "2026-12-19T08:06:57+00:00",
+      "elapsed_s": 302.39,
+      "index": "HISTORICAL_REPO\\experiments\\RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024\\evidence\\native_files.csv.gz",
+      "index_sha256": "6e34b9fc68a239367d437a6d409cc301a677a1bce725adbd656b3fa6eaa1b2a8",
+      "result_sha256": "4d67a95b307fa7fd5009dd71e1d5402de7ca11804cf875cb3f1db55ffa92d67c",
+      "entries": 51521,
+      "expected_logical_bytes": 18489429710,
+      "observed_logical_bytes": 18489429710,
+      "status": {
+        "ok": 51521
+      },
+      "groups": {
+        "native": {
+          "ok": 51521
+        }
+      }
+    },
+    {
+      "label": "sp3d-prior",
+      "started_utc": "2026-12-19T08:29:55+00:00",
+      "finished_utc": "2026-12-19T08:31:21+00:00",
+      "elapsed_s": 85.812,
+      "index": "HISTORICAL_REPO\\experiments\\RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024\\00_baseline_audit\\file_index.csv",
+      "index_sha256": "629d8f20a47d40a13b9d4140439e2bc03307bbdac06aab3b2312b7f73d2377c5",
+      "result_sha256": "416e8cf3514eac7d84ee379b2a644f8a42ce12829620e042bd22f93aa0af45ec",
+      "entries": 21790,
+      "expected_logical_bytes": 1841530893,
+      "observed_logical_bytes": 1841530893,
+      "status": {
+        "ok": 21790
+      },
+      "groups": {
+        "INCLINED_TURNS_1024": {
+          "ok": 130
+        },
+        "LOSS_AWARE_NATIVE_3D_ROUTING_1024": {
+          "ok": 3712
+        },
+        "RSoft_CROSSING_ANGLE_CONVERGENCE": {
+          "ok": 8356
+        },
+        "RSoft_FINAL": {
+          "ok": 137
+        },
+        "RSoft_OPTICAL_VALIDATION_1024": {
+          "ok": 4
+        },
+        "RSoft_OPTICAL_VALIDATION_PHASE2": {
+          "ok": 1692
+        },
+        "RSoft_OPTICAL_VALIDATION_PHASE3": {
+          "ok": 5428
+        },
+        "RSoft_OPTICAL_VALIDATION_PHASE4": {
+          "ok": 429
+        },
+        "RSoft_OPTICAL_VALIDATION_PHASE5": {
+          "ok": 1097
+        },
+        "ZERO_CROSSING_1024": {
+          "ok": 359
+        },
+        "variable_bend_radius_1024": {
+          "ok": 446
+        }
+      }
+    },
+    {
+      "label": "sp3d-release",
+      "started_utc": "2026-12-19T08:08:45+00:00",
+      "finished_utc": "2026-12-19T08:09:02+00:00",
+      "elapsed_s": 16.134,
+      "index": "HISTORICAL_REPO\\experiments\\RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024\\SHA256SUMS.txt",
+      "index_sha256": "12250d495342b172d660f85d84315579d4e2135007991af2935d2e26c5c1105c",
+      "result_sha256": "c32c626b9c51a14ff0ac2f701337c930866bd64269844fd38595511fdd252c80",
+      "entries": 3092,
+      "expected_logical_bytes": 640307986,
+      "observed_logical_bytes": 640307986,
+      "status": {
+        "ok": 3092
+      },
+      "groups": {
+        "spatial": {
+          "ok": 3092
+        }
+      }
+    },
+    {
+      "label": "sp3d-supplemental",
+      "started_utc": "2026-12-19T08:09:02+00:00",
+      "finished_utc": "2026-12-19T08:09:02+00:00",
+      "elapsed_s": 0.061,
+      "index": "HISTORICAL_REPO\\experiments\\RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024\\evidence\\supplemental_inventory.csv",
+      "index_sha256": "7adf10ccf39ceb32f0637582098978ba44994b1a046832b855d1dae122197b88",
+      "result_sha256": "3453d4d3892a206fdb91bda948766c1e8d0286d89a7008d0a718605143db2a77",
+      "entries": 6,
+      "expected_logical_bytes": 7905515,
+      "observed_logical_bytes": 7905515,
+      "status": {
+        "ok": 6
+      },
+      "groups": {
+        "supplemental": {
+          "ok": 6
+        }
+      }
+    },
+    {
+      "label": "sp3d-auxiliary",
+      "started_utc": "2026-12-19T08:09:02+00:00",
+      "finished_utc": "2026-12-19T08:29:07+00:00",
+      "elapsed_s": 1205.246,
+      "index": "HISTORICAL_REPO\\experiments\\RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024\\evidence\\auxiliary_files.csv.gz",
+      "index_sha256": "728f89d6989546aa1c202583a45705df3f2d1b3315d92db9a384ba69489a0324",
+      "result_sha256": "203e8aa266c3b039ecf57ccc108270f2a1f161692141e920a542494900067ad6",
+      "entries": 154887,
+      "expected_logical_bytes": 108227281040,
+      "observed_logical_bytes": 108227281040,
+      "status": {
+        "ok": 154887
+      },
+      "groups": {
+        "auxiliary": {
+          "ok": 154887
+        }
+      }
+    }
+  ]
+}

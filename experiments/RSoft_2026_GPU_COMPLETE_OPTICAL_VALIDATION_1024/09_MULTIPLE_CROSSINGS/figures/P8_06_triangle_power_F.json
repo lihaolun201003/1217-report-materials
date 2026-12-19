@@ -1,0 +1,57 @@
+{
+  "caption": "三角交叉群中三个入射方向的沿程损耗和相加偏差。独立正向标量模型，F 档。每个方向保留两支臂在主路之外相交的第三个顶点。竖线仅标出主路两个交点。左列基模相对附加损耗，右列基模与导模相加误差。",
+  "details": {
+    "cases": {
+      "559": {
+        "distance_um": 52.04985026898794,
+        "events": [
+          690,
+          684
+        ],
+        "fund_delta_db": -0.0004783086358301006,
+        "guided_delta_db": -0.0013252269004916488,
+        "samples": 897
+      },
+      "744": {
+        "distance_um": 87.05859216873068,
+        "events": [
+          720,
+          684
+        ],
+        "fund_delta_db": -0.017985441001578346,
+        "guided_delta_db": -0.020338163585845566,
+        "samples": 1037
+      },
+      "980": {
+        "distance_um": 67.65096683180309,
+        "events": [
+          720,
+          690
+        ],
+        "fund_delta_db": -0.010995508807477308,
+        "guided_delta_db": -0.011155569092438415,
+        "samples": 953
+      }
+    },
+    "driver": "60a6c31d599047d21c9a891f74b5d6a1c0ca73bf55c3b5d8c695d210fed92727"
+  },
+  "frozen_tables": {
+    "triangle_690_geometry.json": "figures/data/c1e6180a87899109_triangle_690_geometry.json"
+  },
+  "helper_sha": "0921c95a7823d35ff1011a2da89a626067b635fe1fffbd1b07df2f28b4cd85bb",
+  "matplotlib": "3.10.9",
+  "name": "P8_06_triangle_power_F",
+  "numpy": "2.2.6",
+  "plot_script_sha": "60a6c31d599047d21c9a891f74b5d6a1c0ca73bf55c3b5d8c695d210fed92727",
+  "products": {
+    "figures/P8_06_triangle_power_F.pdf": "1b7c522a846b521784a1b05dfdd2c7fd090892f521bcef3995f8e147631600e2",
+    "figures/P8_06_triangle_power_F.png": "f25a5f4b7c61fa86a79cafa14707b3086ae35fdd6e18c74e07508134724400ec",
+    "figures/P8_06_triangle_power_F.svg": "54ee4f9d36dd7e273db0bd54d7dc6621cabe971dc5f85b9442f742467bd7cc07"
+  },
+  "sources": {
+    "jobs/tri_fft_559_F/trace.csv.gz": "24f242f55636e4a6a9f68a20cfda45eae787c8855a242f6fd469fcb58a426907",
+    "jobs/tri_fft_744_F/trace.csv.gz": "354485f99de144d4c3005b62ad21e48eb706d5b3998932bfc97c7ea0aa4f226b",
+    "jobs/tri_fft_980_F/trace.csv.gz": "5483fbc5e56dfb98be86df204fb192d457202c323a458b60640b9e48ca1de2b1",
+    "triangle_690_geometry.json": "c1e6180a87899109f17c70aaccc1fcd33df620f4aa62b9c08ef44f64eea83796"
+  }
+}

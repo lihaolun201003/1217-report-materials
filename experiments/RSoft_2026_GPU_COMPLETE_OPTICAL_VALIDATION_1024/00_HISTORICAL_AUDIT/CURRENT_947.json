@@ -1,0 +1,35 @@
+{
+  "utc": "2026-12-19T13:16:36+00:00",
+  "all": 947,
+  "unique_ids": 943,
+  "aliases_without_new_jobs": 3,
+  "state_by_key": {
+    "NOT_STARTED": 789,
+    "COMPLETED": 145,
+    "PAUSED": 10,
+    "REUSED_HISTORICAL": 3
+  },
+  "states_by_job": {
+    "NOT_STARTED": 788,
+    "COMPLETED": 145,
+    "PAUSED": 10
+  },
+  "mapping": {
+    "RESTORE_EXACT_DECK_2026": 899,
+    "IDENTICAL_2026_DECK_ALREADY_QUEUED": 14,
+    "REUSED_2020_EXACT_CASE_ALIAS": 3,
+    "DISTINCT_REPEAT_2026": 10,
+    "IDENTICAL_REFERENCE": 1,
+    "NUMERICALLY_IDENTICAL_PML_ALREADY_QUEUED": 3,
+    "MATCHED_EXPOSURE_PROBE": 10,
+    "MATCHED_RECEIVER_CONTROL": 7
+  },
+  "input_class": {
+    "BYTE_IDENTICAL": 944,
+    "EQUAL_NUMERIC_TOKENS": 3
+  },
+  "review_flags": 0,
+  "identical_args": 947,
+  "auxiliary_match": 947,
+  "note": "A solver process, an exact input, a paired observation and an accepted scientific result are separate fields. A historical alias is not a new run."
+}

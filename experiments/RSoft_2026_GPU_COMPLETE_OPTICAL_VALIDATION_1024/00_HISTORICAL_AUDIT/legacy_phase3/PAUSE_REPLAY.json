@@ -1,0 +1,64 @@
+{
+  "utc": "2026-12-19T10:38:03+00:00",
+  "archived_generators": {
+    "scripts/convergence_runs.py": "a9e7a66e35586a3fcfa2e9c2cc0ca1b6f08d79c66a2b3f4fbe06b72ce7c97fe6",
+    "scripts/crossing.py": "2099df55bf46f09820b23e6fb747605d4533d036fa6006fc25f6e0ff94ccd8b3",
+    "scripts/crossing_runs.py": "6a86cc1e4f8a89aed13ee338acc52d7fbe1290458b8afa562c96e3ca7edb270c",
+    "scripts/phase3_runs.py": "1b29bba803d5a34ecc16cf2479229e01f0db4668dde544ca2c9640a4e346c577",
+    "scripts/run_rsoft.py": "53f8e7a0600788316a697d67f9ec0dc5dee9eaf29d48e8cebada489054aae178"
+  },
+  "checkpoint_sha": "22626dcad77bf6e3bd4ef8a2ee77c62f3d22d6ffd236e26eb0092aec346a3ea3",
+  "resume_sha": "aab26bc4f513b4c6fb5d8e44ec2fa4ce31ce13f30ad76e79c5040e787b069ca7",
+  "original_attempts": 578,
+  "original_success": 511,
+  "added_after_pause": 52,
+  "batches": 19,
+  "pending_batch_lines": 15,
+  "expanded_references": 60,
+  "unique_requests": 56,
+  "reconstructed_inputs": {
+    "beamprop": 32,
+    "fullwave": 24
+  },
+  "actual_source_receipts": 47,
+  "mismatched_inputs": 0,
+  "by_status": {
+    "COMPLETED_BEFORE_PAUSE": 30,
+    "INTERRUPTED_NO_EXACT_RECOVERY": 2,
+    "COMPLETED_AFTER_PAUSE": 9,
+    "NO_EXACT_EXECUTION": 15
+  },
+  "missing_roles": [
+    "h700_g0.125_z1_p24_o0_BC_TBC_bend",
+    "h700_g0.125_z1_p24_o0.5_BC_STBC_straight",
+    "h700_g0.125_z1_p24_o0.5_BC_STBC_bend",
+    "a45_g0.18_93955fc06740_control",
+    "a45_g0.18_93955fc06740_pair",
+    "a45_g0.18_f9ef7e147776_control",
+    "a45_g0.18_f9ef7e147776_pair",
+    "a90_g0.15_8d31839f197f_control",
+    "a90_g0.15_8d31839f197f_pair",
+    "a20_g0.24_6eb19a9836ae_control",
+    "a20_g0.24_6eb19a9836ae_pair",
+    "a90_g0.15_f7b8cafc69ed_control",
+    "a90_g0.15_f7b8cafc69ed_pair",
+    "a45_g0.1_250af95c0e4d_control",
+    "a45_g0.1_250af95c0e4d_pair",
+    "a30_g0.24_e6913ffd1f10_control",
+    "a30_g0.24_e6913ffd1f10_pair"
+  ],
+  "previously_interrupted": [
+    "a20_g0.24_6eb19a9836ae_control",
+    "a90_g0.12_42f1b0667bf2_control",
+    "a90_g0.15_4b1f9897062a_pair",
+    "h250_g0.125_z1_p24_o0.5_BC_STBC_bend",
+    "h350_g0.1_z1_p24_o0_BC_TBC_bend",
+    "h450_g0.1_z1_p24_o0.5_BC_STBC_bend",
+    "h450_g0.1_z1_p30_o0_BC_STBC_bend",
+    "h700_g0.125_z1_p24_o0_BC_TBC_bend"
+  ],
+  "interrupted_without_exact_recovery": [
+    "h700_g0.125_z1_p24_o0_BC_TBC_bend",
+    "a20_g0.24_6eb19a9836ae_control"
+  ]
+}

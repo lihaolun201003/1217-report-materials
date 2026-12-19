@@ -1,0 +1,70 @@
+{
+  "caption": "第 699 路正向标量 F28 档。上排比较相对于同路径去交叉臂空白的基模联合插损与独立交叉插损阶梯和，三角符号标出事件位置。下排为连续传播沿线两支奇模占入射功率的比例。",
+  "details": {
+    "G": {
+      "event_ids": [
+        "576",
+        "535",
+        "542",
+        "577",
+        "571",
+        "575",
+        "560"
+      ],
+      "event_stations_mm": [
+        68.8928524125054,
+        102.84539494192794,
+        104.67119953547515,
+        144.65740307472964,
+        152.99857013141775,
+        154.65287796517126,
+        163.74802134515886
+      ],
+      "interaction_db": -0.030960353788083927,
+      "job": "p8_route699_G_F28",
+      "joint_db": 0.6871735321628036,
+      "local_sum_db": 0.7181338859508876,
+      "stations": 3460
+    },
+    "V": {
+      "event_ids": [
+        "366",
+        "369",
+        "397",
+        "399",
+        "389"
+      ],
+      "event_stations_mm": [
+        28.82652029763762,
+        30.058272513644994,
+        113.13199325420926,
+        113.54228487914091,
+        125.91120133004044
+      ],
+      "interaction_db": -0.015848912862799658,
+      "job": "p8_route699_V_F28",
+      "joint_db": 0.5730552318853321,
+      "local_sum_db": 0.5889041447481318,
+      "stations": 2955
+    }
+  },
+  "frozen_tables": {
+    "route699_additivity.csv": "figures/data/7563efa5dab89f9e_route699_additivity.csv",
+    "route699_local_and_continuous.csv": "figures/data/a4c93de713c5907c_route699_local_and_continuous.csv"
+  },
+  "matplotlib": "3.10.9",
+  "name": "P8_02_continuous_699_F28",
+  "numpy": "2.2.6",
+  "plot_script_sha": "0921c95a7823d35ff1011a2da89a626067b635fe1fffbd1b07df2f28b4cd85bb",
+  "products": {
+    "figures/P8_02_continuous_699_F28.pdf": "e038aac698f2faed5991cb9f8dc20babd81d21aa9fd3b4450c84ac910b1fecbd",
+    "figures/P8_02_continuous_699_F28.png": "e10ff0ff30429801fc1c70db372ab12005b8a9b03d07564f9d2aacc0e25d7c63",
+    "figures/P8_02_continuous_699_F28.svg": "08ddb956e050052443e61b7736be9e661eb5f65c943f90000a01e206f24ae473"
+  },
+  "sources": {
+    "jobs/route699_G_F28/history.csv.gz": "b1749d537f4d6ac7ec8ecfd064dbe2133a90eb979533527b6356e16d7aeb6170",
+    "jobs/route699_V_F28/history.csv.gz": "e1eb2b4f9e58da33d0ebec3b8dfd8a27bdfd1309e00c03766826b0d334c5e648",
+    "route699_additivity.csv": "7563efa5dab89f9eb9552d7d2915e5cfbe2e5fb5020823734162bbdb8f6a0e75",
+    "route699_local_and_continuous.csv": "a4c93de713c5907caaf72a5a3dd539115ead2054a92aae10fca8b44cd2675857"
+  }
+}

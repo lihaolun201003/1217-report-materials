@@ -1,0 +1,20 @@
+{
+  "key": "F02_yee_monitor",
+  "script": "diagnostics.py",
+  "hashes": {
+    "code": "34810d92c2c45daeb910c142bf888ccb1c9a0ef00da4eeea2e8b4f9d59384620",
+    "library": "f072844ed26db96abcf604c17a3d7d79a8cd4aca0426d545a63fc515465063cf",
+    "observations": "42acb5162dc5989bb5849b571a4483107e6b6601a67e2d3a034260d4defc58c2"
+  },
+  "files": {
+    "F02_yee_monitor.pdf": "6ab6b96149ecd4d01039affddbfa26c62aeb78c6736c4061c5f33e53245d6658",
+    "F02_yee_monitor.png": "2daa0515075bc5d79fcf03a5576b196077657edccf22f2f1872ff94ba8779b2a",
+    "F02_yee_monitor.svg": "5983be1f57b5fe13d24e58004b2dc3d560ce8876a7ee9d1c09e527eaec2f34dd",
+    "sources/F02_yee_monitor/mesh.csv": "24a5c8c0bf10990b8b19d0f65da6943739b8100ed31a644ecd04f0dfbae8a405",
+    "sources/F02_yee_monitor/raw_planes.csv": "8c34608ee17c94141b6406bac4235c61acc0d1d22c2573a915337ab54edf4b0b"
+  },
+  "subject": "无损直波导的端面位置偏差与 Yee 插值",
+  "scope": "左侧标记来自原生监视器，连线经过相同坐标的离散预测点。端面相隔半个网格时近似重复，−6 与 +6 μm 两组符号重合。右侧每档 27 个面，残差为逐面相减的最大绝对值。结果限定于直导相对功率校准。",
+  "inputs": "02_POWER_NORMALIZATION/offset_planes.csv 和 offset_summary.csv",
+  "at": "2026-12-19T18:48:29"
+}

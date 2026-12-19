@@ -1,0 +1,9 @@
+﻿test,passed,quantity,measured,comparison,units,commitment
+short_prefix_9,True,maximum_complex_or_window_error,2.886579864025407e-15,<=1e-8,dimensionless,"The unmodified 192, h=1 straight replays the #9 matched straight, samples every 75 um to 4500 um, within 1e-8 in complex fundamental amplitude and window power."
+phase_driven_enrichment,True,fraction_at_n192_r75,2.4138836173814482e-06,>1e-8 and window_cm >1e-4,fraction,"At dx=.25, half=24 and h=1, the fractional terminal power in |K+beta_f-2*pi/h|<0.02 exceeds 1e-8 and the window loss per centimeter exceeds 1e-4 dB."
+0.75_vs_0.5,True,terminal_attenuation_ratio,409.3928623357573,>10,ratio,For the 224-square grid the 0.75 step has larger terminal fundamental loss than 0.5 by at least 10 times.
+0.375_vs_0.25,True,terminal_attenuation_ratio,246.43297775898571,>10,ratio,For the 320-square grid the 0.375 step has larger terminal fundamental loss than 0.25 by at least 10 times.
+zero_absorber,True,max_window_drift,1.6795453916529368e-12,<=1e-9,linear,"At each zero-damping control, the window power at every saved plane remains within 1e-9 of one. The guided fraction need not remain one."
+step_025,True,peak_fundamental_loss,3.2469832085495123e-06,<1e-5,dB,Each standard 0.25 um step reference has terminal straight loss below 1e-5 dB on 4.5 mm.
+phase_permission,True,discrete_even_cutoff_inconsistent,0,==0,cases,A first extra wrapped free-frequency shell for an even/even wave is kinematically allowed only if (K_even_max+beta_f)*h reaches 2*pi. Full Nyquist rows have odd reflection parity. This does not guarantee strong power transfer.
+unequal_severity,True,n260_window_loss_relative_to_smaller_control,0.024088083996440416,<1 and shell_access,ratio,The 260-square step 0.5 can fold but has smaller window loss than both 192-square step 1 and 320-square step 0.375.

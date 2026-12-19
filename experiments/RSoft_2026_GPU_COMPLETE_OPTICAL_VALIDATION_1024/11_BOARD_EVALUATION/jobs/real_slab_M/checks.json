@@ -1,0 +1,14 @@
+{
+  "tier": "M",
+  "cases": 12,
+  "elements": 108,
+  "reversal_controls": 8,
+  "largest_relative_matrix_16": 7.186421320069525e-10,
+  "largest_relative_matrix_20": 1.0783942320636012e-09,
+  "largest_post_difference_db": 9.62081546818047e-09,
+  "largest_role_reversal_error": 1.5142292684241616e-14,
+  "gauge": "F positive. Local X and Y positive on their positive half-axes. Signed receiver yaw and height relative to source frame.",
+  "identity": "M_emitter(i,j) = -adjoint(M_receiver(j,i)) for role exchange with unchanged forward directions. Not an S-parameter measurement.",
+  "omitted": "Bending outside the common interval, radiation at joins, source depletion and material loss",
+  "absolute_valid": false
+}

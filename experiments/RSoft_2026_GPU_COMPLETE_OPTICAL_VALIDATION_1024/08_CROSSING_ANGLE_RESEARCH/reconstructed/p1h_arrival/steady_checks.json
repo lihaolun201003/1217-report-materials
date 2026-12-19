@@ -1,0 +1,16 @@
+{
+  "pairs_at_plan": 220,
+  "paired_samples": 42,
+  "observed_role_planes": 84,
+  "eligible_net_screens": 0,
+  "n_time_screen_confounders": 3,
+  "native_roles": 12,
+  "n_unique_native": 12,
+  "crosscheck": {
+    "role_planes": 66,
+    "paired_planes": 33,
+    "max_abs_error": 0.0
+  },
+  "issues": 0,
+  "rule": "Net through only: >=96 periods after t90, through drift <=0.005 dB each role and active-minus-blank drift <=0.005 dB, blank <=0.005 dB from unity, no window intersection. No FDTD field or branch certification."
+}

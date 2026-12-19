@@ -1,0 +1,26 @@
+{
+  "selection": {
+    "samples": 269,
+    "distinct_failed": 136,
+    "pressure_pairs": 956938,
+    "profiles": 350,
+    "tasks": 350,
+    "curvature_keys": 295,
+    "active_pairs": 37,
+    "priority": 17,
+    "selection": "all >1 dB pair drifts in three history models. Also per board top 5 pairs, leading receivers and priority controls.",
+    "scope": "nearest noncrossing samples only. No physical ranking or missing transfer fill."
+  },
+  "rows": 807,
+  "dimensions": [
+    24,
+    28,
+    32
+  ],
+  "window_and_absorption": [],
+  "variants": [],
+  "max_32_28_db": 0.8105492709185853,
+  "latest_max_abs_db": 0.8105492709185853,
+  "absolute_valid": false,
+  "caution": "Post-mode sensitivity is the norm of the best odd input, not actual coupling. No extrapolation to unsampled receivers."
+}

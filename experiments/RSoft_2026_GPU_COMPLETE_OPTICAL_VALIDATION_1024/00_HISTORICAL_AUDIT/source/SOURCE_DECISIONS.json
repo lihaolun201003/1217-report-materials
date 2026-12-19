@@ -1,0 +1,106 @@
+{
+  "utc": "2026-12-19T13:09:04+00:00",
+  "historical_reference_rows": 7117,
+  "current_reference_rows": 5352,
+  "history_observed_distinct_archive_groups": {
+    "records": 3613,
+    "local_requests": 2136,
+    "local_kind": {
+      "wg_mode": 368,
+      "scalar_basis": 1758,
+      "other_launch": 3,
+      "specific_field": 4,
+      "vector_mode": 3
+    },
+    "local_readouts": 2136,
+    "local_exact_negative_controls": 39,
+    "local_scalar_observed": 1758,
+    "local_scalar_98pct": 1736,
+    "local_scalar_99p95pct": 0,
+    "global_scalar_observed": 1317,
+    "global_scalar_99p95pct": 1293,
+    "complex_vector_requests": 122,
+    "explicit_complex_vector_consistent_files": 115,
+    "local_complex_vector": 7,
+    "local_complex_vector_ids": [
+      "P5:B:229",
+      "P5:B:358",
+      "P5:B:391",
+      "P5:B:408",
+      "P5:G:7954",
+      "P5:I:9870",
+      "P5:I:11428"
+    ],
+    "local_by_assessment": {
+      "UNPROVEN_POSITION_OR_MODE": 361,
+      "BROAD_ENTRY_PASS_FILE_UNVERIFIED": 1724,
+      "LOCAL_OTHER_LAUNCH": 2,
+      "ENTRY_FAILED_OR_MISSING": 10,
+      "INDISTINGUISHABLE_RAW_RESPONSE": 32,
+      "DEFAULT_GROUP_CONTROL": 7
+    },
+    "global_by_assessment": {
+      "OBSERVED_ENTRY_PASSED": 1293,
+      "EXPLICIT_COMPLEX_OR_VECTOR": 115,
+      "OTHER_OR_IMPLICIT": 3,
+      "EXPLICIT_MODE_REQUEST": 37,
+      "FAILED_581_ENTRY": 12,
+      "INTENTIONAL_OFFSET": 12
+    },
+    "missing_local_scalar_comparison": null,
+    "final_receipt_conflicts": []
+  },
+  "current_native_propagation": {
+    "records": 4658,
+    "local_requests": 312,
+    "local_kind": {
+      "wg_mode": 145,
+      "scalar_basis": 163,
+      "specific_field": 4
+    },
+    "local_readouts": 137,
+    "local_exact_negative_controls": 0,
+    "local_scalar_observed": 20,
+    "local_scalar_98pct": 18,
+    "local_scalar_99p95pct": 0,
+    "global_scalar_observed": 275,
+    "global_scalar_99p95pct": 275,
+    "complex_vector_requests": 949,
+    "explicit_complex_vector_consistent_files": 903,
+    "local_complex_vector": 4,
+    "local_complex_vector_ids": [
+      "audit_oblique_2_plus_local",
+      "audit_oblique_2_minus_local",
+      "audit_oblique_5_plus_local",
+      "audit_oblique_5_minus_local"
+    ],
+    "local_by_assessment": {
+      "UNPROVEN_POSITION_OR_MODE": 144,
+      "FAILED_OR_BLOCKED": 1,
+      "PENDING_LOCAL_BASIS_CONTROL": 143,
+      "BROAD_ENTRY_PASS_FILE_UNVERIFIED": 18,
+      "ENTRY_FAILED_OR_MISSING": 2,
+      "LOCAL_COMPLEX_SOURCE": 4
+    },
+    "global_by_assessment": {
+      "OBSERVED_ENTRY_PASSED": 275,
+      "EXPLICIT_COMPLEX_OR_VECTOR": 835,
+      "PENDING_GLOBAL_CONTROL": 1813,
+      "EXPLICIT_MODE_REQUEST": 1215,
+      "FAILED_OR_BLOCKED": 79,
+      "PENDING_HANDOFF": 42,
+      "OTHER_OR_IMPLICIT": 87
+    },
+    "missing_local_scalar_comparison": [],
+    "final_receipt_conflicts": []
+  },
+  "pending_materialization": 20,
+  "equal_raw_pairs": 31,
+  "limitations": [
+    "Archive references can overlap. The history profile excludes the sp3d-prior secondary index, index profiles and inputs without native monitor receipts.",
+    "A repeated raw response requires an equal monitor digest and at least one equal terminal field set with distinct source declarations or source bytes. Source-stripped text groups are candidates, never proof of identical full physics.",
+    "Entry screens use target FILE_POWER along path 1 divided by total window at z=0. They do not establish mode phase, vector orthogonality or output convergence.",
+    "The 98 percent broad screen is a reference diagnostic. The 99.95 percent screen is a stricter audit criterion. Neither supersedes each study-specific law.",
+    "A complex-file hash identifies a staged input. A successful physical excitation for that input still requires source-sensitive validation."
+  ]
+}

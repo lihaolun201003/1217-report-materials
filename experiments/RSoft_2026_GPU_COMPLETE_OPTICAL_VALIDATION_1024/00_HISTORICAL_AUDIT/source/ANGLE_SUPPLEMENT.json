@@ -1,0 +1,42 @@
+{
+  "utc": "2026-12-19T12:50:48+00:00",
+  "external_P4": {
+    "REVISED_GL_REFERENCE": 20,
+    "HISTORICAL_SOURCE_ONLY": 18,
+    "SUPERSEDED_SHORT_PLAN": 2
+  },
+  "far_03": {
+    "bisect": 4,
+    "farShift": 8
+  },
+  "different_source_or_observation": 12,
+  "non_deck_cases": 72,
+  "non_deck_roles": {
+    "yaw_deg": 64,
+    "conformal_mesh": 16,
+    "index_diagnostic": 16,
+    "port_coordinates": 16,
+    "mode_projection": 16,
+    "power_normalization": 16
+  },
+  "index_states": {
+    "NOT_STARTED": 77,
+    "COMPLETED": 67
+  },
+  "shift_roles": {
+    "NOT_STARTED": 240,
+    "CONDITIONAL_NOT_QUEUED": 12
+  },
+  "shift_position_verifications": {
+    "NOT_STARTED": 252
+  },
+  "P4_timing_roles": 156,
+  "P4_timing_satisfied_bound": 156,
+  "source_checks": 600,
+  "source_intersection_pair_cases": 21,
+  "separate_stationary_roles": 128,
+  "time_checks_unique_tasks": 12,
+  "P4_timing_observed": 2,
+  "P4_timing_control_min_margin_um": 179.43818685894047,
+  "note": "Distinct plan references can share one phasor acquisition. Index-only tasks are not propagations. Never merge the two source definitions by final task name."
+}

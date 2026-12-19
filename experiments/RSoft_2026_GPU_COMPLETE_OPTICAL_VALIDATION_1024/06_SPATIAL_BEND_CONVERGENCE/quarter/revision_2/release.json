@@ -1,0 +1,4076 @@
+{
+  "time": "2026-12-19T18:03:29.691626+08:00",
+  "validation_sha": "32633c477e986682ad40db8b9016cbe0f18b128ffa92113cb68f14a56b138c62",
+  "quarter_sha": "40e19faf2a878dfae59875eebf5ccf8348fdbba70b42ec45e66eddaf03e0a993",
+  "v2_sha": "4e210c8dead6895cb0ac9b507c2adcb4b4fc3ae26cf17aeb151ae8f995b02035",
+  "v1_sha": "563d070a1168acc8a0cf879cbe899349cfa0da35e0b7a78bc5d76846a3f67707",
+  "dispatcher_sha": "94c359ee11649a48bd6e218b74c6e03691240f6073956da5b60e6570bcc9eaab",
+  "calibrated_cfg": [
+    {
+      "dx": 0.35,
+      "ds": 0.75,
+      "half": 28,
+      "cap": 10,
+      "damp": 0.09,
+      "lead": 100,
+      "core": 6.75,
+      "ni": 1.5065,
+      "no": 1.5,
+      "wave": 1.31,
+      "law": "metric"
+    },
+    {
+      "dx": 0.35,
+      "ds": 0.75,
+      "half": 28,
+      "cap": 10,
+      "damp": 0.09,
+      "lead": 100,
+      "core": 7,
+      "ni": 1.5065,
+      "no": 1.5,
+      "wave": 1.31,
+      "law": "metric"
+    },
+    {
+      "dx": 0.35,
+      "ds": 0.75,
+      "half": 28,
+      "cap": 10,
+      "damp": 0.09,
+      "lead": 100,
+      "core": 7,
+      "ni": 1.506825,
+      "no": 1.5,
+      "wave": 1.31,
+      "law": "metric"
+    },
+    {
+      "dx": 0.35,
+      "ds": 0.75,
+      "half": 28,
+      "cap": 10,
+      "damp": 0.09,
+      "lead": 100,
+      "core": 7,
+      "ni": 1.5065,
+      "no": 1.5,
+      "wave": 1.29,
+      "law": "metric"
+    },
+    {
+      "dx": 0.35,
+      "ds": 0.75,
+      "half": 28,
+      "cap": 10,
+      "damp": 0.09,
+      "lead": 100,
+      "core": 7,
+      "ni": 1.5065,
+      "no": 1.5,
+      "wave": 1.33,
+      "law": "metric"
+    }
+  ],
+  "approved_batches": 332,
+  "approved_cases": 345,
+  "jobs": {
+    "proc3d_contrast_plus_0013": {
+      "id": "bnum_proc3d_contrast_plus_0013",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "4b3d234dbc6162a65ad6d5df4ad5ab17d82c0b341e3bfe26d8709045dc3ed64d",
+      "keys": [
+        "240d2689a17b4f65fed8829129364795477461ee281d46e06d39da2f2e08b566",
+        "0acf680625ccfa3ddc28ebf3414adbb581287dca5689639b2f44c2bc841408a1"
+      ]
+    },
+    "proc3d_contrast_plus_0014": {
+      "id": "bnum_proc3d_contrast_plus_0014",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "2520d5f5176dbba549a098bde15391ec82f99775912e8ae9c80e9bfd41c23624",
+      "keys": [
+        "0e3662304cfeca9af72ec129aaec3f0eb47f130f61426f6682afaa5462f9a6e0"
+      ]
+    },
+    "proc3d_contrast_plus_0015": {
+      "id": "bnum_proc3d_contrast_plus_0015",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "2bb9d1135135ac98c47d8604f90e52817a4d7119306e5d6e2c8eb14b2be0e2ce",
+      "keys": [
+        "1347fce38d73e01e778d91790eaa05e844bf5201781270acf43c43c46dd85802"
+      ]
+    },
+    "proc3d_contrast_plus_0016": {
+      "id": "bnum_proc3d_contrast_plus_0016",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "8260a9c884afc382ad3f5018b33955968e7e84b5f765ba7c9de8144d13602247",
+      "keys": [
+        "ca5654980c53ff2bce09308a77472ba86f0937e204a48a8ed17f88f1d71ff379"
+      ]
+    },
+    "proc3d_contrast_plus_0017": {
+      "id": "bnum_proc3d_contrast_plus_0017",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "8de22ce73b9d164cb17bdac5ff5c73a87ca9886ddb61ec2ff4254c11f1a9e802",
+      "keys": [
+        "4e05a1df096691ec56599a5650edb370c3b0c7c54e8793865bfc56dfb3c28a58"
+      ]
+    },
+    "proc3d_contrast_plus_0018": {
+      "id": "bnum_proc3d_contrast_plus_0018",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "eca89356d70296b56cf4e751d0c562a63ff148548586ed4a7c270cb69f445fb1",
+      "keys": [
+        "a0d5e4e4267399c8e7f89f46f7b3004a45db1f1ff6d817f0ec505886189b81f9"
+      ]
+    },
+    "proc3d_contrast_plus_0019": {
+      "id": "bnum_proc3d_contrast_plus_0019",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "12cb45d1b5e421b95f3aecc97bbc0d95731e56a486a230fc7599d08d3890c9eb",
+      "keys": [
+        "e946093629edac134c823ad1850f97ca38acbda55d5724f7bbc1eb6511086eef"
+      ]
+    },
+    "proc3d_contrast_plus_0020": {
+      "id": "bnum_proc3d_contrast_plus_0020",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "cce253a5a3b7a3871e4b8212443810c8702822bbb875af829e1df9e9f1ab6283",
+      "keys": [
+        "606435a7f1d9b7246e78c2ef87edb5ef5ca840e2c342924bb67c61b87d51cf62"
+      ]
+    },
+    "proc3d_contrast_plus_0021": {
+      "id": "bnum_proc3d_contrast_plus_0021",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "55bf9caacbc7c6c5a73e8762fb735f1b3db77b4173eff4da9295a2962794bf72",
+      "keys": [
+        "21790a184c5af0997cf21572001ff1dc19d2e2811d0f5827f7abf5f91ec0ea29"
+      ]
+    },
+    "proc3d_contrast_plus_0022": {
+      "id": "bnum_proc3d_contrast_plus_0022",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "891e1c6aca1ca17cda19a4d94d19a6993bc177fcf286bf3ff547bb515eb0ac52",
+      "keys": [
+        "5182740abca99919d0bb676cfe570a59dbd0e1455b0353154b3c196c17cad551"
+      ]
+    },
+    "proc3d_contrast_plus_0023": {
+      "id": "bnum_proc3d_contrast_plus_0023",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "836913e1c058f5d25d877b5f222ff5d5656c6338ef86cd7d1db800659ecb71f4",
+      "keys": [
+        "52c71f959e5ad056295f9ccfef0ecceb32af73769ae8764d5fc4b7ff10292290"
+      ]
+    },
+    "proc3d_contrast_plus_0024": {
+      "id": "bnum_proc3d_contrast_plus_0024",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "fcb1a98841fa3ca6fce96c94f224441b179df07154f3ebbf471c298a2f61cd40",
+      "keys": [
+        "c9a17c10ec154769765d0bc7ad6606eb38683082daf03c4c276465877ddaad41"
+      ]
+    },
+    "proc3d_contrast_plus_0025": {
+      "id": "bnum_proc3d_contrast_plus_0025",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "e4a399492bd575ce46c95c7050fce87e965fe598ed7920ff3664779eb7906287",
+      "keys": [
+        "3fa49aeaca78374d89345128d477847b34909f74e32f00417e97d23a0d9c698c"
+      ]
+    },
+    "proc3d_contrast_plus_0026": {
+      "id": "bnum_proc3d_contrast_plus_0026",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "9e87023546d009e23e21917fa2ebeb6bbca54e5f460e25975de93d773c951b8b",
+      "keys": [
+        "009fd537c686d69955717c3119f4ddb3432abf7a6a9591a93caea487afb428ef"
+      ]
+    },
+    "proc3d_contrast_plus_0027": {
+      "id": "bnum_proc3d_contrast_plus_0027",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "929abf0dad2cad3a972853d3dd8e3b88a839f0f95a40a2a05f57d0b059b505b1",
+      "keys": [
+        "a356f0f9857af9e14e56c9cb0c8aa923e8282b8a890ff401a6e3eb24aa028abb"
+      ]
+    },
+    "proc3d_contrast_plus_0028": {
+      "id": "bnum_proc3d_contrast_plus_0028",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "86072c6e1509d16645c0c0d27d8fa8a7224de49a8296cc5c6242b824fd1f341b",
+      "keys": [
+        "cdc52cc176c164a05c772b9f14f06b19bfda09e1e72e8bc2f338708c1d6fb73b"
+      ]
+    },
+    "proc3d_contrast_plus_0029": {
+      "id": "bnum_proc3d_contrast_plus_0029",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "f15dba78b35e330d5bc22527904545e6393c5cacae0975d72da2146c96f592c4",
+      "keys": [
+        "ac3559652b315f35fde5277c9e8368f787e911858ad05d1d0c2f3ad0113527de"
+      ]
+    },
+    "proc3d_contrast_plus_0030": {
+      "id": "bnum_proc3d_contrast_plus_0030",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "ee0aa3af1f9a85306c06e88ed735c6eca303a04f67d98e3b50efea7c31f60cde",
+      "keys": [
+        "6b7b28fc6356c231d5a447caa7f10ea4198dd208cbbdd0415652be019848637c"
+      ]
+    },
+    "proc3d_contrast_plus_0031": {
+      "id": "bnum_proc3d_contrast_plus_0031",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "8334a08aee50fe5bcc5da8aba0a4ff7fa8bcbaf6c3764aecca711db2b6845d8f",
+      "keys": [
+        "ca395217a46ae5b97f4007821ca0858bfa59e8eba8c8b02b8436f1315b9c1539"
+      ]
+    },
+    "proc3d_contrast_plus_0032": {
+      "id": "bnum_proc3d_contrast_plus_0032",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "7b4a3513d2ec865991712d1ef1ec39bbc26606d6df87872e4ad54d6e8817449a",
+      "keys": [
+        "d8d07d3068c52d9519185112f3c596de590b8f1710a1a3bc18ed7d941aff42dd"
+      ]
+    },
+    "proc3d_contrast_plus_0033": {
+      "id": "bnum_proc3d_contrast_plus_0033",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "f569e4a2e4ff113d7a58df32ac927f10a1be2867df9f654abdc0e026a60a73f5",
+      "keys": [
+        "5ffcac6042bb8852df0be6dff435c70fa093cd2996801b73a3c417cb67916a33"
+      ]
+    },
+    "proc3d_contrast_plus_0034": {
+      "id": "bnum_proc3d_contrast_plus_0034",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "ec173aa7cc900e14b7b4a533c7741062cb5798b2f9fe7766f8b5701baf4d06f9",
+      "keys": [
+        "04060d7ac1ed412bab70502f477b4f12e59edc4502d3ed429ef0d3bfa7231d08"
+      ]
+    },
+    "proc3d_contrast_plus_0035": {
+      "id": "bnum_proc3d_contrast_plus_0035",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "916d757b0989b71f2360aa320d83320fa55876322db79a2dd4eb0258bf1e6fee",
+      "keys": [
+        "dd6055b4ad61f62926a0b1c28180d3e20132356721ae745021c8a41bdfcbd69d"
+      ]
+    },
+    "proc3d_contrast_plus_0036": {
+      "id": "bnum_proc3d_contrast_plus_0036",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "defd6f89c3a37a651f356659382bc3d65385bf17472159518093c2609fbf0163",
+      "keys": [
+        "6507a091e087e810deabe7e491148870cde60b245e005a84c79256d22e8662a6"
+      ]
+    },
+    "proc3d_lambda_minus_0020": {
+      "id": "bnum_proc3d_lambda_minus_0020",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "49ce37aaf6edcf13aa29b8cc47de54a007794d49e9a65ead61e3be8cdcc36685",
+      "keys": [
+        "e89fa1ed4bb3fa9e7966709541618510e13f102cdafa130fe64295d0d591429a",
+        "f9abac9e352e0cd3f32bf7ef6552abff0be0def3bba4a19ff6b8e1dde3138304",
+        "ef3dbc0096100a1ad8f8fc2d621d46665f46058d316c817c665001bb1b549e26"
+      ]
+    },
+    "proc3d_lambda_minus_0021": {
+      "id": "bnum_proc3d_lambda_minus_0021",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "205e67087365d77449048f93d983e0d11cfa2ab6e08a805798994da34d47281e",
+      "keys": [
+        "a15e9f025976f3a610e4caebbde8812545f6eaf456d770b311e641cff6880da1"
+      ]
+    },
+    "proc3d_lambda_minus_0022": {
+      "id": "bnum_proc3d_lambda_minus_0022",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "694d72f3abd90103413d709d6f5c6ae180451fe9ce9e1cd27b8407081fded261",
+      "keys": [
+        "abc1100014c15432565a0c0cf494352154adeec3cd86bac7d9843638f8b477af"
+      ]
+    },
+    "proc3d_lambda_minus_0023": {
+      "id": "bnum_proc3d_lambda_minus_0023",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "f616d0ffda78b967cc5d85f77b2005a22446191c28cc6c4d0c1c63497ce15744",
+      "keys": [
+        "579114872e50a58aa32703e7ddd601fb46fc4d54034444d35bef603fc59c8acc"
+      ]
+    },
+    "proc3d_lambda_minus_0024": {
+      "id": "bnum_proc3d_lambda_minus_0024",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "1c920fe3f6d4e6c6411299103961c5b9d9c907202ed1e587ee6292a5beeaa6b6",
+      "keys": [
+        "d9f8e3730207f258f1f9b5a9fb0d7771f2be1bafea9160ccf21a19a34d6fa5c9"
+      ]
+    },
+    "proc3d_lambda_minus_0025": {
+      "id": "bnum_proc3d_lambda_minus_0025",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "d8a855ffee0ca204ea2f94084ae8b897d45196d9513a7f10b685386455254f33",
+      "keys": [
+        "2be1418b8c26a95212247be2bdb2ddef397f9122f72279492ce60f14c72d6d4d"
+      ]
+    },
+    "proc3d_lambda_minus_0026": {
+      "id": "bnum_proc3d_lambda_minus_0026",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "f4745dd13123662d4fc72efa71392354bfabdca6b2ed544b02a6e53c92bced39",
+      "keys": [
+        "aab8c4d58418eaa31241c6e23464dacc2e3cc01254218b0ed518b518c8c1f641"
+      ]
+    },
+    "proc3d_lambda_minus_0027": {
+      "id": "bnum_proc3d_lambda_minus_0027",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "0105a6944d827163d805b881cc1b82710811d68aec2e0cdcfa1c9ab7245c4423",
+      "keys": [
+        "dbc71786c5e8a843488478739440c81cc32f4d97b0edf94a84a3457535a12090"
+      ]
+    },
+    "proc3d_lambda_minus_0028": {
+      "id": "bnum_proc3d_lambda_minus_0028",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "e67e8364438371ad625dd47b9e9063e1905f6ad530d1745cf51d88f09d10c9cb",
+      "keys": [
+        "bc261d053835fb913aa75ed2dfb6f4ab825228d10585f4505655b1786d762c71"
+      ]
+    },
+    "proc3d_lambda_minus_0029": {
+      "id": "bnum_proc3d_lambda_minus_0029",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "4c5f4a4e1bf693a77ea38438071e8db9c7fa97f9e36128ac12ffc2bebb40f7bb",
+      "keys": [
+        "9eaaf5350519e132fac1309231eb9461b88a480d708c9478cb8dccd07ce1fef6"
+      ]
+    },
+    "proc3d_lambda_minus_0030": {
+      "id": "bnum_proc3d_lambda_minus_0030",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "2ee1393e8845a0a26ec365bf6e0310c6c9284b0eaac5e90abad760bac5651a4d",
+      "keys": [
+        "1c4054d9c379fcaa5954210ee7207744e5788b80d9a31253dfd6eb8742a673a9"
+      ]
+    },
+    "proc3d_lambda_minus_0031": {
+      "id": "bnum_proc3d_lambda_minus_0031",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "39987b6c1dbff8af1e7473c53a752751e3e0b1c2edefb10e8e54625bdd23dee8",
+      "keys": [
+        "cc57ab5c4acb4b50aebf8beca2b6c09c85da8988bda0c8a8af8023c3ab5b12f3"
+      ]
+    },
+    "proc3d_lambda_minus_0032": {
+      "id": "bnum_proc3d_lambda_minus_0032",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "79013c06c0d715f04b572f0d81c8841a46a197af6e5edd2d13c8467fc24a996d",
+      "keys": [
+        "908081d04569c6a15827a3cb557c6ab5d28da3072205896dd4cdcf001d78d45d"
+      ]
+    },
+    "proc3d_lambda_minus_0033": {
+      "id": "bnum_proc3d_lambda_minus_0033",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "ff95e714708d01609c34eb781c4a93489868eb50d248c4317e653aa9564e009b",
+      "keys": [
+        "e323d462ad9e8dda1c88d3ee15bee3000daf48e17c2a92a433998aaa00363813"
+      ]
+    },
+    "proc3d_lambda_minus_0034": {
+      "id": "bnum_proc3d_lambda_minus_0034",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "ba9efbfabe74f923f1a73c0063b1ce652e944e8ff8439f72735c9925b77934a7",
+      "keys": [
+        "aefce9be0993b1ef9703efe8be08e1fd7bf6051da3dd84250b9e47d73c879bea"
+      ]
+    },
+    "proc3d_lambda_minus_0035": {
+      "id": "bnum_proc3d_lambda_minus_0035",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "c6ad3eb5e00bbdea03aefd152db83ced95c5b1264a9ac54ee24f97d15576f32c",
+      "keys": [
+        "6c003e037ddfdee50206766b5cbed39dcd95151309ff7d484a26a0b2164db913"
+      ]
+    },
+    "proc3d_lambda_minus_0036": {
+      "id": "bnum_proc3d_lambda_minus_0036",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "f5ba128dc56d80c570f1672ff3e0a2301af5ffa3e2cc694db68ffd66f2dc8036",
+      "keys": [
+        "d1b1070bc2b5c06ec259106f4f78e5fd7e4aa5d1d7d6e46d63b5f3b4ce3e577e"
+      ]
+    },
+    "proc3d_lambda_minus_0037": {
+      "id": "bnum_proc3d_lambda_minus_0037",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "ad00aadc06eca47d05b20a613923aee10056a010af4f2325a0a1b4e17c81eb7b",
+      "keys": [
+        "ff117b521c04109a5c2a16bb6cc7194e001aa17fb6ab68256f725092d94db9bc"
+      ]
+    },
+    "proc3d_lambda_minus_0038": {
+      "id": "bnum_proc3d_lambda_minus_0038",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "288e9b3938b489298dbe6fc21fc414d4572c99d3b708ed424963e49d226a07e2",
+      "keys": [
+        "fa365bcd3052edf81aa3a5b1990d88b19ea8134d54d3d7b9b02450785e0115cc"
+      ]
+    },
+    "proc3d_lambda_minus_0039": {
+      "id": "bnum_proc3d_lambda_minus_0039",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "34bdc96e5dcbe906922c8b954214542115916e3519f12d6b04b9f0048d754f10",
+      "keys": [
+        "1ebd483ebbed36e2866a5f7dedf566d3676e0ec7330451a601259c6aab5f1f76"
+      ]
+    },
+    "proc3d_lambda_minus_0040": {
+      "id": "bnum_proc3d_lambda_minus_0040",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "317869c7517ea3777fcf769f55655aeb4ce994f15ccc5c531ade3ff5d65f1c03",
+      "keys": [
+        "5fbcb61331e2645d9f64b516e8f82dee6d3a7bebcf792aeb2773c6ca2dfc253d"
+      ]
+    },
+    "proc3d_lambda_minus_0041": {
+      "id": "bnum_proc3d_lambda_minus_0041",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "cf75e6d0a8f4742f6e5d70b841894b4f96a572b3f4eeba202d16d9d4d3a8b24b",
+      "keys": [
+        "185ae8dd15896cd28f20c6f895a8c2d72d99624734be8e7ffad4f5749c00bef7"
+      ]
+    },
+    "proc3d_lambda_minus_0042": {
+      "id": "bnum_proc3d_lambda_minus_0042",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "5c8bed343dba89636f26ae4e28be428c6d86d73d991b6ece250c524a621cdc97",
+      "keys": [
+        "fcb2c69e886f240dc37317c980c4a63582584227235470887451e55d37402362"
+      ]
+    },
+    "proc3d_lambda_minus_0043": {
+      "id": "bnum_proc3d_lambda_minus_0043",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "8a541514bbfa7f701fb7172fa1337584a31e3992dc0d02bd57aed622f8026281",
+      "keys": [
+        "f5b2f8b966e8009c93444c38e544901a226705ce824382efbb34f0db5af88278"
+      ]
+    },
+    "proc3d_lambda_minus_0044": {
+      "id": "bnum_proc3d_lambda_minus_0044",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "0d8850f95cb05fa1b44187c51ae668af5d6dc5dc86a6bb873f7d29f230735994",
+      "keys": [
+        "810f788e0415434b05a00e549aebd1c3e010da5f89e90404c305099b792256fd"
+      ]
+    },
+    "proc3d_lambda_minus_0045": {
+      "id": "bnum_proc3d_lambda_minus_0045",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "2356688c09d7be8c516aa1563915c1d776d5d7ed321fe5f164f6338ff4a21fe6",
+      "keys": [
+        "82e1f9a69c0109df33e9c425531641a7bf949bf31d9ed35d0e126c26be1fc222"
+      ]
+    },
+    "proc3d_lambda_minus_0046": {
+      "id": "bnum_proc3d_lambda_minus_0046",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "0d561f905e1c4bbe12471860ccb2033810d4e97fb89b6cf28edc6f9cfc2fd737",
+      "keys": [
+        "5e6838cc80d6e504e3edfdcae9f67129994bbd27071b19f2076d0c0faa435000"
+      ]
+    },
+    "proc3d_lambda_minus_0047": {
+      "id": "bnum_proc3d_lambda_minus_0047",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "76f6af747850832e97f15d587785d0768720c9ac18979494da2c95cc0747fea7",
+      "keys": [
+        "533b3a21d0b5fb0afa9f2b64e4c6180ac1f16ed19716e8524bee9cedeecfd9f8"
+      ]
+    },
+    "proc3d_lambda_minus_0048": {
+      "id": "bnum_proc3d_lambda_minus_0048",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "eb18db736c2891d992665df080a861584e1372ba84f18649a56347b78210e5ec",
+      "keys": [
+        "5b0cae9ae0c434850f8b1cf5de65f0c84f7c29adfc241c0cba24f9cae5057c5f"
+      ]
+    },
+    "proc3d_lambda_minus_0049": {
+      "id": "bnum_proc3d_lambda_minus_0049",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "b44924653867fb85c140a3b0925800d984921032e8632f2bac0090c0df8fd55a",
+      "keys": [
+        "6720215a9b569c61c3e09d305f4a38df5409ca9b3f349042a4c925841ee365d5"
+      ]
+    },
+    "proc3d_lambda_minus_0050": {
+      "id": "bnum_proc3d_lambda_minus_0050",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "c1024b91678b491ba2e4732f494f77ad2688c2bdca05e39cac48811360a627c9",
+      "keys": [
+        "17b189b7e0671e0bf7c7d8a882f24fb58ea4525510f0884d5fd3db842caa8be6"
+      ]
+    },
+    "proc3d_lambda_minus_0051": {
+      "id": "bnum_proc3d_lambda_minus_0051",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "e1209e354b896a105aa83d3d68404d3eadbb90bebe9664afd6b4318cb9ed6ef2",
+      "keys": [
+        "5a06866405f1e597a263eaabf37012d6dc034ac489d0b63978f13d9681daadca"
+      ]
+    },
+    "proc3d_lambda_minus_0052": {
+      "id": "bnum_proc3d_lambda_minus_0052",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "aedbeaff70731c2b71e3b2a444bec7e7835dcb4797dfac3e0c0f83fe6e0c969d",
+      "keys": [
+        "fbd251d55b01a9f9adecd63f9e0895b2ea052f33b370305a50c9264939c0db51"
+      ]
+    },
+    "proc3d_lambda_minus_0053": {
+      "id": "bnum_proc3d_lambda_minus_0053",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "cca0aa25a8cc89e9d5b9b395055cfcc47162ef2d26cfe8ec0dcfb6dc7fda2f28",
+      "keys": [
+        "9acdbf7af101ae96106740a5d7bbf8ba21aeb170606993a1d0bf56c004f7a3b8"
+      ]
+    },
+    "proc3d_lambda_minus_0054": {
+      "id": "bnum_proc3d_lambda_minus_0054",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "e17a7178cfb1038c543d5b328d09f2ef99f61b8d8f8fe78c771e69ddfc81b3d5",
+      "keys": [
+        "0e1de1d6f32a2496d07381007f3a62e0b3d9aea339917f49b06c8eb91fd7ff28"
+      ]
+    },
+    "proc3d_lambda_minus_0055": {
+      "id": "bnum_proc3d_lambda_minus_0055",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "823a93c7efa06a2d036dc671bf549aa1a510d71642d1a69e0459f59a63588048",
+      "keys": [
+        "887b98a70719cc05512615e771f3e6c3bcba6a7d276a660e7d76c87da00874ae"
+      ]
+    },
+    "proc3d_lambda_minus_0056": {
+      "id": "bnum_proc3d_lambda_minus_0056",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "eb9fb1459493820f254af2c2454a10a73741f0599880a185ce0edd07e9c9357b",
+      "keys": [
+        "4d6effe8910add159ea09535534c6dee2da7d65527e36b768457b2d1fdf2da5d"
+      ]
+    },
+    "proc3d_lambda_minus_0057": {
+      "id": "bnum_proc3d_lambda_minus_0057",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "8735c340592e166b7cd846d5526e703dcf8e180ec9d23ddbec051d907abe603b",
+      "keys": [
+        "3787f32592eec67490a3d0057f98d888c64d6e74888b0f7b93001d9506a1e01c"
+      ]
+    },
+    "proc3d_lambda_minus_0058": {
+      "id": "bnum_proc3d_lambda_minus_0058",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "f36e8245fc09ca7487532ed7c3f2a584d9aafc024fd3b2e41665a52661265918",
+      "keys": [
+        "d2ef926ffcaaa4f1b7ca27612c7c4844b002caca92b472e4785b59877a1722da"
+      ]
+    },
+    "proc3d_lambda_minus_0059": {
+      "id": "bnum_proc3d_lambda_minus_0059",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "a255591c776b15c80e32f9094223b1ff0297b3db2fe0e84e6b0b743c923cf92c",
+      "keys": [
+        "54d0541374e6047636f85441e69c8c79b67aa414870428c2994b4b1fd6227a3c"
+      ]
+    },
+    "proc3d_lambda_minus_0060": {
+      "id": "bnum_proc3d_lambda_minus_0060",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "d95c6d12fde9c9bd29ef2076bfca1b286972c726f3a17f37a33bc2410db2c883",
+      "keys": [
+        "d95afbd671b3b59407ab58c6ec7d9a7e64d2ce45f134cefc25f3a5395e9ab720"
+      ]
+    },
+    "proc3d_lambda_minus_0061": {
+      "id": "bnum_proc3d_lambda_minus_0061",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "6fdb354c0eb8b488411b4698e139b1e9643c72fd560a95603d8f657edccc48bc",
+      "keys": [
+        "35f335adbb0b85163f2377a67e8d7b1c82f6b97dac2c39e76c87750b395927ee"
+      ]
+    },
+    "proc3d_lambda_minus_0062": {
+      "id": "bnum_proc3d_lambda_minus_0062",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "06b4e6654f9fbfc94f8a51b31087015f4c7de26f31a79e5dff6b8dc56d250326",
+      "keys": [
+        "b39452ef0bb2008949b043862f69b9ce8221a42accdae8cf95e81f0f5e48e294"
+      ]
+    },
+    "proc3d_lambda_minus_0063": {
+      "id": "bnum_proc3d_lambda_minus_0063",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "d9cfaf1454b59e8e876d268d8d417c0ea38d377753397d34fc2f70972e0f7d24",
+      "keys": [
+        "d97e98237cee3e9ec14eeee75131760541558cf40500eb183fad5e6bc80a7770"
+      ]
+    },
+    "proc3d_lambda_minus_0064": {
+      "id": "bnum_proc3d_lambda_minus_0064",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "191be1661f730478f3ed27ac622623831ca5a735f15b2a155ea6bd2ae363e693",
+      "keys": [
+        "8e9ae79e7757f9f1f1dc56d68c94ab4816c7a0248d37fe489f794483647091f3"
+      ]
+    },
+    "proc3d_lambda_minus_0065": {
+      "id": "bnum_proc3d_lambda_minus_0065",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "2d3a5d7bf13ac40e9be3a5d7aab00c116d6ae09ec38995a9ac5ba637a01a2295",
+      "keys": [
+        "af450b0ba252b351531551eb432b52c2e3000a00ad6dd24f057e4c71838e00cf"
+      ]
+    },
+    "proc3d_lambda_plus_0020": {
+      "id": "bnum_proc3d_lambda_plus_0020",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "471c68592c3cee245be6c3ba14dac2d2ca14ecba97b66e5c0a7579b62fa842d8",
+      "keys": [
+        "c69597c402ab5aa28fa30d759cf8f53cf0f73412b523fb646fe7eee039fd4d46",
+        "3901660ecc3194ce37029c8d05cb1c026532c8e1edde55a9f73898dd2ea5a595",
+        "b8772f7811d4eb46c4b553347ad13b6a27fe9ff51ceaa2a10003a034179b8e12"
+      ]
+    },
+    "proc3d_lambda_plus_0021": {
+      "id": "bnum_proc3d_lambda_plus_0021",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "045717800ac4e458def7658a58e946773d318d9ec6c375b18f6a909850cdea13",
+      "keys": [
+        "ca83588d5e00eb19d88e72d3505e28de42b36af535fed98a900f87d3d1fd84f4"
+      ]
+    },
+    "proc3d_lambda_plus_0022": {
+      "id": "bnum_proc3d_lambda_plus_0022",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "c36597666cc0ed232a228e1bda3510a89c8ad906c0a52d20599929ca02a20301",
+      "keys": [
+        "85c32b8984d312d4b3688f551ae543c0ecdb20523b7d203b65338e8449e6bffb"
+      ]
+    },
+    "proc3d_lambda_plus_0023": {
+      "id": "bnum_proc3d_lambda_plus_0023",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "1cafed20f574605fce943689ebb0b9be7fdb91ed033d227eb53373e27235caa7",
+      "keys": [
+        "45e4e5f559e7601da5ede9d088fa61190367b8226fbae01f2c190692812aaa28"
+      ]
+    },
+    "proc3d_lambda_plus_0024": {
+      "id": "bnum_proc3d_lambda_plus_0024",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "1e5db2bae0766ecf7ae47271a54954ad6d166ca86c20ec8a0e528bdafdede145",
+      "keys": [
+        "56f79ef4cafccb67f6f4d46466f7a809a848856aa49112dd9d14a41c62313f82"
+      ]
+    },
+    "proc3d_lambda_plus_0025": {
+      "id": "bnum_proc3d_lambda_plus_0025",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "88eda6cca1831c3bea192996bd3abd07ce6144a55fa9e1f314a661e027423632",
+      "keys": [
+        "db71030b54dfae6fcbb7ca108dd2d5596065fb4a2077787d6e438163615b58c8"
+      ]
+    },
+    "proc3d_lambda_plus_0026": {
+      "id": "bnum_proc3d_lambda_plus_0026",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "005d545a72d88887326aefea61e097c04994c896f615a7f088fa482a7c708eda",
+      "keys": [
+        "7147891be9f3f70bf282aa3edbe1e1290d6a07abf9319ff7fecb68fba490c7e3"
+      ]
+    },
+    "proc3d_lambda_plus_0027": {
+      "id": "bnum_proc3d_lambda_plus_0027",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "51ca3383a5850eb2b43cc16cfde64c1a209b56070e6aa614860ede767db9bdbe",
+      "keys": [
+        "9b013f6c52a46fe4aaa7767eafe87f3602c246b0b8fabfbcb1f172215cb15b31"
+      ]
+    },
+    "proc3d_lambda_plus_0028": {
+      "id": "bnum_proc3d_lambda_plus_0028",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "f5126a110b789d24f6f41a0b8544b50fd2d0c0f9ec448a2f789abe5425d171e2",
+      "keys": [
+        "4de31899b4bbb72b60fde9ef0719e799c543a572cce610adcbe62df1a9456fc6"
+      ]
+    },
+    "proc3d_lambda_plus_0029": {
+      "id": "bnum_proc3d_lambda_plus_0029",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "7644dceb8f7b0433d61d7821556a7c5dfaeb212e0eaa928f032f1a4b75d3a6db",
+      "keys": [
+        "3750e26dfd74db2e90139946ba2d184522f8de98361ca6b557e778a3282b1cd9"
+      ]
+    },
+    "proc3d_lambda_plus_0030": {
+      "id": "bnum_proc3d_lambda_plus_0030",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "f5a0b31ea6de8a07ff17b2d42f2b30c12855c587439f959ea7bc30dc9a32e054",
+      "keys": [
+        "0fb2ba5369f4c4102c25b5aeebc0e0f86e090b538aa0f5d09d2a85ef2a9d9a71"
+      ]
+    },
+    "proc3d_lambda_plus_0031": {
+      "id": "bnum_proc3d_lambda_plus_0031",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "ef7c7a50de1ada433eb111a9b62c45244e0c36f8720d5bf06461dac509ffe510",
+      "keys": [
+        "5d30681331af8dccc2b959855cf14cac922cc7aae0c98f2a9087da3062248e1a"
+      ]
+    },
+    "proc3d_lambda_plus_0032": {
+      "id": "bnum_proc3d_lambda_plus_0032",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "c287f4bdddc52e4ab0ff49f8eb440d0e6f79f1a165226ad959198b4f500976cd",
+      "keys": [
+        "e951af6640e791374c9a475144ef1963be2806a8e2cd871f9a887c39bc50d1c9"
+      ]
+    },
+    "proc3d_lambda_plus_0033": {
+      "id": "bnum_proc3d_lambda_plus_0033",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "9bc55b4f8c690f4dd49ae5254d0b1b15b3e130847567fcd15d7e30beb7cd43fc",
+      "keys": [
+        "6caa4806767cf1f62cd1de9f4874aead52c979cae56a2aae05142838ab338a7e"
+      ]
+    },
+    "proc3d_lambda_plus_0034": {
+      "id": "bnum_proc3d_lambda_plus_0034",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "89fa7fb54e0559ff516f62b44b24072a84e83f141aa582956477e5f3ffd642bc",
+      "keys": [
+        "bd22aed434602588d6b703faae2ae9c36b9acb3eaf9a7723a128f98ba7288a94"
+      ]
+    },
+    "proc3d_lambda_plus_0035": {
+      "id": "bnum_proc3d_lambda_plus_0035",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "364a35db53900d8c1bb1b767f2b8618d66ea84b39c800532ee11f8dd1562fa4c",
+      "keys": [
+        "53ba94d53dfbcb2e4ac40746afaa3e76b51506484914f1c73ac52a82b17ffa0f"
+      ]
+    },
+    "proc3d_lambda_plus_0036": {
+      "id": "bnum_proc3d_lambda_plus_0036",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "eb6186dc75ee719b89757bf629c09466adfffc01c9573890e23eb91d8fb38b9d",
+      "keys": [
+        "7dc506a6e8f2622a5cf48e96e77434149981087206a336d69b7bc93506e87e29"
+      ]
+    },
+    "proc3d_lambda_plus_0037": {
+      "id": "bnum_proc3d_lambda_plus_0037",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "1c93d1167cb46573e434df0cbc017e6bb6e3f1793af46cf410fbdcd4e0a8cccf",
+      "keys": [
+        "05052e49694d9f25c0777592ec0df8c9f70b6bb0a540d144b38b0bba9600cb7a"
+      ]
+    },
+    "proc3d_lambda_plus_0038": {
+      "id": "bnum_proc3d_lambda_plus_0038",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "8cb53f66ef058f5c303dfb5d30d5a83067df0c8119b000c66fa3f60f65dea11c",
+      "keys": [
+        "216085ee2fdbea2ecd8dc292d0923fb316d8d550e9bb9bf14708bbd65007a36f"
+      ]
+    },
+    "proc3d_lambda_plus_0039": {
+      "id": "bnum_proc3d_lambda_plus_0039",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "6c91c4ed9bdf8c1d32b98ea10d9ab5d4b363922de805c79756677df92ad8455e",
+      "keys": [
+        "0fec41af5cf18e552f7102f41de99be505776ad4f27fbfa1d64abadc55b934f7"
+      ]
+    },
+    "proc3d_lambda_plus_0040": {
+      "id": "bnum_proc3d_lambda_plus_0040",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "2699ebca87caf14dfa56d3dcc6e58dde315e03dbaf8a4544f0972675ad3c5761",
+      "keys": [
+        "8c0a7d8719006754cd2b381b7c5efb2a98b0719a4be93e9f9dc8f6c53d80d8ee"
+      ]
+    },
+    "proc3d_lambda_plus_0041": {
+      "id": "bnum_proc3d_lambda_plus_0041",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "6700fa17e3e87b7340e1c88e6161554945b21b815259150a7be90e9ba981883a",
+      "keys": [
+        "9a4625314c1051f0bc4aff46452b6eaa64a8ecef48b03e25c7c7bcac4a6ad463"
+      ]
+    },
+    "proc3d_lambda_plus_0042": {
+      "id": "bnum_proc3d_lambda_plus_0042",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "56b1e0bd6e3e5c043058c575f806f7bc404abf3d95328cc297a402d9a1fb16dc",
+      "keys": [
+        "29f855dc9de7197628ab6b53f47d6b4e6ee1b8ea2ceafb4e187d223ac58a1d59"
+      ]
+    },
+    "proc3d_lambda_plus_0043": {
+      "id": "bnum_proc3d_lambda_plus_0043",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "b5b56b468985847c6055101f180278959c9a0770ea299862138808d23c4291e4",
+      "keys": [
+        "22e206b81d80599be378b54100da9657900a452b658aef13c612e5084ef78866"
+      ]
+    },
+    "proc3d_lambda_plus_0044": {
+      "id": "bnum_proc3d_lambda_plus_0044",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "8a8c52856576d4291847bf7897009c228113bedaf4973d4f25091aca14de6c51",
+      "keys": [
+        "2ad9c67c49dd23c64d3eb06e5eb283cd1891941b81df63b905f0aaab23d0d313"
+      ]
+    },
+    "proc3d_lambda_plus_0045": {
+      "id": "bnum_proc3d_lambda_plus_0045",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "18ef5e05f5a89ede861c7a2101757fa5ecc8508a5e0506ce30251c5fbb3b8737",
+      "keys": [
+        "cbe5012a9bf58272757d64648a53fe14b74f4fb088e6a362c90add0b20f93640"
+      ]
+    },
+    "proc3d_lambda_plus_0046": {
+      "id": "bnum_proc3d_lambda_plus_0046",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "d9b81705e8907dc3264107c80900521cd36f87b21def8e4f19d5b7486ffa0e39",
+      "keys": [
+        "d89765f045182c17d97c9d8b9f1b4a028578f42a9ff370ae0aaf9a8d7ba21c6d"
+      ]
+    },
+    "proc3d_lambda_plus_0047": {
+      "id": "bnum_proc3d_lambda_plus_0047",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "495ed1c7e54c51ee747ccfd0e9459c08ee1c69fa3cbcbb0027019bcec07940d6",
+      "keys": [
+        "1309373a24cae56a5586b8ae92b88c5cd7cc32be0ae81a7f972301f9df088e53"
+      ]
+    },
+    "proc3d_lambda_plus_0048": {
+      "id": "bnum_proc3d_lambda_plus_0048",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "0a10f137d8ceed355ce8f53aa44e7000eeb2beded78a2392ae1c998f4002d5c4",
+      "keys": [
+        "6d5fc73588026c21cc22d24299f0a20033704ae13aadad48b2fbee29a7a97d45"
+      ]
+    },
+    "proc3d_lambda_plus_0049": {
+      "id": "bnum_proc3d_lambda_plus_0049",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "0fc90dcd42772b1804f9e0a72f303e4cf1d044de6d6c2b35ff9e099321ed4a5f",
+      "keys": [
+        "711fc6afeecf9d5cd4a757ae7cfb26dc91597f241cc19bbe391270d1d4e01489"
+      ]
+    },
+    "proc3d_lambda_plus_0050": {
+      "id": "bnum_proc3d_lambda_plus_0050",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "8088031e0387459113ab4bd206ba19593547eb1af9121334b6602208143e2309",
+      "keys": [
+        "bc93828a4628aa2e9f31a8a960714649c7c95385cc066c1237bf14751af322ee"
+      ]
+    },
+    "proc3d_lambda_plus_0051": {
+      "id": "bnum_proc3d_lambda_plus_0051",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "f9158c4a90c05c3285724fcf116698eb9827d19ad7ad4ad33ef754b6d5a3561b",
+      "keys": [
+        "ba576ae442f3ca4cdded5303963d7fd55e82387cc2386eb173210d4fd576b835"
+      ]
+    },
+    "proc3d_lambda_plus_0052": {
+      "id": "bnum_proc3d_lambda_plus_0052",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "2409c5a568ec4e0df09d33ada8d0bb58d8deb59056e3d8fba624512e1710f80e",
+      "keys": [
+        "2c83d76355247d1af2796ca4bd1719319df76887c99494024b24f99752e3181a"
+      ]
+    },
+    "proc3d_lambda_plus_0053": {
+      "id": "bnum_proc3d_lambda_plus_0053",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "1a9dd0fd1ff283a48840b4cdf1469b29876dc296973e7d174659467ef8bc9c5a",
+      "keys": [
+        "08a3d9272314ef793a88ecbe296fdf094dc024c249401c8974d6d08fb0c6535b"
+      ]
+    },
+    "proc3d_lambda_plus_0054": {
+      "id": "bnum_proc3d_lambda_plus_0054",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "a25ab6e43256718ed9ba798be44b549c3d0a828d70fdafb85d7f7b4bd8291dff",
+      "keys": [
+        "0308df938bf8240f054af4af0eae22c5e381863b4442fc4f8bd7e9ecc407d026"
+      ]
+    },
+    "proc3d_lambda_plus_0055": {
+      "id": "bnum_proc3d_lambda_plus_0055",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "6dc28d3c7a4672710a540caef6bff1d75601028428fbebf7a72ccbc605d0e491",
+      "keys": [
+        "586d40432a231bcf1d838f85a0d964679cdc123c253cb88ffffc310ab5358ab2"
+      ]
+    },
+    "proc3d_lambda_plus_0056": {
+      "id": "bnum_proc3d_lambda_plus_0056",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "0e71c848af68dc2ee3ebc67acaa9a80a0676811b35936f4cadf87a05ab124a2a",
+      "keys": [
+        "80876f2db61823f38bfb1921a58e088cc45fe10fc00857fe71de3ce407f1e11a"
+      ]
+    },
+    "proc3d_lambda_plus_0057": {
+      "id": "bnum_proc3d_lambda_plus_0057",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "80d7b7cf0ed07c1dcc26ce920b0339a9dbb2fe74f8bb7644f1a6d82fe1a3be19",
+      "keys": [
+        "952985035e0d9813cb100195c7901657bcded183cbfbdfe65f6595affad239c6"
+      ]
+    },
+    "proc3d_lambda_plus_0058": {
+      "id": "bnum_proc3d_lambda_plus_0058",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "1ea755f792bd5cd11bba851bb8f5b95a3b1cccb1b24f967aa039764f12974b43",
+      "keys": [
+        "1a6882460faeceeaad9a9dccf32649f0a066ca8b7308312f31a1595881d9c3d3"
+      ]
+    },
+    "proc3d_lambda_plus_0059": {
+      "id": "bnum_proc3d_lambda_plus_0059",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "a39bb71cb679a17870007881cf3c0686dd6f5a768e227e30956d5eb10ee38a2c",
+      "keys": [
+        "70dedd106d639f68e2d9977df6935f9951e590ba53e59278836e067eee4b2fd0"
+      ]
+    },
+    "proc3d_lambda_plus_0060": {
+      "id": "bnum_proc3d_lambda_plus_0060",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "c65d6f337fb6bc1513ff12fd6105a7204a460ec34c79d664814f18d9d453f992",
+      "keys": [
+        "5ef2b045a8b3acf83bfe1195e54292f988820adf2e800a396b6daad35aa900f5"
+      ]
+    },
+    "proc3d_lambda_plus_0061": {
+      "id": "bnum_proc3d_lambda_plus_0061",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "0820524bc16ef656edce83c110774c134e683e86b65321cce2fc11429776f85a",
+      "keys": [
+        "ad2e74f86245ae39f7dcff0b9d81f95ad6dac941739806e13d87876c84e2dbfe"
+      ]
+    },
+    "proc3d_lambda_plus_0062": {
+      "id": "bnum_proc3d_lambda_plus_0062",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "348c3a0bc8b87f1d14a2e5c5a187b7c205c843e3cbfc2a752d90044a2f837464",
+      "keys": [
+        "7c7deab52765df89ddc8ef52fc291518b6b455c6422b1e533e615134ac4accf9"
+      ]
+    },
+    "proc3d_lambda_plus_0063": {
+      "id": "bnum_proc3d_lambda_plus_0063",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "f6483947296caa47fb91c24f39194f42250040d7fbdb4ecc02f332788e6eea0d",
+      "keys": [
+        "3d0001212530940768d04959fb24913a23c5f3091f81160285ce6fa9caa79d1a"
+      ]
+    },
+    "proc3d_lambda_plus_0064": {
+      "id": "bnum_proc3d_lambda_plus_0064",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "db12a96f5f1479f934f2afe639b98cc6efe8d4b50697ba44decd47b43f9a92e7",
+      "keys": [
+        "fa7aefa189f2aed82bfd94d3ac89b949e0deccb4ffe2bf4f0aedbd688c761ef2"
+      ]
+    },
+    "proc3d_lambda_plus_0065": {
+      "id": "bnum_proc3d_lambda_plus_0065",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "2e5589be7b307951d7869c9c52b0da9f3ecd971da3e20318fa460de81405f9c4",
+      "keys": [
+        "4232fc9bef4365b793ba8e81742acc92abd943bce9132013272c37121b1cd00b"
+      ]
+    },
+    "proc3d_pitch_minus_0020": {
+      "id": "bnum_proc3d_pitch_minus_0020",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "8109049ea791ff0030a335ac891391a3dfb1b7c07e4ef197d8d849e18ac5e49e",
+      "keys": [
+        "bfd3e47f15a7f2cde5ffa03ce43de2b54a2d6d1d64be5055afb35883483a12ac",
+        "3f9922a3f0f2b9b0ef9c406fa35dd428dcd8ad65a39c4749128d6a547a7b284d",
+        "4cdcc895360644ee6281277f40e19616b59c95a83212595d7c49e13a600e3b9d"
+      ]
+    },
+    "proc3d_pitch_minus_0021": {
+      "id": "bnum_proc3d_pitch_minus_0021",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "d139b189f6db9b59bc35d3dd45b4021c9e4b168c1e0046667d4e23a5347af312",
+      "keys": [
+        "f6839c144520c137164fe0ca9218f79b20c84395be355925f2895deb3ce06d27"
+      ]
+    },
+    "proc3d_pitch_minus_0022": {
+      "id": "bnum_proc3d_pitch_minus_0022",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "24a08fcd07ff2ce6a88c6a1ccc27ac54fd40d73c3acfceb2ed4b794ef36a941d",
+      "keys": [
+        "b82c4e91b785719cf9c99d25f0dbd9254889cb48eb89042fc88e258285042c17"
+      ]
+    },
+    "proc3d_pitch_minus_0023": {
+      "id": "bnum_proc3d_pitch_minus_0023",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "e808be8d6ee3b079d4a92f2641fe7fd6268dafc8aee9ef45b1bb727eb09b6b94",
+      "keys": [
+        "da2838e824f28979dd82e4b75e66b8daf84f0924a64e7a1ff02026eecf797660"
+      ]
+    },
+    "proc3d_pitch_minus_0024": {
+      "id": "bnum_proc3d_pitch_minus_0024",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "30d3333e5152b38af8538ff25ab2b4bc1868cab91d7959cc25fb8d3a19a6a47d",
+      "keys": [
+        "77f8da72638a89ff44be7493606845dbf2d65fb4234da37760d7eb08e32aaf2e"
+      ]
+    },
+    "proc3d_pitch_minus_0025": {
+      "id": "bnum_proc3d_pitch_minus_0025",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "d242b9c108008a0e613f9b0b636e5b7afa90e70abbc3fa2943d7723eb3979bba",
+      "keys": [
+        "51833c3fbb1aa340397b867015092a0c1f732d00055d6196fe31bf06a6ad52a9"
+      ]
+    },
+    "proc3d_pitch_minus_0026": {
+      "id": "bnum_proc3d_pitch_minus_0026",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "70d55e904f07b2f6ad683085ab75587d6fb866cf3149d0ac37fbe6f971cb2d82",
+      "keys": [
+        "be2a31688fc17991603e257534383fbc286bb7360ab87b9a98f4f5f1fc855b11"
+      ]
+    },
+    "proc3d_pitch_minus_0027": {
+      "id": "bnum_proc3d_pitch_minus_0027",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "364b1b70c11c76ad4e9d9fb4be60f9ba1ee3ac91c67da6b9415c3e23840fc0a0",
+      "keys": [
+        "2754c160b1f0bbcd6688c26292d6c790a98783122c407ad8b0ff804e6654f53a"
+      ]
+    },
+    "proc3d_pitch_minus_0028": {
+      "id": "bnum_proc3d_pitch_minus_0028",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "c466486af9d1a24d1a6dfb647dfc70084698dc58efd53c47cfd8389a816f6ce0",
+      "keys": [
+        "e8ca41a78bb94f9d45ce2164929684396a13d3584ade61b064735dca9c817207"
+      ]
+    },
+    "proc3d_pitch_minus_0029": {
+      "id": "bnum_proc3d_pitch_minus_0029",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "48237efe93934f5dd1bcda30d47e1e727de986c0377da0ad74f0027404a63aaf",
+      "keys": [
+        "7b87a9a587f4e4dfa4f81057bc4110dddd8d378ded5fb9e7c1507a93633e323d"
+      ]
+    },
+    "proc3d_pitch_minus_0030": {
+      "id": "bnum_proc3d_pitch_minus_0030",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "60f242db3ed3a60f477bb971e1956429461ec92672fbaf3d9b785dab3fae8342",
+      "keys": [
+        "2e6511af3c2a09e8457781a7290b81119f30db86d396bf2931e0b61e329674dc"
+      ]
+    },
+    "proc3d_pitch_minus_0031": {
+      "id": "bnum_proc3d_pitch_minus_0031",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "933cf43218a996ff637c050ed6ac193af1ec047e798823df0b8be8cdc3af9521",
+      "keys": [
+        "01ffc7d2a139aa1d0f9d35e84c89a14ed1fee979492307bbf4bc5fbb236406d5"
+      ]
+    },
+    "proc3d_pitch_minus_0032": {
+      "id": "bnum_proc3d_pitch_minus_0032",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "96aa49a34b973583a1b8c3efbc2679b4d42f1a7fc709dffb3aee825059992a77",
+      "keys": [
+        "aaeaa218678e5f6cb8cd897aa8e3661dfb557b73400a700a184024c2d753bfdc"
+      ]
+    },
+    "proc3d_pitch_minus_0033": {
+      "id": "bnum_proc3d_pitch_minus_0033",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "6d47ead2247b0f48ba61df8a42e83ccf8bc643cc463992f0836d87721a21713f",
+      "keys": [
+        "44b23f8888cf8a74245b5925e03452855ada26c2c673eb4a14579a23f5db9000"
+      ]
+    },
+    "proc3d_pitch_minus_0034": {
+      "id": "bnum_proc3d_pitch_minus_0034",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "1e12e110943f11e4169483028b8c727f98a726049516057e646d538d02a83acd",
+      "keys": [
+        "3679fa01954df246be3d055bcc52185c83300b3a997e7c778cf0e21da0f79e6a"
+      ]
+    },
+    "proc3d_pitch_minus_0035": {
+      "id": "bnum_proc3d_pitch_minus_0035",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "a0e66fb883d664ea9fcf94333f792bcb993c8b5fec96201225ec6f0f75a4ac26",
+      "keys": [
+        "75a963df26090ba2818b12f19fc8927affbfb552ebf08fbfc0891ff3edcfe769"
+      ]
+    },
+    "proc3d_pitch_minus_0036": {
+      "id": "bnum_proc3d_pitch_minus_0036",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "679364038bfd4dd17ea786a631b3964b30d9ea3dcfb2c1e375c30e5f2e04542f",
+      "keys": [
+        "67a365eda7dea9f773d7b4970eed4e7d9f614b6009a9c8aec5b24040a81b59b2"
+      ]
+    },
+    "proc3d_pitch_minus_0037": {
+      "id": "bnum_proc3d_pitch_minus_0037",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "540e3e821c236441ff2691a6b1c7a3667e639438a65ba6466adc792909b6042a",
+      "keys": [
+        "8f6d27e9adfa3fd0ecc5bdced365b62eed79e0d87882f04e072d119465712b0b"
+      ]
+    },
+    "proc3d_pitch_minus_0038": {
+      "id": "bnum_proc3d_pitch_minus_0038",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "72685e813fa40650c3cd18e13670942719484c0175698f801674fb663afcc722",
+      "keys": [
+        "cc24143231682cba6451a3b35735c48f0b2ea58a13d1266736e130d54e226644"
+      ]
+    },
+    "proc3d_pitch_minus_0039": {
+      "id": "bnum_proc3d_pitch_minus_0039",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "e914e0a64bd91e8ecd1fff30b2a90c29936fb6197a92c6e4c6f4387a845bf358",
+      "keys": [
+        "31f831c01abf9312365ceed6dd1d4b5906b9b52ad0a0bcde8dd3dc058387dacb"
+      ]
+    },
+    "proc3d_pitch_minus_0040": {
+      "id": "bnum_proc3d_pitch_minus_0040",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "4fcec27b9573cbf85553238de515fda0666a16505f501c25d410ee9537186f24",
+      "keys": [
+        "f226bf5661c98ce066377f520b558cfd8f1436b009ad7d76d2a2cc18765e234c"
+      ]
+    },
+    "proc3d_pitch_minus_0041": {
+      "id": "bnum_proc3d_pitch_minus_0041",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "c03cbff5d882201dd619a8cf61c6fb586880ce51df8a354e57d297bb20e62046",
+      "keys": [
+        "7f55489151d1dc8db832d74cbcaf9ab40fcdf039a3867e26702f75a8227f6d6b"
+      ]
+    },
+    "proc3d_pitch_minus_0042": {
+      "id": "bnum_proc3d_pitch_minus_0042",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "4cbbeff762b598f3fe778c9564917a59ae5ed818f7e6cb604bf5480b83a0458a",
+      "keys": [
+        "50d09e62a608c9604c5d5b4a9e70f8f06c06f9fdd518e16e7963b108c5d1e8b6"
+      ]
+    },
+    "proc3d_pitch_minus_0043": {
+      "id": "bnum_proc3d_pitch_minus_0043",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "6e033c7e23a84022290715a98a17cd68413bba4e8a106fd74a8a74ef102bf5ac",
+      "keys": [
+        "0e7dc19d926d3ac10dbeed1b634f44b90fb75bbb1f64d7fc6f1d881c0db30730"
+      ]
+    },
+    "proc3d_pitch_minus_0044": {
+      "id": "bnum_proc3d_pitch_minus_0044",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "226c6acedf969bc7dadea0c40edb1852bc2c55dca18b92fae923864cceee7623",
+      "keys": [
+        "c0b6d26297f762270d994e128e6e90fb75bc6d1924ebb6126eb29808a8063609"
+      ]
+    },
+    "proc3d_pitch_minus_0045": {
+      "id": "bnum_proc3d_pitch_minus_0045",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "97b167d57a0ad9d0da8ed62b1fc53764047bd4a43f72227d39be0c1562aaa1ba",
+      "keys": [
+        "29fe4e277a982b29a3a5fb7bb225d8ac95e989dab8a2bf63b1f3432e0ef73366"
+      ]
+    },
+    "proc3d_pitch_minus_0046": {
+      "id": "bnum_proc3d_pitch_minus_0046",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "39f371038f56b0ba4ef2dcf0f0cc10ca3655b2776b6303a3252afc22c9abd458",
+      "keys": [
+        "62716743419a5ffdb5498cb35d990e84182d58fc152819bbd84ee33a114c7579"
+      ]
+    },
+    "proc3d_pitch_minus_0047": {
+      "id": "bnum_proc3d_pitch_minus_0047",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "4791b8a251d412a5080fde9ea40f314275313a9703d9e701a212ad3908080209",
+      "keys": [
+        "20afcbc2dded1933b71a5a9757044ba5c91e9cbed8f1464dfa70ea76f7989e3a"
+      ]
+    },
+    "proc3d_pitch_minus_0048": {
+      "id": "bnum_proc3d_pitch_minus_0048",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "01d2545ef74d7719cfdff90438e3e226532fb47c4d46eda997f09c6d4f4d0347",
+      "keys": [
+        "f08173733232e18e943a4ad285a1f8a81a90fcbd025af0f8398b4ef80bc037aa"
+      ]
+    },
+    "proc3d_pitch_minus_0049": {
+      "id": "bnum_proc3d_pitch_minus_0049",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "c69d962d19ee88ebba4664a0423b758a6c272316b615b4242619e5240d7cfdfd",
+      "keys": [
+        "807b5446aeab6e90229a86a06aff058c6a25c7e94e06412ae593e2807861de30"
+      ]
+    },
+    "proc3d_pitch_minus_0050": {
+      "id": "bnum_proc3d_pitch_minus_0050",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "fac998d81424a45d3535c2bb9706a08ba81cce8aa0d2c367d0d9e29a10804df8",
+      "keys": [
+        "a13c184672b33f3b83fd7a75cec7351b94baa94768578fc9552203f2d16ba3bc"
+      ]
+    },
+    "proc3d_pitch_minus_0051": {
+      "id": "bnum_proc3d_pitch_minus_0051",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "baeb13bbff2e72954f3436ec400dfa5d655c112448ee4ad61c5a65b67c945f8d",
+      "keys": [
+        "57e91106ff1622b13347b70e60881078d6b44808ed8e2e186d1dcd1dfd32f17d"
+      ]
+    },
+    "proc3d_pitch_minus_0052": {
+      "id": "bnum_proc3d_pitch_minus_0052",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "4cd4d75239c56c28778eac99435beff2efa5361a4a1634796d1bb3e53d5960f0",
+      "keys": [
+        "3d603717cc37ad4cb32b0f4b90ed80f1a0ebc4b6164dc1a76b40827c668ced5c"
+      ]
+    },
+    "proc3d_pitch_minus_0053": {
+      "id": "bnum_proc3d_pitch_minus_0053",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "47ff90798bfb42691e2366ed92810ccca957126e62eb7babe23b2fec1175d824",
+      "keys": [
+        "55642e6405a193d7f2adeee23b3fa9790aae45abc4ce5b808a5028edff43a297"
+      ]
+    },
+    "proc3d_pitch_minus_0054": {
+      "id": "bnum_proc3d_pitch_minus_0054",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "e0abe87f703617fee8bca619f551e95984ee94e7ef28ca8bab9b8c762e375c9d",
+      "keys": [
+        "a7533b58e62e0be65cd19107ff542399fd158f3bf7795ec2e289027cdc70e92a"
+      ]
+    },
+    "proc3d_pitch_minus_0055": {
+      "id": "bnum_proc3d_pitch_minus_0055",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "56712ae28e67590ce23fab455a082285befa920a3353924e99e6392543c630bb",
+      "keys": [
+        "3676c7a3493b033ca71c58bffc4a0d7a238bf05ca9b7372ccfafafbe426ea2fd"
+      ]
+    },
+    "proc3d_pitch_minus_0056": {
+      "id": "bnum_proc3d_pitch_minus_0056",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "7a1f2b3ca0bad27fbf0743f912ced807611fafc938ebf4731d033528d5f876f6",
+      "keys": [
+        "4cd79253fd8f549e981b8b39c000c53dfeab52f21b9b87ada874604f7d47b449"
+      ]
+    },
+    "proc3d_pitch_minus_0057": {
+      "id": "bnum_proc3d_pitch_minus_0057",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "2ef586514823bcc0011b90d04058ca6d96e91fcc5ca6fb94e5c4edccd0e89bc6",
+      "keys": [
+        "66e2d8d61be2c18a86b10f028fad2c638e90206fe18d1c0ac5caa61814fef6eb"
+      ]
+    },
+    "proc3d_pitch_minus_0058": {
+      "id": "bnum_proc3d_pitch_minus_0058",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "1ba81a55bce995b42e35c5e701e1b07653d178f452a0791ff6308ec3b7dcf7e3",
+      "keys": [
+        "8b2c2f9c7e56b7596090d043a96de24b9c573c135a1af797e0ac44f4fe1d98c7"
+      ]
+    },
+    "proc3d_pitch_minus_0059": {
+      "id": "bnum_proc3d_pitch_minus_0059",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "81de21b4d151d49ccd346f8b37e96342bf88bc8ff9752388577bd666e50cb393",
+      "keys": [
+        "08a8306b4371282825837614844c5a0264577e9f73deb75da34a522e5e6b900c"
+      ]
+    },
+    "proc3d_pitch_minus_0060": {
+      "id": "bnum_proc3d_pitch_minus_0060",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "f3297b4a1a659c2f1dd98e079a545a529773d765ed055d36de5c3d2d2b3f6963",
+      "keys": [
+        "f3a2fbf01c67d6109766edaaf773a39560366b6eaae33b5495b7f0df903fedbe"
+      ]
+    },
+    "proc3d_pitch_minus_0061": {
+      "id": "bnum_proc3d_pitch_minus_0061",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "5ac9e36bbd845fcc3c50f1549fcbb9859165b57725c273a0584f43aba1fc22b2",
+      "keys": [
+        "76266865ff6612ee67b93dc261966af49605a330afa526d9e9ce78ddbfb6c914"
+      ]
+    },
+    "proc3d_pitch_minus_0062": {
+      "id": "bnum_proc3d_pitch_minus_0062",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "22f4934c5574f566aecb5c2b0717cdef24e03781f123f93cd58a98b18d9d6859",
+      "keys": [
+        "d838d6595219cb3c6636c1086c06a3a42d763896c0977737d7b523e87123bd6b"
+      ]
+    },
+    "proc3d_pitch_minus_0063": {
+      "id": "bnum_proc3d_pitch_minus_0063",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "1d9aad621275345772e9949fbd6c1f4f3e918b09e7dc0e2526b9bc48647a6159",
+      "keys": [
+        "d59b7981ad212e68faece23423c87faf2ab429590a3456ebf87d8034ed104003"
+      ]
+    },
+    "proc3d_pitch_minus_0064": {
+      "id": "bnum_proc3d_pitch_minus_0064",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "eedb847915981d46cc6ee6d525f4b75a455add6aea03bf63d511d0c68daaf801",
+      "keys": [
+        "f8ea99d19f13eb7068890e3862a22f725457642ca874bc734643d5a00ebd08c9"
+      ]
+    },
+    "proc3d_pitch_minus_0065": {
+      "id": "bnum_proc3d_pitch_minus_0065",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "868ef9b12893076c49ce3ae088a6ae730025b32b5a9458a1e7c8cf123852e52f",
+      "keys": [
+        "216f1b0fadafe2a6def97e4f05124a04eed3ddab22f99135a3ee86b579c9eae7"
+      ]
+    },
+    "proc3d_pitch_plus_0020": {
+      "id": "bnum_proc3d_pitch_plus_0020",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "21c816cf81aca5ac2acf2344c0244bd8510196cc1061729971dd5d3a72ba072d",
+      "keys": [
+        "3767d8cf462d7795e75ca67d78e7da59ac959c0f789c1b0577f4b677d66fda79",
+        "f92cfef22a88dab38922e7b1f84479e242c6debf7f57465fc8e2b6a695c58875",
+        "b2f0f76b81874e7cb03c0ea71b0af2c85db014a153804917ee6f501640459600"
+      ]
+    },
+    "proc3d_pitch_plus_0021": {
+      "id": "bnum_proc3d_pitch_plus_0021",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "2af9c779e9666869220b7682eb659725d83618bdcb7a90ff8e0c8cc4a28be7a7",
+      "keys": [
+        "181b08a33a30fc663e00b9e59dd8934c9a2137db246896d7da3950aaa2a5de10"
+      ]
+    },
+    "proc3d_pitch_plus_0022": {
+      "id": "bnum_proc3d_pitch_plus_0022",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "c14186aa34692aa75e7dd030be877955b1744a9645359e4f9df69110adbe4514",
+      "keys": [
+        "c2bb492d23cf1a3c17975e1f9abce956fc4be389b383ab8a22a0d8aef102bb44"
+      ]
+    },
+    "proc3d_pitch_plus_0023": {
+      "id": "bnum_proc3d_pitch_plus_0023",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "a6ca28b7796cd73440f2834982d967c0bda149175109a08bfd133249d9c78987",
+      "keys": [
+        "f6f82a42b53d133f663a3afcbb0aa216254a5df2f9ace8a0d53af4fd5bc1081a"
+      ]
+    },
+    "proc3d_pitch_plus_0024": {
+      "id": "bnum_proc3d_pitch_plus_0024",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "3d0629345a749ebed606989b7f23e06edba668a1680db5d257ef3e017bbc81d0",
+      "keys": [
+        "43b9ab41ebe3e3adba49a90fc2d51ff4ee7564910b21db0f7a91d2958b634716"
+      ]
+    },
+    "proc3d_pitch_plus_0025": {
+      "id": "bnum_proc3d_pitch_plus_0025",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "19c558399970b970332a1f09ed55fd039eab6f31818535dc74408d56eb988f2f",
+      "keys": [
+        "2df5f75041ba493c92cea3ec2ae9178485298dd3f3bc87ecd8dff1e035dfc042"
+      ]
+    },
+    "proc3d_pitch_plus_0026": {
+      "id": "bnum_proc3d_pitch_plus_0026",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "f43bb8e141a25cfaca6716e9365a32388921043b6d0826a7b1226efa458b372f",
+      "keys": [
+        "39ef7a1437d5e505fbf0b51502fdb04c60d84afcde1013e01ec2b24ba01ddc6a"
+      ]
+    },
+    "proc3d_pitch_plus_0027": {
+      "id": "bnum_proc3d_pitch_plus_0027",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "609bb67ea6863494c6b5ee1ff0d9fd900f46ab4157155fdd580782f48ce510e4",
+      "keys": [
+        "cf34c41ec023d59569873a5489c0eb3cefaec84db8b7e42a55f00c0a36b81d75"
+      ]
+    },
+    "proc3d_pitch_plus_0028": {
+      "id": "bnum_proc3d_pitch_plus_0028",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "50ec60ae92e5a7699d173dfef15d5d5318eb583692ded28bd84ce2f6fd6745db",
+      "keys": [
+        "7f02d55b59944b3b66398c6641cfa9dfe6eab53a52cc0c9a481f3c6d76b49c63"
+      ]
+    },
+    "proc3d_pitch_plus_0029": {
+      "id": "bnum_proc3d_pitch_plus_0029",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "e767f02ec9817e4cbf332fd071d0295cf2dfb4d5260bf8bc83c91a0c8376271d",
+      "keys": [
+        "d7349333bb62d454b5e426149270f203d9dd85201337146c1cdfc0d8d5519705"
+      ]
+    },
+    "proc3d_pitch_plus_0030": {
+      "id": "bnum_proc3d_pitch_plus_0030",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "68e6508a03640b1ceddc3ff9441a86ae68537b8b9f25dc9bb696b237cb2490a3",
+      "keys": [
+        "8f30eea21bdbd1c8a565d01914338010b951d07bdfd499437e3d2b2198e1d6d2"
+      ]
+    },
+    "proc3d_pitch_plus_0031": {
+      "id": "bnum_proc3d_pitch_plus_0031",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "2f30aa515f385ea25428018fb8d644de1d8ec456db453832f5872e423b8a1253",
+      "keys": [
+        "22b26ed829793bee65d1476e88685e626bca67e03cbae1457969d4320a094c61"
+      ]
+    },
+    "proc3d_pitch_plus_0032": {
+      "id": "bnum_proc3d_pitch_plus_0032",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "899586e0c25a9e184e79917ad0980f89a8533a33419ef6b90362ea631b777b03",
+      "keys": [
+        "83d46cb9dd1c3dfbd0eeb10212bb4ea58b833155cf23bac60be4d750a0f96189"
+      ]
+    },
+    "proc3d_pitch_plus_0033": {
+      "id": "bnum_proc3d_pitch_plus_0033",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "79927c8aaf7cdeca6259898aacd8934714614d36455414705ff0278707392eb0",
+      "keys": [
+        "8fb09a560410c0b4f73a856eeae82507de6b7ca82b79405f010506c701169427"
+      ]
+    },
+    "proc3d_pitch_plus_0034": {
+      "id": "bnum_proc3d_pitch_plus_0034",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "92512dbbbd373b1ec77abf3eda38b1efff997339d9f86d3fff419ab1af13ab22",
+      "keys": [
+        "c5bfc68cf12e93c79e74baea0eda1408d7e2d13ef5edb9a4e4b14e80e5691336"
+      ]
+    },
+    "proc3d_pitch_plus_0035": {
+      "id": "bnum_proc3d_pitch_plus_0035",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "580661a88331c4c3ce829c83b612fc4c2b2827477434936d70afe3b9a0f71fcc",
+      "keys": [
+        "47a8e2dd6880bb0053c0ee198d3a7226a29a0824d4c18beee8e852df2a9ca70b"
+      ]
+    },
+    "proc3d_pitch_plus_0036": {
+      "id": "bnum_proc3d_pitch_plus_0036",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "d4f1ab9e1146fafce58ba14c0d0d6e5928e06dac384829e5136b19d2bae79f66",
+      "keys": [
+        "bf6d557687ce6c30f54f04ea78040397bc79983cd4249cb748e3961ca48962e1"
+      ]
+    },
+    "proc3d_pitch_plus_0037": {
+      "id": "bnum_proc3d_pitch_plus_0037",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "e0636cd352379f89fda14987a4c092216e808521ef51c04bae8c7ee406583788",
+      "keys": [
+        "f8f46197193e48600b4f984e6f38689f2923a723b16878410963a0d63e542831"
+      ]
+    },
+    "proc3d_pitch_plus_0038": {
+      "id": "bnum_proc3d_pitch_plus_0038",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "d29d7765b25f01190027a56b726c4d6a7a379ecf887ad5640d5b942899c1c768",
+      "keys": [
+        "4d52953c8c6c182efb543b4281d1233b7bc72c765cb4c26fc4a1dec78b30ba13"
+      ]
+    },
+    "proc3d_pitch_plus_0039": {
+      "id": "bnum_proc3d_pitch_plus_0039",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "5523e8e26d37431f01011eef67acfc88f80b7cdb47485eb7e42b45db0d3a5721",
+      "keys": [
+        "65e6dfe8624c5a96beca7f5fdd4babe6777017f09981b3536c1a9d3e49a8d1e1"
+      ]
+    },
+    "proc3d_pitch_plus_0040": {
+      "id": "bnum_proc3d_pitch_plus_0040",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "5ad163fc825b2759e3ec999c10e613a36547e528aa8521bfd2b7bc32b5ddd401",
+      "keys": [
+        "3bf51bfe5b64d2fb58feb76dcbf31e0566cbc0b975c50b7a4236a63161c397f1"
+      ]
+    },
+    "proc3d_pitch_plus_0041": {
+      "id": "bnum_proc3d_pitch_plus_0041",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "1eb8ea6ab7a077ad55ca90e63ad5dfefdf13d046b6bf35775c5130b6c425f8a0",
+      "keys": [
+        "b24faf16f7fbbb033ce4540279bccae404102ec253a79417aabe592877ec1df8"
+      ]
+    },
+    "proc3d_pitch_plus_0042": {
+      "id": "bnum_proc3d_pitch_plus_0042",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "28bee8ee35607a5d4901a938d6dbeeb23a8821ab599f3322063dfad6da55144b",
+      "keys": [
+        "30efac65ccc02269572d7d0f07f752d166539be98848a3fd7f4e52ef62c5c970"
+      ]
+    },
+    "proc3d_pitch_plus_0043": {
+      "id": "bnum_proc3d_pitch_plus_0043",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "374f453fbabf50a4cbc0d054ea14fa56018d82ee4aba64e2fe5aa643061df7aa",
+      "keys": [
+        "aab981913182e1f8eea6f0971ff084c5649555d5baba0ce5b5a9773a0396ea23"
+      ]
+    },
+    "proc3d_pitch_plus_0044": {
+      "id": "bnum_proc3d_pitch_plus_0044",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "18aab5119b56c44f4e9d6498a9653d5525d30a4022e1f24216797d6539d2a5ea",
+      "keys": [
+        "cfca57957e2f12602477f7245fcca09593d7a1e7ee0774861bd0b191584fec86"
+      ]
+    },
+    "proc3d_pitch_plus_0045": {
+      "id": "bnum_proc3d_pitch_plus_0045",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "ded383475e1dcbc858045e8df280ca77fa00ae238e4fc9e7fe08747e56db40d9",
+      "keys": [
+        "c9a7225edb591bf101a5d2bf4d7043985bc8f2f4cc75b154000dd5f61328b17e"
+      ]
+    },
+    "proc3d_pitch_plus_0046": {
+      "id": "bnum_proc3d_pitch_plus_0046",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "52ab44394dee2f7c6527b0e51e17fe3ebceddca318a7b8306fc8dc1f6407cfc0",
+      "keys": [
+        "c0ac967548df2899d9290a26452ba6398924c32c63d3fc6075dda094ea08c39d"
+      ]
+    },
+    "proc3d_pitch_plus_0047": {
+      "id": "bnum_proc3d_pitch_plus_0047",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "f56f9577e97d1389ceb62a2c89bafe61f6e2f41c48c4e24086298d41ac9b3d4d",
+      "keys": [
+        "b3f57334a4acf1e2d47e9db29396aa5e945a7f0b2e5ed6666be6bb4f406f4f98"
+      ]
+    },
+    "proc3d_pitch_plus_0048": {
+      "id": "bnum_proc3d_pitch_plus_0048",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "fe86d83102fd4ba7327102719dd48396837757b0e62cf6622659203a94139280",
+      "keys": [
+        "c9a5f627f21be38006b205b71a806e46dbac7756438e828d3c9e176c926024e5"
+      ]
+    },
+    "proc3d_pitch_plus_0049": {
+      "id": "bnum_proc3d_pitch_plus_0049",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "b39874430743856e4271833a2e0219314d83a099c9384d3524ceed1177fde218",
+      "keys": [
+        "2218e16f8633c92043445c0fd9df7b80ee78408bd4ba986b11d68e5d199d31b4"
+      ]
+    },
+    "proc3d_pitch_plus_0050": {
+      "id": "bnum_proc3d_pitch_plus_0050",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "d9b475e011fc169323330af6b8c557e0e5a2e7250f7f65aafd8086f74ba5f757",
+      "keys": [
+        "67c0568bb1a3e2b7a4687706de8a246d2622ba93f9cd80cfc15af00877ec7468"
+      ]
+    },
+    "proc3d_pitch_plus_0051": {
+      "id": "bnum_proc3d_pitch_plus_0051",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "22bf4b98b34696afc9ab9d8d426650a9b00544e2168bdce6ee4193ad97b4b42e",
+      "keys": [
+        "304ffd12f9b34bcdbf28fac8bcd7a64f587424a74e82a0c9ad1b7d8134a57138"
+      ]
+    },
+    "proc3d_pitch_plus_0052": {
+      "id": "bnum_proc3d_pitch_plus_0052",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "7252c725e5fdf4df10e053438035f60b3971364180cb88c11d13c3faaf39f98a",
+      "keys": [
+        "54fe1ababc059314f820b47e89a3c4726ae5fd85a70e6de8feb13518098d338f"
+      ]
+    },
+    "proc3d_pitch_plus_0053": {
+      "id": "bnum_proc3d_pitch_plus_0053",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "a6c8727163a45734bf2dbbc880bddf060bcac1b43691d1ff202feb7e133f74ea",
+      "keys": [
+        "6c281f7422e3a99f37ef0d20db2de9794773af4ebf2258c499cc7810f752024a"
+      ]
+    },
+    "proc3d_pitch_plus_0054": {
+      "id": "bnum_proc3d_pitch_plus_0054",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "1e1e9a784ebc5b45d69c7cc5e4ec0e2e028118054c9fef43135f82cb5f670dcf",
+      "keys": [
+        "4d1597a4870d2c80bf12121e2dd77ad5f718bcc1f3052174c3f95206b9fc6ac8"
+      ]
+    },
+    "proc3d_pitch_plus_0055": {
+      "id": "bnum_proc3d_pitch_plus_0055",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "c25bb31a5b01590a1e5e6cec9f0efeef6f9a9b9335a9cd5723d27d2a77774715",
+      "keys": [
+        "dba9f67df65d0e9da08208ef8120858ad74aa94d864365f33d114b4d708dfe5b"
+      ]
+    },
+    "proc3d_pitch_plus_0056": {
+      "id": "bnum_proc3d_pitch_plus_0056",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "47f99b01279a399a2cd79ea43f0afc2311f068cbd73c3f9a687e477cfb087a4e",
+      "keys": [
+        "c2c2c3f5ff9c9250ed16a408b67017305296c63e2419c797a7faa826004d1bdb"
+      ]
+    },
+    "proc3d_pitch_plus_0057": {
+      "id": "bnum_proc3d_pitch_plus_0057",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "3f01c9dd0379f9078938bfc4a69de9496e8d097c7437dddcd7309010dfd13f84",
+      "keys": [
+        "61a1b8891ca48769617e329ec13972954693eeac73124ea39c7a57c01e638371"
+      ]
+    },
+    "proc3d_pitch_plus_0058": {
+      "id": "bnum_proc3d_pitch_plus_0058",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "7f6bd1bb30a3924aeca81af642be198de29a7a9afdd409138993236e99cf2430",
+      "keys": [
+        "ad9420862aea38c99b0a0fbb061ce6a0ed1145f4cbb428b571a5c1122042a91e"
+      ]
+    },
+    "proc3d_pitch_plus_0059": {
+      "id": "bnum_proc3d_pitch_plus_0059",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "e257f9d544f54b9e7f7026e9b11a0e656aaa6d533c181d28a5c9f1b8f23df7a4",
+      "keys": [
+        "5c93b663e015f3fe7badf116e36045785a2ef50b3e3a488dbfa71a5027054c19"
+      ]
+    },
+    "proc3d_pitch_plus_0060": {
+      "id": "bnum_proc3d_pitch_plus_0060",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "bd10e28b549882822def12a4a4b2c22d11c2ba03ffce3a06c6a181bf4845c3c4",
+      "keys": [
+        "d4a2a1fa2b833d873c6e415502c91471f63826296a680417424bc0986a210aa2"
+      ]
+    },
+    "proc3d_pitch_plus_0061": {
+      "id": "bnum_proc3d_pitch_plus_0061",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "de2417238c3cbb189780f92c785e08cbe64845fad019bfe9b81793d0fa76f90c",
+      "keys": [
+        "280ade9350797c54b234fdbf59779bd8d2f0d0bb2f8562c1afcea83762caa662"
+      ]
+    },
+    "proc3d_pitch_plus_0062": {
+      "id": "bnum_proc3d_pitch_plus_0062",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "2772801e7f545ea3081087a417a06b9ea1cc5b61c5bc30037e0a3d6e3f287909",
+      "keys": [
+        "08d9561355d3c8282c43798b06fa7c1e60a66f0d70482b09afe726e65d97b2ab"
+      ]
+    },
+    "proc3d_pitch_plus_0063": {
+      "id": "bnum_proc3d_pitch_plus_0063",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "96dd5017fbd6c4dc9d5c1c19d1516de89ab9e78b62ef1e97eea218bf77f47871",
+      "keys": [
+        "86fa251e3698bc9c726c0af8be613754ad8187d28f04ebf0909173cf06ed7701"
+      ]
+    },
+    "proc3d_pitch_plus_0064": {
+      "id": "bnum_proc3d_pitch_plus_0064",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "262222a59374b4d328fb621c88f8b374da7c65b75fc88c2569b794de58785701",
+      "keys": [
+        "f8b1b9a1b9ee65bc041aa744ea63f3b7f345116326297be5e16fd52cf0b36cd6"
+      ]
+    },
+    "proc3d_pitch_plus_0065": {
+      "id": "bnum_proc3d_pitch_plus_0065",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "df77cdffecda907019a6623a964a759f3a02f744c029fc3f9910953e150ffa28",
+      "keys": [
+        "00daf801a2a092c37b219d6e506860630456b25e759e383faba083c74084c774"
+      ]
+    },
+    "proc3d_xy_minus_0007": {
+      "id": "bnum_proc3d_xy_minus_0007",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "053341358ca036361f3aa8560a497376e28c2d7d77890ba6802e43c0b3225a7c",
+      "keys": [
+        "8a0af9a6f0c271121dffddfa587d5bce7da40d01e3e558276c8f9485af31724d"
+      ]
+    },
+    "proc3d_xy_minus_0008": {
+      "id": "bnum_proc3d_xy_minus_0008",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "3c02373c49d60380a6f1a39d1e210616211e562f70a2425bc7aa611b159f3551",
+      "keys": [
+        "e675ed2eb111992444d9a86769481fbe12dc3ea029688b0ece02674486284ef3"
+      ]
+    },
+    "proc3d_xy_minus_0009": {
+      "id": "bnum_proc3d_xy_minus_0009",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "e093c985077b1d7e056246468e1c16c772cd010c1f50873f80437be89513d431",
+      "keys": [
+        "b88eb77ab5092c093ba4e8903ea7220e3104f1e1e8ccb426c990628d1adcef9f"
+      ]
+    },
+    "proc3d_xy_minus_0010": {
+      "id": "bnum_proc3d_xy_minus_0010",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "fc335d7d6c19023ddb535a19de8c13c66e0e0929de6dfe49c02a341891b6768a",
+      "keys": [
+        "6a94bdfa58fcb5c47a8510e7639727df5f10e6861d154b65b0d7f69623db018f"
+      ]
+    },
+    "proc3d_xy_minus_0011": {
+      "id": "bnum_proc3d_xy_minus_0011",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "7fc3a5b0a496749e7b4a2a121af014a197fd1696fc8657aed49249491fedc30f",
+      "keys": [
+        "dc1555fe99388bd3c1134499294287f0499bc79803fc46e3145bf9e24954cda6"
+      ]
+    },
+    "proc3d_xy_minus_0012": {
+      "id": "bnum_proc3d_xy_minus_0012",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "392b7175ec1e983cfc9c67c9519359da7de6803e5a2e31e364e0c12504756afe",
+      "keys": [
+        "7fb5412345b4a80289ad2cbb7a12201283577ef80f578a8401ed4c525e90c0d1"
+      ]
+    },
+    "proc3d_xy_minus_0013": {
+      "id": "bnum_proc3d_xy_minus_0013",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "a2e7d3832208b485096c3e5718d1eade12a7cc8bb70660c8a40e4a5dfaa52ca1",
+      "keys": [
+        "b1ffb0b13bfa25d0849ea7e02e51372ab617ab7545d6ed4439e9ba0d2537fc5c"
+      ]
+    },
+    "proc3d_xy_minus_0014": {
+      "id": "bnum_proc3d_xy_minus_0014",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "92da9d5c09d485021e262f6f617f9769e536240ea322c244fd0c51f96f6d838c",
+      "keys": [
+        "1e1b8c07f95a171fa4aba4ee3bcac2ef9d87aec186852ed2f4de684de1567337"
+      ]
+    },
+    "proc3d_xy_minus_0015": {
+      "id": "bnum_proc3d_xy_minus_0015",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "cba5a21b026a64294ed9f106a31b413b4bbf251ac5dd0f2f3e20459b7fe6a5ad",
+      "keys": [
+        "67204d8a6eee00558db589bbaf9347c32dd530775365bdd11b1290abf80cd942"
+      ]
+    },
+    "proc3d_xy_minus_0016": {
+      "id": "bnum_proc3d_xy_minus_0016",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "f62146152d465b621fd30eedf4516483dcad9d684d2c7a37a634ae75f7bd5ece",
+      "keys": [
+        "f5cb2079996eb60904ef550f2bd96e7c39cb8a0e7c175ef68e24d6bac465ff9f"
+      ]
+    },
+    "proc3d_xy_minus_0017": {
+      "id": "bnum_proc3d_xy_minus_0017",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "60b203f6d7c94e12274e1756c9a8279a35a9245c18775b4119ce4b9019764824",
+      "keys": [
+        "5435197376fb99b1ad44df51cc91ad4a07efbc643a69384b356b86616c74686b"
+      ]
+    },
+    "proc3d_xy_minus_0018": {
+      "id": "bnum_proc3d_xy_minus_0018",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "2537c09c8f1d388153f88fbb9e2fec111c82142fa373c4866eebe3bf07c9e625",
+      "keys": [
+        "baf262964d0a70bd05f56e3438b3c19bcb9e342c7b28a8525290d2d692eda68d"
+      ]
+    },
+    "proc3d_xy_minus_0019": {
+      "id": "bnum_proc3d_xy_minus_0019",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "90a7b903fca47edd6e077634a711f865d42e70017747a600badbb5c5e077e6a7",
+      "keys": [
+        "af1388e1e16416152110b2828956ce3203baa728929e6132c81a89d26d5d2bad"
+      ]
+    },
+    "proc3d_xy_minus_0020": {
+      "id": "bnum_proc3d_xy_minus_0020",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "2b67f55b91e39facca07d174d66f20ba127ef749babc8e071f9e1ec8e97bf1e5",
+      "keys": [
+        "50975ea6c5ce07d2255dec14395a4923c1606b5135ff551f241221bb332362d2",
+        "8928a115ca01c1805a068aeae54f32dfe94e473611da95686d37fa8c91096e19",
+        "7a37f7f57e5198208ba03a9c1e85c4e8c1361db8dac7051959d7772937fb17c5"
+      ]
+    },
+    "proc3d_xy_minus_0021": {
+      "id": "bnum_proc3d_xy_minus_0021",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "b37655a6afdb2c931757f2c25c847777d67389454fe6c1de4874dab4fc4daf31",
+      "keys": [
+        "0b9db95f1a24c70aab1e50c0f7be518558e04a7a85dc2299ea35309990da9b56"
+      ]
+    },
+    "proc3d_xy_minus_0022": {
+      "id": "bnum_proc3d_xy_minus_0022",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "f47fa73f84c847242826c5e06b233a01d79e5460f3dd20d6d11d0d6dac83ff2f",
+      "keys": [
+        "fc49e2acdb29146ffc639138ffab3809504839aa7c8918d493bebe8a9fb5b8dc"
+      ]
+    },
+    "proc3d_xy_minus_0023": {
+      "id": "bnum_proc3d_xy_minus_0023",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "d3c7f8948793abf5c4cf557c59114ce6183671b7a01d44440e59af3fc52442c4",
+      "keys": [
+        "73957e11ce19a832c62e1efbf2c843efb774736de3deb6f21f97f59d560b1cc2"
+      ]
+    },
+    "proc3d_xy_minus_0024": {
+      "id": "bnum_proc3d_xy_minus_0024",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "326ce06af658a4c077fe5dbcdebc3d6f995458b17662083451d9d81524a23b14",
+      "keys": [
+        "7ec347b7774f184a254d526dd876e79078c162d1f517fb18e35df9eb60a8d66a"
+      ]
+    },
+    "proc3d_xy_minus_0025": {
+      "id": "bnum_proc3d_xy_minus_0025",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "df0a47efdec65c8874aade30a455957507dc1b6e807f30f12132efcd455ae8f4",
+      "keys": [
+        "acc6b81b7db6498c81eade48d38bb466afbf2e98b10f36bc8ee3d8c7db67560d"
+      ]
+    },
+    "proc3d_xy_minus_0026": {
+      "id": "bnum_proc3d_xy_minus_0026",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "c9c50b69bb8217e22debfcaa45bbee640042656b96bd56b8de3777af6c95661b",
+      "keys": [
+        "f7567a4b351cda1cab8246cc50f00767ed285f890a30ec1d7af6414912b5ccbd"
+      ]
+    },
+    "proc3d_xy_minus_0027": {
+      "id": "bnum_proc3d_xy_minus_0027",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "a8a747127b91cda743afb041264bd9ffd347a5999ad8d2cd7dde2ed3f97f7da7",
+      "keys": [
+        "b1f798f24cf0e33358e94014e5e2db647afaf53fb63ac4703f679193546315ea"
+      ]
+    },
+    "proc3d_xy_minus_0028": {
+      "id": "bnum_proc3d_xy_minus_0028",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "1bd9d088200bb30905a9ef1f180949a5fbfee1c7d7e4e74ef27c5e42f2e19d45",
+      "keys": [
+        "33abf86b893749cf496d1025dcc0489027404146c0000cde44cc31236268dffa"
+      ]
+    },
+    "proc3d_xy_minus_0029": {
+      "id": "bnum_proc3d_xy_minus_0029",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "3db4e66450cb80791b1420c9de0d568d9fd18d3e4abf353dcecbf816a8cdf1b5",
+      "keys": [
+        "b2c9797552ded7080228ad614358231c5bd3d0e90c62a72c30727a59d966a272"
+      ]
+    },
+    "proc3d_xy_minus_0030": {
+      "id": "bnum_proc3d_xy_minus_0030",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "04a92c84b7ead5d8c872cd554e05fcdbd9dc17ef665c8294ec433c0c6e09ae50",
+      "keys": [
+        "77f98a87e45cf0ecf6d97238107ca83dec646725da17c6a0ebedc7ff2f332846"
+      ]
+    },
+    "proc3d_xy_minus_0031": {
+      "id": "bnum_proc3d_xy_minus_0031",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "aa60c8a4368cfd72f98697c706ffa50213d70a3a377ddec0e5e317714a41feed",
+      "keys": [
+        "a1d86e5d2733aff4630b11c47198365ab1c1af9a06a76dbb66b3dff0a888d225"
+      ]
+    },
+    "proc3d_xy_minus_0032": {
+      "id": "bnum_proc3d_xy_minus_0032",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "225c43a778023eb5913c16873621274e102671abea75d892706007b35abe74b5",
+      "keys": [
+        "52653c7079bfb83c2b34de736ddd5dd4d9bc9098fb9a2fd8617b5847be100e1f"
+      ]
+    },
+    "proc3d_xy_minus_0033": {
+      "id": "bnum_proc3d_xy_minus_0033",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "6cc4799a38c1764b1e5a0880f146d2d85cd551a0aaca0988f44e5ea2ad33e27a",
+      "keys": [
+        "233883a41b9abedb11d3017b724ed58c781a6a8a7f0a4b6e4941b1ee1bbbe7ad"
+      ]
+    },
+    "proc3d_xy_minus_0034": {
+      "id": "bnum_proc3d_xy_minus_0034",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "bde730216ef9421661c61058ad6a056e0f6b9ff7917533c29c9a217587e7dcef",
+      "keys": [
+        "603064e708be3f9f70a7403ea270658068b277abf0f17ca57d3f61c2ed13f6b3"
+      ]
+    },
+    "proc3d_xy_minus_0035": {
+      "id": "bnum_proc3d_xy_minus_0035",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "8d9ce2f8a86c9c22ac9062b65919f282e1caf753ce08db287190bdbb62c4cc18",
+      "keys": [
+        "654f46dce3d5f4cb4692f9a6245ebf26fe87771c7c4f82be48b949cbc59523ea"
+      ]
+    },
+    "proc3d_xy_minus_0036": {
+      "id": "bnum_proc3d_xy_minus_0036",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "e554283529adf38ed7db7d1c7a77f6dffb1dd8ed4a8225f7149767bfd019bc93",
+      "keys": [
+        "81a5ce89621707cf0d4719b74868cdc74c2a1dd4599bd30d079d45c0aaf029c4"
+      ]
+    },
+    "proc3d_xy_minus_0037": {
+      "id": "bnum_proc3d_xy_minus_0037",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "65ab7362fc22e6ee1787eba640ac405cfcb579b374fd5481da4e173dc10921c8",
+      "keys": [
+        "227bca254922aa3c3ad321bd92b7d353834e495a4e02445be191d990729c9be6"
+      ]
+    },
+    "proc3d_xy_minus_0038": {
+      "id": "bnum_proc3d_xy_minus_0038",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "babedf7741008b95a0561f1fe36d0f0f94669a23c95aba5f018865a4952f03cc",
+      "keys": [
+        "2071fd267de7fd5f9bd4f03bf0a94acfb6a2b9603a97b6cd3b180bc195ac88db"
+      ]
+    },
+    "proc3d_xy_minus_0039": {
+      "id": "bnum_proc3d_xy_minus_0039",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "88f8632feef032bccbb42f2ee11ba71e73aec02d145cd3d936ae3c488104d610",
+      "keys": [
+        "eeb38af6d0206a51b582ca1bbceb8653c7a6bd4d39c6bcd2e754ab9eebfc674e"
+      ]
+    },
+    "proc3d_xy_minus_0040": {
+      "id": "bnum_proc3d_xy_minus_0040",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "c07d4f7fd92f4507be389db1bdd80abd510aade3d66a9274a67cfd6e9a42699a",
+      "keys": [
+        "270b30dff01cf90136bc64f9a5d4c25b7198856283e336601f5cfeebea7fa42b"
+      ]
+    },
+    "proc3d_xy_minus_0041": {
+      "id": "bnum_proc3d_xy_minus_0041",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "93fac90e531ee6887b5e73b8e8bf3c31b458d4a23cfe1450cc7be2c78be3d688",
+      "keys": [
+        "9200360be4ead749220938d6d97570da433dc8fba4455103123a29d973e5c7bb"
+      ]
+    },
+    "proc3d_xy_minus_0042": {
+      "id": "bnum_proc3d_xy_minus_0042",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "05f031304670cca2385d1577945cfe7ef35a151bf75f46f41eb6922094771aa1",
+      "keys": [
+        "3a99876655b094637cfb8fd534a650c1de97b2c129008b87f668cbad7173f54f"
+      ]
+    },
+    "proc3d_xy_minus_0043": {
+      "id": "bnum_proc3d_xy_minus_0043",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "596cbee4eef311d94e39b74d04aa962222f5ef4b474700997faf72505f941a9b",
+      "keys": [
+        "771b97ebe4e7cdbc1996762fa4b1cf85253e826c483f0bc3b45b8f1442830249"
+      ]
+    },
+    "proc3d_xy_minus_0044": {
+      "id": "bnum_proc3d_xy_minus_0044",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "83314e31961a97f72c0256009ed15333336d14964657a320252b5da58b6d8975",
+      "keys": [
+        "ee7ac340d45e122566a7f39964b903a28d0d387f8a628c899716e9b819e74c48"
+      ]
+    },
+    "proc3d_xy_minus_0045": {
+      "id": "bnum_proc3d_xy_minus_0045",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "1090507b4fd11a8eab5c360000dffeb6f6a1503021e947bed230013e88675ef9",
+      "keys": [
+        "90350a0a4680c000ec1e590ef3c414e995c49550041cbfc92a8677bee4683386"
+      ]
+    },
+    "proc3d_xy_minus_0046": {
+      "id": "bnum_proc3d_xy_minus_0046",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "c4f1104dd6f41ba04226b65733930298d19492c8dbc75a962950c6b7f42e5017",
+      "keys": [
+        "e251e7627489901ffad380fce736c4df95b0d44b901acc84c94c281ada233019"
+      ]
+    },
+    "proc3d_xy_minus_0047": {
+      "id": "bnum_proc3d_xy_minus_0047",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "80da59746e3f9d3cc8baefcc3db8284c0941ef7c2b1b8eeb012e14050a091a26",
+      "keys": [
+        "3bc9bf39118bd1c1186ac0743d7165996b6fe1153f14efc3b6305b5076027684"
+      ]
+    },
+    "proc3d_xy_minus_0048": {
+      "id": "bnum_proc3d_xy_minus_0048",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "26da87a217608e132b4a9cbd56ef5e2abf65e89ed225d52dd870b3f0183a2624",
+      "keys": [
+        "efd571218b799694aab5abf3849485a37e07051484dd561ebf014f4dfd8167e2"
+      ]
+    },
+    "proc3d_xy_minus_0049": {
+      "id": "bnum_proc3d_xy_minus_0049",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "6155429aebc149d5f0eae17d97f5174d0de1ead6057041a1f41ea7dedfb38e01",
+      "keys": [
+        "eb02c5dbd2dc65050429ed2f8627e23b42a9306d729a92b3fdaa8532852f7efd"
+      ]
+    },
+    "proc3d_xy_minus_0050": {
+      "id": "bnum_proc3d_xy_minus_0050",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "823a988faa1565237b104356249745cf6b3e4525b90c9f4c3ac2febb013c5073",
+      "keys": [
+        "e2d1c6f8afbe8a8a27f957b7e7901858cebd33bb8cf39a93343e4b0a079cf2da"
+      ]
+    },
+    "proc3d_xy_minus_0051": {
+      "id": "bnum_proc3d_xy_minus_0051",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "8466e140eaf21440282881da3cd971289e5e1efef126ea34c18b9a2da0232154",
+      "keys": [
+        "3c249e5c5ba65dc48dd0a7fd13b9a51210b4ef51976d701c786d78fc0edab451"
+      ]
+    },
+    "proc3d_xy_minus_0052": {
+      "id": "bnum_proc3d_xy_minus_0052",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "5513938150d1a1466a6ea6f71695b92ad115a13de8cf8f2c4beca1cc779769fd",
+      "keys": [
+        "df60e8c5ebf731ee65097b295405323c336b041270eef5dddd86552df24eaea7"
+      ]
+    },
+    "proc3d_xy_minus_0053": {
+      "id": "bnum_proc3d_xy_minus_0053",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "6fe6d8ec31c8dcb767c0d4796286fa71332f2bda502f52e5a88b19243b76cf79",
+      "keys": [
+        "dbb4ea1a44453693ce76d48923f386e8a5a9083faf9c0c462ffd8f4ff8fe280f"
+      ]
+    },
+    "proc3d_xy_minus_0054": {
+      "id": "bnum_proc3d_xy_minus_0054",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "e7df4a0fe050a24cdf9b5741131c28a938a6352cc934ca8879a4cabb96664ef4",
+      "keys": [
+        "0c3488315dd42e54f50fbeb9222c98c16fe5655894be46caadde459105a14fd3"
+      ]
+    },
+    "proc3d_xy_minus_0055": {
+      "id": "bnum_proc3d_xy_minus_0055",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "56ebbdfaaa430e1e7f09df219935d3b9c4e3b7f3dd9bb37f83e75766d753c565",
+      "keys": [
+        "7b0b9da33867e485f53f4c2cd9f774a85c7209e73875113fe9588e83956503fd"
+      ]
+    },
+    "proc3d_xy_minus_0056": {
+      "id": "bnum_proc3d_xy_minus_0056",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "72974b81d1dbf19215656755b1674ff5a865febddb8db7e98192e8a18f777e2f",
+      "keys": [
+        "cac4ff3c7677788507f8f77f329b8e79668484affe34f3a6fac3b8ad252d1304"
+      ]
+    },
+    "proc3d_xy_minus_0057": {
+      "id": "bnum_proc3d_xy_minus_0057",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "cf9c4eed42531e5a7589769d58c386edd9fb37f5bb7e633e468277176b376db7",
+      "keys": [
+        "dbf7004491be9b42d0ccb713792b6f083a9712b464b7b5f351635da8399c3ade"
+      ]
+    },
+    "proc3d_xy_minus_0058": {
+      "id": "bnum_proc3d_xy_minus_0058",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "90f0a93ace6a062e6cb941488d6fd5a5a381de42ac6b0adff7c28a550586c5a6",
+      "keys": [
+        "51b09bc3bc77e025ad48f6accad86c53cba7da4b1a14aedc0c598ab7790a4f5a"
+      ]
+    },
+    "proc3d_xy_minus_0059": {
+      "id": "bnum_proc3d_xy_minus_0059",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "1371b7eae0e4eede8ff5014336bf3a02620bdec20713e45cf58a3d491b03ff6b",
+      "keys": [
+        "046f53c159b6c9cd8abedc85844dae6f071938d8d908c11c6c14be336f17edd6"
+      ]
+    },
+    "proc3d_xy_minus_0060": {
+      "id": "bnum_proc3d_xy_minus_0060",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "ad8b722148624a78b40d0b2a0ef33cdfcd9d4eda250067abdf3d54896f4c4087",
+      "keys": [
+        "1c48173e1c9d764e05ca2a7e0aec0e88b6e38d1696fc503baced84716fb4e80a"
+      ]
+    },
+    "proc3d_xy_minus_0061": {
+      "id": "bnum_proc3d_xy_minus_0061",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "9d6e3618f9eec61f7b298dc98ef681c56d93982cf6eabd0e137c32902b413648",
+      "keys": [
+        "9f16242e88267bc5f9765af2dbd68f74f496dc22e3dcca92a580b10970de1b88"
+      ]
+    },
+    "proc3d_xy_minus_0062": {
+      "id": "bnum_proc3d_xy_minus_0062",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "90e82a6432e09eacfdfbb0cea305517ec4a774ef6749eb2c98f3028a34e2e30b",
+      "keys": [
+        "0bffe5c12b91981aea17e5d92c9b147068f9a00ef560b331e4274add4a8388f6"
+      ]
+    },
+    "proc3d_xy_minus_0063": {
+      "id": "bnum_proc3d_xy_minus_0063",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "5d1699d52c26edf99c80e4aef5e63be9fdfef958b29c69753de063bd15bbce52",
+      "keys": [
+        "48441e4fda1ce56f3403432e443eedeb45401ff6f9043f02936fb15823711c77"
+      ]
+    },
+    "proc3d_xy_minus_0064": {
+      "id": "bnum_proc3d_xy_minus_0064",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "04c8cde6c37a6b093b2c4d055e40a703c7d47746a3cbc58d79d21258bb8abd07",
+      "keys": [
+        "47d9013b3074ab423fe84bb50ca2805515a582792909aef42be8623939dc2c1c"
+      ]
+    },
+    "proc3d_xy_minus_0065": {
+      "id": "bnum_proc3d_xy_minus_0065",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "8ef32f1cf810f0cd4c37d804353c7d7b6b1f4e8bdfa2c9bca65546ecd954bc81",
+      "keys": [
+        "8be8cbe324e476d251ed8ef2d0422c22fb1f49d56b19e990aa7e69293a537426"
+      ]
+    },
+    "proc3d_xy_plus_0001": {
+      "id": "bnum_proc3d_xy_plus_0001",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "5eabfbeaba13bf34bd1b4b8efe97263d2fd3880957ee91e84d4ce618ac87bd5a",
+      "keys": [
+        "f493287e7749461b67ca5971fcc0d08958a63ab5a451173b90e2471357a46137"
+      ]
+    },
+    "proc3d_xy_plus_0002": {
+      "id": "bnum_proc3d_xy_plus_0002",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "120631450951d06e36fec36a8cd5e3305ecc7ba75a922bf2db6d3ac1c7fa1709",
+      "keys": [
+        "479c5867f2e432e874899b2ba7aea0f8c15b3c87ac94548ca3b508ff97853a27"
+      ]
+    },
+    "proc3d_xy_plus_0003": {
+      "id": "bnum_proc3d_xy_plus_0003",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "7ab3e8e77e92b46b713875cac1cda97f6263c8ac01e623f5b46da295df9fb337",
+      "keys": [
+        "c960d7f93dd96ac95a657fc1b722f8dada81646a1a90d7645728996393ef0bde"
+      ]
+    },
+    "proc3d_xy_plus_0004": {
+      "id": "bnum_proc3d_xy_plus_0004",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "7b9a34c49ce0c5647d71aa8862fb49e34a8352c9d9a754e814682ea205b7ccba",
+      "keys": [
+        "bc19c7e66ab0a5ed40d57897c2151c194d1f83de9ddfc2a7ca59b378570c3ac2"
+      ]
+    },
+    "proc3d_xy_plus_0005": {
+      "id": "bnum_proc3d_xy_plus_0005",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "67649944729a741c74fde998e71d31b18d5f27e96c797ffacd713505abca4c73",
+      "keys": [
+        "4d4577bb443d5b36c7b7d818b5e18ff9c8354157935c8dd9953e80300aa66992"
+      ]
+    },
+    "proc3d_xy_plus_0006": {
+      "id": "bnum_proc3d_xy_plus_0006",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "e4eebfbed4a2fa38d68bff83f782dc44cb21663756d2cae0c2eab678332486c4",
+      "keys": [
+        "18e3cdc3f4a3026d4a41b52c99afaf37039ede012505596f92f2456080294383"
+      ]
+    },
+    "proc3d_xy_plus_0007": {
+      "id": "bnum_proc3d_xy_plus_0007",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "0c4d07b3f2ac58a30e8ec9b8d3bd96076ba982bda5a83586ff67349f31f08567",
+      "keys": [
+        "e4c3b457a00a4290c15cf0db70fdfd0bff8435adabfca733babe06a84cfc70ad"
+      ]
+    },
+    "proc3d_xy_plus_0008": {
+      "id": "bnum_proc3d_xy_plus_0008",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "ca51ced65ca38b342eb7308057c469755953f8992df433d493277e5977318dd1",
+      "keys": [
+        "dd0bde454d9a9a7a3f2f426725a400c32a5082de927e3aef289a4cc7ba3d4976"
+      ]
+    },
+    "proc3d_xy_plus_0009": {
+      "id": "bnum_proc3d_xy_plus_0009",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "2d1d709ca8db30b47deab5c0678971ccd44ddfbe61b69c260f96c9741822fe06",
+      "keys": [
+        "81459ade076c162d40912c3e6530b2fa36435cd074c6ab2dc57bc6f39662f2bd"
+      ]
+    },
+    "proc3d_xy_plus_0010": {
+      "id": "bnum_proc3d_xy_plus_0010",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "5f9222a23a78a7cbf5f211caf5866abe02c973018cdbf4bea62421a908a279b3",
+      "keys": [
+        "cb98bd256c33bbb0c7cfaf51fbdb4b94732805f7e22859d25f63bcf64614b228"
+      ]
+    },
+    "proc3d_xy_plus_0011": {
+      "id": "bnum_proc3d_xy_plus_0011",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "3d7cd0aba828becda64b09cefdef600bc378ebf8546c890a0a49f24258936e54",
+      "keys": [
+        "8d8773839023d3ee91bad2b956a439698baeda4110caeb248a851b8f4cdda2ad"
+      ]
+    },
+    "proc3d_xy_plus_0012": {
+      "id": "bnum_proc3d_xy_plus_0012",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "6bdc374a3dec27387e482694c147953e7804f8278c902cbb0621213cf530632d",
+      "keys": [
+        "e29463f99f433419afe8242d20f6457ebd76742f928512877f4dfe945003ec11"
+      ]
+    },
+    "proc3d_xy_plus_0013": {
+      "id": "bnum_proc3d_xy_plus_0013",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "1a3bfda691495b0563df3bb0fe0c63c9c3677d6b7556f0765843997f30ff63fd",
+      "keys": [
+        "f6b3a02461471458088ee5d67553db77173814cb060d97e285ca69dac2895755"
+      ]
+    },
+    "proc3d_xy_plus_0014": {
+      "id": "bnum_proc3d_xy_plus_0014",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "24654acc1bbac981deadf5fa7ad5b6d0d2acbbe3b0b085bf754281c9f31d815e",
+      "keys": [
+        "c2f27622d8304f3d6d25a5e571790a2b98a4670840b941801edcb7a59e93b22a"
+      ]
+    },
+    "proc3d_xy_plus_0015": {
+      "id": "bnum_proc3d_xy_plus_0015",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "c7e3d34ed62e7f582729730380ca28ec2b9aaa8f2f35c23f14d4eacd5a084eea",
+      "keys": [
+        "f8d8a6121f315a2b792b3c01b25387900ba1896d4edd30887e699def92bf4a7d"
+      ]
+    },
+    "proc3d_xy_plus_0016": {
+      "id": "bnum_proc3d_xy_plus_0016",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "a3230ee582862120cc1d01d22b710cefe7ee3a5cd87d61a9dd70d075413ab04d",
+      "keys": [
+        "44b8ec97fdac0a7da6d3d7ba141a15f72cc13874ee8698dcbe067c4575f0c713"
+      ]
+    },
+    "proc3d_xy_plus_0017": {
+      "id": "bnum_proc3d_xy_plus_0017",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "49cbc17e78b98668a30558bd327dbcac70eea221cda852af97f6d4b76cbcc788",
+      "keys": [
+        "bdab147b820fdf669aa9970120980183abb4e8cab31332f07b5be3c6945a71f8"
+      ]
+    },
+    "proc3d_xy_plus_0018": {
+      "id": "bnum_proc3d_xy_plus_0018",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "c1c992a92aebf030ccef38b424956ad0c3bb901e14640380de010d41eea42888",
+      "keys": [
+        "6e5314f58b0aad9ca254284fc2a47cd34c86ec26fcc249d048ae60dacc3dc7e6"
+      ]
+    },
+    "proc3d_xy_plus_0019": {
+      "id": "bnum_proc3d_xy_plus_0019",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "459e6155109e01804a8dcdb5b781a7ade1c82866a57d7efdb00d3a6cabc0beda",
+      "keys": [
+        "e21ef12105b294f5fb3b1b4da05320bd5e21184c56e4573e002f4e09567d5b21"
+      ]
+    },
+    "proc3d_xy_plus_0020": {
+      "id": "bnum_proc3d_xy_plus_0020",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "5c3a89570cc821db8ed6e0610ddec9b5e9ba63838b9824d92eaa0a12ffd297f1",
+      "keys": [
+        "e35ccfbc7e70765e9c3b7c717599dd8e0fa7d9419e8eb8f99243b019eea8b853",
+        "98273ceb709d4f5eec6cdf00128126c4953c7778331c913e28620350f1ba36f7",
+        "b81d4f38f25c0858052c5f78285aa07032b1de2e129ce2eae1b0178710b6d8c3"
+      ]
+    },
+    "proc3d_xy_plus_0021": {
+      "id": "bnum_proc3d_xy_plus_0021",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "8c0f4865fd6cd0b87ba46468357f9410770a237585bfe8330ed4933fe383de79",
+      "keys": [
+        "bd63e610d8f1e7e5ed388a55ddcea4cb96e4a55eecf798839f06425b4c5f7644"
+      ]
+    },
+    "proc3d_xy_plus_0022": {
+      "id": "bnum_proc3d_xy_plus_0022",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "c3185f2b25fda09103429100f36ca298050c3b9e2a3417903c43792c88910692",
+      "keys": [
+        "c062dee370895a8985dc856637ae8cb0601b20a341921169624d9f50eb48900f"
+      ]
+    },
+    "proc3d_xy_plus_0023": {
+      "id": "bnum_proc3d_xy_plus_0023",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "df9c742f48d58e31874a00969075621f84942e3a2bc15f925af4ca7049fbf9aa",
+      "keys": [
+        "20d67b9b443e8c802211b2d8a2f469eaa432f539eab2ba0b4dfec38a0872e9af"
+      ]
+    },
+    "proc3d_xy_plus_0024": {
+      "id": "bnum_proc3d_xy_plus_0024",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "cb6c2750e4366b05863a56476d175d8d28b0dafc3bb617474860fa15811f35d0",
+      "keys": [
+        "d225fbcdaec0e99482db8678c79a9dd7afd954983aacd98441ab521e72abd658"
+      ]
+    },
+    "proc3d_xy_plus_0025": {
+      "id": "bnum_proc3d_xy_plus_0025",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "74654854091256f44124ae631ef09ab9cd7c8a60a69678bc87e747eaaf826e9e",
+      "keys": [
+        "34ae77d10263484a4f888d6c679689bfed164864da5ee54b60052ba1945973c6"
+      ]
+    },
+    "proc3d_xy_plus_0026": {
+      "id": "bnum_proc3d_xy_plus_0026",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "bb66499377a14551c71266a9ac43faeccf846dbed7f0c872b35eb86bacd4caa0",
+      "keys": [
+        "257bbe8f787b8a04d18a135d03b0faafadca8997611258c682db1118753c4d97"
+      ]
+    },
+    "proc3d_xy_plus_0027": {
+      "id": "bnum_proc3d_xy_plus_0027",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "c935533cf2fad63020c6857748961e91886a8166fec0fc47e685fe59674f597f",
+      "keys": [
+        "0f2bf822fe786f510b83435314ef674b2769ffacf49679a2aa6bd3c50c03a6d5"
+      ]
+    },
+    "proc3d_xy_plus_0028": {
+      "id": "bnum_proc3d_xy_plus_0028",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "841cde88e9302d613d8ab7af12f258a2d86f4fdf39e06f59926ff95acb0aafc1",
+      "keys": [
+        "b98ed4e9649c35152c0836587109e8eea53fdbc0109f9546d01b112281afd57f"
+      ]
+    },
+    "proc3d_xy_plus_0029": {
+      "id": "bnum_proc3d_xy_plus_0029",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "50ffbffa2fb69ec6b393324d3b01917dc808aafb0b9a2d81ba59a53a253d4e4b",
+      "keys": [
+        "bc24fd6e638d4636fc03fd81109b65ac58cb6c2483a9e76242774cf312084120"
+      ]
+    },
+    "proc3d_xy_plus_0030": {
+      "id": "bnum_proc3d_xy_plus_0030",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "dcbc124fee7211738a30ed2e6e93f84fa8800f7392cd7031562dd30aa5d14054",
+      "keys": [
+        "cd03d7c1dd8dfd556015503a75b44daa6be6c2de094a16ded4e45a5179cb25a3"
+      ]
+    },
+    "proc3d_xy_plus_0031": {
+      "id": "bnum_proc3d_xy_plus_0031",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "2150dc4784e0d33c7f23eaae2abf71c908450efe9ac8c89d853c20ee871d6a35",
+      "keys": [
+        "8519e3853bde5445193dc40ec7f3482510a84e274c9bdc3e57bc9a96df738a45"
+      ]
+    },
+    "proc3d_xy_plus_0032": {
+      "id": "bnum_proc3d_xy_plus_0032",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "ad188320b802281105a6fe7f4b2c65ba0c7d7d6d6bf545cdf81a62cb053ed913",
+      "keys": [
+        "5b437337f9a800dea33848be40f7b514e713f56e3043a057b0971a7c17e25e9e"
+      ]
+    },
+    "proc3d_xy_plus_0033": {
+      "id": "bnum_proc3d_xy_plus_0033",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "b6d0914aece9fd68a7501b2dbc3aff90470bbea7aabfc4276a16470887bb17e4",
+      "keys": [
+        "648209eceab846d2bb8e928f17057ed70bfd3db7f65b45c8a09ca86ece44bb83"
+      ]
+    },
+    "proc3d_xy_plus_0034": {
+      "id": "bnum_proc3d_xy_plus_0034",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "cb8d9672a1ccd8bdb8f00dd4b17408acd38e4b4403dfd2efd6c5821a45c1ef6a",
+      "keys": [
+        "1fc56eb8a09c12eb1695288805870c3b997f470cd759a7923a651dc4ced735a1"
+      ]
+    },
+    "proc3d_xy_plus_0035": {
+      "id": "bnum_proc3d_xy_plus_0035",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "1fc6784ab127c982dd6f355608ff56f4147e1d4a9995ee17c77e54a969cdd90e",
+      "keys": [
+        "b147374fc66ce84018acce21b346c1ad79a8aac8beac904f76da6625c5f4692e"
+      ]
+    },
+    "proc3d_xy_plus_0036": {
+      "id": "bnum_proc3d_xy_plus_0036",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "685dba622691867aa830583a2cb79104d303d9da932f9c66da978526de605d81",
+      "keys": [
+        "f662339263435c911ebf5dc313ca539c9d6123434a4b6e7fd773828bf8d7ee74"
+      ]
+    },
+    "proc3d_xy_plus_0037": {
+      "id": "bnum_proc3d_xy_plus_0037",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "ee2ba11ff956deb5faf7e7e051f2f416efd8c40344a5967fe549e30102adba6f",
+      "keys": [
+        "e0aca85f6139cca1808c6686ea60b37c7e69c982718918007f8067656b63fd3f"
+      ]
+    },
+    "proc3d_xy_plus_0038": {
+      "id": "bnum_proc3d_xy_plus_0038",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "5515601bb7c0ac205edfd43ac863009712370d6692e624bbd0113e1859d01b05",
+      "keys": [
+        "ea3114a3e8ba5b7543f0a16e01e8ee372707aa0e5778c30c9b666362528aceb6"
+      ]
+    },
+    "proc3d_xy_plus_0039": {
+      "id": "bnum_proc3d_xy_plus_0039",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "9f8f6363e6e879cb6a6b1d6b3771518fd63600171e77979d9a2ecb27482942ff",
+      "keys": [
+        "59d029e8cf2b7b2c54abb3ce69f7e2202e30492827cc5486f75535d24cc65b88"
+      ]
+    },
+    "proc3d_xy_plus_0040": {
+      "id": "bnum_proc3d_xy_plus_0040",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "adf9d68d7cec796482be9c0fcfa65156ddf98b3b873319065b172dad75c60ddb",
+      "keys": [
+        "b7418583e850c441357fbe84247b8785fe5a0c77cc6850650a4425781595c235"
+      ]
+    },
+    "proc3d_xy_plus_0041": {
+      "id": "bnum_proc3d_xy_plus_0041",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "d9ac779088f2c6806dfdc4796a28fbd6252392da9f57febbe77fc2e9e3b88218",
+      "keys": [
+        "bff359ecae994a1c2124b1afa8b4aa2ecae8ca3f42e081bbdaa21e7d9ebd2a8d"
+      ]
+    },
+    "proc3d_xy_plus_0042": {
+      "id": "bnum_proc3d_xy_plus_0042",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "2c9eef2b75ec3caf815912bd8e342129409cef9c5835ede0506022ec22a32eec",
+      "keys": [
+        "0b124171485beead7488b28942f717fc9b59e065fa646c06af2f77e29a9dad20"
+      ]
+    },
+    "proc3d_xy_plus_0043": {
+      "id": "bnum_proc3d_xy_plus_0043",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "317efbdbfc78f32eb4f566e5cb0f6635a0c169f164afef8170eb3d28dd660be9",
+      "keys": [
+        "ce3a6bc71a0933e40f42f6cbcbce69f855a78666777a634904ebda5df122dbe0"
+      ]
+    },
+    "proc3d_xy_plus_0044": {
+      "id": "bnum_proc3d_xy_plus_0044",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "7a6f0023a7a87faba27aad02fd5f7d507288e4bd99b136f919e6abecfe5f2591",
+      "keys": [
+        "95a18597f4e6f8a133cc47643db3056c1981722f37ba19e082a690912e202964"
+      ]
+    },
+    "proc3d_xy_plus_0045": {
+      "id": "bnum_proc3d_xy_plus_0045",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "d086435b53669c80afe9149491d74f98612e186381fa2978e13888a03565ff7b",
+      "keys": [
+        "89c585b82171ab069dca1235673aa8d5bf7baaf0222c6c64f016041204e601ba"
+      ]
+    },
+    "proc3d_xy_plus_0046": {
+      "id": "bnum_proc3d_xy_plus_0046",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "ea667c5404c23bd0b08e1f8d32e6d5229dbfaa5341c9b810c1360441d4d385fe",
+      "keys": [
+        "7a06dca6a73e77b58f256af53cdfdaf970f0c2b5c80d9b29109d6c2c72534701"
+      ]
+    },
+    "proc3d_xy_plus_0047": {
+      "id": "bnum_proc3d_xy_plus_0047",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "96f30f0b66b4b1813239ce856834c0d9d13443d3da09c1a28dac0fc54de8a631",
+      "keys": [
+        "867de58324fc6a7959e1f478e02dafc37b53ace54a69af8e116870beb7e2b1cc"
+      ]
+    },
+    "proc3d_xy_plus_0048": {
+      "id": "bnum_proc3d_xy_plus_0048",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "3f3a55df85bfb4474c492470267b0df18c0ee0678bde543a35b6068182062681",
+      "keys": [
+        "513bd9db6f97162dc5130141d466bd573059c1a3e86e6edc2c188c05bd9323a9"
+      ]
+    },
+    "proc3d_xy_plus_0049": {
+      "id": "bnum_proc3d_xy_plus_0049",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "bad94577fe1942f1da5281ae85bd410881709376d354dcdf927b224091de06e5",
+      "keys": [
+        "61e3572c3985f8ef1e8a8d530c46e8be6fbfa98f936c544bdddbf296d911a844"
+      ]
+    },
+    "proc3d_xy_plus_0050": {
+      "id": "bnum_proc3d_xy_plus_0050",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "a0893406dd575ca1a1e385f5d2adb6da146c5913b4339f08a48891e6281428c9",
+      "keys": [
+        "63ac29b5f521f260f993918e13b9e8a56111e0077b081c4c9062f679c0e4071f"
+      ]
+    },
+    "proc3d_xy_plus_0051": {
+      "id": "bnum_proc3d_xy_plus_0051",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "79b105b2b20494f30ae918bfd102ddc5bd9a62281d801e14279e4bcbc72bc969",
+      "keys": [
+        "8bf600d60590de2dcf6af14e59899765d924df10a1b47d9a55ad8b163bfe64cf"
+      ]
+    },
+    "proc3d_xy_plus_0052": {
+      "id": "bnum_proc3d_xy_plus_0052",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "7ba0b564b6ef6fabd213a2bbf777f3b500aea7dab24cd54d1cd6ba466df4c7f1",
+      "keys": [
+        "30ad2e302040e586ed6c5493445880f54486ace64664302a48d214e9e3406b27"
+      ]
+    },
+    "proc3d_xy_plus_0053": {
+      "id": "bnum_proc3d_xy_plus_0053",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "f122a51c869d864aa2eabefe178616f38264380239f8977e0ea0cc72c03c843b",
+      "keys": [
+        "f65985f60c7cc3662ac5887483b728577e23f45a9aa27cc71d4ac947057a5912"
+      ]
+    },
+    "proc3d_xy_plus_0054": {
+      "id": "bnum_proc3d_xy_plus_0054",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "4df112d9f442bd2f2a75da3040145336a2a4ce58cee0453947e7fbb663d0c4fc",
+      "keys": [
+        "d42827298ef7c9277f6ef96b22b9c68f17ebfd998120caf8ae42dcb59d17c3ed"
+      ]
+    },
+    "proc3d_xy_plus_0055": {
+      "id": "bnum_proc3d_xy_plus_0055",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "5e5ccba1a7f757888fce513e0ac30fdabb3488361f43281c90650593e10c4426",
+      "keys": [
+        "895f90a48a9b2e9cda83085e941bccf1fdbfb489a9d9b47b1322aedc1a5479de"
+      ]
+    },
+    "proc3d_xy_plus_0056": {
+      "id": "bnum_proc3d_xy_plus_0056",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "ae563a2c633d32ba801898ad02aeb739f38b62f91a0c66202e18d60e9df08059",
+      "keys": [
+        "9fbb6a8db55d303cf69f7a01cfb4d41a7bd9580deb67a89b2d5e97b320874aaf"
+      ]
+    },
+    "proc3d_xy_plus_0057": {
+      "id": "bnum_proc3d_xy_plus_0057",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "ba59ddb8dc1d0d35d255f67807312c9c2d5701c4a69dfded8efd691159c5f06f",
+      "keys": [
+        "b96ea66aaf676e760a567406faca9177fae080b60e350fa97542f71718ab8420"
+      ]
+    },
+    "proc3d_xy_plus_0058": {
+      "id": "bnum_proc3d_xy_plus_0058",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "34fe761c6da88680365a7d7f62dcd8b5ec7127feb4256fdc8df9a5a9d55407e7",
+      "keys": [
+        "9b8ea61a5567fb11c7e823c0fca3934f13c47e2a61d91519910149eab3051360"
+      ]
+    },
+    "proc3d_xy_plus_0059": {
+      "id": "bnum_proc3d_xy_plus_0059",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "b8c4588096a4e28c81de8e5c4bb23ed98ee1c2e3b650f4fa76355cc90a198dc3",
+      "keys": [
+        "6399266151408d964653cf0b8fa6c21d7accf7803fab63cce287debbaea7e5ad"
+      ]
+    },
+    "proc3d_xy_plus_0060": {
+      "id": "bnum_proc3d_xy_plus_0060",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "a4d18c3f863a8e9b663621bdc898ba7ae73087208bfd52a0002cf525af3cfdf2",
+      "keys": [
+        "ee21e4929b192077b4caa0ae15ed7310c569d947a446f37f22ffc9d1712935e8"
+      ]
+    },
+    "proc3d_xy_plus_0061": {
+      "id": "bnum_proc3d_xy_plus_0061",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "42d79fecbb74bfcbe58fc262537dbb025879ce1c87e6994187dbe87eb149fc25",
+      "keys": [
+        "a2f88a8e359dfa0685b4ad173b08fe018cc5e5b383d7aae69c0bd5561c593bc8"
+      ]
+    },
+    "proc3d_xy_plus_0062": {
+      "id": "bnum_proc3d_xy_plus_0062",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "37f14d9c40ec2a6eda84f670f22fcbd905a481bedc027389f7f075e536ec8901",
+      "keys": [
+        "86dab1c0740f8624215ce5de602a7dcc44d10d59542e6a3243fff9d6fc0980c5"
+      ]
+    },
+    "proc3d_xy_plus_0063": {
+      "id": "bnum_proc3d_xy_plus_0063",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "25146365becf0dcd204434e7740af58d708d91533c10d4e3e294fc1f08694798",
+      "keys": [
+        "3eb53b37e3166763cc358153df094f7c5eba84d48f2aecb74ef534654aa75e76"
+      ]
+    },
+    "proc3d_xy_plus_0064": {
+      "id": "bnum_proc3d_xy_plus_0064",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "7c6ca1d7ad37b532a3a11c1504226b6679b98c9b51fc9806e0bbb9a0ab0f53fd",
+      "keys": [
+        "1b6a24029f9a2e38f752df16b9d59639651c67f5cb37bf7dc6504222ff016912"
+      ]
+    },
+    "proc3d_xy_plus_0065": {
+      "id": "bnum_proc3d_xy_plus_0065",
+      "original_command": [
+        "python",
+        "-B",
+        "../../numeric_worker.py"
+      ],
+      "input_sha": "cdbd89940cbc475d01c36e073d44e2a3430f879cc40cbcff3550b4cd48a6ae5c",
+      "keys": [
+        "3366a5706e62ecf8549297e3f25eb4ece8bdabb4da8617354d1f31b329d604fc"
+      ]
+    }
+  }
+}

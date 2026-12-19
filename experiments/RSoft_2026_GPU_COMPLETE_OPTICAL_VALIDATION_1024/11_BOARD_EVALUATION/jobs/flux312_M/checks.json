@@ -1,0 +1,29 @@
+{
+  "source": 312,
+  "receiver": 324,
+  "tier": "M",
+  "scope": "isolated source and receiver in a finite straight region",
+  "L_um": 5750.0,
+  "tilt_deg": 0.0,
+  "surface_nodes": [
+    123840,
+    123840
+  ],
+  "surface_order": 8,
+  "pad_um": 72.0,
+  "volume_order": 10,
+  "core_order": 16,
+  "max_panel_um": 750.0,
+  "tail_order": 16,
+  "panels": 8,
+  "maximum_gram_residual": 1.638843199149537e-11,
+  "flux_error": 2.0710224409041984e-13,
+  "relative_flux_error": 5.057727642677991e-11,
+  "relative_surface_change_error": 5.908349406531131e-10,
+  "raw_core_gap_db": -69.10562731625318,
+  "algebra_pass": true,
+  "interpretation": "This tests the scalar reciprocity surface term. It is not evidence of a physical detector floor.",
+  "omissions": "finite incident field truncation, other neighbors, vector flux, backward scattering, bends outside isolated straight windows",
+  "nominal_port": false,
+  "absolute_valid": false
+}

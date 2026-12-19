@@ -1,0 +1,9 @@
+{
+  "cases": 16,
+  "profiles": 6,
+  "max_anchor_replay_um": 9.265477274311706e-12,
+  "coordinates": "All lengths um unless a primitive key uses mm. World = origin + H @ [x,y,z]. H is the source X,Y,T at the anchor. Fixed-z planes at the source anchor, not a moving chart.",
+  "signs": "S source frame. R receiver in its own IN to OUT orientation. Q receiver with simultaneous X,T reversal if needed to point along positive z. Y unchanged.",
+  "cross_sections": "Corner columns use the first-order tangent-plane intersection of the actual 7 by 7 um square with a fixed z plane. A true arc retains curvature across its aperture.",
+  "absolute_valid": false
+}

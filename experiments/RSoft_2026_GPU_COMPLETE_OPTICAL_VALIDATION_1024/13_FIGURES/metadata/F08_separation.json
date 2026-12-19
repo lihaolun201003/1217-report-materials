@@ -1,0 +1,20 @@
+{
+  "key": "F08_separation",
+  "script": "response.py",
+  "hashes": {
+    "code": "5ad1d519f380f7c420fdb1f767a9be112660eabfb67d2399be0f05ceba2f09ef",
+    "library": "f072844ed26db96abcf604c17a3d7d79a8cd4aca0426d545a63fc515465063cf",
+    "observations": "f2a7b21fab60f11eafab6eabfa47e3d87ebf24b6854f73362884e37db864e90b"
+  },
+  "files": {
+    "F08_separation.pdf": "1743e017dbfc7ad3c423222610f3d19eca510d4ed1fc5c5c01941f72d430ec58",
+    "F08_separation.png": "561c6c4d0e41c2a9b9c462d6970fa5676e4698223841d08d0cb5c8aef034f159",
+    "F08_separation.svg": "a11ca0e4342816a6368e1d56d4e0b54b09d03dbf7b9b97135a88a36ba8d0a5df",
+    "sources/F08_separation/observations.csv": "094543dd42d570129f764a9175555b0406beeb18eb89b4366a0949fdae2e5089",
+    "sources/F08_separation/open_pairs.csv": "13cccf1da19e13298b7c20323e2b287bdf61d963a98689c2eca01c3224116686"
+  },
+  "subject": "共行末端与分离后的背景裕量",
+  "scope": "独立标量开边界，用同样前程复场和相同数值参数比较接收芯存在和移除两种几何。背景按观测面 ±50 μm 内的空白峰值和活动信号极差取较大者。浅灰区低于 10 dB。图中各面的判据独立，后程信号通过背景筛查不能替代跨模型、网格和绝对端口校准。",
+  "inputs": "05_REAL_3D_PROXIMITY/open_ports.csv 和 open_pair_results.csv",
+  "at": "2026-12-19T18:41:57"
+}

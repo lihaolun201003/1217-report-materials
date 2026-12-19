@@ -1,0 +1,41 @@
+{
+  "utc": "2026-12-19T09:38:57+00:00",
+  "queue_root": "LOCAL_HOME\\sp3d_1212\\queues",
+  "stored_files": 541,
+  "queue_dirs": 116,
+  "top_level_non_directories": 4,
+  "plans": 63,
+  "checkpoints": 70,
+  "journals": 79,
+  "scope": {
+    "early_or_alternate_native_plan": 14,
+    "frozen_explicit_targets": 16,
+    "other_receipt_or_resource_only": 7,
+    "journal_only": 28,
+    "other_plan_terminal_counter": 27,
+    "frozen_serial_or_protocol": 8,
+    "frozen_additional_plan": 8,
+    "checkpoint_only": 8
+  },
+  "nonfreeze_inventory": 84,
+  "nonfreeze_plans": 41,
+  "other_explicit_designs": 1877,
+  "unique_design_hashes": 960,
+  "native_design_lineage": {
+    "exact_input_legacy_receipt": 1030,
+    "subsequent_global_file_launch_legacy_receipt": 539,
+    "subsequent_global_file_launch_frozen_plan": 230,
+    "exact_input_frozen_plan": 78
+  },
+  "early_driver_failures": [
+    "beam_controls",
+    "native_all"
+  ],
+  "prior_source_transform": {
+    "script": "HISTORICAL_REPO\\experiments\\RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024\\scripts\\beam.py",
+    "sha256": "da8fb0068de162ef123cc0858998c2747e23f0a23849b72bf3cd4cdd5624f56a",
+    "function": "exact_source",
+    "default_basis": 0
+  },
+  "caution": "Plans are not additive. A terminal counter verifies a driver stop point only. Exact input means matching .ind bytes. The global-source replacement changes the launch and is explicitly nonidentical. Consult the frozen map and observables before reuse."
+}

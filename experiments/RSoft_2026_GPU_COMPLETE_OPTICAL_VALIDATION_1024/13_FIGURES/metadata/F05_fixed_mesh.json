@@ -1,0 +1,19 @@
+{
+  "key": "F05_fixed_mesh",
+  "script": "response.py",
+  "hashes": {
+    "code": "5ad1d519f380f7c420fdb1f767a9be112660eabfb67d2399be0f05ceba2f09ef",
+    "library": "f072844ed26db96abcf604c17a3d7d79a8cd4aca0426d545a63fc515465063cf",
+    "observations": "bf637cf1172f2862a97a784bb9efcdfd24cc08eec725402bd39c32c925daf38b"
+  },
+  "files": {
+    "F05_fixed_mesh.pdf": "cdf299472358d000946f17c5b4f27378c4bd3c208190acb36a9260af82f619d0",
+    "F05_fixed_mesh.png": "57013dbb0e977ff5d34740d82d5b6d290d9618ee8ae4d1a2d255274292c51c64",
+    "F05_fixed_mesh.svg": "793eb73733218212e9c5eb13576d37407616eaa7d798cc06d848c2bd10a89051",
+    "sources/F05_fixed_mesh/ports.csv": "6f9f6342468d6d25a34cab5add942e2589a7278d4bb4c3e0b5fd8e815c4492f8"
+  },
+  "subject": "固定物理面上的四端口网格响应",
+  "scope": "三面距交叉中心分别为 21.6、23.4 和 25.2 μm。符号为中间面读数，竖线为面间范围，连线只连接同一角度的测量点。实心表示该档三面通过入口、位置、背景及双方法投影检查。需另按相邻网格和独立物理扰动检查，不能据此直接填写绝对串扰。",
+  "inputs": "03_DIRECTIONAL_CROSSTALK/directional_gates.csv，far 原始配对",
+  "at": "2026-12-19T20:26:56"
+}

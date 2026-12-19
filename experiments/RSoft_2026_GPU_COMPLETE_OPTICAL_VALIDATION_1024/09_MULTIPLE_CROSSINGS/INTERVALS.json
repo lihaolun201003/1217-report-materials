@@ -1,0 +1,57 @@
+{
+  "distinct_measured_scan_geometries": 4,
+  "independent_intervals": 3641,
+  "intervals": 3804,
+  "max_correction_delta_um": 0.0010026711679529399,
+  "max_prior_reconstruction_delta_um": 4.092726157978177e-11,
+  "nearest_ties": 17,
+  "overlapping_local_windows": 3,
+  "position_checks": 4862,
+  "route_count": 2048,
+  "routes_multiple": 1058,
+  "scope": "Spacing by itself does not establish optical additivity. Coordinate overlap refers to the legacy windows only.",
+  "sources": {
+    "HISTORICAL_REPO\\experiments\\RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024\\03_real_geometry_simulations\\planar_crossing\\actual_positions\\directed.csv.gz": "0828e811e8f92bec8f86b4b8dc6262a2c1c836c8df273a6a53dedd3a526dacfc",
+    "OPTICAL_PROJECT\\09_MULTIPLE_CROSSINGS\\event_map_5098.csv.gz": "add3529523ebc8cea5cadb0a1a2212345c1c7fb21f95f333a99100a83df101e2",
+    "OPTICAL_PROJECT\\09_MULTIPLE_CROSSINGS\\interval_scan_ranges.csv": "777e4e9c375072539908029cb2e4980a38e7e5c13a7742a2a8101e1207821364",
+    "OPTICAL_PROJECT\\09_MULTIPLE_CROSSINGS\\route_identity_2048.csv": "40f0842b6960658b725cda994f10e1d803bd62af6e5eb5265ce786981ab9235d"
+  },
+  "tables": [
+    {
+      "board": "G4",
+      "full_route_699": 6,
+      "intervals": 1919,
+      "max_um": 204122.6892285322,
+      "median_um": 6645.713680216053,
+      "most_crossings": 17,
+      "multiple_crossings": 528,
+      "no_crossings": 377,
+      "one_crossing": 119,
+      "overlap": 0,
+      "range_only_without_geometry": 778,
+      "same_neighbor": 37,
+      "shortest_um": 105.67330444743857,
+      "spacing_and_geometry": 2,
+      "uninterrupted": 1289,
+      "unique_across_boards_assigned": 1919
+    },
+    {
+      "board": "variable_radius",
+      "full_route_699": 4,
+      "intervals": 1885,
+      "max_um": 199830.65249648114,
+      "median_um": 6751.329437757493,
+      "most_crossings": 17,
+      "multiple_crossings": 530,
+      "no_crossings": 377,
+      "one_crossing": 117,
+      "overlap": 3,
+      "range_only_without_geometry": 646,
+      "same_neighbor": 39,
+      "shortest_um": 52.04985026898794,
+      "spacing_and_geometry": 2,
+      "uninterrupted": 1340,
+      "unique_across_boards_assigned": 1722
+    }
+  ]
+}

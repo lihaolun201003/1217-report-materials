@@ -1,0 +1,20 @@
+{
+  "cases": 2,
+  "nodes": 651,
+  "points": 18782720,
+  "tier": "C",
+  "settings": [
+    5,
+    7,
+    82.0,
+    12,
+    100.0
+  ],
+  "max_operator_residual": 2.8481845041544906e-06,
+  "max_readout_residual": 1.4331336340021147e-06,
+  "elapsed_s": 249.20299999999406,
+  "absolute_valid": false,
+  "basis": "Integrate about the curved receiving centerline, retain the true straight emitter and map the matrix to the source-to-receiver direction.",
+  "identity": "Exit minus entry plus signed lateral equals source core minus receiver core plus curvature and signed join jump.",
+  "limits": "Frozen local isolated modal projection. Coincident centerline endpoints with native source-normal cuts, but planes here are receiver-normal. Does not include varying prefix/suffix along the aperture or determine absolute XT."
+}

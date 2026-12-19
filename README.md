@@ -1,5 +1,11 @@
 # 1217 汇报研究材料
 
+## RSoft 2026 光学仿真与串扰研究 · 12 月 19 日暂停版
+
+完成 1,091 次原生求解。11 张板的有向矩阵、结果表和 v4 数据库已归档。整板绝对串扰尚未通过验证。
+
+[研究报告](experiments/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/FINAL_REPORT.md) · [结果与数据](experiments/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/) · [暂停记录](experiments/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/LIVE_STATUS.md)
+
 ## 弯中升降实验 · 从 8204 次原板直接求解
 
 1024 路保持零同层交叉。单独输入原板，升降次数从 **8204 降到 2177**。A 组固定重排后的布局，直段升降得到 2188 次，加入 11 处弯中升降后达到目标。第 637 路在转过 63.5° 的同时上升 450 μm。

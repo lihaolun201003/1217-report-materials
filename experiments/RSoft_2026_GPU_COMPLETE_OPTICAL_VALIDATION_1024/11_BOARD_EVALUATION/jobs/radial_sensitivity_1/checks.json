@@ -1,0 +1,13 @@
+{
+  "boards": 11,
+  "fractions": 183,
+  "phase_samples": 16384,
+  "phase_receivers": 23,
+  "worst_sample_mean_standard_errors": 2.1344569735741565,
+  "physical_rank": false,
+  "scope": "Uniform random phase per source in one scalar receive mode. Integrated magnitude enters as amplitude. Not a distribution measured on the boards.",
+  "dominant": "exact linear upper envelope of receiver sums as a function of assumed odd-power fraction",
+  "numerical_band": "spatial quadrature only. Omitted crossings, coefficients and physical model uncertainty are not included",
+  "inside": "Remove clamp from source stations outside the retained lower-distance panels. Threshold uncertainty remains.",
+  "excess": "Remove the 100 um coupling amplitude times whole route length. This is not a physically derived kernel."
+}

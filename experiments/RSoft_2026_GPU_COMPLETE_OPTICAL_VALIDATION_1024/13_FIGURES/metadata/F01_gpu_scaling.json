@@ -1,0 +1,20 @@
+{
+  "key": "F01_gpu_scaling",
+  "script": "diagnostics.py",
+  "hashes": {
+    "code": "34810d92c2c45daeb910c142bf888ccb1c9a0ef00da4eeea2e8b4f9d59384620",
+    "library": "f072844ed26db96abcf604c17a3d7d79a8cd4aca0426d545a63fc515465063cf",
+    "observations": "a4f5eda9529e1420f79069c307be1fddbdc59228420c83ce6c4897fd1dd33bda"
+  },
+  "files": {
+    "F01_gpu_scaling.pdf": "fe3c03df91ac938b2d2c14f48c8e557e491c8563deb11cc384cd469c3cbfccb9",
+    "F01_gpu_scaling.png": "331139f4907a32c47bad11ee55e1fbd5a5ecaff2513f6982436802fc47b3827f",
+    "F01_gpu_scaling.svg": "d7e76c4ede3a34639dcd5d516ecd44ea50bace94859c703136721979bb2b9e1e",
+    "sources/F01_gpu_scaling/cohorts.csv": "90af9c8d2636e622de8a97d22f7b876ad6baa7c2e559567d06461c855b197e83",
+    "sources/F01_gpu_scaling/relative_rates.csv": "cdb25f8dc59d75aba9538b29d12bfabba95576985dfbbcddabba5aa3d8e8f09f"
+  },
+  "subject": "单卡并发与有效直导诊断率",
+  "scope": "FullWAVE 单精度、相同物理面与物理模型。左图为各组每小时有效直导数的中位数，短线示各次测量。右图由组运行时间中位数计算，单进程点对应单件加速比。CPU 参考为单实例四线程，后台其他独立队列继续运行。每个条件只有 1–2 组有效测量，不能外推至整板。",
+  "inputs": "01_GPU_BENCHMARK/waves.csv 和 speedup.csv",
+  "at": "2026-12-19T19:44:08"
+}

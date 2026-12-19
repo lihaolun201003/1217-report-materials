@@ -1,0 +1,54 @@
+{
+  "utc": "2026-12-19T09:52:28+00:00",
+  "version": "2020.03",
+  "series_pair_counts": {
+    "H": 51,
+    "P1": 71,
+    "P2": 241
+  },
+  "source_roles": 726,
+  "H_original_measurements_verified": 394,
+  "P2_references": 243,
+  "observations": 3388,
+  "verified_numeric_comparisons": {
+    "H_cross_input_power": 394,
+    "H_straight_input_power": 394,
+    "H_cross_output_power": 394,
+    "H_straight_output_power": 394,
+    "H_excess_il_db": 394,
+    "H_output_only_excess_il_db": 352,
+    "P1_cross_ratio": 710,
+    "P1_straight_ratio": 710,
+    "P1_excess_il_db": 284,
+    "P1_window_change_db": 284,
+    "P1_historical_aperture_candidate_db": 158,
+    "P2_excess_il_db": 486,
+    "P2_tail_span_db": 484,
+    "P2_p3_power": 486,
+    "P2_p3_blank": 486
+  },
+  "maximum_absolute_replay_difference": {
+    "H_cross_input_power": 1.6653345369377348e-16,
+    "H_straight_input_power": 1.1102230246251565e-16,
+    "H_cross_output_power": 2.220446049250313e-16,
+    "H_straight_output_power": 2.220446049250313e-16,
+    "H_excess_il_db": 3.927413949611491e-15,
+    "H_output_only_excess_il_db": 3.0253577421035516e-15,
+    "P1_cross_ratio": 0.0,
+    "P1_straight_ratio": 0.0,
+    "P1_excess_il_db": 0.0,
+    "P1_window_change_db": 0.0,
+    "P1_historical_aperture_candidate_db": 0.0,
+    "P2_excess_il_db": 1.949829186997931e-15,
+    "P2_tail_span_db": 2.609024107869118e-15,
+    "P2_p3_power": 1.1102230246251565e-16,
+    "P2_p3_blank": 6.776263578034403e-21
+  },
+  "missing_legacy_grid_count_line": [
+    "a60_g0.12/control",
+    "a90_g0.18/pair",
+    "a55_g0.24/control",
+    "a50_g0.18/pair"
+  ],
+  "unit_note": "H and P1 retain different windows. P2 IL uses the last separated monitoring plane. H BeamPROP uses the endpoint. H and P2 include common physical inputs and are not independent replicates. Four P1 MPI logs lack the total grid-count line. The archived re-read uses pinned input, raw monitor hashes, exact paired sample axes, mask, coordinates and auto time step, without inferring the missing counters."
+}

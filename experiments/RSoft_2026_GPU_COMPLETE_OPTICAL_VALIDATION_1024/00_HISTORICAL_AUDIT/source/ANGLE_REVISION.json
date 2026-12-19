@@ -1,0 +1,52 @@
+{
+  "utc": "2026-12-19T11:27:56+00:00",
+  "verified": {
+    "reconstructed/P3_roles.csv": "f095019309848fd1a841d4b6227a1c7fc24014c7ec473f7dceafab6a5446704b",
+    "reconstructed/P4_roles.csv": "794f7c7993c331b079b3de6a35ec3adb45aa22c151400f94f7bced529d97dd33",
+    "migration_ledger.csv": "a684ff4e7421e8bcb2a7ceb56d4bce5c51364c4ea43a0556e55b9187c3e01620",
+    "launch_revision.csv": "590f6d332af64178e77f2be3b175fb3830141bda93463ebd62b6de5cbe87e602",
+    "reconstructed/p1h_global_refs.csv": "a173da801a8b6cfeb2db3e16c1af1b85ba734c8214bf5264e5afd9a4782d38ca",
+    "declared/commit.json": "7209ab63a35812e73b9fac3fa2bc48fb9e9e0a41da1868832b3c3619c24039d9",
+    "p1h_launch_z_effect.csv": "ce6504356e67144e8a87b24dca8fefdf6b83ee590fc4232dec14fe410f704aa5"
+  },
+  "role_count": 818,
+  "role_actions": {
+    "P3P4_global_local": 790,
+    "mesh_auto_exact_alias": 8,
+    "time225_trace_only": 2,
+    "P4_global_file": 18
+  },
+  "by_source": {
+    "P3": 598,
+    "P4": 220
+  },
+  "physical_inputs": 800,
+  "corrected_qualified_as_science": false,
+  "by_method": {
+    "fullwave": 782,
+    "beamprop": 18
+  },
+  "status_at_snapshot": {
+    "COMPLETED": 13,
+    "NOT_STARTED": 702,
+    "CONDITIONAL_NOT_QUEUED": 44,
+    "RUNNING": 1,
+    "OVERSIZE_NOT_QUEUED": 40
+  },
+  "target_root_counts": {
+    "reconstructed": 22,
+    "declared": 778
+  },
+  "launch_revision_roles": 790,
+  "source_only_or_exact_alias": 816,
+  "plan_count": {
+    "P3": 342,
+    "P4": 410
+  },
+  "plan_with_native_roles": {
+    "P3": 270,
+    "P4": 220
+  },
+  "deferred_auxiliaries": 40,
+  "note": "Original IDs can point to revised specs. Distinguish source and physical identity by digest. 225 um cut checks time-domain monitors only. No scientific gate follows from an input match."
+}

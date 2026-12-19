@@ -1,0 +1,26 @@
+{
+  "source": 530,
+  "receiver": 666,
+  "tier": "M",
+  "observations": 92,
+  "stations": 23,
+  "assumed_environment": "homogeneous n=1.5, paraxial Fresnel propagation of complement, bound modes propagated separately",
+  "exact_control": "first Rayleigh-Sommerfeld kernel on sampled input grid at 2500 um and exit via degree 7 correction. Three direct points each.",
+  "maximum_fresnel_gaussian_relative_error": 9.0894037219799e-13,
+  "maximum_RS_point_relative_error": 1.9015192050273167e-14,
+  "maximum_RS_vs_fresnel_power_db": 0.0022870915139700265,
+  "residual_basis": [
+    "native blank plane finite-difference modes ±91 um",
+    "SEM order 16, three modes and infinite-cladding extension"
+  ],
+  "components": [
+    "guided_tail",
+    "residual_fresnel",
+    "residual_taper_fresnel",
+    "coherent_sum"
+  ],
+  "relative_phase": "models share original complex field; phase uncalibrated with actual solver along path",
+  "missing": "scattering by source of the residual, edge returns and incident field outside window, vector polarization, receiver guide",
+  "conclusion": "Magnitude diagnostics only. Not a fitted correction, subtraction or identified radiation fraction.",
+  "absolute_valid": false
+}

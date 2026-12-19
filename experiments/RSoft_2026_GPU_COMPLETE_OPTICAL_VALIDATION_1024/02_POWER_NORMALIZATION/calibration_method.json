@@ -1,0 +1,6 @@
+{
+  "Z0": 376.730313412,
+  "scale": "S0=1 native monitor times 0.5 V^2; SI time mean in W is this value divided by Z0. DFT uses 0.5 Re(E x H*). Native S0=1 integrates simulated domain. Output includes simulated-domain powers plus mirrored full-domain DFT and nominal powers. Halve the unit-power request in a half-domain match.",
+  "rule": "Compare absolute flux before fitted basis. Relative IL and nominal launch are separate. Continuum-vs-discrete launch comparisons do not rescale outputs or clip values above one.",
+  "uncertainty": "Per-observable max deviations and sampled spread, not confidence bounds. Measured backward amplitude lacks an independent positive control."
+}

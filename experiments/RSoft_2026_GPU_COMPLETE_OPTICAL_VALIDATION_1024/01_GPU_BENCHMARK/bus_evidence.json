@@ -1,0 +1,8 @@
+{
+  "first": "2026-12-19T20:17:54+08:00",
+  "last": "2026-12-19T21:09:30+08:00",
+  "samples": 551,
+  "reporting_offset_s": 5,
+  "advance": "Consecutive active .tmn timestamps increasing over <=16 s, latest in [3%,97%] of nominal cT. Subset only, does not define overall utilization. Per-job samples overlap when sharing GPU.",
+  "caveats": "NVML memory utilization is activity time, not a fraction of theoretical bandwidth. Running IDs include host preparation, teardown and synchronization. Temperature, reason flags and watts are point samples, not guarantees between samples. Missing values retained. Values >140W excluded from power mean only."
+}

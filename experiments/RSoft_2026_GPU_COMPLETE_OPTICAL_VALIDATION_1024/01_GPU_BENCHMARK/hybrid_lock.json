@@ -1,0 +1,7 @@
+{
+  "at": 1797681561.3855746,
+  "digest": "ebbc67c0fd5b49c993e0e3256630cf9a3976abaa51f6ee5e2a2177424b123e3d",
+  "limits": "unchanged same-grid numerical and lossless checks for each solver; need 2 complete pairs of same sign, median speedup >1.05 before policy use",
+  "sizing": "M+C and L+MW; do not extrapolate to >30M or different precision",
+  "overlap": "earlier solver completes after later starts by >=0.5 x minimum duration, no third GPU process in task ledger"
+}

@@ -1,0 +1,20 @@
+{
+  "board": "Z1778",
+  "source": 530,
+  "receiver": 666,
+  "grid": "C",
+  "components": [
+    "raw",
+    "guided",
+    "flip"
+  ],
+  "native_branches": 6,
+  "last_station_um": 6000.0,
+  "guided_minus_raw_active_db": 0.7828428392036102,
+  "guided_minus_raw_blank_db": -47.15232183812931,
+  "reference": "Native terminal monitor relative to prefix guided launch. Preserve branch-specific launch scaling and the fraction of the prefix window that was actually injected.",
+  "separation": "Only within-branch fields are added or differenced for a conditional phase experiment. Raw paired-blank powers stay independent.",
+  "caveat": "No independent fundamental or residual propagation used in this checkpoint. Single grid and finite local plane, not full receiver endpoint.",
+  "physical_status": "UNRESOLVED",
+  "absolute_valid": false
+}

@@ -1,0 +1,41 @@
+{
+  "utc": "2026-12-19T13:04:06+00:00",
+  "registered_owned": 363,
+  "inputs_by_lane": {
+    "beamprop": 124,
+    "fullwave": 239
+  },
+  "native_states": {
+    "NOT_STARTED": 363
+  },
+  "separate_08_inputs": 48,
+  "all_good_receipts": 10,
+  "launch_scope_fullwave": "global_and_local",
+  "active_registry": "08_CROSSING_ANGLE_RESEARCH/reconstructed/p1h_declared",
+  "measurement_rows": 140,
+  "diagnostic_issues": 0,
+  "read_pairs": {
+    "P1": 5
+  },
+  "pair_science": {
+    "PARTIALLY_VALIDATED": 4,
+    "UNRESOLVED": 1
+  },
+  "integer_pairs_read": 5,
+  "integer_pairs_requested": 102,
+  "H_relative_gates": {},
+  "H_historical_protocol_gates": {},
+  "matched_legacy_quantities": 60,
+  "three_plane_checks": {
+    "UNRESOLVED": 10,
+    "PARTIALLY_VALIDATED": 4,
+    "UNCONVERGED": 1
+  },
+  "adjacent_checks": {
+    "UNRESOLVED": 9,
+    "UNCONVERGED": 3
+  },
+  "absolute_directional_xt_count": 0,
+  "limits": "H reproduces the original step, stop, half-domain, modal and eight-period diagnostics. P1 uses its two registered fractional windows. P2 is scalar forward propagation only. No absolute P3 or P4 power. Logical pair counts can overlap. Latest source SHA checks are in the per-task tables.",
+  "elapsed_s": 0.547
+}

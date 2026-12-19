@@ -1,0 +1,37 @@
+{
+  "first_three": {
+    "off_diagonal": 3142656,
+    "radial_stress_support": 3142656,
+    "geometric_near": 245706,
+    "oriented_broad": 1688,
+    "directed": 1298,
+    "exact_co": 568,
+    "skew": 730,
+    "receivers": 808,
+    "fraction_off_diagonal": 0.00041302643369175627,
+    "fraction_near": 0.005282736278316362,
+    "fraction_of_3978": 0.3262946204122675
+  },
+  "all_boards": {
+    "off_diagonal": 11523072,
+    "radial_stress_support": 11518202,
+    "geometric_near": 961808,
+    "oriented_broad": 5056,
+    "directed": 3978,
+    "exact_co": 2122,
+    "skew": 1856,
+    "receivers": 2667,
+    "fraction_off_diagonal": 0.00034522044121567584,
+    "fraction_near": 0.0041359606075224995,
+    "fraction_of_3978": 1.0
+  },
+  "first_names": [
+    "O2",
+    "Z1778",
+    "Z2177"
+  ],
+  "absolute_valid": false,
+  "reference": "Each physical direction appears once. Two integration charts do not double the sample. Row indices end in 0 and are zero based. Route labels start at one.",
+  "roles": "Both charts launch the actual source and collect the actual receiver suffix. The receiver-chart operator comes from the reverse stored geometry, with a negative conjugate transpose and exchanged station references.",
+  "support": "Candidates pass the radial screen and have a 49.95–100.0001 um nearest station, forward angle at most 5 degrees, and maximum longitudinal projection at most 0.001 um."
+}

@@ -1,0 +1,33 @@
+{
+  "caption": "第 699 路正向标量 F28 档末端场。左列为同路径空白，中列保留全部交叉臂，右列为二者的功率密度差。虚线为 7 μm × 7 μm 端面芯区。全图以同一入射功率归一，保留原网格采样。",
+  "details": {
+    "G": {
+      "dx_um": 0.25,
+      "entire_window_power_blank": 0.9475229694713723,
+      "entire_window_power_joint": 0.8091004582566736,
+      "quantity": "abs(cell-weighted field)**2 / dx**2; difference = joint minus blank; no renormalization",
+      "tier": "F28"
+    },
+    "V": {
+      "dx_um": 0.25,
+      "entire_window_power_blank": 0.9431041918307747,
+      "entire_window_power_joint": 0.8264385525327224,
+      "quantity": "abs(cell-weighted field)**2 / dx**2; difference = joint minus blank; no renormalization",
+      "tier": "F28"
+    }
+  },
+  "frozen_tables": {},
+  "matplotlib": "3.10.9",
+  "name": "P8_03_exit_fields_699_F28",
+  "numpy": "2.2.6",
+  "plot_script_sha": "0921c95a7823d35ff1011a2da89a626067b635fe1fffbd1b07df2f28b4cd85bb",
+  "products": {
+    "figures/P8_03_exit_fields_699_F28.pdf": "4d55d99c5701b521472fdcf228c34fcb337a6264eee4a9a38e66878401ddaebf",
+    "figures/P8_03_exit_fields_699_F28.png": "249f01cc59ef0d2a83f4b789cd82f8ea6f9f1315afce608504622657724675ea",
+    "figures/P8_03_exit_fields_699_F28.svg": "c7343319cec6d6048ee83cedbde57bd66dd387d626eb9700a39708fc182f8c28"
+  },
+  "sources": {
+    "jobs/route699_G_F28/end_fields.npz": "505acf4a994fdac3565ea2f2a0d5a5d8bc5bed2bf37bcd9364dc708862bee962",
+    "jobs/route699_V_F28/end_fields.npz": "e817946ca441fa9141c4564adc30076ea50fb37f77e371d1d488a256401dd40c"
+  }
+}

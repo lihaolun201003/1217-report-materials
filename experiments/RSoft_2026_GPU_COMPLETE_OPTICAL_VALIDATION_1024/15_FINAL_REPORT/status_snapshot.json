@@ -1,0 +1,115 @@
+{
+  "at": "2026-12-19T21:11:16+08:00",
+  "status": "本机快照 2026-12-19T21:11:16+08:00。登记 8,952 个过程，完成 3,093 个，已暂停 24 个，未启动 5,718 个，失败 39 个，受阻或已替代 78 个。其中原生程序完成 1,091 次，含基准、折射率导出、直导、空白、设备和重复对照。408 次有 GPU 设备日志。原生记录中 12 项仅在限定观测量上通过收敛，799 项为部分验证。",
+  "timing": "暂停期间没有正在执行的任务。已挂起作业的计时截止到各自的暂停时刻，恢复前不预计完成时间。原始场、求解器日志与进程状态保留在本机。",
+  "counts": {
+    "BeamPROP": 517,
+    "FullWAVE": 523,
+    "FemSIM": 51
+  },
+  "active": 8952,
+  "native": 1091,
+  "unresolved": 37,
+  "verified": 12,
+  "db_tables": 210,
+  "db_rows": 116277,
+  "coverage": 11523072,
+  "near": 961808,
+  "partial": 2264,
+  "absolute": 0,
+  "board_full": 0,
+  "recovery": {
+    "NOT_STARTED": 788,
+    "COMPLETED": 145,
+    "PAUSED": 10
+  },
+  "p5": 201,
+  "ef": {
+    "tier": "M",
+    "scope": "fund",
+    "pairs_planned": "93",
+    "n_arms": "66",
+    "pairs_complete": "33",
+    "F_lower_by_over005": "0",
+    "E_lower_by_over005": "33",
+    "unresolved_at005": "0",
+    "readout_failed": "0",
+    "median_F_minus_E_db": "0.13161028798147273",
+    "mean_F_minus_E_db": "0.16728511223249215",
+    "n_local_dual_ok": "18"
+  },
+  "p8": {
+    "awaiting_reduction": [
+      "p8_cG_x0",
+      "p8_cV_x0",
+      "p8_sc_w0",
+      "p8_sc_w1"
+    ],
+    "continuous_route_cases": 6,
+    "curvature_tangent_pairs": 3,
+    "data_status": "Numerical controls per observable only. No physical acceptance based on exit status. No unresolved signal has been entered as zero.",
+    "evidence_indexed": 190,
+    "level_comparisons": 24,
+    "midpoint_balance_max": 6.514970854465396e-16,
+    "multi_native_outcomes": {
+      "UNCONVERGED": 6,
+      "UNRESOLVED": 6
+    },
+    "native_index_sections": 24,
+    "native_joint_groups": 4,
+    "native_migration_pairs": 6,
+    "native_scalar_pairs": 40,
+    "phase5_743_groups": 0,
+    "phase_resolved_midpoint_observables": 32,
+    "receiver_scopes": 26,
+    "registered": 629,
+    "route_checked": 6,
+    "route_energy_identity_max_error": 1.7763568394002505e-15,
+    "route_observable_controls": {
+      "UNCONVERGED": 37,
+      "UNRESOLVED": 5
+    },
+    "route_terminal_max_error": 3.1086244689504383e-15,
+    "scalar_joint_groups": 28,
+    "science_labels": {
+      "PARTIALLY_VALIDATED": 134,
+      "UNCONVERGED": 56
+    },
+    "single_control_outcomes": {},
+    "single_pairs": 13,
+    "single_through_scopes": {
+      "PARTIALLY_VALIDATED": 21,
+      "UNCONVERGED": 5
+    },
+    "solver_and_compute_completed": 194,
+    "spacing_group_scopes": 8,
+    "triangle": {
+      "comparisons": 9,
+      "field_replays": 192,
+      "final_round_accepted": 21,
+      "frozen_material_sites": 21,
+      "groups": {
+        "BeamPROP": 3,
+        "Frenet_FFT": 12
+      },
+      "index_accepted": 27,
+      "index_profiles": 35,
+      "largest_field_closure_error": 1.3032110113275763e-14,
+      "largest_field_replay_error": 1.5765166949677223e-14,
+      "limits": "Forward through power only. No absolute crosstalk, backward power or receiver estimate.",
+      "mesh_gates": {
+        "UNRESOLVED": 18
+      }
+    },
+    "two_case_comparisons": 3,
+    "utc": "2026-12-19T13:06:03+00:00"
+  },
+  "failures": 39,
+  "paired": 466,
+  "p7": {
+    "decoded": 44,
+    "fw_pairs": 22,
+    "bpm_observations": 108,
+    "issues": []
+  }
+}

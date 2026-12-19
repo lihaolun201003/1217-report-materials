@@ -1,0 +1,13 @@
+{
+  "tier": "C",
+  "pairs": 6,
+  "individual_faces": 24,
+  "quadrature_points": 1253772,
+  "max_relative_flux_error": 2.7475947951075947e-08,
+  "max_relative_readout_error": 3.336973265016663e-09,
+  "omitted_far_faces": 12,
+  "identity": "K_source - K_receiver = S(source end)+S(receiver end)-S(source begin)-S(receiver begin). The two slabs are intersected, not extended to infinity.",
+  "support": "Each face clipped by the other slab and an explicit numerical transverse support. A disjoint numerical support does not imply an exact zero.",
+  "caution": "Wronskian for isolated infinite straight fields. Adjusted overlaps include isolated tails at the cuts and are not transmitted crosstalk.",
+  "absolute_valid": false
+}

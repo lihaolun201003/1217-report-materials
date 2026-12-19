@@ -1,0 +1,21 @@
+{
+  "key": "F10_source_sheet",
+  "script": "controls.py",
+  "hashes": {
+    "code": "7df4e03d687b357b57b87af0d5b7406f8c325ef609a514f2432c8d22fa9cc735",
+    "library": "f072844ed26db96abcf604c17a3d7d79a8cd4aca0426d545a63fc515465063cf",
+    "observations": "14c792f074c27007fc24238d7018b59078537171de72e71ee9a76eaf97821f11"
+  },
+  "files": {
+    "F10_source_sheet.pdf": "d477c4b75c839c975c1c0a8ece9ce6409cd560f1d234b41eb8f236531903e18b",
+    "F10_source_sheet.png": "5ac548dd0abcb4572f3d54a922b20128156dbc008cbd2546a4662c362ab3f519",
+    "F10_source_sheet.svg": "22b3b391e48df97a0e79a7135fe69c45fbe088851346d96eecbbdb2329749c2f",
+    "sources/F10_source_sheet/derivation.csv": "6f9eccaa86fb1b43aa79d86b021e2b8f27182ab0abab82fdf0b2e13a16a063f6",
+    "sources/F10_source_sheet/extrapolation.csv": "1439b2a10bceefa574b2f1636c12059e07f2868f4ed61df5e48042663c155c67",
+    "sources/F10_source_sheet/held_out.csv": "9b59080ab3828e9617c5a67a69315fb1706635d51650657e39851bd099b4b781"
+  },
+  "subject": "离散发射面引入的前向偏差和后向漏波",
+  "scope": "均匀介质 n = 1.5，横向周期、法向单色入射。空心圆是原六档测量，离散预测只在实测网格及时步求值。补充三角点按登记表读回，用于留出验证。后侧功率按监视面相位对齐。这里的源后波不能用作器件反射。",
+  "inputs": "02_POWER_NORMALIZATION/sheet_tests.csv, sheet_waveguide.csv",
+  "at": "2026-12-19T19:58:28"
+}

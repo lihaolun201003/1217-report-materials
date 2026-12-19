@@ -1,0 +1,19 @@
+{
+  "key": "F04_angle_observations",
+  "script": "response.py",
+  "hashes": {
+    "code": "5ad1d519f380f7c420fdb1f767a9be112660eabfb67d2399be0f05ceba2f09ef",
+    "library": "f072844ed26db96abcf604c17a3d7d79a8cd4aca0426d545a63fc515465063cf",
+    "observations": "80ce894c13eab3373265db54eb596eaf13f49bb8055b3fbf5f7c7f4b66666db1"
+  },
+  "files": {
+    "F04_angle_observations.pdf": "8d83af807b34bd1ca61732f2a874cad7ad713c16bb5152c37d6b79e70b56f88b",
+    "F04_angle_observations.png": "929b0d557def60c88e73dc3ca516ae8c38ffc2476054460d232b08e6884f6b3d",
+    "F04_angle_observations.svg": "3ea1e3ac722f3be196abbc23ba4a792e1517dc891d19554692318bf8878ac038",
+    "sources/F04_angle_observations/ports.csv": "ef4480515caab5d59550f026e6d4b92c641d1ded75b588170ca227680b2803d1"
+  },
+  "subject": "四端口角度筛查与接收端原始读数",
+  "scope": "P1 归一化、对称线偏振。左图同面配对直导的附加损耗，右图为交叉臂全部接收导模与实际输入导模的功率比。符号为中间面，竖线为三个面范围。实心仅表示入口、面间差、空白（适用时）和独立投影筛查通过，空心点不可报为可靠绝对串扰。此组按相交净距布面，5°、10°、其余分别取 0.24、0.20、0.18 μm，缺角留白。",
+  "inputs": "03_DIRECTIONAL_CROSSTALK/directional_gates.csv，lin 原始配对",
+  "at": "2026-12-19T20:40:40"
+}

@@ -1,0 +1,69 @@
+{
+  "historical_window": {
+    "historical_balance_rows": 7,
+    "existing_terminal_fields_reextracted": 9,
+    "missing_native_controls": 7,
+    "original_gate_pass": 9,
+    "all_weightings_pass": 6,
+    "additional_rows": [
+      {
+        "name": "Z1778_235",
+        "case": "continuous",
+        "attempt": "escape/Z1778_235_F_continuous/64f333b7ce582b17/attempt-1797128151758126600",
+        "parent_field_sha256": "25b15f2abb71fb8ab634aed24248db3bec4dace1b29b829aefffa265dce26700",
+        "field_sha256": "68eb13e75c73092a46f5a203f67b135faed06e2601a5cbaa3437c71f600330b1",
+        "monitor_sha256": "f473bde8971a3dcf563f8f68f3f3e2f7a145ca4548928401470c5c3239cbef9a",
+        "power_scale": 1.0,
+        "window_power": 0.9784634,
+        "residual_monitor": 3.0190000000041017e-05,
+        "end_um": 69380.0,
+        "uniform_projection": 3.121702090598e-05,
+        "uniform_minus_monitor": 1.027020905938983e-06,
+        "trapezoid_projection": 3.069212110385826e-05,
+        "trapezoid_minus_monitor": 5.021211038172443e-07,
+        "inner_projection": 3.0168105562325303e-05,
+        "inner_minus_monitor": -2.189443771571467e-08,
+        "old_balance_row": false,
+        "legacy_best_of_uniform_inner_pass": true,
+        "all_quadratures_pass_5e_6": true,
+        "interpretation": "difference of total and three scalar projections, no absolute radiation claim",
+        "status": "PARTIALLY_VALIDATED"
+      },
+      {
+        "name": "Z1778_741",
+        "case": "ftbc",
+        "attempt": "exit_control/Z1778_741_F_ftbc/86373f18f124a874/attempt-1797130892786405400",
+        "parent_field_sha256": "6a50c84753e21b7682a38e277883ac59fed04329f852dfb11c6503173c18f0eb",
+        "field_sha256": "0d4e16da22cb7deec808ce74161868e4657936c394120371c51b8485d56e5ee0",
+        "monitor_sha256": "d326dc75131ffeca01f55c5b6440c3d741572aa2ed2abd812b1f8419b72948c9",
+        "power_scale": 0.9840587,
+        "window_power": 0.9794651139884,
+        "residual_monitor": 5.6294061992231335e-05,
+        "end_um": 6000.0,
+        "uniform_projection": 5.78304246222331e-05,
+        "uniform_minus_monitor": 1.5363626300017648e-06,
+        "trapezoid_projection": 5.70617795824422e-05,
+        "trapezoid_minus_monitor": 7.677175902108662e-07,
+        "inner_projection": 5.629695674723913e-05,
+        "inner_minus_monitor": 2.8947550077945412e-09,
+        "old_balance_row": false,
+        "legacy_best_of_uniform_inner_pass": true,
+        "all_quadratures_pass_5e_6": true,
+        "interpretation": "difference of total and three scalar projections, no absolute radiation claim",
+        "status": "PARTIALLY_VALIDATED"
+      }
+    ]
+  },
+  "historical_pairs": {
+    "verified_pairs": 629,
+    "main_pairs": 609,
+    "main_cartesian_vertical_pairs": 10,
+    "supplemental_pairs": 10,
+    "unique_reference_dirs": 40,
+    "max_abs_replay_error_db": {
+      "fund": 0.0,
+      "guided": 0.0,
+      "window": 0.0
+    }
+  }
+}

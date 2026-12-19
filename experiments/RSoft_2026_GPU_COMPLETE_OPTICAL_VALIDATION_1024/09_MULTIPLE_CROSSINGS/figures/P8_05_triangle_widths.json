@@ -1,0 +1,43 @@
+{
+  "caption": "近垂交叉的折射率截面。上、下分别为 559 路与 980 路入射，均取 690 号交叉的位置。纵轴为相对折射率增量。填色为原始圆弧与理论同心圆带的差异。蓝色为修正后的原生输出，白色虚线为理论边界的网格分数。",
+  "details": {
+    "cases": {
+      "559": {
+        "extent": [
+          -90.0,
+          90.0
+        ],
+        "new": "p8_tri_j559_1",
+        "old": "p8_tri_i559_1",
+        "z_um": 84.0
+      },
+      "980": {
+        "extent": [
+          -90.0,
+          90.0
+        ],
+        "new": "p8_tri_j980_4",
+        "old": "p8_tri_i980_4",
+        "z_um": 151.6507375
+      }
+    },
+    "driver": "60a6c31d599047d21c9a891f74b5d6a1c0ca73bf55c3b5d8c695d210fed92727"
+  },
+  "frozen_tables": {},
+  "helper_sha": "0921c95a7823d35ff1011a2da89a626067b635fe1fffbd1b07df2f28b4cd85bb",
+  "matplotlib": "3.10.9",
+  "name": "P8_05_triangle_widths",
+  "numpy": "2.2.6",
+  "plot_script_sha": "60a6c31d599047d21c9a891f74b5d6a1c0ca73bf55c3b5d8c695d210fed92727",
+  "products": {
+    "figures/P8_05_triangle_widths.pdf": "d08b8d1ca8bc4edc167b4d3cf6107a355476ea87995bc111f8e569aad1446a82",
+    "figures/P8_05_triangle_widths.png": "d207f925db2154ce90d8362c169d5fd7fe5f752ad90bba47e1b19502e508179e",
+    "figures/P8_05_triangle_widths.svg": "6768a9d82f9e802cc1cf861e1c6d23366434b68f9c0b769042bb7350d2580478"
+  },
+  "sources": {
+    "jobs/tri_index_final/gates.csv": "4bdbab4f6aed75aaa4f7352a7cd6b829f293a4fde724371f06e82ce35425278f",
+    "jobs/tri_index_final/profiles.csv.gz": "929eff17b576b064a77ab4a8757f7cfb824464db929abcd511d667c416c87733",
+    "jobs/tri_index_read/gates.csv": "b71b008450162ed80ccef838f48dc242703909d262933f0510dc4fd6d161a85f",
+    "jobs/tri_index_read/profiles.csv.gz": "5a90c7639d97016da4691aef756ee7cf1af569c07be5feb99b2ce827bb1fa4ce"
+  }
+}

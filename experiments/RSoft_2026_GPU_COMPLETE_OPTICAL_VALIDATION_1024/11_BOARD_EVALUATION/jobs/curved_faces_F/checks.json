@@ -1,0 +1,22 @@
+{
+  "level": "F",
+  "config": [
+    11,
+    16,
+    124.0,
+    18
+  ],
+  "cases": 3,
+  "segments": 8,
+  "nodes": 128,
+  "sample_count": 31355951,
+  "max_jump_audit_relative": 1.7470301092041557e-13,
+  "max_balance_error": 1.751768214805968e-09,
+  "max_readout_error": 6.55982708504499e-10,
+  "min_receiver_margin_um": 434.806763117654,
+  "identity": "S(end) - S(begin) + outward lateral = K_source - K_receiver + distributed curvature + one-sided join jump",
+  "reference": "Isolated unbent mode transported in the true source frame. Straight receiver over the entire tested domain. Nonorthogonal end contributions are retained.",
+  "caution": "Mathematical closure checks a prescribed template. Curvature residual and endpoint terms are not extra guided crosstalk.",
+  "elapsed_seconds": 285.398327400002,
+  "absolute_valid": false
+}

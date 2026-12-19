@@ -1,0 +1,68 @@
+{
+  "script": "p1h_transient_figure.py",
+  "driver_sha": "81bcf7ed78fe08116a1345a406102d5a425e9d9ff4df10e2dca76fb228a3b757",
+  "data": "P7_source_transient_data.csv.gz",
+  "source_sha": "493bb11b818bd05be6e5a75a0e69e959e4fbfc4478efcfaac84d8a53baa29ccb",
+  "samples": 40947,
+  "caption": "P1 and P2 are signed net powers oriented toward +z. Top traces use the median of the last eight averaged input periods. Bottom traces use simultaneous input and output. Absolute power and crosstalk are not inferred.",
+  "inputs": {
+    "port_front_5_240_P1_off": {
+      "source": "03_DIRECTIONAL_CROSSTALK/jobs/front_5_240_P1_off/out.tmn",
+      "sha": "8f95149bb53aecef772308bd1e39f03a11e748850c6d2b2c0ed8ee6e05b08ae0",
+      "design_sha": "fa98b3f1b3bad7176e83e716a461e953f0e2c48392c20cf44438b197428eb763",
+      "z_pair": [
+        -178.8,
+        178.8
+      ],
+      "stop": 1331,
+      "mean_span_db": 0.6494074676453226,
+      "p1_denominator": 0.6466548759165869,
+      "ct_last": 1330.96
+    },
+    "port_smooth_5_240_P1_off": {
+      "source": "03_DIRECTIONAL_CROSSTALK/jobs/smooth_5_240_P1_off/out.tmn",
+      "sha": "a1f71b93676828b8da702c60eba0a98baea5440c13ef20310fe62b7775a5a20f",
+      "design_sha": "a4985ee798e432fe0e2f78cc3a2058cdb9f1a92f1a7fad4ae1891bcbe63cbd35",
+      "z_pair": [
+        -178.8,
+        178.8
+      ],
+      "stop": 1750,
+      "mean_span_db": 0.00012558327139546716,
+      "p1_denominator": 0.6464982572673521,
+      "ct_last": 1750.051
+    },
+    "port_front_10_200_P1_off": {
+      "source": "03_DIRECTIONAL_CROSSTALK/jobs/front_10_200_P1_off/out.tmn",
+      "sha": "8c8b355ac2d5709472e563bdcb0a60a6414724c79799b78cb20403e27a462446",
+      "design_sha": "9c3f8bb8269a164a8c91769380010b29f5cb2ed41caf8d13d987b8bc6dc58310",
+      "z_pair": [
+        -89.8,
+        89.8
+      ],
+      "stop": 611,
+      "mean_span_db": 0.11427119934860289,
+      "p1_denominator": 0.7265048659621025,
+      "ct_last": 611.0058
+    },
+    "port_smooth_10_200_P1_off": {
+      "source": "03_DIRECTIONAL_CROSSTALK/jobs/smooth_10_200_P1_off/out.tmn",
+      "sha": "94a7cdd2b1567c162bead317f85b0a1ff2f0e96b0f05846c5a090308a1515176",
+      "design_sha": "a4883c0008dc2f0632de1a0be446ada145e4d7766fa5493d51a6788f20e9b83a",
+      "z_pair": [
+        -89.8,
+        89.8
+      ],
+      "stop": 820,
+      "mean_span_db": 0.02801500150995454,
+      "p1_denominator": 0.7264577981954833,
+      "ct_last": 819.9508
+    }
+  },
+  "outputs": {
+    "P7_source_transient.pdf": "ef302813e12111eaac12ab4ec807b10b2c61676cab7bd11a2dee4eec98c6669b",
+    "P7_source_transient.svg": "9e43f06a4c1c7337f4830091d8ea33fb1858a73efa39486c45e3f6156ba01b05",
+    "P7_source_transient.png": "dc6ad761c3515629039c79d4740c3f0946669853bfcfe4a676f0c437adb114c8",
+    "P7_source_transient.review.png": "b1538af33bffb539a08415fd790c4eabf9428681f18f2fee5939f6ae0f1c1b8a"
+  }
+}

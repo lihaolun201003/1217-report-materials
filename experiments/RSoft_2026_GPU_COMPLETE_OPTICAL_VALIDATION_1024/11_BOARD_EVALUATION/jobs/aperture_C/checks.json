@@ -1,0 +1,10 @@
+{
+  "tier": "C",
+  "h_um": 0.5,
+  "rows": 336,
+  "unique_planes": 30,
+  "absolute_valid": false,
+  "convention": "Trapezoidal integration in a receiving square centered on the physical oblique plane. The shifted source uses the full normalized modes. The receiver is renormalized on each square.",
+  "templates": "SEM transverse function with phase beta, or saved basis files centered in the computational frame with tilted phase. File phases aligned by diagonal overlap to F,+X,+Y.",
+  "meaning": "Reprojection of the source-only isolated field. This does not reproduce native monitor internals or include propagation after the intervention."
+}

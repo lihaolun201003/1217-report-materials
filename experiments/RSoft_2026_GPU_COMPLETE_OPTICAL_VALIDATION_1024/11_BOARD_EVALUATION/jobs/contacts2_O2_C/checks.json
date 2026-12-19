@@ -1,0 +1,18 @@
+{
+  "board": "O2",
+  "mesh": "C",
+  "directed": 388,
+  "minima": 444,
+  "near_minima": 444,
+  "saddles": 54,
+  "unmatched": 0,
+  "multi_detected": 54,
+  "split_both": 54,
+  "worst_replay_absolute": 3.146658997260747e-20,
+  "largest_common_cut_mismatch_um": 2.9103830456733704e-11,
+  "grouping": "Stationary minima within 100.0001 um and saddle prominence >=0.001 um. Point maxima must match within 0.005 um. For a common straight maximum plateau, use its exact geometric midpoint after checking both derivatives and gaps.",
+  "phase": "Track zeta, the mean of the two arc offsets. Integrate the Gauss polynomial up to each paired cut. Perturb by min(100 um, 20 percent of nearest saddle-to-valley spacing), then twice this amount or 45 percent of a common maximum plateau.",
+  "caveat": "Valleys in a single retained connected interval, no physical bounds. Both quadrature charts use their own core volume.",
+  "elapsed_seconds": 5.859701600002154,
+  "absolute_valid": false
+}

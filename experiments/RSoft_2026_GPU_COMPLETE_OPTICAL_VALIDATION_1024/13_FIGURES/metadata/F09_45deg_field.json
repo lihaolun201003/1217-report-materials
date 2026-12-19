@@ -1,0 +1,23 @@
+{
+  "key": "F09_45deg_field",
+  "script": "scene.py",
+  "hashes": {
+    "code": "9e64ed8a295b7965bf8b929c6c502186b5cb18c119b1877d247c8dcd5b447f3b",
+    "library": "f072844ed26db96abcf604c17a3d7d79a8cd4aca0426d545a63fc515465063cf",
+    "observations": "9d74b71d25df9f2aa806c3574635794e7eb94392dcf4011cfe6e2776dd491402"
+  },
+  "files": {
+    "F09_45deg_field.pdf": "0274aea6cf80211c3b5650b89659d05f5addbf48d39dcdb726d2db57f3e48956",
+    "F09_45deg_field.png": "7ecd69c7792c1d080f1e45edd0c7c3b0e1f6f71fa0418e7cbdbfb757a0eddfb3",
+    "F09_45deg_field.svg": "1aecf500e1d0077aaf6073d0a15cce75d78fd82294856f05a813f11209727bde",
+    "sources/F09_45deg_field/axis_sign_checks.csv": "af2ab1cd84adb4629bedb285a6714b3ae7cf8dac50644d02edc7a6af8d8d41e8",
+    "sources/F09_45deg_field/display_limits.csv": "cd1bcfe3633277c020c65d9ab36ffbab1ff9a83275f5d358052d3cd9877af082",
+    "sources/F09_45deg_field/inputs.csv": "f55d7f9a789893b429be352f8045d93bfef4dc35c3e4f7e95f3fc6e948807d01",
+    "sources/F09_45deg_field/manifest.csv": "f92c8d67ace0704ac0c8c8cded31d51e8237e31ee6658b1742a4cc42aadbcb5d",
+    "sources/F09_45deg_field/planes.npz": "f2491cbf00717fe0930a89c78115c5a1bec88c89af64887eb23b19658a556d2e"
+  },
+  "subject": "45° 全域四端口原生复场",
+  "scope": "网格 0.18 μm，P1 入射，虚线为名义芯区边界。左侧为 y=0 平面上三个原生电场分量的平方模之和，右侧先将有臂与空白的复矢量逐点相减再取平方模。共用空白平面峰值归一化，色标范围不同。差场包括幅度、相位、辐射和导模变化，不能作为接收导模功率。六个独立端面复数读数用于检查 z 轴方向，色阶外数据保留在 NPZ。",
+  "inputs": "03_DIRECTIONAL_CROSSTALK/jobs/farFull_45_180_P1_on 和 off 的六分量原生监视器数据",
+  "at": "2026-12-19T19:03:04"
+}

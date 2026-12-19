@@ -1,0 +1,102 @@
+{
+  "source_roots": {
+    "Phase1": "WORKSPACE\\仿真\\RSoft_OPTICAL_VALIDATION_1024",
+    "Phase2": "WORKSPACE\\experiments\\RSoft_OPTICAL_VALIDATION_PHASE2",
+    "Phase3": "WORKSPACE\\experiments\\RSoft_OPTICAL_VALIDATION_PHASE3",
+    "Phase4": "WORKSPACE\\experiments\\RSoft_OPTICAL_VALIDATION_PHASE4",
+    "Phase5": "SOURCE_REPO\\experiments\\RSoft_OPTICAL_VALIDATION_PHASE5",
+    "FINAL": "WORKSPACE\\experiments\\RSoft_FINAL",
+    "CROSSING": "HISTORICAL_REPO\\experiments\\RSoft_CROSSING_ANGLE_CONVERGENCE",
+    "SPATIAL": "HISTORICAL_REPO\\experiments\\RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024",
+    "ZERO": "HISTORICAL_REPO\\experiments\\ZERO_CROSSING_1024",
+    "INCLINED": "HISTORICAL_REPO\\experiments\\INCLINED_TURNS_1024"
+  },
+  "legacy_raw": {
+    "p0": "LOCAL_HOME\\rsoft-crossing-p0-native",
+    "p1": "LOCAL_HOME\\rsoft-crossing-p1\\experiments\\RSoft_CROSSING_ANGLE_CONVERGENCE\\03_fullwave_angle_sweep\\_p1_generated",
+    "p2": "LOCAL_HOME\\rsoft-crossing-p2\\experiments\\RSoft_CROSSING_ANGLE_CONVERGENCE\\02_beamprop_angle_sweep\\native_local",
+    "p3": "LOCAL_HOME\\rsoft-crossing-p3\\experiments\\RSoft_CROSSING_ANGLE_CONVERGENCE\\05_grid_shift_rotation\\_p3_native",
+    "p3-prepared": "LOCAL_HOME\\rsoft-crossing-p3\\experiments\\RSoft_CROSSING_ANGLE_CONVERGENCE\\05_grid_shift_rotation\\prepared",
+    "p4-prepared": "LOCAL_HOME\\rsoft-crossing-p4\\experiments\\RSoft_CROSSING_ANGLE_CONVERGENCE\\07_solver_comparison\\prepared"
+  },
+  "spatial_raw": "LOCAL_HOME\\sp3d_1212",
+  "utc": "2026-12-19T09:20:17+00:00",
+  "parameter_count": 17,
+  "status": {
+    "crossing": {
+      "rejected_incident_overlap": 8,
+      "accepted_matched": 28,
+      "cancelled_scope": 4,
+      "retained_verified": 71,
+      "routine_cancelled_at_closeout": 84,
+      "superseded_unlaunched": 288,
+      "optional_future_unverified_not_run_this_round": 2,
+      "observed_paired_native": 243,
+      "strict_reuse": 28,
+      "closed_unrun": 342,
+      "native_complete_joint_screen_failed": 1,
+      "recommendation_only": 1,
+      "cancelled_no_dispatch": 96,
+      "archive_comparison_only": 7,
+      "closed_evidence_and_hypotheses": 1,
+      "candidate": 6
+    },
+    "research_stage5": {
+      "audit_complete": 1,
+      "conditional_scalar_candidates": 2,
+      "partial_port_projection": 1,
+      "verified_scoped_mechanisms": 1,
+      "discrete_controls_only": 1,
+      "absolute_calibration_missing": 1,
+      "six_new_local_A_rows": 1,
+      "absolute_directional_xt_missing": 1,
+      "discrete_real_geometry_candidates": 1,
+      "scoped_joint_candidates": 1,
+      "scoped_proximity_candidates": 1,
+      "partial_channel_budget": 1,
+      "partial_incoherent_network": 1,
+      "local_phase_candidates": 1,
+      "nominal_sensitivity_and_proxies": 1,
+      "board_evaluation_and_interface": 1
+    },
+    "primary_files": 27
+  },
+  "document_review": {
+    "examined_files": 850,
+    "by_project": {
+      "Phase1": 18,
+      "Phase2": 19,
+      "Phase3": 45,
+      "Phase4": 22,
+      "Phase5": 235,
+      "FINAL": 24,
+      "CROSSING": 100,
+      "SPATIAL": 310,
+      "ZERO": 46,
+      "INCLINED": 31
+    },
+    "types": {
+      "report": 177,
+      "code": 673
+    },
+    "matching_lines": 1872,
+    "read_errors": 0,
+    "skipped_generated_subtrees": [
+      ".git",
+      ".pytest_cache",
+      ".venv",
+      "__MACOSX",
+      "__pycache__",
+      "_p1_generated",
+      "_p3_native",
+      "figures",
+      "images",
+      "native",
+      "native_local",
+      "node_modules",
+      "raw_fields",
+      "rendered"
+    ],
+    "note": "Line-level indexing locates report statements and script plan constructors. These are review leads, not a count of optical jobs. Native and binary data were independently handled by the archive and receipt audits."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "board": "O3",
+  "directed": 332,
+  "broad": 438,
+  "scenarios": 216,
+  "models": [
+    "scalar_1pct",
+    "scalar_frozen_launch",
+    "oriented_local",
+    "scalar_best_readout",
+    "signed_3mode",
+    "signed_port0",
+    "source_view",
+    "receiver_view",
+    "independent_modes",
+    "Y_phase_cancel",
+    "Y_phase_align",
+    "frozen_no_propagation"
+  ],
+  "midpoint_co_controls": 372,
+  "max_co_post_change_db": 0.06516445792863124,
+  "largest_h24_h28_db": 1.0333466437021246,
+  "h24_h28_gt_1db": 2,
+  "stations": "nearest station, conditional angular response held along radial exposure, complex scalar input and local suffix",
+  "scope": "Reads only covered receivers. No zero fill for excluded channels. Source sums use incoherent powers.",
+  "omitted": "cross-family coupling, changes in fields with position, phase slip, radiative fields, vector polarization, additional interactions",
+  "pressure_only": true,
+  "absolute_valid": false
+}

@@ -1,0 +1,19 @@
+{
+  "board": "Z1778",
+  "source": 530,
+  "receiver": 666,
+  "tier": "C",
+  "x_um": 0.35,
+  "terminal_plane_um": 6000.0,
+  "native_launch_tests": 10,
+  "nominal_port": false,
+  "field_closure_max": 0.0009119277513028053,
+  "receiver_closure_max": 0.3096334949231803,
+  "max_normalization_error_db": 0.08456145688946334,
+  "raw_both_background_pass": false,
+  "physical_status": "UNRESOLVED",
+  "reference": "native component monitor multiplied by measured launch power and prefix window. Same absolute phase convention.",
+  "residual": "everything outside the three extended isolated modes, including radiation and launch-basis mismatch",
+  "controls": "guided plus and minus odd launch, fundamental, X and residual each propagated separately",
+  "derived": "Y, joint odd, and fund_linear use complex monitor combinations. Raw result has no blank subtraction."
+}

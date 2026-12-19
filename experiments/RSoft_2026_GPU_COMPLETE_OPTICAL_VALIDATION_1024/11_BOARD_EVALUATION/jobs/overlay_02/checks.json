@@ -1,0 +1,24 @@
+{
+  "boards": 11,
+  "channels": 11264,
+  "channel_scopes": 22528,
+  "candidates": 370,
+  "producer_eligible": 0,
+  "eligible_in_use": 0,
+  "replaced_terms": 0,
+  "gates": {
+    "producer_held": 108,
+    "not_used_in_11": 260,
+    "cartesian_signed_evidence_required": 2
+  },
+  "snapshot": [
+    {
+      "name": "input0.csv",
+      "sha256": "499fd04f11de38da8d9c718d04cff39e8ef788938cd9326490e615adadf7bc86",
+      "original": "PROJ/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/06_SPATIAL_BEND_CONVERGENCE/v4_candidates.csv"
+    }
+  ],
+  "label": "v3 plus only eligible same-definition costs; all unverified legacy entries retain original status",
+  "V450_direction": "historical signed sensitivity only, no override without new eligible Cartesian records",
+  "absolute_native": false
+}
